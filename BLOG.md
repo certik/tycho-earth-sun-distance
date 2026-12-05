@@ -16,7 +16,7 @@ For comparison outside the procedure, the modern astronomical unit is **149.6 mi
 
 ![Stage 4 blind distance scan and Stage 5 chi-squared profile](results/figures/ae_chi2_profile.png)
 
-Everything — the transcribed Latin notebooks ([`tycho-notebooks`](https://github.com/certik/tycho-notebooks)), the curated observation tables, the line-by-line audit, the standalone Fortran N-body fitter, and the pure-Fortran plotting code — is open and reproducible in [`tycho-earth-sun-distance`](https://github.com/certik/tycho-earth-sun-distance) (with the full specification in [`METHOD.md`](METHOD.md)).
+Everything — the transcribed Latin notebooks (browsable online alongside the original scans and typeset facsimiles at [certik.github.io/tycho-notebooks](https://certik.github.io/tycho-notebooks/), source in [`tycho-notebooks`](https://github.com/certik/tycho-notebooks)), the curated observation tables, the line-by-line audit, the standalone Fortran N-body fitter, and the pure-Fortran plotting code — is open and reproducible in [`tycho-earth-sun-distance`](https://github.com/certik/tycho-earth-sun-distance) (with the full specification in [`METHOD.md`](METHOD.md)).
 
 ---
 
@@ -27,7 +27,7 @@ Whenever someone extracts a delicate signal from 440-year-old naked-eye data, th
 To make that impossible, we imposed a strict **alien physicist rule**: imagine handing Tycho's logbooks and star catalogue to an alien who knows Newtonian mechanics, geometry, and optics, and knows the Earth's radius $R_E$ as a unit of length — and **nothing else about our Solar System**.
 
 Allowed inputs:
-1. **Tycho's raw observation notebooks** (1576–1597, Volumes X–XIII of Dreyer's *Opera Omnia*, transcribed into Markdown).
+1. **Tycho's raw observation notebooks** (1576–1597, Volumes X–XIII of Dreyer's *Opera Omnia*, transcribed into Markdown and browsable side by side with the scans at [certik.github.io/tycho-notebooks](https://certik.github.io/tycho-notebooks/)).
 2. **Tycho's own 1601 star catalogue** (1,004 stars, with all modern Hipparcos comparison columns stripped).
 3. **Basic physics:** 3-body Newtonian gravity, geometry of an illuminated sphere, Cassini's homogeneous-atmosphere refraction model, first-order annual aberration (with a freely fitted scale factor), and $R_E = 6378.137\text{ km}$ solely to express final lengths in kilometers.
 
@@ -197,5 +197,6 @@ Four and a half centuries later, Tycho Brahe's naked-eye notebooks still hold up
 
 ### Links
 
+- **Tycho Brahe's observation notebooks (browsable website):** [certik.github.io/tycho-notebooks](https://certik.github.io/tycho-notebooks/) — every Latin transcription side by side with the original printed scans and typeset facsimiles (Volumes X–XIII of *Opera Omnia*, 1576–1598).
+- **Notebooks source repository:** [`certik/tycho-notebooks`](https://github.com/certik/tycho-notebooks) — Markdown transcriptions, LaTeX facsimile renderer, and static site generator.
 - **Analysis repository & full specification:** [`certik/tycho-earth-sun-distance`](https://github.com/certik/tycho-earth-sun-distance) — see [`METHOD.md`](METHOD.md) for every extraction rule, parameter table, star coordinate, and implementation detail.
-- **Transcribed Latin notebooks:** [`certik/tycho-notebooks`](https://github.com/certik/tycho-notebooks) (Volumes X–XIII of *Opera Omnia*, 1576–1597).
