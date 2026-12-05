@@ -39,11 +39,19 @@ jobs:
           ulimit -s unlimited
           pixi run python results/verify.py --notebooks ../tycho-notebooks --log results/fit_nojack.log --ci-fit
 
-      - name: Build and run pure-Fortran plotting (fpm + fplotlib)
+      - name: Regenerate all 7 figures from scratch (fpm + fplotlib)
         working-directory: tycho-earth-sun-distance
         run: |
+          rm -f results/figures/*.svg results/figures/*.png
           pixi run plot
           for fig in stage1_sun_buildup stage23_moon_buildup ae_chi2_profile stage5_progression outer_convergence moon_distance_residuals jackknife_and_coverage; do
             test -s "results/figures/${fig}.svg"
             test -s "results/figures/${fig}.png"
           done
+
+      - name: Upload generated figures as artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: method-a-figures
+          path: tycho-earth-sun-distance/results/figures/
+          if-no-files-found: error
