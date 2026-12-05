@@ -31,14 +31,17 @@ no $\Delta T$, and no Uraniborg longitude**. The only inputs are:
 ## How it works
 
 The Sun pulls slightly harder on the Moon on the sunward side of the Earth than on
-the far side, shifting the Moon's longitude by roughly $-125'' \sin D$ (the
-**parallactic inequality**, proportional to $a_M / a_E$). Because Tycho's best
-readings have ~1′ scatter, this 2′ signal is extracted statistically across 22 years
-by fitting a full Newtonian 3-body (Sun–Earth–Moon) N-body integration from scratch:
+the far side, shifting the Moon's longitude in proportion to $-(a_M / a_E)\sin D$
+(the **parallactic inequality**). Without assuming its amplitude in advance, we
+fit a full Newtonian 3-body (Sun–Earth–Moon) N-body integration from scratch across
+22 years of Tycho's logs; at the fitted distance ($a_E \approx 22{,}108\,R_E$),
+this tidal signal turns out to be $\approx 2.2'$ (comparable to Tycho's ~1′
+single-reading scatter):
 
 - **The Sun's orbit** (year, eccentricity, perihelion, obliquity) is fixed by
-  10,046 Sun readings. The Sun's diurnal parallax (9″) is intentionally omitted so
-  only the Moon's dynamics inform $a_E$.
+  10,046 Sun readings. The Sun's diurnal parallax ($R_E / a_E$) is intentionally
+  omitted so ~1′ Sun systematics cannot bias $a_E$, leaving only the Moon's
+  dynamics to measure the Sun's distance.
 - **The Moon's orbit and $a_E$** are fixed by **492 sextant distances** from the
   Moon's lit near limb to 28 of Tycho's catalogue stars (plus 1 independent lunar
   diameter). A sextant distance is a *differential measurement* — one angle between

@@ -66,32 +66,44 @@ million km (Section 7, item 5).
 ## 1. What is measured
 
 The Sun pulls harder on the Moon when the Moon is on the Sun's side of the Earth
-than when it is on the far side. Over a synodic month this causes the Moon to lag
-behind its mean place near first quarter and run ahead near last quarter. In
-ecliptic longitude the term is roughly $-125'' \sin D$, where $D$ is the Moon's
-elongation from the Sun. This is the **parallactic inequality**. Its amplitude is
-proportional to $a_M / a_E$, the ratio of the Moon's distance to the Sun's: half
-the Sun's distance gives twice the inequality.
+than when it is on the far side. Over a synodic month this tidal asymmetry causes
+the Moon to lag behind its mean place near first quarter and run ahead near last
+quarter. In Newtonian 3-body perturbation theory, this **parallactic inequality**
+shifts the Moon's ecliptic longitude in proportion to $-(a_M / a_E)\sin D$, where
+$D$ is the Moon's elongation from the Sun and $a_M / a_E$ is the ratio of the
+Moon's distance to the Sun's (at leading order in the mean-motion ratio
+$m = n_E/n_M$, $\Delta\lambda_{\text{par}} \approx -\frac{15}{8} m (a_M/a_E)\sin D$,
+and including higher orders in $m$, $\approx -0.236\,(a_M/a_E)\sin D$). Half the
+Sun's distance produces twice the inequality.
 
-Tycho's best naked-eye readings have a scatter of about $1'$. The signal is $2'$,
-so it can only be extracted statistically across hundreds of readings covering
-both waxing and waning phases. Nobody writes the analytical term down: Sun, Earth,
-and Moon move under their mutual Newtonian gravity in a 3-body N-body integration,
-and the inequality emerges directly from the dynamics with $a_E$ as a fitted
-parameter. Three ingredients are required:
+Before fitting the observations, we do **not** assume how large this shift is —
+at Tycho's classical $a_E = 1{,}150\,R_E$ it would exceed $40'$, whereas for a
+distant Sun it could be only a few arcminutes or less. Nor do we write any
+analytical perturbation series into the code: Sun, Earth, and Moon move under
+their mutual Newtonian gravity in a 3-body N-body integration, and the
+parallactic inequality emerges directly from the dynamics with $a_E$ as a fitted
+parameter. (At the distance our fit ultimately recovers, $a_E \approx 22{,}108\,R_E$
+and $a_M/a_E \approx 1/365$, the inequality turns out to have an amplitude of only
+$\approx 2.2'$ — comparable to Tycho's ~1′ single-reading scatter, which explains
+in hindsight why it must be extracted statistically across hundreds of readings
+covering both waxing and waning phases.) Three ingredients are required:
 
 1. **The Sun's orbit** (period, eccentricity, perihelion, obliquity), determined
-   by 10,046 Sun readings. The Sun's diurnal parallax ($\approx 9''$) is omitted
-   on purpose: Tycho's Sun readings have ~1′ systematics that would otherwise bias
+   by 10,046 Sun readings. The Sun's diurnal parallax ($R_E / a_E$) is omitted
+   on purpose: Tycho's Sun readings have ~1′ systematics (refraction and
+   instrument zeros) that could otherwise impersonate solar parallax and bias
    $a_E$. Thus the Sun's readings fix only the Sun's direction and orbital motion,
-   not its distance.
+   not its distance. (At the fitted $a_E$, the omitted solar diurnal parallax
+   turns out to be only $\approx 9.3''$, far below the Sun readings' scatter.)
 2. **The Moon's orbit and $a_E$**, determined from the Moon's sextant distances to
-   catalogue stars. The Moon's diurnal parallax (up to $57'$) gives $a_M$ in Earth
-   radii; the parallactic inequality gives $a_M / a_E$; together they yield $a_E$
-   in Earth radii.
-3. **Night clocks.** A $2'$ shift along the Moon's orbit corresponds to ~4 minutes
-   of lunar motion. Each night's clock is calibrated solely from Tycho's own
-   armillary hour-angle readings of his catalogue stars taken on the same nights.
+   catalogue stars. The Moon's diurnal parallax (measured directly from the
+   observations at $\approx 57'$) gives $a_M$ in Earth radii; the parallactic
+   inequality gives $a_M / a_E$; together they yield $a_E$ in Earth radii.
+3. **Night clocks.** Because the Moon moves among the stars at $\approx 0.55'/\text{min}$,
+   any arcminute-scale longitude perturbation translates directly into minutes of
+   clock error (at the fitted $\approx 2.2'$ amplitude, ~4 minutes of lunar
+   motion). Each night's clock is calibrated solely from Tycho's own armillary
+   hour-angle readings of his catalogue stars taken on the same nights.
 
 ---
 
@@ -484,22 +496,78 @@ proceeds through four distinct calibration steps:
 
 ## 6. Detailed results and understanding the uncertainties
 
-### 6.1 Final solution and residual precision
+### 6.1 Final solution, all fitted parameters, and derived constants
 
-- **$a_E = 141.006 \pm 21.57\text{ million km}$** ($22{,}108\,R_E$); outer loop
-  converged in 70 passes using all 10,539 readings (`results/fit_nojack.log`;
-  within $0.31\text{ M km}$ / $0.014\sigma$ of the earlier `tycho2` reference
-  run's $140.694 \pm 21.48\text{ M km}$).
-- **Earth orbit:** sidereal year $365.2564\text{ d}$, $e = 0.01675$,
-  $i = 23^\circ 29.6'$, $GM_S = (1.11 \pm 0.51)\times 10^{11}\text{ km}^3/\text{s}^2$.
-- **Moon orbit:** $a_M = 60.57 \pm 0.48\,R_E$ ($386{,}344\text{ km}$),
-  $e = 0.0412$, $i = 20.85^\circ$ (1601 equator), osculating month $27.5336\text{ d}$,
-  $G(M_E + M_M) = 402{,}283 \pm 9{,}500\text{ km}^3/\text{s}^2$.
-- **Fitted nuisances:** Moon radius $0.910 \times 1737.4 = 1582 \pm 50\text{ km}$;
-  Cassini refraction $N_1 = 2.32\times 10^{-4}$, $h = 5.07\times 10^{-4}\,R_E$
-  ($3.23\text{ km}$); latitude $55^\circ 56' 54''$ ($\Delta\varphi = +2.45'$);
-  altitude zero $+2.39'$; declination zeros $-0.30'$ (1586), $+0.14'$ (1594),
-  $-0.92'$ (1595); aberration factor $0.47 \pm 1.45$.
+The outer fixed-point loop converges in 70 passes using all 10,539 readings
+(`results/fit_nojack.log`), yielding **$a_E = 141.006 \pm 21.57\text{ million km}$**
+($22{,}107.8 \pm 3{,}382.2\,R_E$; within $0.31\text{ M km}$ / $0.014\sigma$ of the
+earlier `tycho2` reference run's $140.694 \pm 21.48\text{ M km}$).
+
+#### All fitted parameters (Section 4.1, best fit at epoch $t_0 = 2301976.5$)
+
+Every active parameter of the 398-parameter model (Section 4.1) from the converged
+outer fixed-point solution (`results/fit_nojack.log`), with its formal $1\sigma$
+uncertainty from $N^{-1}$:
+
+| Parameter | Best-fit value | Formal $1\sigma$ | Meaning / frame |
+|---|---:|---:|---|
+| **Earth osculating orbit** | | | *Heliocentric, 1601.0 mean equator & equinox* |
+| $e_E$ | $0.0167461$ | $0.0000094$ | Eccentricity |
+| $i_E$ | $23.49358^\circ$ | $0.00039^\circ$ | Inclination to 1601.0 equator ($23^\circ 29' 36.9'' \pm 1.4''$) |
+| $\Omega_E$ | $359.704^\circ$ | $0.020^\circ$ | Longitude of ascending node |
+| $\omega_E$ | $96.003^\circ$ | $0.032^\circ$ | Argument of perihelion |
+| $M_{0,E}$ | $182.793^\circ$ | $0.032^\circ$ | Mean anomaly at $t_0$ |
+| $n_E$ | $0.98560901^\circ/\text{d}$ | $0.00000062^\circ/\text{d}$ | Mean motion |
+| $a_E$ | $22{,}107.8\,R_E$ | $3{,}382.2\,R_E$ | Semi-major axis ($141.006 \pm 21.572\text{ M km}$) |
+| **Moon osculating orbit** | | | *Geocentric, 1601.0 mean equator & equinox* |
+| $e_M$ | $0.041166$ | $0.000040$ | Eccentricity |
+| $i_M$ | $20.848^\circ$ | $0.011^\circ$ | Inclination to 1601.0 equator |
+| $\Omega_M$ | $11.856^\circ$ | $0.032^\circ$ | Longitude of ascending node |
+| $\omega_M$ | $333.865^\circ$ | $0.083^\circ$ | Argument of perigee |
+| $M_{0,M}$ | $99.676^\circ$ | $0.074^\circ$ | Mean anomaly at $t_0$ |
+| $n_M$ | $13.07496^\circ/\text{d}$ | $0.00013^\circ/\text{d}$ | Osculating mean motion at $t_0$ |
+| $a_M$ | $60.573\,R_E$ | $0.476\,R_E$ | Osculating semi-major axis ($386{,}344 \pm 3{,}039\text{ km}$) |
+| **Physical & instrumental** | | | |
+| $k_M$ | $0.9103$ | $0.0285$ | Moon radius scale ($\times 1737.4\text{ km}$) |
+| $k_r$ | $0.7989$ | $0.0071$ | Cassini refractivity scale ($\times 2.9\times 10^{-4}$) |
+| $k_h$ | $0.3899$ | $0.0096$ | Cassini atmosphere height scale ($\times 1.3\times 10^{-3}\,R_E$) |
+| $\Delta\varphi$ | $+2.454'$ | $0.152'$ | Latitude offset from $\varphi_0 = 55^\circ 54' 27''$ |
+| $z_{\text{alt}}$ | $+2.394'$ | $0.165'$ | Global quadrant altitude zero |
+| $z_{\text{dec}}(1586)$ | $-0.299'$ | $0.284'$ | 1586 armillary declination zero |
+| $z_{\text{dec}}(1594)$ | $+0.143'$ | $0.254'$ | 1594 armillary declination zero |
+| $z_{\text{dec}}(1595)$ | $-0.916'$ | $0.247'$ | 1595 armillary declination zero |
+| $f$ | $0.466$ | $1.453$ | Annual aberration factor ($1 + \Delta f_{\text{ab}}$; physical value $1$) |
+| **Campaign random effects** | | | *375 slots ($3 \times 125$) across 114 campaigns; EM spreads $\tau$* |
+| $z_{\text{dec}}(c)$ | RMS $0.71'$ | $\tau_{\text{dec}} = 0.783'$ | 91 populated campaigns; range $-2.50'$ to $+2.03'$ |
+| $z_{\text{alt}}(c)$ | RMS $0.50'$ | $\tau_{\text{alt}} = 0.529'$ | 111 populated campaigns; range $-1.66'$ to $+1.66'$ |
+| $z_{\text{dist}}(c)$ | RMS $5.33'$ | $\tau_{\text{dist}} = 5.437'$ | 46 populated campaigns; range $-15.17'$ to $+23.81'$ |
+
+#### Derived physical and astronomical constants
+
+Propagating the fitted parameters above (using $R_E = 6378.137\text{ km}$ only to
+convert lengths and gravitational parameters into SI/km units) yields the
+following physical constants directly from Tycho's logs:
+
+| Constant | Measured value | Formal $1\sigma$ | Formula / notes |
+|---|---:|---:|---|
+| Earth–Sun distance $a_E$ | $141.01\text{ M km}$ ($22{,}108\,R_E$) | $\pm 21.57\text{ M km}$ ($\pm 3{,}382\,R_E$) | Primary result ($\chi^2$ profile $1\sigma$: $123.3$–$166.5\text{ M km}$) |
+| Earth–Moon distance $a_M$ | $386{,}344\text{ km}$ ($60.57\,R_E$) | $\pm 3{,}039\text{ km}$ ($\pm 0.48\,R_E$) | Osculating semi-major axis at $t_0$ |
+| Distance ratio $a_E / a_M$ | $365.0$ | $\pm 55.9$ | Measured directly by the parallactic inequality |
+| Sidereal year $T_E$ | $365.25640\text{ d}$ | $\pm 0.00023\text{ d}$ | $2\pi / n_E$ |
+| Osculating lunar month $T_M$ | $27.53355\text{ d}$ | $\pm 0.00026\text{ d}$ | $2\pi / n_M$ at $t_0$ |
+| Solar $GM_S$ | $1.11 \times 10^{11}\text{ km}^3/\text{s}^2$ | $\pm 0.51 \times 10^{11}\text{ km}^3/\text{s}^2$ | $n_E^2 a_E^3 - n_M^2 a_M^3$ |
+| Earth $GM_E$ | $4.023 \times 10^5\text{ km}^3/\text{s}^2$ | $\pm 0.095 \times 10^5\text{ km}^3/\text{s}^2$ | $n_M^2 a_M^3$ (massless-Moon model; physically $G(M_E + M_M)$) |
+| Sun-to-Earth mass ratio $M_S / M_E$ | $2.76 \times 10^5$ | $\pm 1.27 \times 10^5$ | $GM_S / GM_E$ |
+| Implied Earth surface gravity $g_E$ | $9.89\text{ m/s}^2$ | $\pm 0.23\text{ m/s}^2$ | $GM_E / R_E^2$ (recovered purely from lunar motion & parallax) |
+| Mean Earth orbital speed $v_E$ | $28.1\text{ km/s}$ | $\pm 4.3\text{ km/s}$ | $n_E a_E$ |
+| Mean Moon orbital speed $v_M$ | $1.020\text{ km/s}$ | $\pm 0.008\text{ km/s}$ | $n_M a_M$ |
+| Moon physical radius $R_M$ | $1{,}582\text{ km}$ ($0.2480\,R_E$) | $\pm 50\text{ km}$ ($\pm 0.0078\,R_E$) | $1737.4\,k_M\text{ km}$ (free without prior) |
+| Lunar horizontal parallax $\pi_M$ | $56.76'$ | $\pm 0.45'$ | $\arcsin(R_E / a_M)$ |
+| Implied solar horizontal parallax $\pi_S$ | $9.33''$ | $\pm 1.43''$ | $\arcsin(R_E / a_E)$ (omitted from Sun observation model) |
+| Implied parallactic inequality amplitude | $2.22'$ ($133.5''$) | $\pm 0.34'$ ($\pm 20.4''$) | $\approx 0.236\,(a_M / a_E)$ in ecliptic longitude |
+| Observer latitude $\varphi$ | $55^\circ 56' 54.2''$ | $\pm 9.1''$ | $\varphi_0 + \Delta\varphi$ (absorbs ~2.5′ of Tycho's declination frame) |
+| Cassini refractivity $N_1$ | $2.317 \times 10^{-4}$ | $\pm 0.021 \times 10^{-4}$ | $2.9 \times 10^{-4}\,k_r$ |
+| Cassini atmosphere height $h$ | $3.23\text{ km}$ ($5.07 \times 10^{-4}\,R_E$) | $\pm 0.08\text{ km}$ ($\pm 0.12 \times 10^{-4}\,R_E$) | $1.3 \times 10^{-3}\,k_h\,R_E$ |
 
 Across the **492 fitted Moon–star sextant distances**, the median absolute
 residual is **$1.09'$**, and **95% lie within $6.1'$** (11 exceed $10'$,
@@ -555,7 +623,7 @@ $10{,}000\text{ M km}$ the cost is $\ge 36$.
 
 ### 6.4 Year jackknife (22 years) and lunar phase sampling
 
-Because the parallactic inequality ($-125''\sin D$) flips sign between first
+Because the parallactic inequality ($\propto -\sin D$) flips sign between first
 quarter (waxing, $D < 180^\circ$) and last quarter (waning, $D > 180^\circ$), a
 year whose sextant distances all fall on one side of full Moon cannot separate
 the inequality from the sextant's campaign zero. Only years with **both waxing
