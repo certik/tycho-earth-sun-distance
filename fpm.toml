@@ -1,0 +1,26 @@
+name = "tycho-earth-sun-distance"
+version = "0.1.0"
+license = "MIT"
+author = "Ondřej Čertík"
+description = "Earth-Sun distance from Tycho Brahe's observation notebooks and star catalogue alone (Method A)"
+
+[build]
+auto-executables = false
+auto-examples = false
+auto-tests = false
+
+[library]
+source-dir = "src/fortran"
+
+[dependencies]
+fplotlib = { git = "https://github.com/fortran-lang/fplotlib" }
+
+[[executable]]
+name = "tycho_fit"
+source-dir = "app"
+main = "tycho_fit.f90"
+
+[[executable]]
+name = "plot_results"
+source-dir = "app"
+main = "plot_results.f90"

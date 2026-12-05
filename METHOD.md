@@ -259,7 +259,7 @@ This yields **492 Moon–star distances** (294 W, 143 E, 46 unnamed, 5 L, 4 N) a
 
 ---
 
-## 4. Physical model (`src/fortran/tycho_fit.f90`)
+## 4. Physical model (`app/tycho_fit.f90`)
 
 ### 4.1 Coordinates, epoch, and parameters
 

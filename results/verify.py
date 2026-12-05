@@ -39,7 +39,7 @@ def check_no_modern_leaks() -> None:
         re.I,
     )
     bad = []
-    for base in (ROOT / "src", ROOT / "data"):
+    for base in (ROOT / "src", ROOT / "app", ROOT / "data"):
         for p in sorted(base.rglob("*")):
             if not p.is_file() or p.suffix not in (".py", ".f90", ".tsv", ".json"):
                 continue
@@ -109,7 +109,7 @@ def main() -> None:
     cmd = [
         "gfortran", "-O3", "-march=native", "-ffp-contract=off", "-fopenmp",
         "-ffree-line-length-none", "-J", str(BUILD), "-o", str(BUILD / "tycho_fit"),
-        "src/fortran/constants_mod.f90", "src/fortran/tycho_fit.f90",
+        "src/fortran/constants_mod.f90", "app/tycho_fit.f90",
     ]
     if platform.system() == "Darwin":
         cmd.insert(6, "-Wl,-stack_size,0x20000000")
