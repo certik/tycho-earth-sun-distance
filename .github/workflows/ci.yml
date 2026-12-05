@@ -36,6 +36,7 @@ jobs:
           OMP_NUM_THREADS: 4
           OMP_STACKSIZE: 64M
         run: |
+          ulimit -s unlimited
           pixi run python results/verify.py --notebooks ../tycho-notebooks --log results/fit_nojack.log --ci-fit
 
       - name: Build and run pure-Fortran plotting (fpm + fplotlib)

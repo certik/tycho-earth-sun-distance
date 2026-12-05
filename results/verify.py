@@ -26,9 +26,18 @@ EXPECTED_NOBS = 16242
 EXPECTED_OBS_DATA_SHA256 = "574b2e6e77eb0ef3"  # prefix check; full hash verified from summary.json
 
 
+def _raise_linux_stack() -> None:
+    if platform.system() == "Linux":
+        import resource
+        soft, hard = resource.getrlimit(resource.RLIMIT_STACK)
+        target = resource.RLIM_INFINITY if hard == resource.RLIM_INFINITY else hard
+        if soft != target:
+            resource.setrlimit(resource.RLIMIT_STACK, (target, hard))
+
+
 def run(cmd: list[str], cwd: Path = ROOT) -> str:
     print("+", " ".join(cmd))
-    res = subprocess.run(cmd, cwd=cwd, text=True, capture_output=True)
+    res = subprocess.run(cmd, cwd=cwd, text=True, capture_output=True, preexec_fn=_raise_linux_stack)
     if res.returncode != 0:
         print(res.stdout)
         print(res.stderr, file=sys.stderr)
@@ -92,7 +101,7 @@ def run_ci_fit() -> None:
     cmd = [str(BUILD / "tycho_fit"), "obs.dat", "2301976.5"]
     print(f"+ TYCHO_START={start_file.relative_to(ROOT)} TYCHO_RE_PASSES=2 TYCHO_OUTER=0 TYCHO_JACK=0 TYCHO_PROFILE=0 {' '.join(cmd)}")
     t0 = time.monotonic()
-    res = subprocess.run(cmd, cwd=BUILD, env=env, text=True, capture_output=True)
+    res = subprocess.run(cmd, cwd=BUILD, env=env, text=True, capture_output=True, preexec_fn=_raise_linux_stack)
     dt = time.monotonic() - t0
     (BUILD / "ci_fit.log").write_text(res.stdout, encoding="utf-8")
     if res.returncode != 0:
