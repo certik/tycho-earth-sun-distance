@@ -1,0 +1,48 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  verify-and-fit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - name: Checkout tycho-earth-sun-distance
+        uses: actions/checkout@v4
+        with:
+          path: tycho-earth-sun-distance
+
+      - name: Checkout companion tycho-notebooks
+        uses: actions/checkout@v4
+        with:
+          repository: certik/tycho-notebooks
+          path: tycho-notebooks
+          token: ${{ secrets.NOTEBOOKS_TOKEN || github.token }}
+
+      - name: Set up pixi
+        uses: prefix-dev/setup-pixi@v0.8.1
+        with:
+          pixi-version: latest
+          manifest-path: tycho-earth-sun-distance/pixi.toml
+
+      - name: Verify data, audit, Fortran selftest, and run fast single-start fit
+        working-directory: tycho-earth-sun-distance
+        env:
+          OMP_NUM_THREADS: 4
+          OMP_STACKSIZE: 64M
+        run: |
+          pixi run python results/verify.py --notebooks ../tycho-notebooks --log results/fit_nojack.log --ci-fit
+
+      - name: Build and run pure-Fortran plotting (fpm + fplotlib)
+        working-directory: tycho-earth-sun-distance
+        run: |
+          pixi run plot
+          for fig in stage1_sun_buildup stage23_moon_buildup ae_chi2_profile stage5_progression outer_convergence moon_distance_residuals jackknife_and_coverage; do
+            test -s "results/figures/${fig}.svg"
+            test -s "results/figures/${fig}.png"
+          done

@@ -3,18 +3,21 @@
   1. Export build/obs.dat from data/observations + tycho-notebooks + Tycho's catalogue
   2. Audit all 16,242 readings against tycho-notebooks/transcriptions/*.md
   3. Verify zero modern ephemeris / JPL / Hipparcos code or data in src/ and data/
-  4. Compile src/fortran/tycho_fit.f90 and run `tycho_fit selftest`
+  4. Compile app/tycho_fit.f90 and run `tycho_fit selftest`
   5. Optionally compare a fit log (--log FILE) against results/summary.json
+  6. Optionally run a fast single-start Stage-5 CI fit (--ci-fit, ~1-2 min)
 """
 from __future__ import annotations
 
 import argparse
 import hashlib
 import json
+import os
 import platform
 import re
 import subprocess
 import sys
+import time
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -74,10 +77,52 @@ def check_fit_log(log_path: Path, summary: dict) -> None:
     print("OK: fit log matches published Method A result")
 
 
+def run_ci_fit() -> None:
+    start_file = ROOT / "tests" / "ci_start.dat"
+    if not start_file.is_file():
+        raise SystemExit(f"Missing CI start file: {start_file}")
+    env = os.environ.copy()
+    env.setdefault("OMP_NUM_THREADS", "4")
+    env.setdefault("OMP_STACKSIZE", "64M")
+    env["TYCHO_START"] = str(start_file)
+    env["TYCHO_RE_PASSES"] = "2"
+    env["TYCHO_OUTER"] = "0"
+    env["TYCHO_JACK"] = "0"
+    env["TYCHO_PROFILE"] = "0"
+    cmd = [str(BUILD / "tycho_fit"), "obs.dat", "2301976.5"]
+    print(f"+ TYCHO_START={start_file.relative_to(ROOT)} TYCHO_RE_PASSES=2 TYCHO_OUTER=0 TYCHO_JACK=0 TYCHO_PROFILE=0 {' '.join(cmd)}")
+    t0 = time.monotonic()
+    res = subprocess.run(cmd, cwd=BUILD, env=env, text=True, capture_output=True)
+    dt = time.monotonic() - t0
+    (BUILD / "ci_fit.log").write_text(res.stdout, encoding="utf-8")
+    if res.returncode != 0:
+        print(res.stdout[-4000:])
+        print(res.stderr, file=sys.stderr)
+        raise SystemExit(f"CI fit failed ({res.returncode}) after {dt:.1f}s")
+    m_ae = re.search(r"RESULT\s+Earth-Sun distance\s+([0-9.]+)\s+km.*formal\s+([0-9.]+)", res.stdout)
+    m_am = re.search(r"a_M\s*=\s*([0-9.]+)\s+Earth radii", res.stdout)
+    m_gme = re.search(r"GM_earth\+GM_moon\s*=\s*([0-9.E+-]+)", res.stdout)
+    if not (m_ae and m_am and m_gme):
+        raise SystemExit("CI fit output missing RESULT / a_M / GM_earth+GM_moon lines")
+    ae_mkm = float(m_ae.group(1)) / 1e6
+    formal_mkm = float(m_ae.group(2)) / 1e6
+    am_re = float(m_am.group(1))
+    gme = float(m_gme.group(1))
+    print(f"CI fit ({dt:.1f}s, from perturbed start a_E=80 M km): a_E = {ae_mkm:.3f} +- {formal_mkm:.2f} M km, a_M = {am_re:.2f} R_E, GM_E = {gme:.1f} km^3/s^2")
+    if not (125.0 <= ae_mkm <= 150.0):
+        raise SystemExit(f"CI fit a_E = {ae_mkm:.3f} M km outside expected [125, 150] M km")
+    if not (59.5 <= am_re <= 61.5):
+        raise SystemExit(f"CI fit a_M = {am_re:.2f} R_E outside expected [59.5, 61.5] R_E")
+    if not (3.8e5 <= gme <= 4.3e5):
+        raise SystemExit(f"CI fit GM_E = {gme:.1f} outside expected [3.8e5, 4.3e5] km^3/s^2")
+    print("OK: fast single-start CI fit converged from 80 M km to ~134 M km")
+
+
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--notebooks", type=Path, help="path to tycho-notebooks repo")
     ap.add_argument("--log", type=Path, help="optional fit log to check against results/summary.json")
+    ap.add_argument("--ci-fit", action="store_true", help="run fast single-start Stage-5 fit (~1-2 min) from tests/ci_start.dat")
     args = ap.parse_args()
 
     summary = json.loads((ROOT / "results" / "summary.json").read_text(encoding="utf-8"))
@@ -121,6 +166,9 @@ def main() -> None:
 
     if args.log:
         check_fit_log(args.log, summary)
+
+    if args.ci_fit:
+        run_ci_fit()
 
 
 if __name__ == "__main__":
