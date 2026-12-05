@@ -1,0 +1,354 @@
+file	line	date	time	time_raw	time_kind	body	name	point	quantity	value_raw	unit	dir	ref_body	ref_name	ref_point	instrument	pinnule	remark	note
+bookXII_moon_1594_pp316-331.md	787	1594-12-14	20:08:50	8 8 50	clock	moon		west	distance	27 49½	deg		star	luc. ♈	center				
+bookXII_moon_1594_pp316-331.md	787	1594-12-14	20:08:50	8 8 50	clock	moon		upper	decl	21 14	deg	N				Armill.			printed "ſub." read as ſup.; dir N from Pro loco (Declin. centri ☾ 21 5 B., line 930)
+bookXII_moon_1594_pp316-331.md	788	1594-12-14	20:08:50	8 8 50	clock	moon		lower	decl	20 43	deg	N				Armill.			dir N from Pro loco (Declin. centri ☾ 21 5 B., line 930)
+bookXII_moon_1594_pp316-331.md	787	1594-12-14	20:08:50	8 8 50	clock	star	Oculus ♉	center	hour_angle	28 7½	deg	E				Armill.			
+bookXII_moon_1594_pp316-331.md	789	1594-12-14	20:14:55	8 14 55	clock	moon		west	distance	27 53½	deg		star	luc. ♈	center				
+bookXII_moon_1594_pp316-331.md	789	1594-12-14	20:14:55	8 14 55	clock	star	Oculus ♉	center	hour_angle	26 26	deg	E				Armill.			
+bookXII_moon_1594_pp316-331.md	790	1594-12-14	20:18:35	8 18 35	clock	moon		west	distance	27 54	deg		star	luc. ♈	center				
+bookXII_moon_1594_pp316-331.md	790	1594-12-14	20:18:35	8 18 35	clock	star	Oculus ♉	center	hour_angle	25 35	deg	E				Armill.			
+bookXII_moon_1594_pp316-331.md	791	1594-12-14	20:22	8 22 corr.	corr	star	Oculus ♉	center	hour_angle	24 28	deg	E				Armill.			clock 20:22:55
+bookXII_moon_1594_pp316-331.md	793	1594-12-14	20:26:25	8 26 25	clock	moon		west	distance	28 0	deg		star	luc. ♈	center				
+bookXII_moon_1594_pp316-331.md	794	1594-12-14	20:28:10	8 28 10	clock	moon		west	distance	28 2	deg		star	luc. ♈	center				
+bookXII_moon_1594_pp316-331.md	794	1594-12-14	20:28:10	8 28 10	clock	moon		upper	decl	21 21	deg	N				Armill.			dir N from Pro loco (Declin. centri ☾ 21 5 B., line 930)
+bookXII_moon_1594_pp316-331.md	795	1594-12-14	20:28:10	8 28 10	clock	moon		lower	decl	20 48½	deg	N				Armill.			dir N from Pro loco (Declin. centri ☾ 21 5 B., line 930)
+bookXII_moon_1594_pp316-331.md	796	1594-12-14	20:31:15	8 31 15 corr.	corr	moon		west	distance	28 4¾	deg		star	luc. ♈	center				clock 20:32:00
+bookXII_moon_1594_pp316-331.md	796	1594-12-14	20:31:15	8 31 15 corr.	corr	star	Oculus ♉	center	hour_angle	22 11	deg	E				Armill.			clock 20:32:00
+bookXII_moon_1594_pp316-331.md	799	1594-12-14	20:34	8 34 corr.	corr	moon		west	distance	49 0⅓	deg		star	infer. cap. ♊	center				clock 20:34:55; Viceverſa; limb from table header (Diſt. occid. limb.)
+bookXII_moon_1594_pp316-331.md	799	1594-12-14	20:34	8 34 corr.	corr	star	Oculus ♉	center	hour_angle	21 28	deg	E				Armill.			clock 20:34:55
+bookXII_moon_1594_pp316-331.md	801	1594-12-14	20:37:00	8 37 0	clock	moon		west	distance	48 59½	deg		star	infer. cap. ♊	center				Viceverſa; limb from table header (Diſt. occid. limb.)
+bookXII_moon_1594_pp316-331.md	801	1594-12-14	20:37:00	8 37 0	clock	moon		upper	decl	21 23	deg	N				Armill.			dir N from Pro loco (Declin. centri ☾ 21 5 B., line 930)
+bookXII_moon_1594_pp316-331.md	802	1594-12-14	20:37:00	8 37 0	clock	moon		lower	decl	20 48½	deg	N				Armill.			dir N from Pro loco (Declin. centri ☾ 21 5 B., line 930)
+bookXII_moon_1594_pp316-331.md	801	1594-12-14	20:37:00	8 37 0	clock	star	Oculus ♉	center	hour_angle	20 55	deg	E				Armill.			
+bookXII_moon_1594_pp316-331.md	803	1594-12-14	20:41:35	8 41 35	clock	moon		west	distance	48 57⅔	deg		star	infer. cap. ♊	center				Viceverſa; limb from table header (Diſt. occid. limb.)
+bookXII_moon_1594_pp316-331.md	803	1594-12-14	20:41:35	8 41 35	clock	star	Oculus ♉	center	hour_angle	19 42	deg	E				Armill.			
+bookXII_moon_1594_pp316-331.md	804	1594-12-14	20:45:05	8 45 5	clock	moon		west	distance	48 55	deg		star	infer. cap. ♊	center				Viceverſa; limb from table header (Diſt. occid. limb.)
+bookXII_moon_1594_pp316-331.md	804	1594-12-14	20:45:05	8 45 5	clock	star	Oculus ♉	center	hour_angle	18 55	deg	E				Armill.			
+bookXII_moon_1594_pp316-331.md	812	1594-12-14				star	Aldeboram	center	decl	15 39½	deg	N				Armill. max.	vno		"pro examinandis Armillis maioribus"; time not printed (between 20:45 and 20:59); editor: should be 15 37½
+bookXII_moon_1594_pp316-331.md	813	1594-12-14				star	Aldeboram	center	decl	15 39⅔	deg	N				Armill. max.	altero		time not printed (between 20:45 and 20:59)
+bookXII_moon_1594_pp316-331.md	823	1594-12-14	20:59:40	8 59 40	clock	moon		west	distance	28 14	deg		star	lucida ♈	center				
+bookXII_moon_1594_pp316-331.md	823	1594-12-14	20:59:40	8 59 40	clock	moon		upper	decl	21 25⅓	deg	N				Armill.			dir N from Pro loco (Declin. centri ☾ 21 5 B., line 930)
+bookXII_moon_1594_pp316-331.md	824	1594-12-14	20:59:40	8 59 40	clock	moon		lower	decl	20 55⅙	deg	N				Armill.			dir N from Pro loco (Declin. centri ☾ 21 5 B., line 930)
+bookXII_moon_1594_pp316-331.md	823	1594-12-14	20:59:40	8 59 40	clock	star	Luc. hum. Orion.	center	hour_angle	35 22	deg	E				Armill.			
+bookXII_moon_1594_pp316-331.md	825	1594-12-14	21:04:30	9 4 30	clock	moon		west	distance	28 17⅔	deg		star	lucida ♈	center				
+bookXII_moon_1594_pp316-331.md	825	1594-12-14	21:04:30	9 4 30	clock	star	Luc. hum. Orion.	center	hour_angle	34 14	deg	E				Armill.			
+bookXII_moon_1594_pp316-331.md	826	1594-12-14	21:06:30	9 6 30	clock	moon		west	distance	28 18¼	deg		star	lucida ♈	center				
+bookXII_moon_1594_pp316-331.md	826	1594-12-14	21:06:30	9 6 30	clock	moon		upper	decl	21 26½	deg	N				Armill.			sup./inf. inferred from order; dir N from Pro loco (Declin. centri ☾ 21 5 B., line 930)
+bookXII_moon_1594_pp316-331.md	827	1594-12-14	21:06:30	9 6 30	clock	moon		lower	decl	20 56⅓	deg	N				Armill.			dir N from Pro loco (Declin. centri ☾ 21 5 B., line 930)
+bookXII_moon_1594_pp316-331.md	826	1594-12-14	21:06:30	9 6 30	clock	star	Luc. hum. Orion.	center	hour_angle	33 47	deg	E				Armill.			
+bookXII_moon_1594_pp316-331.md	829	1594-12-14	21:11:00	9 11 0	clock	moon		west	distance	48 45 0	deg		star	inferiori capite ♊	center				Viceverſa; limb from table header (Diſt. occ. limbi)
+bookXII_moon_1594_pp316-331.md	830	1594-12-14	21:14:10	9 14 10	clock	moon		west	distance	49 43⅓	deg		star	inferiori capite ♊	center				Viceverſa; limb from table header (Diſt. occ. limbi); probably misprint for 48 43⅓ (neighbours 48 45, 48 40)
+bookXII_moon_1594_pp316-331.md	830	1594-12-14	21:14:10	9 14 10	clock	moon		upper	decl	21 28	deg	N				Armill.			sup./inf. inferred from order; dir N from Pro loco (Declin. centri ☾ 21 5 B., line 930)
+bookXII_moon_1594_pp316-331.md	831	1594-12-14	21:14:10	9 14 10	clock	moon		lower	decl	20 54	deg	N				Armill.			dir N from Pro loco (Declin. centri ☾ 21 5 B., line 930)
+bookXII_moon_1594_pp316-331.md	830	1594-12-14	21:14:10	9 14 10	clock	star	Luc. hum. Orion.	center	hour_angle	31 47	deg	E				Armill.			
+bookXII_moon_1594_pp316-331.md	832	1594-12-14	21:22:15	9 22 15	clock	moon		west	distance	48 40 0	deg		star	inferiori capite ♊	center				Viceverſa; limb from table header (Diſt. occ. limbi)
+bookXII_moon_1594_pp316-331.md	832	1594-12-14	21:22:15	9 22 15	clock	star	Luc. hum. Orion.	center	hour_angle	29 47	deg	E				Armill.			
+bookXII_moon_1594_pp316-331.md	838	1594-12-14	21:35:15	9 35 15	clock	moon		west	transit_time	9 35 15	time								
+bookXII_moon_1594_pp316-331.md	840	1594-12-14	21:35:15	9 35 15	clock	moon		upper	alt_merid	55 35⅔	deg					Chalyb.			at transit of west limb
+bookXII_moon_1594_pp316-331.md	841	1594-12-14	21:35:15	9 35 15	clock	moon		upper	alt_merid	55 34½	deg					Volub.			at transit of west limb
+bookXII_moon_1594_pp316-331.md	842	1594-12-14	21:35:15	9 35 15	clock	moon		lower	alt_merid	55 4	deg					Chalyb.			at transit of west limb
+bookXII_moon_1594_pp316-331.md	843	1594-12-14	21:35:15	9 35 15	clock	moon		lower	alt_merid	55 3½	deg					Volub.			at transit of west limb
+bookXII_moon_1594_pp316-331.md	844	1594-12-14	21:35:15	9 35 15	clock	star	Dexter hum. Orionis	center	hour_angle	26 37	deg	E				Armill.			at transit time
+bookXII_moon_1594_pp316-331.md	845	1594-12-14	21:35:15	9 35 15	clock	moon		upper	decl	21 33	deg	N				Armill.			at transit time; dir N from Pro loco (Declin. centri ☾ 21 5 B., line 930)
+bookXII_moon_1594_pp316-331.md	846	1594-12-14	21:35:15	9 35 15	clock	moon		lower	decl	20 58½	deg	N				Armill.			at transit time; dir N from Pro loco (Declin. centri ☾ 21 5 B., line 930)
+bookXII_moon_1594_pp316-331.md	852	1594-12-14				star	lucida ♈	center	decl	21 31	deg	N				Armill.			"pro Armillis examinandis"; time not printed (after 21:35); dir N from editor note "Fuißet illa 21 30⅚ B." (line 855)
+bookXII_moon_1594_pp316-331.md	853	1594-12-14				star	lucida ♈	center	decl	21 30⅔	deg	N				Armill.			time not printed (after 21:35); dir N from line 855
+bookXII_moon_1594_pp316-331.md	869	1594-12-15	21:28:00	9 28 0	clock	moon		west	distance	41 12¼	deg		star	luc. ♈	center				
+bookXII_moon_1594_pp316-331.md	869	1594-12-15	21:28:00	9 28 0	clock	moon		upper	decl	24 56	deg	N				Armill.			dir N from Supputatio (Declin. ☾ borea, line 954)
+bookXII_moon_1594_pp316-331.md	870	1594-12-15	21:28:00	9 28 0	clock	moon		lower	decl	24 23½	deg	N				Armill.			dir N from Supputatio (Declin. ☾ borea, line 954)
+bookXII_moon_1594_pp316-331.md	869	1594-12-15	21:28:00	9 28 0	clock	star	Dext. hum. Orion	center	hour_angle	27 9	deg	E				Armill.			
+bookXII_moon_1594_pp316-331.md	871	1594-12-15	21:32:40	9 32 40	clock	moon		west	distance	41 13	deg		star	luc. ♈	center				
+bookXII_moon_1594_pp316-331.md	871	1594-12-15	21:32:40	9 32 40	clock	moon		upper	decl	24 57½	deg	N				Armill.			dir N from Supputatio (Declin. ☾ borea, line 954)
+bookXII_moon_1594_pp316-331.md	872	1594-12-15	21:32:40	9 32 40	clock	moon		lower	decl	24 25	deg	N				Armill.			dir N from Supputatio (Declin. ☾ borea, line 954)
+bookXII_moon_1594_pp316-331.md	871	1594-12-15	21:32:40	9 32 40	clock	star	Dext. hum. Orion	center	hour_angle	25 58	deg	E				Armill.			
+bookXII_moon_1594_pp316-331.md	882	1594-12-15	21:35:40	9 35 40	clock	moon		west	distance	41 14½	deg		star	luc. ♈	center				
+bookXII_moon_1594_pp316-331.md	882	1594-12-15	21:35:40	9 35 40	clock	star	Dext. hum. Orion	center	hour_angle	25 11	deg	E				Armill.			
+bookXII_moon_1594_pp316-331.md	883	1594-12-15	21:38:25	9 38 25	clock	moon		west	distance	41 16	deg		star	luc. ♈	center				
+bookXII_moon_1594_pp316-331.md	883	1594-12-15	21:38:25	9 38 25	clock	moon		upper	decl	24 59⅔	deg	N				Armill.			dir N from Supputatio (Declin. ☾ borea, line 954)
+bookXII_moon_1594_pp316-331.md	884	1594-12-15	21:38:25	9 38 25	clock	moon		lower	decl	24 25½	deg	N				Armill.			dir N from Supputatio (Declin. ☾ borea, line 954)
+bookXII_moon_1594_pp316-331.md	883	1594-12-15	21:38:25	9 38 25	clock	star	Dext. hum. Orion	center	hour_angle	24 30	deg	E				Armill.			
+bookXII_moon_1594_pp316-331.md	885	1594-12-15	21:45:20	9 45 20 corr.	corr	moon		west	distance	41 20	deg		star	luc. ♈	center				clock 21:45:10
+bookXII_moon_1594_pp316-331.md	885	1594-12-15	21:45:20	9 45 20 corr.	corr	star	Dext. hum. Orion	center	hour_angle	22 47	deg	E				Armill.			clock 21:45:10
+bookXII_moon_1594_pp316-331.md	887	1594-12-15	21:48:30	9 48 30	clock	moon		west	distance	41 20½	deg		star	luc. ♈	center				
+bookXII_moon_1594_pp316-331.md	887	1594-12-15	21:48:30	9 48 30	clock	moon		upper	decl	25 0⅔	deg	N				Armill.			dir N from Supputatio (Declin. ☾ borea, line 954)
+bookXII_moon_1594_pp316-331.md	888	1594-12-15	21:48:30	9 48 30	clock	moon		lower	decl	24 28⅓	deg	N				Armill.			dir N from Supputatio (Declin. ☾ borea, line 954)
+bookXII_moon_1594_pp316-331.md	889	1594-12-15	21:52:40	9 52 40	clock	moon		west	distance	41 21½	deg		star	luc. ♈	center				
+bookXII_moon_1594_pp316-331.md	891	1594-12-15	21:55:45	9 55 45	clock	moon		west	distance	34 49⅔	deg		star	inferiori capite ♊	center				Viceverſa; limb from table header (Diſt. occ. limbi)
+bookXII_moon_1594_pp316-331.md	891	1594-12-15	21:55:45	9 55 45	clock	star	Dext. hum. Orion	center	hour_angle	20 10	deg	E				Armill.			
+bookXII_moon_1594_pp316-331.md	892	1594-12-15	21:57:05	9 57 5	clock	moon		west	distance	34 49½	deg		star	inferiori capite ♊	center				Viceverſa; limb from table header (Diſt. occ. limbi)
+bookXII_moon_1594_pp316-331.md	892	1594-12-15	21:57:05	9 57 5	clock	star	Dext. hum. Orion	center	hour_angle	19 50	deg	E				Armill.			
+bookXII_moon_1594_pp316-331.md	893	1594-12-15	21:59:10	9 59 10	clock	moon		west	distance	34 48½	deg		star	inferiori capite ♊	center				Viceverſa; limb from table header (Diſt. occ. limbi)
+bookXII_moon_1594_pp316-331.md	893	1594-12-15	21:59:10	9 59 10	clock	moon		upper	decl	25 0	deg	N				Armill.			dir N from Supputatio (Declin. ☾ borea, line 954)
+bookXII_moon_1594_pp316-331.md	894	1594-12-15	21:59:10	9 59 10	clock	moon		lower	decl	24 29	deg	N				Armill.			dir N from Supputatio (Declin. ☾ borea, line 954)
+bookXII_moon_1594_pp316-331.md	896	1594-12-15	22:02:45	10 2 45	clock	moon		west	distance	34 47	deg		star	inferiori capite ♊	center				Viceverſa; limb from table header (Diſt. occ. limbi)
+bookXII_moon_1594_pp316-331.md	897	1594-12-15	22:04:50	10 4 50	clock	moon		west	distance	34 46⅚	deg		star	inferiori capite ♊	center				Viceverſa; limb from table header (Diſt. occ. limbi)
+bookXII_moon_1594_pp316-331.md	897	1594-12-15	22:04:50	10 4 50	clock	moon		upper	decl	25 0	deg	N				Armill.			dir N from Supputatio (Declin. ☾ borea, line 954)
+bookXII_moon_1594_pp316-331.md	898	1594-12-15	22:04:50	10 4 50	clock	moon		lower	decl	24 29	deg	N				Armill.			dir N from Supputatio (Declin. ☾ borea, line 954)
+bookXII_moon_1594_pp316-331.md	897	1594-12-15	22:04:50	10 4 50	clock	star	Lucid. pes Orion.	center	hour_angle	8 29	deg	E				Armill.			
+bookXII_moon_1594_pp316-331.md	899	1594-12-15	22:09:00	10 9 0	clock	moon		west	distance	34 45½	deg		star	inferiori capite ♊	center				Viceverſa; limb from table header (Diſt. occ. limbi)
+bookXII_moon_1594_pp316-331.md	899	1594-12-15	22:09:00	10 9 0	clock	star	Lucid. pes Orion.	center	hour_angle	7 20	deg	E				Armill.			
+bookXII_moon_1594_pp316-331.md	900	1594-12-15	22:11:05	10 11 5	clock	moon		west	distance	34 44½	deg		star	inferiori capite ♊	center				Viceverſa; limb from table header (Diſt. occ. limbi)
+bookXII_moon_1594_pp316-331.md	900	1594-12-15	22:11:05	10 11 5	clock	moon		upper	decl	25 1	deg	N				Armill.			dir N from Supputatio (Declin. ☾ borea, line 954)
+bookXII_moon_1594_pp316-331.md	901	1594-12-15	22:11:05	10 11 5	clock	moon		lower	decl	24 30½	deg	N				Armill.			dir N from Supputatio (Declin. ☾ borea, line 954)
+bookXII_moon_1594_pp316-331.md	900	1594-12-15	22:11:05	10 11 5	clock	star	Lucid. pes Orion.	center	hour_angle	6 50	deg	E				Armill.			
+bookXII_moon_1594_pp316-331.md	906	1594-12-15				star	cornu ♉	center	decl	28 11¼	deg	N				Armill.			"Pro examinandis Armillis … Declin. Borealis"; time not printed (~22:15-22:29)
+bookXII_moon_1594_pp316-331.md	907	1594-12-15				star	cornu ♉	center	decl	28 11½	deg	N				Armill.			time not printed
+bookXII_moon_1594_pp316-331.md	908	1594-12-15	22:29:20	H. 10 M. 29 20"	clock	moon		west	transit_time	10 M. 29 20"	time								
+bookXII_moon_1594_pp316-331.md	910	1594-12-15	22:29:20	H. 10 M. 29 20"	clock	moon		upper	alt_merid	59 10	deg					Chalyb.			at transit of west limb
+bookXII_moon_1594_pp316-331.md	911	1594-12-15	22:29:20	H. 10 M. 29 20"	clock	moon		upper	alt_merid	59 9½	deg					Volub.			at transit of west limb
+bookXII_moon_1594_pp316-331.md	912	1594-12-15	22:29:20	H. 10 M. 29 20"	clock	moon		lower	alt_merid	58 34½	deg					Chalyb.			at transit of west limb
+bookXII_moon_1594_pp316-331.md	913	1594-12-15	22:29:20	H. 10 M. 29 20"	clock	moon		lower	alt_merid	58 35	deg					Volub.			at transit of west limb
+bookXII_moon_1594_pp316-331.md	914	1594-12-15	22:29:20	H. 10 M. 29 20"	clock	moon		upper	decl	25 3	deg	N				Armill.			at transit time; dir N from Supputatio (Declin. ☾ borea, line 954)
+bookXII_moon_1594_pp316-331.md	915	1594-12-15	22:29:20	H. 10 M. 29 20"	clock	moon		lower	decl	24 30½	deg	N				Armill.			at transit time; dir N from Supputatio (Declin. ☾ borea, line 954)
+bookXII_moon_1594_pp316-331.md	916	1594-12-15	22:29:20	H. 10 M. 29 20"	clock	star	Lucidus pes Orionis	center	hour_angle	2 16	deg	E				Armill.			at transit time
+bookXII_moon_1594_pp316-331.md	975	1594-12-20	02:33:40	H. 2 33' 40"	clock	moon		east	transit_time	2 33' 40"	time								
+bookXII_moon_1594_pp316-331.md	977	1594-12-20	02:33:40	H. 2 33' 40"	clock	moon		upper	alt_merid	55 37½	deg					Chalyb.			at transit of east limb
+bookXII_moon_1594_pp316-331.md	978	1594-12-20	02:33:40	H. 2 33' 40"	clock	moon		upper	alt_merid	55 34⅔	deg					Volub.			at transit of east limb
+bookXII_moon_1594_pp316-331.md	979	1594-12-20	02:33:40	H. 2 33' 40"	clock	moon		lower	alt_merid	55 3	deg					Chalyb.			at transit of east limb
+bookXII_moon_1594_pp316-331.md	980	1594-12-20	02:33:40	H. 2 33' 40"	clock	moon		lower	alt_merid	55 2	deg					Volub.			at transit of east limb
+bookXII_moon_1594_pp316-331.md	981	1594-12-20	02:33:40	H. 2 33' 40"	clock	moon		upper	decl	21 29¾	deg	N				Armill.			time of transit assumed; dir N from Pro loco (Declin. ☾ 20 58 B., line 1054)
+bookXII_moon_1594_pp316-331.md	982	1594-12-20	02:33:40	H. 2 33' 40"	clock	moon		lower	decl	20 57	deg	N				Armill.			time of transit assumed; dir N from Pro loco (Declin. ☾ 20 58 B., line 1054)
+bookXII_moon_1594_pp316-331.md	982	1594-12-20	02:33:40	H. 2 33' 40"	clock	star	Cor ♌	center	hour_angle	9 18	deg	E				Armill.			header "Cor ♌ or." on line 981; time of transit assumed
+bookXII_moon_1594_pp316-331.md	991	1594-12-20	03:30:55	3 30 55 corr.	corr	moon		east	distance	26 17¼	deg		star	inf. cap. ♊	center				clock 03:30:30
+bookXII_moon_1594_pp316-331.md	991	1594-12-20	03:30:55	3 30 55 corr.	corr	star	Cor ♌	center	hour_angle	5 7	deg	W				Armill.			clock 03:30:30
+bookXII_moon_1594_pp316-331.md	993	1594-12-20	03:31:45	3 31 45	clock	moon		east	distance	26 18	deg		star	inf. cap. ♊	center				
+bookXII_moon_1594_pp316-331.md	993	1594-12-20	03:31:45	3 31 45	clock	moon		lower	decl	20 47	deg	N				Armill.			dir N from Pro loco (Declin. ☾ 20 58 B., line 1054)
+bookXII_moon_1594_pp316-331.md	993	1594-12-20	03:31:45	3 31 45	clock	star	Cor ♌	center	hour_angle	5 26	deg	W				Armill.			
+bookXII_moon_1594_pp316-331.md	994	1594-12-20	03:33:35	3 33 35	clock	moon		east	distance	26 19⅔	deg		star	inf. cap. ♊	center				
+bookXII_moon_1594_pp316-331.md	995	1594-12-20	03:35:10	3 35 10	clock	moon		east	distance	26 20⅚	deg		star	inf. cap. ♊	center				
+bookXII_moon_1594_pp316-331.md	995	1594-12-20	03:35:10	3 35 10	clock	moon		upper	decl	21 18	deg	N				Armill.	vno	ambo vno pinn.	dir N from Pro loco (Declin. ☾ 20 58 B., line 1054)
+bookXII_moon_1594_pp316-331.md	996	1594-12-20	03:35:10	3 35 10	clock	moon		lower	decl	20 45½	deg	N				Armill.	vno	ambo vno pinn.	dir N from Pro loco (Declin. ☾ 20 58 B., line 1054)
+bookXII_moon_1594_pp316-331.md	995	1594-12-20	03:35:10	3 35 10	clock	star	Cor ♌	center	hour_angle	5 55	deg	W				Armill.			
+bookXII_moon_1594_pp316-331.md	998	1594-12-20	03:38:25	3 38 25	clock	moon		east	distance	26 22½	deg		star	inf. cap. ♊	center				
+bookXII_moon_1594_pp316-331.md	999	1594-12-20	03:41:10	3 41 10 corr.	corr	moon		east	distance	26 24	deg		star	inf. cap. ♊	center				clock 03:40:30
+bookXII_moon_1594_pp316-331.md	999	1594-12-20	03:41:10	3 41 10 corr.	corr	moon		upper	decl	21 17	deg	N				Armill.			clock 03:40:30; sup./inf. inferred from order; dir N from Pro loco (Declin. ☾ 20 58 B., line 1054)
+bookXII_moon_1594_pp316-331.md	1000	1594-12-20	03:41:10	3 41 10 corr.	corr	moon		lower	decl	20 46½	deg	N				Armill.			clock 03:40:30; dir N from Pro loco (Declin. ☾ 20 58 B., line 1054)
+bookXII_moon_1594_pp316-331.md	999	1594-12-20	03:41:10	3 41 10 corr.	corr	star	Can. min.	center	hour_angle	44 48	deg	W				Armill.			clock 03:40:30; header "Can. min. occ." on line 998
+bookXII_moon_1594_pp316-331.md	1001	1594-12-20	03:45:10	3 45 10 corr.	corr	moon		east	distance	26 26	deg		star	inf. cap. ♊	center			Hæ vltimæ diſtantiæ ſunt bonæ.	clock 03:44:35; remark printed at lines 1002-1003; scope (last distances) assumed
+bookXII_moon_1594_pp316-331.md	1001	1594-12-20	03:45:10	3 45 10 corr.	corr	star	Can. min.	center	hour_angle	45 48	deg	W				Armill.			clock 03:44:35
+bookXII_moon_1594_pp316-331.md	1003	1594-12-20	03:45:50	3 45 50	clock	star	Can. min.	center	hour_angle	46 7	deg	W				Armill.			
+bookXII_moon_1594_pp316-331.md	1004	1594-12-20	03:48:04	3 48 4 corr.	corr	moon		east	distance	26 27¼	deg		star	inf. cap. ♊	center			Hæ vltimæ diſtantiæ ſunt bonæ.	clock 03:47:20; remark printed at lines 1002-1003; scope (last distances) assumed
+bookXII_moon_1594_pp316-331.md	1004	1594-12-20	03:48:04	3 48 4 corr.	corr	star	Can. min.	center	hour_angle	46 32	deg	W				Armill.			clock 03:47:20
+bookXII_moon_1594_pp316-331.md	1006	1594-12-20	03:48:30	3 48 30	clock	moon		east	distance	26 27⅔	deg		star	inf. cap. ♊	center			Hæ vltimæ diſtantiæ ſunt bonæ.	remark printed at lines 1002-1003; scope (last distances) assumed
+bookXII_moon_1594_pp316-331.md	1006	1594-12-20	03:48:30	3 48 30	clock	moon		upper	decl	21 14½	deg	N				Armill.			sup./inf. inferred from order; dir N from Pro loco (Declin. ☾ 20 58 B., line 1054)
+bookXII_moon_1594_pp316-331.md	1007	1594-12-20	03:48:30	3 48 30	clock	moon		lower	decl	20 42½	deg	N				Armill.			dir N from Pro loco (Declin. ☾ 20 58 B., line 1054)
+bookXII_moon_1594_pp316-331.md	1006	1594-12-20	03:48:30	3 48 30	clock	star	Can. min.	center	hour_angle	46 50	deg	W				Armill.			
+bookXII_moon_1594_pp316-331.md	1017	1594-12-20	03:52:45	3 52¾	corr	moon		east	distance	10 49	deg		star	corde ♌	center				clock 03:52:00; bracketed second time, "corr." not printed; Viceverſa; limb from preceding header (Diſt. or. limbi); editor: first written 49¾, ¾ struck out
+bookXII_moon_1594_pp316-331.md	1017	1594-12-20	03:52:45	3 52¾	corr	star	Can. min.	center	hour_angle	47 42	deg	W				Armill.			clock 03:52:00; bracketed second time, "corr." not printed
+bookXII_moon_1594_pp316-331.md	1019	1594-12-20	03:53:00	3 53 0	clock	moon		east	distance	10 48½	deg		star	corde ♌	center				Viceverſa; limb from preceding header (Diſt. or. limbi)
+bookXII_moon_1594_pp316-331.md	1019	1594-12-20	03:53:00	3 53 0	clock	moon		upper	decl	21 13½	deg	N				Armill.			dir N from Pro loco (Declin. ☾ 20 58 B., line 1054)
+bookXII_moon_1594_pp316-331.md	1020	1594-12-20	03:53:00	3 53 0	clock	moon		lower	decl	20 42	deg	N				Armill.			dir N from Pro loco (Declin. ☾ 20 58 B., line 1054)
+bookXII_moon_1594_pp316-331.md	1019	1594-12-20	03:53:00	3 53 0	clock	star	Can. min.	center	hour_angle	48 0	deg	W				Armill.			
+bookXII_moon_1594_pp316-331.md	1021	1594-12-20	03:55:55	3 55 55	clock	moon		east	distance	10 47	deg		star	corde ♌	center				Viceverſa; limb from preceding header (Diſt. or. limbi)
+bookXII_moon_1594_pp316-331.md	1021	1594-12-20	03:55:55	3 55 55	clock	star	Can. min.	center	hour_angle	48 41	deg	W				Armill.			
+bookXII_moon_1594_pp316-331.md	1022	1594-12-20	03:57:10	3 57 10	clock	moon		east	distance	10 46⅔	deg		star	corde ♌	center				Viceverſa; limb from preceding header (Diſt. or. limbi)
+bookXII_moon_1594_pp316-331.md	1022	1594-12-20	03:57:10	3 57 10	clock	moon		upper	decl	21 12½	deg	N				Armill.			dir N from Pro loco (Declin. ☾ 20 58 B., line 1054)
+bookXII_moon_1594_pp316-331.md	1023	1594-12-20	03:57:10	3 57 10	clock	moon		lower	decl	20 41½	deg	N				Armill.			dir N from Pro loco (Declin. ☾ 20 58 B., line 1054)
+bookXII_moon_1594_pp316-331.md	1022	1594-12-20	03:57:10	3 57 10	clock	star	Can. min.	center	hour_angle	49 1½	deg	W				Armill.			
+bookXII_moon_1594_pp316-331.md	1024	1594-12-20	03:59:20	3 59 20	clock	moon		east	distance	10 45⅔	deg		star	corde ♌	center				Viceverſa; limb from preceding header (Diſt. or. limbi)
+bookXII_moon_1594_pp316-331.md	1024	1594-12-20	03:59:20	3 59 20	clock	star	Can. min.	center	hour_angle	49 35	deg	W				Armill.			
+bookXII_moon_1594_pp316-331.md	1025	1594-12-20	04:00:55	4 0 55	clock	moon		east	distance	10 44⅔	deg		star	corde ♌	center				Viceverſa; limb from preceding header (Diſt. or. limbi)
+bookXII_moon_1594_pp316-331.md	1025	1594-12-20	04:00:55	4 0 55	clock	star	Can. min.	center	hour_angle	50 0	deg	W				Armill.			
+bookXII_moon_1594_pp316-331.md	1026	1594-12-20	04:02:45	4 2 45	clock	moon		east	distance	10 44¼	deg		star	corde ♌	center				Viceverſa; limb from preceding header (Diſt. or. limbi)
+bookXII_moon_1594_pp316-331.md	1026	1594-12-20	04:02:45	4 2 45	clock	star	Can. min.	center	hour_angle	50 28	deg	W				Armill.			
+bookXII_moon_1594_pp316-331.md	1027	1594-12-20	04:04:10	4 4 10	clock	moon		east	distance	10 43⅓	deg		star	corde ♌	center				Viceverſa; limb from preceding header (Diſt. or. limbi)
+bookXII_moon_1594_pp316-331.md	1027	1594-12-20	04:04:10	4 4 10	clock	moon		upper	decl	21 11½	deg	N				Armill.			dir N from Pro loco (Declin. ☾ 20 58 B., line 1054)
+bookXII_moon_1594_pp316-331.md	1028	1594-12-20	04:04:10	4 4 10	clock	moon		lower	decl	20 29⅚	deg	N				Armill.			dir N from Pro loco (Declin. ☾ 20 58 B., line 1054); limb difference 41⅔ unusually large (others ~31)
+bookXII_moon_1594_pp316-331.md	1027	1594-12-20	04:04:10	4 4 10	clock	star	Can. min.	center	hour_angle	50 49	deg	W				Armill.			
+bookXII_moon_1594_pp316-331.md	1078	1594-12-21	06:01:40	6 1⅔	clock	moon		east	distance	42 8½	deg		star	inf. cap. ♊	center				A.M. from Calculus heading "Mane" (line 1213)
+bookXII_moon_1594_pp316-331.md	1078	1594-12-21	06:01:40	6 1⅔	clock	moon		upper	decl	15 40½	deg	N				Armill.			A.M. from Calculus heading "Mane" (line 1213); dir N from Calculus (Declin. ☾ B., line 1238)
+bookXII_moon_1594_pp316-331.md	1078	1594-12-21	06:01:40	6 1⅔	clock	moon		lower	decl	15 8	deg	N				Armill.			A.M. from Calculus heading "Mane" (line 1213); dir N from Calculus (Declin. ☾ B., line 1238)
+bookXII_moon_1594_pp316-331.md	1078	1594-12-21	06:01:40	6 1⅔	clock	star	Spica ♍	center	hour_angle	6 55	deg	E				Armill.			A.M. from Calculus heading "Mane" (line 1213)
+bookXII_moon_1594_pp316-331.md	1079	1594-12-21	06:04:40	6 4⅔	clock	moon		east	distance	42 10½	deg		star	inf. cap. ♊	center				A.M. from Calculus heading "Mane" (line 1213)
+bookXII_moon_1594_pp316-331.md	1079	1594-12-21	06:04:40	6 4⅔	clock	star	Spica ♍	center	hour_angle	6 12	deg	E				Armill.			A.M. from Calculus heading "Mane" (line 1213)
+bookXII_moon_1594_pp316-331.md	1080	1594-12-21	06:00:15	6 0¼ corr.	corr	moon		east	distance	42 12	deg		star	inf. cap. ♊	center				clock 06:07:35; A.M. from Calculus heading "Mane" (line 1213)
+bookXII_moon_1594_pp316-331.md	1080	1594-12-21	06:00:15	6 0¼ corr.	corr	moon		upper	decl	15 39	deg	N				Armill.			clock 06:07:35; A.M. from Calculus heading "Mane" (line 1213); dir N from Calculus (Declin. ☾ B., line 1238)
+bookXII_moon_1594_pp316-331.md	1080	1594-12-21	06:00:15	6 0¼ corr.	corr	moon		lower	decl	15 7	deg	N				Armill.			clock 06:07:35; A.M. from Calculus heading "Mane" (line 1213); dir N from Calculus (Declin. ☾ B., line 1238)
+bookXII_moon_1594_pp316-331.md	1080	1594-12-21	06:00:15	6 0¼ corr.	corr	star	Spica ♍	center	hour_angle	5 32	deg	E				Armill.			clock 06:07:35; A.M. from Calculus heading "Mane" (line 1213)
+bookXII_moon_1594_pp316-331.md	1083	1594-12-21	06:03:00	6 3 0 corr.	corr	moon		east	distance	48 35	deg		star	Spica ♍	center				clock 06:10:15; A.M. from Calculus heading "Mane" (line 1213); Viceverſa; limb from table header (Diſt. or. limb.)
+bookXII_moon_1594_pp316-331.md	1083	1594-12-21	06:03:00	6 3 0 corr.	corr	star	Spica ♍	center	hour_angle	4 50	deg	E				Armill.			clock 06:10:15; A.M. from Calculus heading "Mane" (line 1213)
+bookXII_moon_1594_pp316-331.md	1085	1594-12-21	06:12:40	6 12 40	clock	moon		east	distance	48 33	deg		star	Spica ♍	center				A.M. from Calculus heading "Mane" (line 1213); Viceverſa; limb from table header (Diſt. or. limb.)
+bookXII_moon_1594_pp316-331.md	1085	1594-12-21	06:12:40	6 12 40	clock	moon		upper	decl	15 35½	deg	N				Armill.			A.M. from Calculus heading "Mane" (line 1213); dir N from Calculus (Declin. ☾ B., line 1238)
+bookXII_moon_1594_pp316-331.md	1085	1594-12-21	06:12:40	6 12 40	clock	moon		lower	decl	15 4¼	deg	N				Armill.			A.M. from Calculus heading "Mane" (line 1213); dir N from Calculus (Declin. ☾ B., line 1238)
+bookXII_moon_1594_pp316-331.md	1085	1594-12-21	06:12:40	6 12 40	clock	star	Spica ♍	center	hour_angle	4 12	deg	E				Armill.			A.M. from Calculus heading "Mane" (line 1213)
+bookXII_moon_1594_pp316-331.md	1086	1594-12-21	06:15:50	6 15 50	clock	moon		east	distance	48 32½	deg		star	Spica ♍	center				A.M. from Calculus heading "Mane" (line 1213); Viceverſa; limb from table header (Diſt. or. limb.)
+bookXII_moon_1594_pp316-331.md	1086	1594-12-21	06:15:50	6 15 50	clock	star	Spica ♍	center	hour_angle	3 23	deg	E				Armill.			A.M. from Calculus heading "Mane" (line 1213)
+bookXII_moon_1594_pp316-331.md	1090	1594-12-21				moon		center	diameter	33'	min							vix apparebat maior 33' vel ad ſummum 34'	visual estimate in N. B. (session ~06:00-06:16); upper bound 34'
+bookXII_moon_1594_pp316-331.md	1104	1594-12-22	04:22:20	H. 4 22⅓'	clock	moon		east	transit_time	4 22⅓'	time								
+bookXII_moon_1594_pp316-331.md	1106	1594-12-22	04:22:20	H. 4 22⅓'	clock	moon		upper	alt_merid	44 9	deg					Chalyb.			at transit of east limb
+bookXII_moon_1594_pp316-331.md	1107	1594-12-22	04:22:20	H. 4 22⅓'	clock	moon		lower	alt_merid	43 35	deg					Chalyb.			at transit of east limb
+bookXII_moon_1594_pp316-331.md	1108	1594-12-22	04:22:20	H. 4 22⅓'	clock	moon		upper	alt_merid	44 8½	deg					Volub.			at transit of east limb
+bookXII_moon_1594_pp316-331.md	1109	1594-12-22	04:22:20	H. 4 22⅓'	clock	moon		lower	alt_merid	43 37½	deg					Volub.			at transit of east limb
+bookXII_moon_1594_pp316-331.md	1110	1594-12-22	04:22:20	H. 4 22⅓'	clock	star	cor ♌	center	hour_angle	19 51	deg	W				Armill.			"Tunc fuit" = at transit
+bookXII_moon_1594_pp316-331.md	1111	1594-12-22	04:22:20	H. 4 22⅓'	clock	moon		lower	decl	9 27	deg	N				Armill.			time of transit assumed; dir N from Calculus (Declin. B., line 1307)
+bookXII_moon_1594_pp316-331.md	1112	1594-12-22	04:22:20	H. 4 22⅓'	clock	moon		upper	decl	10 2	deg	N				Armill.			time of transit assumed; dir N from Calculus (Declin. B., line 1307)
+bookXII_moon_1594_pp316-331.md	1113	1594-12-22	04:42	H. 4 M. 42	clock	star	cor ♌	center	decl	13 54½	deg					Armill.			first of two readings; dir not printed
+bookXII_moon_1594_pp316-331.md	1114	1594-12-22	04:42	H. 4 M. 42	clock	star	cor ♌	center	decl	13 54⅔	deg					Armill.			second of two readings; dir not printed
+bookXII_moon_1594_pp316-331.md	1124	1594-12-22	06:13:20	6 13 20	clock	moon		east	distance	20 37	deg		star	corde ♌	center				
+bookXII_moon_1594_pp316-331.md	1125	1594-12-22	06:15:20	6 15 20	clock	moon		east	distance	20 39	deg		star	corde ♌	center				
+bookXII_moon_1594_pp316-331.md	1125	1594-12-22	06:15:20	6 15 20	clock	moon		upper	decl	9 33	deg	N				Armill.			
+bookXII_moon_1594_pp316-331.md	1126	1594-12-22	06:15:20	6 15 20	clock	moon		lower	decl	9 0	deg	N				Armill.			
+bookXII_moon_1594_pp316-331.md	1125	1594-12-22	06:15:20	6 15 20	clock	star	Spica	center	hour_angle	1 6	deg	E				Armill.			header "In æquat. Spica or."
+bookXII_moon_1594_pp316-331.md	1127	1594-12-22	06:20:15	6 20 15	clock	moon		east	distance	20 40¼	deg		star	corde ♌	center				
+bookXII_moon_1594_pp316-331.md	1127	1594-12-22	06:20:15	6 20 15	clock	star	Spica	center	hour_angle	0 2	deg	W				Armill.			"occid." printed under 1 6 (line 1126), taken to apply from this row on
+bookXII_moon_1594_pp316-331.md	1128	1594-12-22	06:21:35	6 21 35	clock	moon		east	distance	20 41	deg		star	corde ♌	center				
+bookXII_moon_1594_pp316-331.md	1128	1594-12-22	06:21:35	6 21 35	clock	moon		upper	decl	9 30½	deg	N				Armill.			sup./inf. inferred from order
+bookXII_moon_1594_pp316-331.md	1129	1594-12-22	06:21:35	6 21 35	clock	moon		lower	decl	8 58⅓	deg	N				Armill.			
+bookXII_moon_1594_pp316-331.md	1128	1594-12-22	06:21:35	6 21 35	clock	star	Spica	center	hour_angle	0 25	deg	W				Armill.			"occid." printed under 1 6 (line 1126), taken to apply from this row on
+bookXII_moon_1594_pp316-331.md	1130	1594-12-22	06:27:10	6 27 10	clock	moon		east	distance	20 41½	deg		star	corde ♌	center				
+bookXII_moon_1594_pp316-331.md	1130	1594-12-22	06:27:10	6 27 10	clock	star	Spica	center	hour_angle	1 48	deg	W				Armill.			"occid." printed under 1 6 (line 1126), taken to apply from this row on
+bookXII_moon_1594_pp316-331.md	1131	1594-12-22	06:28:50	6 28 50	clock	moon		east	distance	20 42	deg		star	corde ♌	center			*bonæ	asterisk refers to "*bonæ" on line 1134
+bookXII_moon_1594_pp316-331.md	1131	1594-12-22	06:28:50	6 28 50	clock	moon		upper	decl	9 29	deg	N				Armill.			sup./inf. inferred from order
+bookXII_moon_1594_pp316-331.md	1132	1594-12-22	06:28:50	6 28 50	clock	moon		lower	decl	8 55	deg	N				Armill.			
+bookXII_moon_1594_pp316-331.md	1131	1594-12-22	06:28:50	6 28 50	clock	star	Spica	center	hour_angle	2 14	deg	W				Armill.			"occid." printed under 1 6 (line 1126), taken to apply from this row on
+bookXII_moon_1594_pp316-331.md	1133	1594-12-22	06:29:20	6 29 20 corr.	corr	moon		east	distance	20 43	deg		star	corde ♌	center			*bonæ	clock 06:31:35; asterisk refers to "*bonæ" on line 1134
+bookXII_moon_1594_pp316-331.md	1133	1594-12-22	06:29:20	6 29 20 corr.	corr	star	Spica	center	hour_angle	2 51	deg	W				Armill.			clock 06:31:35; "occid." printed under 1 6 (line 1126), taken to apply from this row on
+bookXII_moon_1594_pp316-331.md	1144	1594-12-22	06:32	6 32 corr.	corr	moon		east	distance	33 48	deg		star	Spica ♍	center				clock 06:33:40; Viceverſa; limb from preceding header (Diſt. or. limb.)
+bookXII_moon_1594_pp316-331.md	1144	1594-12-22	06:32	6 32 corr.	corr	moon		upper	decl	9 31	deg	N				Armill.			clock 06:33:40; sup./inf. inferred from order
+bookXII_moon_1594_pp316-331.md	1145	1594-12-22	06:32	6 32 corr.	corr	moon		lower	decl	8 55	deg	N				Armill.			clock 06:33:40
+bookXII_moon_1594_pp316-331.md	1144	1594-12-22	06:32	6 32 corr.	corr	star	Spica	center	hour_angle	3 23	deg	W				Armill.			clock 06:33:40
+bookXII_moon_1594_pp316-331.md	1146	1594-12-22	06:36:50	6 36 50	clock	moon		east	distance	33 46	deg		star	Spica ♍	center				Viceverſa; limb from preceding header (Diſt. or. limb.)
+bookXII_moon_1594_pp316-331.md	1146	1594-12-22	06:36:50	6 36 50	clock	star	Spica	center	hour_angle	4 11	deg	W				Armill.			
+bookXII_moon_1594_pp316-331.md	1147	1594-12-22	06:38:05	6 38 5	clock	moon		east	distance	33 43½	deg		star	Spica ♍	center				Viceverſa; limb from preceding header (Diſt. or. limb.)
+bookXII_moon_1594_pp316-331.md	1147	1594-12-22	06:38:05	6 38 5	clock	moon		upper	decl	9 30	deg	N				Armill.			
+bookXII_moon_1594_pp316-331.md	1148	1594-12-22	06:38:05	6 38 5	clock	moon		lower	decl	8 53½	deg	N				Armill.			
+bookXII_moon_1594_pp316-331.md	1148	1594-12-22	06:38:05	6 38 5	clock	moon		upper	alt	36 40	deg								header "Altit. ſup. cornu"
+bookXII_moon_1594_pp316-331.md	1147	1594-12-22	06:38:05	6 38 5	clock	star	Spica	center	hour_angle	4 28	deg	W				Armill.			
+bookXII_moon_1594_pp316-331.md	1149	1594-12-22	06:43:05	6 43 5	clock	moon		east	distance	33 42½	deg		star	Spica ♍	center				Viceverſa; limb from preceding header (Diſt. or. limb.)
+bookXII_moon_1594_pp316-331.md	1149	1594-12-22	06:43:05	6 43 5	clock	star	Spica	center	hour_angle	5 39	deg	W				Armill.			
+bookXII_moon_1594_pp316-331.md	1150	1594-12-22	06:45:25	6 45 25	clock	moon		east	distance	33 41½	deg		star	Spica ♍	center				Viceverſa; limb from preceding header (Diſt. or. limb.)
+bookXII_moon_1594_pp316-331.md	1150	1594-12-22	06:45:25	6 45 25	clock	moon		upper	decl	9 27	deg	N				Armill.			
+bookXII_moon_1594_pp316-331.md	1151	1594-12-22	06:45:25	6 45 25	clock	moon		lower	decl	8 52	deg	N				Armill.			
+bookXII_moon_1594_pp316-331.md	1150	1594-12-22	06:45:25	6 45 25	clock	star	Spica	center	hour_angle	6 16	deg	W				Armill.			
+bookXII_moon_1594_pp316-331.md	1155	1594-12-22				star	lucidæ ♈	center	decl	21 30¾	deg					Armill.	vtroque		"Poſtea … veſperi" (evening of 22 Dec), time not printed; dir not printed; log: debet eße 21 31⅙
+bookXII_moon_1594_pp316-331.md	1157	1594-12-22				star	inferioris capitis ♊	center	decl	28 57¾	deg					Armill.			"verſus ortum" (east of meridian), evening of 22 Dec, time not printed; dir not printed; log: debet eße 28 57
+bookXII_moon_1594_pp316-331.md	1169	1594-12-23	07:23:50	7 23 50	clock	moon		east	distance	35 27⅔	deg		star	corde ♌	center				
+bookXII_moon_1594_pp316-331.md	1169	1594-12-23	07:23:50	7 23 50	clock	moon		upper	decl	2 46⅔	deg	N				Armill.			dir N from Supputatio (Declin. centri ☾ 2 26 B., line 1316)
+bookXII_moon_1594_pp316-331.md	1170	1594-12-23	07:23:50	7 23 50	clock	moon		lower	decl	2 13	deg	N				Armill.			dir N from Supputatio (Declin. centri ☾ 2 26 B., line 1316)
+bookXII_moon_1594_pp316-331.md	1171	1594-12-23	07:27:30	7 27 30	clock	moon		east	distance	35 25	deg		star	corde ♌	center				
+bookXII_moon_1594_pp316-331.md	1171	1594-12-23	07:27:30	7 27 30	clock	star	Cor ♌	center	hour_angle	66 54	deg	W				Armill.			
+bookXII_moon_1594_pp316-331.md	1181	1594-12-23	07:31:00	7 31 0	clock	moon		east	distance	35 32	deg		star	corde ♌	center				
+bookXII_moon_1594_pp316-331.md	1181	1594-12-23	07:31:00	7 31 0	clock	moon		upper	decl	2 44	deg	N				Armill.			dir N from Supputatio (Declin. centri ☾ 2 26 B., line 1316)
+bookXII_moon_1594_pp316-331.md	1182	1594-12-23	07:31:00	7 31 0	clock	moon		lower	decl	2 10½	deg	N				Armill.			dir N from Supputatio (Declin. centri ☾ 2 26 B., line 1316)
+bookXII_moon_1594_pp316-331.md	1181	1594-12-23	07:31:00	7 31 0	clock	star	Cor ♌	center	hour_angle	67 50	deg	W				Armill.			
+bookXII_moon_1594_pp316-331.md	1183	1594-12-23	07:31:00	7 31 0 corr.	corr	moon		east	distance	35 32⅔	deg		star	corde ♌	center				clock 07:34:00
+bookXII_moon_1594_pp316-331.md	1183	1594-12-23	07:31:00	7 31 0 corr.	corr	star	Cor ♌	center	hour_angle	68 33	deg	W				Armill.			clock 07:34:00
+bookXII_moon_1594_pp316-331.md	1185	1594-12-23	07:34:00	7 34 0 corr.	corr	moon		east	distance	35 34	deg		star	corde ♌	center				clock 07:37:00
+bookXII_moon_1594_pp316-331.md	1185	1594-12-23	07:34:00	7 34 0 corr.	corr	moon		upper	decl	2 42½	deg	N				Armill.			clock 07:37:00; dir N from Supputatio (Declin. centri ☾ 2 26 B., line 1316)
+bookXII_moon_1594_pp316-331.md	1186	1594-12-23	07:34:00	7 34 0 corr.	corr	moon		lower	decl	2 9⅓	deg	N				Armill.			clock 07:37:00; dir N from Supputatio (Declin. centri ☾ 2 26 B., line 1316)
+bookXII_moon_1594_pp316-331.md	1185	1594-12-23	07:34:00	7 34 0 corr.	corr	moon		center	alt	29 45	deg								clock 07:37:00; printed "Alt." (label on line 1181) without body or limb; taken as ☾, limb not printed
+bookXII_moon_1594_pp316-331.md	1196	1594-12-23	07:38:00	7 38 0 corr.	corr	moon		east	distance	18 56	deg		star	Spica ♍	center				clock 07:41:30; Viceverſa; limb from preceding header (Diſt. or. limbi)
+bookXII_moon_1594_pp316-331.md	1196	1594-12-23	07:38:00	7 38 0 corr.	corr	star	Cor ♌	center	hour_angle	70 19	deg	W				Armill.			clock 07:41:30; column "Cor ♌ occid." continued
+bookXII_moon_1594_pp316-331.md	1198	1594-12-23	07:43:10	7 43 10	clock	moon		east	distance	18 54½	deg		star	Spica ♍	center				Viceverſa; limb from preceding header (Diſt. or. limbi)
+bookXII_moon_1594_pp316-331.md	1199	1594-12-23	07:44:45	7 44 45	clock	moon		east	distance	18 54⅓	deg		star	Spica ♍	center				Viceverſa; limb from preceding header (Diſt. or. limbi)
+bookXII_moon_1594_pp316-331.md	1199	1594-12-23	07:44:45	7 44 45	clock	moon		upper	decl	2 40	deg	N				Armill.			dir N from Supputatio (Declin. centri ☾ 2 26 B., line 1316)
+bookXII_moon_1594_pp316-331.md	1200	1594-12-23	07:44:45	7 44 45	clock	moon		lower	decl	2 7	deg	N				Armill.			dir N from Supputatio (Declin. centri ☾ 2 26 B., line 1316)
+bookXII_moon_1594_pp316-331.md	1201	1594-12-23	07:47:15	7 47 15	clock	moon		east	distance	18 53½	deg		star	Spica ♍	center				Viceverſa; limb from preceding header (Diſt. or. limbi)
+bookXII_moon_1594_pp316-331.md	1201	1594-12-23	07:47:15	7 47 15	clock	star	Cor ♌	center	hour_angle	71 45	deg	W				Armill.			column "Cor ♌ occid." continued
+bookXII_moon_1594_pp316-331.md	1357	1594-12-26	09:36:50	9 36 50	clock	sun		center	hour_angle	35 49½	deg	E				Armill.			A.M. (sun "or.", Collectio)
+bookXII_moon_1594_pp316-331.md	1357	1594-12-26	09:36:50	9 36 50	clock	moon		upper	decl	16 28½	deg	S				Armill.			A.M. (sun "or.", Collectio); dir S from line 1393 (declinationem centri ☾ 16 38½ auſtrinam)
+bookXII_moon_1594_pp316-331.md	1358	1594-12-26	09:36:50	9 36 50	clock	moon		east	hour_angle	30 38	deg	W				Armill.			A.M. (sun "or.", Collectio); ☾ oc. = west of meridian; east limb from line 1393 (differentiam æquatoriam orientalis limbi a ☉)
+bookXII_moon_1594_pp316-331.md	1358	1594-12-26	09:36:50	9 36 50	clock	moon		lower	decl	16 56	deg	S				Armill.			A.M. (sun "or.", Collectio); dir S from line 1393 (declinationem centri ☾ 16 38½ auſtrinam)
+bookXII_moon_1594_pp316-331.md	1360	1594-12-26	09:39:30	9 39 30	clock	moon		upper	decl	16 24½	deg	S				Armill.			A.M. (sun "or.", Collectio); sup./inf. inferred from order; dir S from line 1393 (declinationem centri ☾ 16 38½ auſtrinam)
+bookXII_moon_1594_pp316-331.md	1361	1594-12-26	09:39:30	9 39 30	clock	moon		lower	decl	16 57	deg	S				Armill.			A.M. (sun "or.", Collectio); dir S from line 1393 (declinationem centri ☾ 16 38½ auſtrinam)
+bookXII_moon_1594_pp316-331.md	1362	1594-12-26	09:41:15	9 41 15 corr. ex vera aſc.☉	corr	sun		center	hour_angle	34 38¼	deg	E				Armill.			clock 09:41:40; A.M. (sun "or.", Collectio)
+bookXII_moon_1594_pp316-331.md	1364	1594-12-26	09:41:15	9 41 15 corr. ex vera aſc.☉	corr	moon		east	hour_angle	31 47	deg	W				Armill.			clock 09:41:40; A.M. (sun "or.", Collectio); ☾ oc. = west of meridian; east limb from line 1393 (differentiam æquatoriam orientalis limbi a ☉)
+bookXII_moon_1594_pp316-331.md	1366	1594-12-26	09:44:30	9 44 30	clock	sun		center	hour_angle	33 56	deg	E				Armill.			A.M. (sun "or.", Collectio)
+bookXII_moon_1594_pp316-331.md	1366	1594-12-26	09:44:30	9 44 30	clock	moon		upper	decl	16 20	deg	S				Armill.			A.M. (sun "or.", Collectio); dir S from line 1393 (declinationem centri ☾ 16 38½ auſtrinam)
+bookXII_moon_1594_pp316-331.md	1367	1594-12-26	09:44:30	9 44 30	clock	moon		east	hour_angle	32 28	deg	W				Armill.			A.M. (sun "or.", Collectio); ☾ oc. = west of meridian; east limb from line 1393 (differentiam æquatoriam orientalis limbi a ☉)
+bookXII_moon_1594_pp316-331.md	1367	1594-12-26	09:44:30	9 44 30	clock	moon		lower	decl	16 54	deg	S				Armill.			A.M. (sun "or.", Collectio); dir S from line 1393 (declinationem centri ☾ 16 38½ auſtrinam)
+bookXII_moon_1594_pp316-331.md	1367	1594-12-26	09:44:30	9 44 30	clock	sun		center	alt	6⅓	deg								A.M. (sun "or.", Collectio); "Alt. ☉" label on line 1366
+bookXII_moon_1594_pp316-331.md	1369	1594-12-26	09:46:00	9 46 0	clock	sun		center	hour_angle	33 26½	deg	E				Armill.			A.M. (sun "or.", Collectio)
+bookXII_moon_1594_pp316-331.md	1370	1594-12-26	09:46:00	9 46 0	clock	moon		east	hour_angle	32 57	deg	W				Armill.			A.M. (sun "or.", Collectio); ☾ oc. = west of meridian; east limb from line 1393 (differentiam æquatoriam orientalis limbi a ☉)
+bookXII_moon_1594_pp316-331.md	1371	1594-12-26	09:46:00	9 46 0	clock	moon		lower	alt	12½	deg								A.M. (sun "or.", Collectio); "Alt. inf. limb." (lines 1369-1370), ☾ as in following rows
+bookXII_moon_1594_pp316-331.md	1372	1594-12-26	09:49	9 49	clock	moon		east	hour_angle	33 36½	deg	W				Armill.			A.M. (sun "or.", Collectio); ☾ oc. = west of meridian; east limb from line 1393 (differentiam æquatoriam orientalis limbi a ☉)
+bookXII_moon_1594_pp316-331.md	1372	1594-12-26	09:49	9 49	clock	moon		upper	decl	16 22	deg	S				Armill.			A.M. (sun "or.", Collectio); sup./inf. inferred from order; dir S from line 1393 (declinationem centri ☾ 16 38½ auſtrinam)
+bookXII_moon_1594_pp316-331.md	1373	1594-12-26	09:49	9 49	clock	moon		lower	decl	16 54	deg	S				Armill.			A.M. (sun "or.", Collectio); dir S from line 1393 (declinationem centri ☾ 16 38½ auſtrinam)
+bookXII_moon_1594_pp316-331.md	1372	1594-12-26	09:49	9 49	clock	sun		center	alt	6⅔	deg								A.M. (sun "or.", Collectio)
+bookXII_moon_1594_pp316-331.md	1374	1594-12-26	09:49	9 49	clock	moon		lower	alt	11⅚	deg								A.M. (sun "or.", Collectio); "inf. limb. ☾" on line 1373
+bookXII_moon_1594_pp316-331.md	1375	1594-12-26	09:52	9 52	clock	sun		center	hour_angle	32 0½	deg	E				Armill.			A.M. (sun "or.", Collectio)
+bookXII_moon_1594_pp316-331.md	1375	1594-12-26	09:52	9 52	clock	moon		upper	decl	16 24	deg	S				Armill.			A.M. (sun "or.", Collectio); printed "inf." (labels inf./ſup. reversed relative to the 9 36 50 row, where the smaller value is ſup.); dir S from line 1393 (declinationem centri ☾ 16 38½ auſtrinam); printed 'inf.' but for a south declination the upper horn has the smaller value, as every other pair that morning
+bookXII_moon_1594_pp316-331.md	1376	1594-12-26	09:52	9 52	clock	moon		east	hour_angle	34 21	deg	W				Armill.			A.M. (sun "or.", Collectio); ☾ oc. = west of meridian; east limb from line 1393 (differentiam æquatoriam orientalis limbi a ☉)
+bookXII_moon_1594_pp316-331.md	1376	1594-12-26	09:52	9 52	clock	moon		lower	decl	16 56	deg	S				Armill.			A.M. (sun "or.", Collectio); printed "ſup." (reversed relative to the 9 36 50 row); dir S from line 1393 (declinationem centri ☾ 16 38½ auſtrinam); printed 'ſup.' but for a south declination the lower horn has the larger value, as every other pair that morning
+bookXII_moon_1594_pp316-331.md	1375	1594-12-26	09:52	9 52	clock	sun		center	alt	7 0	deg								A.M. (sun "or.", Collectio)
+bookXII_moon_1594_pp316-331.md	1377	1594-12-26	09:52	9 52	clock	moon		lower	alt	11 30	deg								A.M. (sun "or.", Collectio); "☾ inf. limb." on line 1376
+bookXII_moon_1594_pp316-331.md	1378	1594-12-26	09:54	9 54	clock	sun		center	hour_angle	31 33	deg	E				Armill.			A.M. (sun "or.", Collectio)
+bookXII_moon_1594_pp316-331.md	1379	1594-12-26	09:54	9 54	clock	moon		east	hour_angle	34 47	deg	W				Armill.			A.M. (sun "or.", Collectio); ☾ oc. = west of meridian; east limb from line 1393 (differentiam æquatoriam orientalis limbi a ☉)
+bookXII_moon_1594_pp316-331.md	1390	1594-12-26	10:15	10 15	clock	sun		center	alt	8½	deg								A.M. (sun "or.", Collectio)
+bookXII_moon_1594_pp316-331.md	1390	1594-12-26	10:15	10 15	clock	sun		center	decl	22 35½	deg					Armill.	vtroque		A.M. (sun "or.", Collectio); dir not printed
+bookXII_moon_1594_pp316-331.md	1391	1594-12-26	10:20:30	10 20½	clock	sun		center	alt	8⅔	deg								A.M. (sun "or.", Collectio)
+bookXII_moon_1594_pp316-331.md	1391	1594-12-26	10:20:30	10 20½	clock	sun		center	decl	22 35⅚	deg					Armill.	vtroque		A.M. (sun "or.", Collectio); dir not printed
+bookXII_moon_1594_pp316-331.md	1422	1594-12-27	07:14:40	7 14 40	clock	moon		east	distance	36 42⅙	deg		star	Spica ♍	center				limb not printed; east inferred from Supputatio (centre 36 34 at 7 35 = value - 16, ☾ east of Spica by RA)
+bookXII_moon_1594_pp316-331.md	1422	1594-12-27	07:14:40	7 14 40	clock	star	Spica ♍	center	hour_angle	22 0	deg	W				Armill.			
+bookXII_moon_1594_pp316-331.md	1423	1594-12-27	07:17:50	7 17 50	clock	moon		east	distance	36 44	deg		star	Spica ♍	center				limb not printed; east inferred from Supputatio (centre 36 34 at 7 35 = value - 16, ☾ east of Spica by RA)
+bookXII_moon_1594_pp316-331.md	1423	1594-12-27	07:17:50	7 17 50	clock	moon		upper	decl	20 50½	deg	S				Armill.			dir S from Supputatio (Declinatio centri ☾ 21 25 M., line 1520)
+bookXII_moon_1594_pp316-331.md	1424	1594-12-27	07:17:50	7 17 50	clock	moon		lower	decl	21 16⅓	deg	S				Armill.			dir S from Supputatio (Declinatio centri ☾ 21 25 M., line 1520)
+bookXII_moon_1594_pp316-331.md	1423	1594-12-27	07:17:50	7 17 50	clock	moon		lower	alt	12 16	deg								
+bookXII_moon_1594_pp316-331.md	1423	1594-12-27	07:17:50	7 17 50	clock	star	Spica ♍	center	hour_angle	22 43	deg	W				Armill.			
+bookXII_moon_1594_pp316-331.md	1425	1594-12-27	07:23:45	7 23 45	clock	moon		east	distance	36 47	deg		star	Spica ♍	center				limb not printed; east inferred from Supputatio (centre 36 34 at 7 35 = value - 16, ☾ east of Spica by RA)
+bookXII_moon_1594_pp316-331.md	1425	1594-12-27	07:23:45	7 23 45	clock	star	Spica ♍	center	hour_angle	24 11	deg	W				Armill.			
+bookXII_moon_1594_pp316-331.md	1426	1594-12-27	07:35	7 35 corr.	corr	moon		east	distance	36 50	deg		star	Spica ♍	center				clock 07:28:20; limb not printed; east inferred from Supputatio (centre 36 34 at 7 35 = value - 16, ☾ east of Spica by RA)
+bookXII_moon_1594_pp316-331.md	1426	1594-12-27	07:35	7 35 corr.	corr	moon		upper	decl	20 51	deg	S				Armill.			clock 07:28:20; dir S from Supputatio (Declinatio centri ☾ 21 25 M., line 1520)
+bookXII_moon_1594_pp316-331.md	1427	1594-12-27	07:35	7 35 corr.	corr	moon		lower	decl	21 19	deg	S				Armill.			clock 07:28:20; dir S from Supputatio (Declinatio centri ☾ 21 25 M., line 1520)
+bookXII_moon_1594_pp316-331.md	1426	1594-12-27	07:35	7 35 corr.	corr	moon		lower	alt	12 32	deg								clock 07:28:20
+bookXII_moon_1594_pp316-331.md	1426	1594-12-27	07:35	7 35 corr.	corr	star	Spica ♍	center	hour_angle	25 17	deg	W				Armill.			clock 07:28:20
+bookXII_moon_1594_pp316-331.md	1443	1594-12-27	08:12:20	H. 8 12' 20"	clock	moon		center	transit_time	8 12' 20"	time								limb not printed ("Tranſiuit ☾")
+bookXII_moon_1594_pp316-331.md	1446	1594-12-27	08:12:20	H. 8 12' 20"	clock	moon		upper	alt_merid	13 8½	deg					Chalyb.			
+bookXII_moon_1594_pp316-331.md	1447	1594-12-27	08:12:20	H. 8 12' 20"	clock	moon		upper	alt_merid	13 5	deg					Volub.			
+bookXII_moon_1594_pp316-331.md	1448	1594-12-27	08:12:20	H. 8 12' 20"	clock	moon		lower	alt_merid	12 40⅓	deg					Chalyb.			
+bookXII_moon_1594_pp316-331.md	1449	1594-12-27	08:12:20	H. 8 12' 20"	clock	moon		lower	alt_merid	12 39	deg					Volub.			
+bookXII_moon_1594_pp316-331.md	1450	1594-12-27	08:12:20	H. 8 12' 20"	clock	moon		upper	decl	21 0	deg	S				Armill.			at transit time; dir S from Supputatio (Declinatio centri ☾ 21 25 M., line 1520)
+bookXII_moon_1594_pp316-331.md	1451	1594-12-27	08:12:20	H. 8 12' 20"	clock	moon		lower	decl	21 30	deg	S				Armill.			at transit time; dir S from Supputatio (Declinatio centri ☾ 21 25 M., line 1520)
+bookXII_moon_1594_pp316-331.md	1465	1594-12-27	09:41:20	9 41 20	clock	moon		center	alt	11 20	deg								"Alt. medietatis ☾"
+bookXII_moon_1594_pp316-331.md	1466	1594-12-27	09:47:55	9 47 55	clock	moon		east	distance	49 59⅔	deg		sun		center				
+bookXII_moon_1594_pp316-331.md	1466	1594-12-27	09:47:55	9 47 55	clock	moon		lower	decl	21 33½	deg	S				Armill.			inf. inferred ("ſup." printed on the second value); dir S from Supputatio (Declinatio centri ☾ 21 25 M., line 1520)
+bookXII_moon_1594_pp316-331.md	1467	1594-12-27	09:47:55	9 47 55	clock	moon		upper	decl	21 6⅔	deg	S				Armill.			dir S from Supputatio (Declinatio centri ☾ 21 25 M., line 1520)
+bookXII_moon_1594_pp316-331.md	1466	1594-12-27	09:47:55	9 47 55	clock	moon		center	alt	10 0	deg								"Alt. medietatis ☾"
+bookXII_moon_1594_pp316-331.md	1468	1594-12-27	09:51:20	9 51 20	clock	moon		east	distance	50 2	deg		sun		center				
+bookXII_moon_1594_pp316-331.md	1469	1594-12-27	09:53:25	9 53 25	clock	moon		east	distance	50 1½	deg		sun		center				
+bookXII_moon_1594_pp316-331.md	1470	1594-12-27	09:55:30	9 55 30	clock	moon		east	distance	49 59	deg		sun		center				
+bookXII_moon_1594_pp316-331.md	1470	1594-12-27	09:55:30	9 55 30	clock	moon		lower	decl	21 35	deg	S				Armill.			order as in 9 47 55 row (first inf., second ſup.); dir S from Supputatio (Declinatio centri ☾ 21 25 M., line 1520)
+bookXII_moon_1594_pp316-331.md	1471	1594-12-27	09:55:30	9 55 30	clock	moon		upper	decl	21 1	deg	S				Armill.			dir S from Supputatio (Declinatio centri ☾ 21 25 M., line 1520)
+bookXII_moon_1594_pp316-331.md	1470	1594-12-27	09:55:30	9 55 30	clock	moon		center	alt	9¾	deg								"Alt. medietatis ☾"
+bookXII_moon_1594_pp316-331.md	1472	1594-12-27	09:58:18	9 58 18	clock	moon		east	distance	49 58½	deg		sun		center				
+bookXII_moon_1594_pp316-331.md	1472	1594-12-27	09:58:18	9 58 18	clock	moon		lower	decl	21 38	deg	S				Armill.			order as in 9 47 55 row; dir S from Supputatio (Declinatio centri ☾ 21 25 M., line 1520)
+bookXII_moon_1594_pp316-331.md	1473	1594-12-27	09:58:18	9 58 18	clock	moon		upper	decl	21 14	deg	S				Armill.			dir S from Supputatio (Declinatio centri ☾ 21 25 M., line 1520)
+bookXII_moon_1594_pp316-331.md	1472	1594-12-27	09:58:18	9 58 18	clock	moon		center	alt	9½	deg								"Alt. medietatis ☾"
+bookXII_moon_1594_pp316-331.md	1474	1594-12-27	10:00:38	10 0 38	clock	moon		east	distance	49 56	deg		sun		center				
+bookXII_moon_1594_pp316-331.md	1474	1594-12-27	10:00:38	10 0 38	clock	moon		lower	decl	21 45	deg	S				Armill.			order as in 9 47 55 row; dir S from Supputatio (Declinatio centri ☾ 21 25 M., line 1520)
+bookXII_moon_1594_pp316-331.md	1475	1594-12-27	10:00:38	10 0 38	clock	moon		upper	decl	21 13	deg	S				Armill.			dir S from Supputatio (Declinatio centri ☾ 21 25 M., line 1520)
+bookXII_moon_1594_pp316-331.md	1476	1594-12-27	10:03:30	10 3 30	clock	moon		east	distance	49 55	deg		sun		center				
+bookXII_moon_1594_pp316-331.md	1477	1594-12-27	10:05:30	10 5 30	clock	moon		east	distance	49 53	deg		sun		center				
+bookXII_moon_1594_pp316-331.md	1478	1594-12-27	10:07:20	10 7 20	clock	moon		east	distance	49 50	deg		sun		center				
+bookXII_moon_1594_pp316-331.md	1479	1594-12-27	10:10:15	10 10 15	clock	moon		lower	decl	21 49	deg	S				Armill.			order as in 9 47 55 row; dir S from Supputatio (Declinatio centri ☾ 21 25 M., line 1520)
+bookXII_moon_1594_pp316-331.md	1480	1594-12-27	10:10:15	10 10 15	clock	moon		upper	decl	21 11	deg	S				Armill.			dir S from Supputatio (Declinatio centri ☾ 21 25 M., line 1520)
+bookXII_moon_1594_pp316-331.md	1480	1594-12-27	10:10:15	10 10 15	clock	sun		center	hour_angle	27 37	deg	E				Armill.			"☉ orient." on line 1479
+bookXII_moon_1594_pp316-331.md	1498	1594-12-28	07:36:40	7 36 40	clock	moon		east	distance	49 50¾	deg		star	Spica ♍	center				
+bookXII_moon_1594_pp316-331.md	1498	1594-12-28	07:36:40	7 36 40	clock	moon		upper	decl	24 31¼	deg	S				Armill.			sup. inferred ('infer.' printed on the second value); dir not printed; S from Tycho's reduction (decl 24 51, latitude M.)
+bookXII_moon_1594_pp316-331.md	1499	1594-12-28	07:36:40	7 36 40	clock	moon		lower	decl	25 0½	deg	S				Armill.			dir not printed; S from Tycho's reduction (decl 24 51, latitude M.)
+bookXII_moon_1594_pp316-331.md	1498	1594-12-28	07:36:40	7 36 40	clock	moon		lower	alt	6 34	deg								
+bookXII_moon_1594_pp316-331.md	1500	1594-12-28	07:40:15	7 40 15	clock	moon		east	distance	49 53	deg		star	Spica ♍	center				
+bookXII_moon_1594_pp316-331.md	1500	1594-12-28	07:40:15	7 40 15	clock	moon		upper	decl	24 31⅚	deg	S				Armill.			dir not printed; S from Tycho's reduction (decl 24 51, latitude M.)
+bookXII_moon_1594_pp316-331.md	1501	1594-12-28	07:40:15	7 40 15	clock	moon		lower	decl	25 0⅔	deg	S				Armill.			dir not printed; S from Tycho's reduction (decl 24 51, latitude M.)
+bookXII_moon_1594_pp316-331.md	1500	1594-12-28	07:40:15	7 40 15	clock	moon		lower	alt	6 52	deg								
+bookXII_moon_1594_pp316-331.md	1500	1594-12-28	07:40:15	7 40 15	clock	star	Spica ♍	center	hour_angle	23 20	deg	W				Armill.			
+bookXII_moon_1594_pp316-331.md	1502	1594-12-28	07:44:00	7 44 0	clock	moon		east	distance	49 55	deg		star	Spica ♍	center				
+bookXII_moon_1594_pp316-331.md	1502	1594-12-28	07:44:00	7 44 0	clock	moon		upper	decl	24 33½	deg	S				Armill.			dir not printed; S from Tycho's reduction (decl 24 51, latitude M.)
+bookXII_moon_1594_pp316-331.md	1503	1594-12-28	07:44:00	7 44 0	clock	moon		lower	decl	25 1	deg	S				Armill.			dir not printed; S from Tycho's reduction (decl 24 51, latitude M.)
+bookXII_moon_1594_pp316-331.md	1502	1594-12-28	07:44:00	7 44 0	clock	moon		lower	alt	7 5	deg								
+bookXII_moon_1594_pp316-331.md	1502	1594-12-28	07:44:00	7 44 0	clock	star	Spica ♍	center	hour_angle	24 15	deg	W				Armill.			
+bookXII_moon_1594_pp316-331.md	1504	1594-12-28	07:47:30	7 47 30	clock	moon		east	distance	49 57	deg		star	Spica ♍	center				
+bookXII_moon_1594_pp316-331.md	1504	1594-12-28	07:47:30	7 47 30	clock	moon		upper	decl	24 34	deg	S				Armill.			dir not printed; S from Tycho's reduction (decl 24 51, latitude M.)
+bookXII_moon_1594_pp316-331.md	1505	1594-12-28	07:47:30	7 47 30	clock	moon		lower	decl	25 3	deg	S				Armill.			dir not printed; S from Tycho's reduction (decl 24 51, latitude M.)
+bookXII_moon_1594_pp316-331.md	1504	1594-12-28	07:47:30	7 47 30	clock	moon		lower	alt	7 20	deg								
+bookXII_moon_1594_pp316-331.md	1504	1594-12-28	07:47:30	7 47 30	clock	star	Spica ♍	center	hour_angle	25 9	deg	W				Armill.			
+bookXII_moon_1594_pp316-331.md	1506	1594-12-28	07:56:35	7 56 35	clock	moon		east	distance	49 59	deg		star	Spica ♍	center				
+bookXII_moon_1594_pp316-331.md	1506	1594-12-28	07:56:35	7 56 35	clock	moon		upper	decl	24 35½	deg	S				Armill.			dir not printed; S from Tycho's reduction (decl 24 51, latitude M.)
+bookXII_moon_1594_pp316-331.md	1507	1594-12-28	07:56:35	7 56 35	clock	moon		lower	decl	25 5	deg	S				Armill.			dir not printed; S from Tycho's reduction (decl 24 51, latitude M.)
+bookXII_moon_1594_pp316-331.md	1506	1594-12-28	07:56:35	7 56 35	clock	moon		lower	alt	7 45	deg								
+bookXII_moon_1594_pp316-331.md	1506	1594-12-28	07:56:35	7 56 35	clock	star	Spica ♍	center	hour_angle	27 20	deg	W				Armill.			
+bookXII_moon_1594_pp316-331.md	1508	1594-12-28	07:45:30	7 45½ corr.	corr	moon		east	distance	50 1	deg		star	Spica ♍	center				clock 08:01:30
+bookXII_moon_1594_pp316-331.md	1508	1594-12-28	07:45:30	7 45½ corr.	corr	moon		upper	decl	24 37⅔	deg	S				Armill.			clock 08:01:30; dir not printed; S from Tycho's reduction (decl 24 51, latitude M.)
+bookXII_moon_1594_pp316-331.md	1509	1594-12-28	07:45:30	7 45½ corr.	corr	moon		lower	decl	25 7	deg	S				Armill.			clock 08:01:30; dir not printed; S from Tycho's reduction (decl 24 51, latitude M.)
+bookXII_moon_1594_pp316-331.md	1508	1594-12-28	07:45:30	7 45½ corr.	corr	moon		lower	alt	7 57	deg								clock 08:01:30
+bookXII_moon_1594_pp316-331.md	1508	1594-12-28	07:45:30	7 45½ corr.	corr	star	Spica ♍	center	hour_angle	28 22	deg	W				Armill.			clock 08:01:30

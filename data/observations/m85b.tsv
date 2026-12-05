@@ -1,0 +1,144 @@
+file	line	date	time	time_raw	time_kind	body	name	point	quantity	value_raw	unit	dir	ref_body	ref_name	ref_point	instrument	pinnule	remark	note
+bookX_sun_moon_1585_supplement.md	15	1585-02-22				venus		center	hour_angle	59 30	deg	W							untimed
+bookX_sun_moon_1585_supplement.md	15	1585-02-22				moon		east	distance	1 35⅙	deg		venus		center				[unsupported: reference object a planet (Venus); the model has no planets]; untimed
+bookX_sun_moon_1585_supplement.md	16	1585-02-22				venus		center	hour_angle	59 40	deg	W							untimed
+bookX_sun_moon_1585_supplement.md	16	1585-02-22				moon		east	distance	1 35	deg		venus		center				[unsupported: reference object a planet (Venus); the model has no planets]; untimed
+bookX_sun_moon_1585_supplement.md	17	1585-02-22				venus		center	hour_angle	62 30	deg	W							untimed
+bookX_sun_moon_1585_supplement.md	17	1585-02-22				moon		east	distance	1 31	deg		venus		center				[unsupported: reference object a planet (Venus); the model has no planets]; untimed
+bookX_sun_moon_1585_supplement.md	18	1585-02-22				venus		center	hour_angle	63 24	deg	W							untimed
+bookX_sun_moon_1585_supplement.md	18	1585-02-22				moon		east	distance	1 30	deg		venus		center				[unsupported: reference object a planet (Venus); the model has no planets]; untimed
+bookX_sun_moon_1585_supplement.md	19	1585-02-22				venus		center	hour_angle	64 1	deg	W							untimed
+bookX_sun_moon_1585_supplement.md	19	1585-02-22				moon		east	distance	1 29½	deg		venus		center				[unsupported: reference object a planet (Venus); the model has no planets]; untimed
+bookX_sun_moon_1585_supplement.md	25	1585-02-22				star	Inferius caput ♊	center	hour_angle	10 15½		W							[unsupported: unit of the hour angle not printed (hours or degrees)]; not for clock; column heading carries no unit marker
+bookX_sun_moon_1585_supplement.md	25	1585-02-22				moon		west	distance	1 51⅔	deg		venus		center	Sext. nou.			[unsupported: reference object a planet (Venus); the model has no planets]; untimed
+bookX_sun_moon_1585_supplement.md	26	1585-02-22				star	Inferius caput ♊	center	hour_angle	10 17		W							[unsupported: unit of the hour angle not printed (hours or degrees)]; not for clock; column heading carries no unit marker
+bookX_sun_moon_1585_supplement.md	26	1585-02-22				moon		west	distance	1 50⅓	deg		venus		center	Sext. nou.			[unsupported: reference object a planet (Venus); the model has no planets]; untimed
+bookX_sun_moon_1585_supplement.md	27	1585-02-22				star	Inferius caput ♊	center	hour_angle	10 18		W							[unsupported: unit of the hour angle not printed (hours or degrees)]; not for clock; column heading carries no unit marker
+bookX_sun_moon_1585_supplement.md	27	1585-02-22				moon		west	distance	1 50	deg		venus		center	Sext. nou.			[unsupported: reference object a planet (Venus); the model has no planets]; untimed
+bookX_sun_moon_1585_supplement.md	28	1585-02-22				star	Inferius caput ♊	center	hour_angle	10 20		W							[unsupported: unit of the hour angle not printed (hours or degrees)]; not for clock; column heading carries no unit marker
+bookX_sun_moon_1585_supplement.md	28	1585-02-22				moon		west	distance	1 50¼	deg		venus		center	Sext. nou.			[unsupported: reference object a planet (Venus); the model has no planets]; untimed
+bookX_sun_moon_1585_supplement.md	29	1585-02-22				star	Inferius caput ♊	center	hour_angle	10 23		W							[unsupported: unit of the hour angle not printed (hours or degrees)]; not for clock; column heading carries no unit marker
+bookX_sun_moon_1585_supplement.md	29	1585-02-22				moon		west	distance	1 49¾	deg		venus		center	Sext. nou.			[unsupported: reference object a planet (Venus); the model has no planets]; untimed
+bookX_sun_moon_1585_supplement.md	43	1585-04-26	19:51	7 51	clock	moon		west	distance	46 58½	deg		venus		center	Sextans veterem			[unsupported: reference object a planet (Venus); the model has no planets]
+bookX_sun_moon_1585_supplement.md	44	1585-04-26	19:52:30	7 52½	clock	moon		west	distance	46 58⅔	deg		venus		center	Sextans veterem			[unsupported: reference object a planet (Venus); the model has no planets]
+bookX_sun_moon_1585_supplement.md	45	1585-04-26	19:53:20	7 53⅓	clock	moon		west	distance	46 58¾	deg		venus		center	Sextans veterem			[unsupported: reference object a planet (Venus); the model has no planets]
+bookX_sun_moon_1585_supplement.md	46	1585-04-26	19:55	7 55	clock	moon		west	distance	46 59	deg		venus		center	Sextans veterem			[unsupported: reference object a planet (Venus); the model has no planets]
+bookX_sun_moon_1585_supplement.md	47	1585-04-26	19:56	7 56	clock	moon		west	distance	46 59¼	deg		venus		center	Sextans veterem			[unsupported: reference object a planet (Venus); the model has no planets]
+bookX_sun_moon_1585_supplement.md	48	1585-04-26	19:59	7 59	clock	moon		west	distance	47 0	deg		venus		center	Sextans veterem			[unsupported: reference object a planet (Venus); the model has no planets]
+bookX_sun_moon_1585_supplement.md	50	1585-04-26	20:04	in horologio maiori H. 8 M. 4	clock	venus		center	hour_angle	H. 4 M. 35	time	W							hour angle printed in hours and minutes of time (unit time, read at 15° per hour by the reviewed reader)
+bookX_sun_moon_1585_supplement.md	50	1585-04-26	20:04	in horologio maiori H. 8 M. 4	clock	venus		center	decl	26 30¼	deg	N				Armillæ Boreales			
+bookX_sun_moon_1585_supplement.md	50	1585-04-26	20:04	in horologio maiori H. 8 M. 4	clock	venus		center	decl	26 30	deg					Armillæ Australes			'Eodem tempore'
+bookX_sun_moon_1585_supplement.md	50	1585-04-26	20:04	in horologio maiori H. 8 M. 4	clock	venus		center	decl	26 30¼	deg					Armillæ Boreales		Repetita	
+bookX_sun_moon_1585_supplement.md	66	1585-09-14	05:59	H. 5.59′	corr	sun		center	other		deg								[unsupported: sunrise (centre), not in the model]; times declared corrected ('Tempora quæ sequuntur correcta sunt; Error horologij = +12ᵐ', l.64)
+bookX_sun_moon_1585_supplement.md	68	1585-09-14	05:59	H. 5.59′	corr	venus		center	hour_angle	46°22′	deg								'tunc' (the sunrise, l.66); dir not printed; times declared corrected ('Tempora quæ sequuntur correcta sunt; Error horologij = +12ᵐ', l.64)
+bookX_sun_moon_1585_supplement.md	70	1585-09-14				sun		upper	decl	0 14¼	deg							Cum ☉ ½ gradu ortus esset	[unsupported: untimed off-meridian Sun declination (only its altitude is printed); the model would place an untimed Sun declination at noon]; 'in suprema circumferentia'
+bookX_sun_moon_1585_supplement.md	82	1585-09-14	06:36	6 36	corr	sun		center	ra_diff	43 48½	deg		venus		center	Armillæ (æquator)			[unsupported: reference object a planet (Venus); the model has no planets]; times declared corrected ('Tempora quæ sequuntur correcta sunt; Error horologij = +12ᵐ', l.64)
+bookX_sun_moon_1585_supplement.md	83	1585-09-14	06:40	6 40	corr	sun		center	decl	0 18	deg								times declared corrected ('Tempora quæ sequuntur correcta sunt; Error horologij = +12ᵐ', l.64)
+bookX_sun_moon_1585_supplement.md	84	1585-09-14	06:40	6 40	corr	sun		center	ra_diff	43 M. 50	deg		venus		center	Armillæ (æquator)		estque melius	[unsupported: reference object a planet (Venus); the model has no planets]; times declared corrected ('Tempora quæ sequuntur correcta sunt; Error horologij = +12ᵐ', l.64); time of the row above (6 40)
+bookX_sun_moon_1585_supplement.md	84	1585-09-14	06:40	6 40	corr	sun		center	alt	5½	deg								times declared corrected ('Tempora quæ sequuntur correcta sunt; Error horologij = +12ᵐ', l.64)
+bookX_sun_moon_1585_supplement.md	85	1585-09-14	06:46	6 46	corr	sun		center	ra_diff	43 48½	deg		venus		center	Armillæ (æquator)			[unsupported: reference object a planet (Venus); the model has no planets]; times declared corrected ('Tempora quæ sequuntur correcta sunt; Error horologij = +12ᵐ', l.64)
+bookX_sun_moon_1585_supplement.md	85	1585-09-14	06:46	6 46	corr	sun		center	alt	6½	deg								times declared corrected ('Tempora quæ sequuntur correcta sunt; Error horologij = +12ᵐ', l.64)
+bookX_sun_moon_1585_supplement.md	86	1585-09-14	07:14	7 14	corr	sun		center	ra_diff	43 47	deg		venus		center	Armillæ (æquator)		vnico pinnacidio	[unsupported: reference object a planet (Venus); the model has no planets]; times declared corrected ('Tempora quæ sequuntur correcta sunt; Error horologij = +12ᵐ', l.64); footnote ¹ (l.90): codex V 'Antecedentibus duorum dierum obseruationibus non multum fidendum propter instrumentum rursus correctum'
+bookX_sun_moon_1585_supplement.md	86	1585-09-14	07:14	7 14	corr	sun		center	alt	10¼	deg								times declared corrected ('Tempora quæ sequuntur correcta sunt; Error horologij = +12ᵐ', l.64)
+bookX_sun_moon_1585_supplement.md	100	1585-09-15	06:02:45	Horologij Hora 6 M. 2 S. 45 quasi	clock	sun		center	other		deg								[unsupported: sunrise (centre 'supra montes Scaniæ'), not in the model]
+bookX_sun_moon_1585_supplement.md	100	1585-09-15	06:03:55	6 3′55″	clock	sun		center	other		deg								[unsupported: sunrise (whole Sun), not in the model]
+bookX_sun_moon_1585_supplement.md	106	1585-09-15	06:35	6 35	clock	sun		center	ra_diff	43 47½	deg		venus		center	Armillæ (æquator)			[unsupported: reference object a planet (Venus); the model has no planets]
+bookX_sun_moon_1585_supplement.md	106	1585-09-15	06:35	6 35	clock	sun		center	alt	4⅓	deg								
+bookX_sun_moon_1585_supplement.md	107	1585-09-15	06:40	6 40	clock	sun		center	ra_diff	43 49	deg		venus		center	Armillæ (æquator)			[unsupported: reference object a planet (Venus); the model has no planets]
+bookX_sun_moon_1585_supplement.md	107	1585-09-15	06:40	6 40	clock	sun		center	alt	5⅙	deg								
+bookX_sun_moon_1585_supplement.md	108	1585-09-15	06:42	6 42	clock	sun		center	distance	45 50	deg		venus		center	Sextans			[unsupported: reference object a planet (Venus); the model has no planets]
+bookX_sun_moon_1585_supplement.md	109	1585-09-15	06:46	6 46	clock	sun		center	ra_diff	43 47	deg		venus		center	Armillæ (æquator)			[unsupported: reference object a planet (Venus); the model has no planets]
+bookX_sun_moon_1585_supplement.md	110	1585-09-15	06:49	6 49	clock	sun		center	distance	45 48	deg		venus		center	Sextans			[unsupported: reference object a planet (Venus); the model has no planets]
+bookX_sun_moon_1585_supplement.md	111	1585-09-15	06:54:30	6 54½	clock	sun		center	ra_diff	43 44	deg		venus		center	Armillæ (æquator)		Verum hæc vltima non est satis certa (l.113)	[unsupported: reference object a planet (Venus); the model has no planets]
+bookX_sun_moon_1585_supplement.md	111	1585-09-15	06:54:30	6 54½	clock	sun		center	alt	7	deg								
+bookX_sun_moon_1585_supplement.md	115	1585-09-15	06:56	6 56	clock	sun		center	distance	45 52½	deg		venus		center	Sextans		Venus autem bene videri per Sextantem non potuit	[unsupported: reference object a planet (Venus); the model has no planets]
+bookX_sun_moon_1585_supplement.md	125	1585-09-20	07:04:30	7 4½	clock	sun		center	ra_diff	43 40	deg		venus		center	Armilla subterranea maior (æquator)			[unsupported: reference object a planet (Venus); the model has no planets]
+bookX_sun_moon_1585_supplement.md	125	1585-09-20	07:04:30	7 4½	clock	sun		center	alt	6½	deg					Quadrans minimus			
+bookX_sun_moon_1585_supplement.md	126	1585-09-20	07:07	7 7	clock	sun		center	ra_diff	43 41	deg		venus		center	Armilla subterranea maior (æquator)			[unsupported: reference object a planet (Venus); the model has no planets]
+bookX_sun_moon_1585_supplement.md	126	1585-09-20	07:07	7 7	clock	sun		center	alt	7	deg					Quadrans minimus			
+bookX_sun_moon_1585_supplement.md	127	1585-09-20	07:15	7 15	clock	sun		center	ra_diff	43 28	deg		venus		center	Armilla subterranea maior (æquator)			[unsupported: reference object a planet (Venus); the model has no planets]
+bookX_sun_moon_1585_supplement.md	128	1585-09-20	07:19	7 19	clock	sun		center	ra_diff	43 35	deg		venus		center	Armilla subterranea maior (æquator)			[unsupported: reference object a planet (Venus); the model has no planets]
+bookX_sun_moon_1585_supplement.md	128	1585-09-20	07:19	7 19	clock	sun		center	alt	8½	deg					Quadrans minimus			
+bookX_sun_moon_1585_supplement.md	129	1585-09-20	07:33?	7 33?	clock	sun		center	ra_diff	43 40	deg		venus		center	Armilla subterranea maior (æquator)			[unsupported: reference object a planet (Venus); the model has no planets]
+bookX_sun_moon_1585_supplement.md	129	1585-09-20	07:33?	7 33?	clock	sun		center	alt	10⅔	deg					Quadrans minimus			
+bookX_sun_moon_1585_supplement.md	130	1585-09-20	07:45:40	7 45⅔	clock	sun		center	ra_diff	43 44	deg		venus		center	Armilla subterranea maior (æquator)			[unsupported: reference object a planet (Venus); the model has no planets]
+bookX_sun_moon_1585_supplement.md	130	1585-09-20	07:45:40	7 45⅔	clock	sun		center	alt	12	deg					Quadrans minimus			
+bookX_sun_moon_1585_supplement.md	131	1585-09-20	07:48:30	7 48½	clock	sun		center	ra_diff	43 40½	deg		venus		center	Armilla subterranea maior (æquator)			[unsupported: reference object a planet (Venus); the model has no planets]
+bookX_sun_moon_1585_supplement.md	131	1585-09-20	07:48:30	7 48½	clock	sun		center	alt	12½	deg					Quadrans minimus			
+bookX_sun_moon_1585_supplement.md	132	1585-09-20	08:01:30	8 1½	clock	sun		center	ra_diff	43 42	deg		venus		center	Armilla subterranea maior (æquator)			[unsupported: reference object a planet (Venus); the model has no planets]
+bookX_sun_moon_1585_supplement.md	132	1585-09-20	08:01:30	8 1½	clock	sun		center	alt	14	deg					Quadrans minimus			
+bookX_sun_moon_1585_supplement.md	133	1585-09-20	08:04:40	8 4⅔	clock	sun		center	ra_diff	43 40	deg		venus		center	Armilla subterranea maior (æquator)			[unsupported: reference object a planet (Venus); the model has no planets]
+bookX_sun_moon_1585_supplement.md	133	1585-09-20	08:04:40	8 4⅔	clock	sun		center	alt	14⅓	deg					Quadrans minimus			
+bookX_sun_moon_1585_supplement.md	134	1585-09-20	08:13:20	8 13⅓	clock	sun		center	ra_diff	43 44	deg		venus		center	Armilla subterranea maior (æquator)			[unsupported: reference object a planet (Venus); the model has no planets]
+bookX_sun_moon_1585_supplement.md	134	1585-09-20	08:13:20	8 13⅓	clock	sun		center	alt	15½	deg					Quadrans minimus			
+bookX_sun_moon_1585_supplement.md	135	1585-09-20	08:18	8 18	clock	sun		center	ra_diff	43 40	deg		venus		center	Armilla subterranea maior (æquator)			[unsupported: reference object a planet (Venus); the model has no planets]
+bookX_sun_moon_1585_supplement.md	135	1585-09-20	08:18	8 18	clock	sun		center	alt	16	deg					Quadrans minimus			
+bookX_sun_moon_1585_supplement.md	136	1585-09-20	08:26:20	8 26⅓	clock	sun		center	ra_diff	43 40	deg		venus		center	Armilla subterranea maior (æquator)			[unsupported: reference object a planet (Venus); the model has no planets]
+bookX_sun_moon_1585_supplement.md	136	1585-09-20	08:26:20	8 26⅓	clock	sun		center	alt	17	deg					Quadrans minimus			
+bookX_sun_moon_1585_supplement.md	137	1585-09-20	08:35	8 35	clock	sun		center	ra_diff	43 40	deg		venus		center	Armilla subterranea maior (æquator)		fere	[unsupported: reference object a planet (Venus); the model has no planets]
+bookX_sun_moon_1585_supplement.md	137	1585-09-20	08:35	8 35	clock	sun		center	alt	17⅚	deg					Quadrans minimus			
+bookX_sun_moon_1585_supplement.md	138	1585-09-20	08:38	8 38	clock	sun		center	ra_diff	43 39¾	deg		venus		center	Armilla subterranea maior (æquator)			[unsupported: reference object a planet (Venus); the model has no planets]
+bookX_sun_moon_1585_supplement.md	138	1585-09-20	08:38	8 38	clock	sun		center	alt	18⅓	deg					Quadrans minimus			
+bookX_sun_moon_1585_supplement.md	146	1585-09-20	07:41:40	7 41⅔	clock	venus		center	decl	13 9	deg					Armillæ		fere	
+bookX_sun_moon_1585_supplement.md	146	1585-09-20	07:41:40	7 41⅔	clock				alt	11½	deg								[unsupported: body of the altitude column not printed in this table ('Alt. [☉?]' in the transcription)]
+bookX_sun_moon_1585_supplement.md	147	1585-09-20	07:51:30	7 51½	clock	venus		center	decl	13 9	deg					Armillæ		fere	
+bookX_sun_moon_1585_supplement.md	147	1585-09-20	07:51:30	7 51½	clock				alt	13⅓	deg								[unsupported: body of the altitude column not printed in this table ('Alt. [☉?]' in the transcription)]
+bookX_sun_moon_1585_supplement.md	148	1585-09-20	08:09:20	8 9⅓	clock	venus		center	decl	13 9	deg					Armillæ			
+bookX_sun_moon_1585_supplement.md	148	1585-09-20	08:09:20	8 9⅓	clock				alt	14⅚	deg								[unsupported: body of the altitude column not printed in this table ('Alt. [☉?]' in the transcription)]
+bookX_sun_moon_1585_supplement.md	149	1585-09-20	08:46:10	8 46⅙	clock	venus		center	decl	13 8	deg					Armillæ			
+bookX_sun_moon_1585_supplement.md	149	1585-09-20	08:46:10	8 46⅙	clock				alt	19	deg								[unsupported: body of the altitude column not printed in this table ('Alt. [☉?]' in the transcription)]
+bookX_sun_moon_1585_supplement.md	161	1585-09-21	06:35	6 35	clock	sun		center	ra_diff	43 29	deg		venus		center	Armillæ (æquator)			[unsupported: reference object a planet (Venus); the model has no planets]
+bookX_sun_moon_1585_supplement.md	161	1585-09-21	06:35	6 35	clock	sun		center	alt	2¾	deg								
+bookX_sun_moon_1585_supplement.md	162	1585-09-21	06:41	6 41	clock	sun		center	ra_diff	43 31⅓	deg		venus		center	Armillæ (æquator)			[unsupported: reference object a planet (Venus); the model has no planets]
+bookX_sun_moon_1585_supplement.md	162	1585-09-21	06:41	6 41	clock	sun		center	alt	3⅚	deg								
+bookX_sun_moon_1585_supplement.md	163	1585-09-21	06:50:30	6 50½	clock	sun		center	ra_diff	43 34½	deg		venus		center	Armillæ (æquator)			[unsupported: reference object a planet (Venus); the model has no planets]
+bookX_sun_moon_1585_supplement.md	164	1585-09-21	06:55	6 55	clock	sun		center	ra_diff	43 35	deg		venus		center	Armillæ (æquator)			[unsupported: reference object a planet (Venus); the model has no planets]
+bookX_sun_moon_1585_supplement.md	164	1585-09-21	06:55	6 55	clock	sun		center	alt	5½	deg								
+bookX_sun_moon_1585_supplement.md	165	1585-09-21	07:17:20	7 17⅓	clock	sun		center	ra_diff	43 36½	deg		venus		center	Armillæ (æquator)			[unsupported: reference object a planet (Venus); the model has no planets]
+bookX_sun_moon_1585_supplement.md	165	1585-09-21	07:17:20	7 17⅓	clock	sun		center	alt	8⅓	deg								
+bookX_sun_moon_1585_supplement.md	166	1585-09-21	07:29:40	7 29⅔	clock	sun		center	ra_diff	43 37	deg		venus		center	Armillæ (æquator)			[unsupported: reference object a planet (Venus); the model has no planets]
+bookX_sun_moon_1585_supplement.md	166	1585-09-21	07:29:40	7 29⅔	clock	sun		center	alt	9⅔	deg								
+bookX_sun_moon_1585_supplement.md	167	1585-09-21	07:36	7 36	clock	sun		center	ra_diff	43 38	deg		venus		center	Armillæ (æquator)			[unsupported: reference object a planet (Venus); the model has no planets]
+bookX_sun_moon_1585_supplement.md	175	1585-09-21	07:45	7 45	clock	sun		center	ra_diff	43 39½	deg		venus		center	Armillæ (æquator)			[unsupported: reference object a planet (Venus); the model has no planets]
+bookX_sun_moon_1585_supplement.md	175	1585-09-21	07:45	7 45	clock	sun		center	alt	12	deg								
+bookX_sun_moon_1585_supplement.md	176	1585-09-21	07:49	7 49	clock	sun		center	ra_diff	43 40	deg		venus		center	Armillæ (æquator)			[unsupported: reference object a planet (Venus); the model has no planets]
+bookX_sun_moon_1585_supplement.md	177	1585-09-21	08:09:15	8 9¼	clock	sun		center	ra_diff	43 38½	deg		venus		center	Armillæ (æquator)			[unsupported: reference object a planet (Venus); the model has no planets]
+bookX_sun_moon_1585_supplement.md	177	1585-09-21	08:09:15	8 9¼	clock	sun		center	alt	14⅔	deg								
+bookX_sun_moon_1585_supplement.md	178	1585-09-21	08:21	8 21	clock	sun		center	ra_diff	43 38	deg		venus		center	Armillæ (æquator)			[unsupported: reference object a planet (Venus); the model has no planets]
+bookX_sun_moon_1585_supplement.md	178	1585-09-21	08:21	8 21	clock	sun		center	alt	16	deg								
+bookX_sun_moon_1585_supplement.md	179	1585-09-21	08:41	8 41	clock	sun		center	ra_diff	43 31	deg		venus		center	Armillæ (æquator)		quasi	[unsupported: reference object a planet (Venus); the model has no planets]
+bookX_sun_moon_1585_supplement.md	193	1585-09-23	06:14:45	Hora 6 M. 14¾	clock	sun		center	other		deg								[unsupported: sunrise contact ('superiori limbo'), not in the model]; duplicate of bookX_sun_1585_pp349-362.md l.1483 (times written differently here)
+bookX_sun_moon_1585_supplement.md	193	1585-09-23	06:17:40	17⅔	clock	sun		center	other		deg								[unsupported: sunrise contact ('hemisphærio'), not in the model]; duplicate of bookX_sun_1585_pp349-362.md l.1483 (times written differently here)
+bookX_sun_moon_1585_supplement.md	193	1585-09-23	06:21	M. 21	clock	sun		center	other		deg								[unsupported: sunrise contact ('inferiori limbo'), not in the model]; duplicate of bookX_sun_1585_pp349-362.md l.1483 (times written differently here)
+bookX_sun_moon_1585_supplement.md	193	1585-09-23	06:21	M. 21	approx	venus		center	alt	27	deg								'Alt. ♀ 27 p.' at the sunrise; duplicate of bookX_sun_1585_pp349-362.md l.1483
+bookX_sun_moon_1585_supplement.md	199	1585-09-23	07:17	Hora 7 M. 17	clock	sun		center	alt	8	deg								
+bookX_sun_moon_1585_supplement.md	199	1585-09-23	07:17	Hora 7 M. 17	clock	sun		center	ra_diff	43 29	deg		venus		center	Armillæ subterraneæ (æquator)			[unsupported: reference object a planet (Venus); the model has no planets]
+bookX_sun_moon_1585_supplement.md	203	1585-09-23	07:20:40	7 20⅔	clock	sun		center	ra_diff	43 28	deg		venus		center	Armillæ subterraneæ (æquator)			[unsupported: reference object a planet (Venus); the model has no planets]
+bookX_sun_moon_1585_supplement.md	204	1585-09-23	07:23:30	7 23½	clock	sun		center	ra_diff	43 31	deg		venus		center	Armillæ subterraneæ (æquator)			[unsupported: reference object a planet (Venus); the model has no planets]
+bookX_sun_moon_1585_supplement.md	205	1585-09-23	07:27:40	7 27⅔	clock	sun		center	ra_diff	43 32¼	deg		venus		center	Armillæ subterraneæ (æquator)			[unsupported: reference object a planet (Venus); the model has no planets]
+bookX_sun_moon_1585_supplement.md	206	1585-09-23	07:40	7 40	clock	sun		center	ra_diff	43 32½	deg		venus		center	Armillæ subterraneæ (æquator)			[unsupported: reference object a planet (Venus); the model has no planets]
+bookX_sun_moon_1585_supplement.md	220	1585-11-23	08:37:30	8 37½	clock	sun		center	hour_angle	49 39	deg								dir not printed ('☉ a meridiano', morning)
+bookX_sun_moon_1585_supplement.md	220	1585-11-23	08:37:30	8 37½	clock	sun		center	ra_diff	39 4½	deg		venus		center				[unsupported: reference object a planet (Venus); the model has no planets]
+bookX_sun_moon_1585_supplement.md	220	1585-11-23	08:37:30	8 37½	clock	sun		center	decl	22 2½	deg								
+bookX_sun_moon_1585_supplement.md	220	1585-11-23	08:37:30	8 37½	clock	sun		center	alt	1½	deg								
+bookX_sun_moon_1585_supplement.md	221	1585-11-23	08:42:30	8 42½	clock	sun		center	hour_angle	48 25	deg								dir not printed ('☉ a meridiano', morning)
+bookX_sun_moon_1585_supplement.md	221	1585-11-23	08:42:30	8 42½	clock	sun		center	ra_diff	39 5¼	deg		venus		center				[unsupported: reference object a planet (Venus); the model has no planets]
+bookX_sun_moon_1585_supplement.md	221	1585-11-23	08:42:30	8 42½	clock	sun		center	decl	22 4	deg								
+bookX_sun_moon_1585_supplement.md	221	1585-11-23	08:42:30	8 42½	clock	sun		center	alt	1⅔	deg								
+bookX_sun_moon_1585_supplement.md	222	1585-11-23	08:46:30	8 46½	clock	sun		center	hour_angle	47 19	deg								dir not printed ('☉ a meridiano', morning)
+bookX_sun_moon_1585_supplement.md	222	1585-11-23	08:46:30	8 46½	clock	sun		center	ra_diff	39 5	deg		venus		center				[unsupported: reference object a planet (Venus); the model has no planets]
+bookX_sun_moon_1585_supplement.md	222	1585-11-23	08:46:30	8 46½	clock	sun		center	decl	22 5	deg								
+bookX_sun_moon_1585_supplement.md	222	1585-11-23	08:46:30	8 46½	clock	sun		center	alt	2½	deg								
+bookX_sun_moon_1585_supplement.md	223	1585-11-23	08:48:20	8 48⅓	clock	sun		center	hour_angle	46 49½	deg								dir not printed ('☉ a meridiano', morning)
+bookX_sun_moon_1585_supplement.md	223	1585-11-23	08:48:20	8 48⅓	clock	sun		center	ra_diff	39 5½	deg		venus		center				[unsupported: reference object a planet (Venus); the model has no planets]
+bookX_sun_moon_1585_supplement.md	223	1585-11-23	08:48:20	8 48⅓	clock	sun		center	alt	2¾	deg								
+bookX_sun_moon_1585_supplement.md	224	1585-11-23	08:55:30	8 55½	clock	sun		center	hour_angle	45 5	deg								dir not printed ('☉ a meridiano', morning)
+bookX_sun_moon_1585_supplement.md	224	1585-11-23	08:55:30	8 55½	clock	sun		center	ra_diff	39 3¼	deg		venus		center				[unsupported: reference object a planet (Venus); the model has no planets]
+bookX_sun_moon_1585_supplement.md	224	1585-11-23	08:55:30	8 55½	clock	sun		center	decl	22 6¼	deg								
+bookX_sun_moon_1585_supplement.md	224	1585-11-23	08:55:30	8 55½	clock	sun		center	alt	3½	deg								
+bookX_sun_moon_1585_supplement.md	225	1585-11-23	08:59:30	8 59½	clock	sun		center	hour_angle	43 59	deg								dir not printed ('☉ a meridiano', morning)
+bookX_sun_moon_1585_supplement.md	225	1585-11-23	08:59:30	8 59½	clock	sun		center	ra_diff	39 3½	deg		venus		center				[unsupported: reference object a planet (Venus); the model has no planets]
+bookX_sun_moon_1585_supplement.md	225	1585-11-23	08:59:30	8 59½	clock	sun		center	decl	22 7½	deg								
+bookX_sun_moon_1585_supplement.md	225	1585-11-23	08:59:30	8 59½	clock	sun		center	alt	3⅚	deg								
+bookX_sun_moon_1585_supplement.md	237	1585-11-24	07:55:30	7 55½	clock	venus		center	hour_angle	21 17½	deg	E						pro horologio corrigendo (l.240)	page dated 24 Nov; it repeats the 23 Nov Sun table (l.244)
+bookX_sun_moon_1585_supplement.md	238	1585-11-24	08:01:40	8 1⅔	clock	venus		center	hour_angle	19 56	deg	E						pro horologio corrigendo (l.240)	page dated 24 Nov; it repeats the 23 Nov Sun table (l.244)

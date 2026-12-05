@@ -1,0 +1,207 @@
+file	line	date	time	time_raw	time_kind	body	name	point	quantity	value_raw	unit	dir	ref_body	ref_name	ref_point	instrument	pinnule	remark	note
+bookXII_moon_1591_pp118-126.md	414	1591-03-21	17:52:50	5 52⅚	clock	moon		west	transit_time	5 52⅚	time								Tunc erat occid. limbus ☾ in meridie (line 418)
+bookXII_moon_1591_pp118-126.md	414	1591-03-21	17:52:50	5 52⅚	clock	moon		upper	alt_merid	55 55	deg					Chal.			Altit. ſup. cornu; taken when occ. limb was on the meridian (line 418)
+bookXII_moon_1591_pp118-126.md	415	1591-03-21	17:52:50	5 52⅚	clock	moon		lower	alt_merid	55 26	deg					Vol.			inf. cornu; taken when occ. limb was on the meridian (line 418)
+bookXII_moon_1591_pp118-126.md	416	1591-03-21	17:52:50	5 52⅚	clock	moon		upper	alt_merid	55 54½	deg					Volub.			ſuper. (cornu); taken when occ. limb was on the meridian (line 418)
+bookXII_moon_1591_pp118-126.md	422	1591-03-21	18:00:30	6 0½	clock	moon		lower	decl	21 21	deg	N				Armill.			inf. cornu; dir N from Tycho's reduction (Declinatio centri ☾ 21 35 B., line 830)
+bookXII_moon_1591_pp118-126.md	422	1591-03-21	18:00:30	6 0½	clock	moon		upper	decl	21 49	deg	N				Armill.			ſuperioris (cornu); dir N from Tycho's reduction (Declinatio centri ☾ 21 35 B., line 830)
+bookXII_moon_1591_pp118-126.md	422	1591-03-21	18:00:30	6 0½	clock	moon		lower	alt	55 24	deg					Volub.			Altit. inf. cornu per Volub.
+bookXII_moon_1591_pp118-126.md	423	1591-03-21	18:02:40	6 2⅔	clock	moon		lower	decl	21 22	deg	N				Armill.			inf. cornu; dir N from Tycho's reduction (Declinatio centri ☾ 21 35 B., line 830)
+bookXII_moon_1591_pp118-126.md	423	1591-03-21	18:02:40	6 2⅔	clock	moon		upper	decl	21 49	deg	N				Armill.			ſuperioris (cornu); dir N from Tycho's reduction (Declinatio centri ☾ 21 35 B., line 830)
+bookXII_moon_1591_pp118-126.md	423	1591-03-21	18:02:40	6 2⅔	clock	moon		lower	alt	55 22½	deg					Volub.			Altit. inf. cornu per Volub.
+bookXII_moon_1591_pp118-126.md	424	1591-03-21	18:04:30	6 4½	clock	moon		lower	decl	21 21⅙	deg	N				Armill.			inf. cornu; dir N from Tycho's reduction (Declinatio centri ☾ 21 35 B., line 830)
+bookXII_moon_1591_pp118-126.md	424	1591-03-21	18:04:30	6 4½	clock	moon		upper	decl	21 48⅓	deg	N				Armill.			ſuperioris (cornu); dir N from Tycho's reduction (Declinatio centri ☾ 21 35 B., line 830)
+bookXII_moon_1591_pp118-126.md	424	1591-03-21	18:04:30	6 4½	clock	moon		lower	alt	55 21	deg					Volub.			Altit. inf. cornu per Volub.
+bookXII_moon_1591_pp118-126.md	425	1591-03-21	18:07	6 7	clock	moon		lower	decl	21 22⅙	deg	N				Armill.			inf. cornu; dir N from Tycho's reduction (Declinatio centri ☾ 21 35 B., line 830)
+bookXII_moon_1591_pp118-126.md	425	1591-03-21	18:07	6 7	clock	moon		upper	decl	21 50	deg	N				Armill.			ſuperioris (cornu); dir N from Tycho's reduction (Declinatio centri ☾ 21 35 B., line 830)
+bookXII_moon_1591_pp118-126.md	425	1591-03-21	18:07	6 7	clock	moon		lower	alt	55 19	deg					Volub.			Altit. inf. cornu per Volub.
+bookXII_moon_1591_pp118-126.md	426	1591-03-21	18:10	6 10	clock	moon		lower	decl	21 21	deg	N				Armill.			inf. cornu; dir N from Tycho's reduction (Declinatio centri ☾ 21 35 B., line 830)
+bookXII_moon_1591_pp118-126.md	426	1591-03-21	18:10	6 10	clock	moon		upper	decl	21 49	deg	N				Armill.			ſuperioris (cornu); dir N from Tycho's reduction (Declinatio centri ☾ 21 35 B., line 830)
+bookXII_moon_1591_pp118-126.md	426	1591-03-21	18:10	6 10	clock	moon		lower	alt	55 16	deg					Volub.			Altit. inf. cornu per Volub.
+bookXII_moon_1591_pp118-126.md	427	1591-03-21	18:13	6 13	clock	moon		lower	decl	21 22⅓	deg	N				Armill.			inf. cornu; dir N from Tycho's reduction (Declinatio centri ☾ 21 35 B., line 830)
+bookXII_moon_1591_pp118-126.md	427	1591-03-21	18:13	6 13	clock	moon		upper	decl	21 49	deg	N				Armill.			ſuperioris (cornu); dir N from Tycho's reduction (Declinatio centri ☾ 21 35 B., line 830)
+bookXII_moon_1591_pp118-126.md	427	1591-03-21	18:13	6 13	clock	moon		lower	alt	55 11	deg					Volub.			Altit. inf. cornu per Volub.
+bookXII_moon_1591_pp118-126.md	428	1591-03-21	18:14:50	6 14⅚	clock	moon		lower	decl	21 20⅚	deg	N				Armill.			inf. cornu; dir N from Tycho's reduction (Declinatio centri ☾ 21 35 B., line 830)
+bookXII_moon_1591_pp118-126.md	428	1591-03-21	18:14:50	6 14⅚	clock	moon		upper	decl	21 49⅚	deg	N				Armill.			ſuperioris (cornu); dir N from Tycho's reduction (Declinatio centri ☾ 21 35 B., line 830)
+bookXII_moon_1591_pp118-126.md	429	1591-03-21	18:17:40	6 17⅔	clock	moon		lower	decl	21 22⅓	deg	N				Armill.			inf. cornu; dir N from Tycho's reduction (Declinatio centri ☾ 21 35 B., line 830)
+bookXII_moon_1591_pp118-126.md	429	1591-03-21	18:17:40	6 17⅔	clock	moon		upper	decl	21 48⅚	deg	N				Armill.			ſuperioris (cornu); dir N from Tycho's reduction (Declinatio centri ☾ 21 35 B., line 830)
+bookXII_moon_1591_pp118-126.md	429	1591-03-21	18:17:40	6 17⅔	clock	moon		lower	alt	55 6	deg					Volub.			Altit. inf. cornu per Volub.
+bookXII_moon_1591_pp118-126.md	439	1591-03-22	19:21	7 21 corr.	corr	moon		lower	decl	20 59	deg	N				Armill.			clock 19:33:30; two values side by side, limbs not printed: smaller taken as inf., larger as ſup. as in the 21 March header (line 420); dir N from Tycho's reduction (Declinatio ☾ 21 13½ B., line 875)
+bookXII_moon_1591_pp118-126.md	439	1591-03-22	19:21	7 21 corr.	corr	moon		upper	decl	21 30¼	deg	N				Armill.			clock 19:33:30; two values side by side, limbs not printed: smaller taken as inf., larger as ſup. as in the 21 March header (line 420); dir N from Tycho's reduction (Declinatio ☾ 21 13½ B., line 875)
+bookXII_moon_1591_pp118-126.md	440	1591-03-22	19:21	7 21 corr.	corr	star	Canis minor	center	hour_angle	11 13	deg	W				Armill.			clock 19:33:30; Tempora correcta in codice V. ſolo (line 467)
+bookXII_moon_1591_pp118-126.md	441	1591-03-22	19:21	7 21 corr.	corr	moon		west	distance	32 14⅔	deg		star	cor ♌	center				clock 19:33:30; Inter cor ♌ & occ. limb. ☾; Tempora correcta in codice V. ſolo (line 467)
+bookXII_moon_1591_pp118-126.md	443	1591-03-22	19:24:30	7 24½ corr.	corr	moon		west	distance	32 15	deg		star	corde ♌	center				clock 19:36:30; occ. limb (line 441; Tycho's repetition line 893: occ. 32 12 30 a corde ♌)
+bookXII_moon_1591_pp118-126.md	444	1591-03-22	19:24:30	7 24½ corr.	corr	moon		lower	decl	20 58⅔	deg	N				Armill.			clock 19:36:30; two values side by side, limbs not printed: smaller taken as inf., larger as ſup. as in the 21 March header (line 420); dir N from Tycho's reduction (Declinatio ☾ 21 13½ B., line 875)
+bookXII_moon_1591_pp118-126.md	444	1591-03-22	19:24:30	7 24½ corr.	corr	moon		upper	decl	21 30	deg	N				Armill.			clock 19:36:30; two values side by side, limbs not printed: smaller taken as inf., larger as ſup. as in the 21 March header (line 420); dir N from Tycho's reduction (Declinatio ☾ 21 13½ B., line 875)
+bookXII_moon_1591_pp118-126.md	445	1591-03-22	19:24:30	7 24½ corr.	corr	star	Canis minor	center	hour_angle	12 9	deg	W				Armill.			clock 19:36:30
+bookXII_moon_1591_pp118-126.md	446	1591-03-22	19:26:45	7 26 45 corr.	corr	moon		lower	decl	20 59½	deg	N				Armill.			clock 19:38:40; two values side by side, limbs not printed: smaller taken as inf., larger as ſup. as in the 21 March header (line 420); dir N from Tycho's reduction (Declinatio ☾ 21 13½ B., line 875)
+bookXII_moon_1591_pp118-126.md	446	1591-03-22	19:26:45	7 26 45 corr.	corr	moon		upper	decl	21 29	deg	N				Armill.			clock 19:38:40; two values side by side, limbs not printed: smaller taken as inf., larger as ſup. as in the 21 March header (line 420); dir N from Tycho's reduction (Declinatio ☾ 21 13½ B., line 875)
+bookXII_moon_1591_pp118-126.md	447	1591-03-22	19:26:45	7 26 45 corr.	corr	moon		west	distance	32 14¼	deg		star	cor ♌	center				clock 19:38:40; star from line 441; occ. limb (line 441; Tycho's repetition line 893: occ. 32 12 30 a corde ♌)
+bookXII_moon_1591_pp118-126.md	448	1591-03-22	19:26:45	7 26 45 corr.	corr	star	Canis minor	center	hour_angle	12 44	deg	W				Armill.			clock 19:38:40
+bookXII_moon_1591_pp118-126.md	450	1591-03-22	19:26:45	7 26 45 corr.	corr	moon		lower	alt	54 30	deg					Volub.			clock 19:38:40; Altit. inf. cornu ☾ tunc erat per Volub. (lines 449-450)
+bookXII_moon_1591_pp118-126.md	451	1591-03-22	19:29:10	7 29⅙ corr.	corr	moon		west	distance	32 14	deg		star	cor ♌	center				clock 19:41:30; star from line 441; occ. limb (line 441; Tycho's repetition line 893: occ. 32 12 30 a corde ♌)
+bookXII_moon_1591_pp118-126.md	452	1591-03-22	19:29:10	7 29⅙ corr.	corr	moon		lower	decl	20 58	deg	N				Armill.			clock 19:41:30; two values side by side, limbs not printed: smaller taken as inf., larger as ſup. as in the 21 March header (line 420); dir N from Tycho's reduction (Declinatio ☾ 21 13½ B., line 875)
+bookXII_moon_1591_pp118-126.md	452	1591-03-22	19:29:10	7 29⅙ corr.	corr	moon		upper	decl	21 28½	deg	N				Armill.			clock 19:41:30; two values side by side, limbs not printed: smaller taken as inf., larger as ſup. as in the 21 March header (line 420); dir N from Tycho's reduction (Declinatio ☾ 21 13½ B., line 875)
+bookXII_moon_1591_pp118-126.md	453	1591-03-22	19:29:10	7 29⅙ corr.	corr	star	Canis minor	center	hour_angle	13 21	deg	W				Armill.			clock 19:41:30; occid. from lines 440-448
+bookXII_moon_1591_pp118-126.md	454	1591-03-22	19:31:10	7 31⅙ corr.	corr	moon		lower	decl	20 58⅓	deg	N				Armill.			clock 19:44:00; two values side by side, limbs not printed: smaller taken as inf., larger as ſup. as in the 21 March header (line 420); dir N from Tycho's reduction (Declinatio ☾ 21 13½ B., line 875)
+bookXII_moon_1591_pp118-126.md	454	1591-03-22	19:31:10	7 31⅙ corr.	corr	moon		upper	decl	21 28⅚	deg	N				Armill.			clock 19:44:00; two values side by side, limbs not printed: smaller taken as inf., larger as ſup. as in the 21 March header (line 420); dir N from Tycho's reduction (Declinatio ☾ 21 13½ B., line 875)
+bookXII_moon_1591_pp118-126.md	455	1591-03-22	19:31:10	7 31⅙ corr.	corr	moon		west	distance	32 12⅔	deg		star	cor ♌	center				clock 19:44:00; star from line 441; occ. limb (line 441; Tycho's repetition line 893: occ. 32 12 30 a corde ♌)
+bookXII_moon_1591_pp118-126.md	456	1591-03-22	19:31:10	7 31⅙ corr.	corr	star	Canis minor	center	hour_angle	13 58	deg	W				Armill.			clock 19:44:00; occid. from lines 440-448
+bookXII_moon_1591_pp118-126.md	458	1591-03-22	19:37:20	7 37 20 corr.	corr	moon		lower	decl	20 57⅚	deg	N				Armill.			clock 19:49:50; two values side by side, limbs not printed: smaller taken as inf., larger as ſup. as in the 21 March header (line 420); dir N from Tycho's reduction (Declinatio ☾ 21 13½ B., line 875)
+bookXII_moon_1591_pp118-126.md	458	1591-03-22	19:37:20	7 37 20 corr.	corr	moon		upper	decl	21 28½	deg	N				Armill.			clock 19:49:50; two values side by side, limbs not printed: smaller taken as inf., larger as ſup. as in the 21 March header (line 420); dir N from Tycho's reduction (Declinatio ☾ 21 13½ B., line 875)
+bookXII_moon_1591_pp118-126.md	459	1591-03-22	19:37:20	7 37 20 corr.	corr	star	Canis minor	center	hour_angle	15 30	deg	W				Armill.			clock 19:49:50; occid. from lines 440-448
+bookXII_moon_1591_pp118-126.md	460	1591-03-22	19:37:20	7 37 20 corr.	corr	moon		west	distance	35 36¼	deg		star	luc. pede Erichtonij	center				clock 19:49:50; Viceverſa; occ. limb not printed here; Tycho's repetition (line 893) takes it as occ. (35 33 30 a cornu ♉)
+bookXII_moon_1591_pp118-126.md	461	1591-03-22	19:52:20	7 52⅓	clock	moon		lower	decl	20 57	deg	N				Armill.			no corrected time printed (corr. times ≈ clock − 12½ min on the rows above); two values side by side, limbs not printed: smaller taken as inf., larger as ſup. as in the 21 March header (line 420); dir N from Tycho's reduction (Declinatio ☾ 21 13½ B., line 875)
+bookXII_moon_1591_pp118-126.md	461	1591-03-22	19:52:20	7 52⅓	clock	moon		upper	decl	21 28½	deg	N				Armill.			no corrected time printed (corr. times ≈ clock − 12½ min on the rows above); two values side by side, limbs not printed: smaller taken as inf., larger as ſup. as in the 21 March header (line 420); dir N from Tycho's reduction (Declinatio ☾ 21 13½ B., line 875)
+bookXII_moon_1591_pp118-126.md	462	1591-03-22	19:52:20	7 52⅓	clock	moon		west	distance	35 38⅙	deg		star	luc. pede Ericht.	center				no corrected time printed (corr. times ≈ clock − 12½ min on the rows above); occ. limb not printed here; Tycho's repetition (line 893) takes it as occ. (35 33 30 a cornu ♉)
+bookXII_moon_1591_pp118-126.md	463	1591-03-22	19:52:20	7 52⅓	clock	star	Cor Hydræ	center	hour_angle	11 10	deg	E				Armill.			no corrected time printed (corr. times ≈ clock − 12½ min on the rows above)
+bookXII_moon_1591_pp118-126.md	477	1591-03-22	19:54:40	7 54⅔	clock	moon		lower	decl	20 58⅓	deg	N				Armill.			no corrected time printed (corr. times ≈ clock − 12½ min on the rows above); two values side by side, limbs not printed: smaller taken as inf., larger as ſup. as in the 21 March header (line 420); dir N from Tycho's reduction (Declinatio ☾ 21 13½ B., line 875)
+bookXII_moon_1591_pp118-126.md	477	1591-03-22	19:54:40	7 54⅔	clock	moon		upper	decl	21 26⅚	deg	N				Armill.			no corrected time printed (corr. times ≈ clock − 12½ min on the rows above); two values side by side, limbs not printed: smaller taken as inf., larger as ſup. as in the 21 March header (line 420); dir N from Tycho's reduction (Declinatio ☾ 21 13½ B., line 875)
+bookXII_moon_1591_pp118-126.md	478	1591-03-22	19:54:40	7 54⅔	clock	moon		west	distance	35 37	deg		star	luc. pede Ericht.	center				no corrected time printed (corr. times ≈ clock − 12½ min on the rows above); star from line 462; occ. limb not printed here; Tycho's repetition (line 893) takes it as occ. (35 33 30 a cornu ♉)
+bookXII_moon_1591_pp118-126.md	479	1591-03-22	19:54:40	7 54⅔	clock	star	Cor Hydræ	center	hour_angle	10 36	deg	E				Armill.			no corrected time printed (corr. times ≈ clock − 12½ min on the rows above); orient. from line 463
+bookXII_moon_1591_pp118-126.md	480	1591-03-22	19:57	7 57	clock	moon		west	distance	35 37½	deg		star	luc. pede Ericht.	center				no corrected time printed (corr. times ≈ clock − 12½ min on the rows above); star from line 462; occ. limb not printed here; Tycho's repetition (line 893) takes it as occ. (35 33 30 a cornu ♉)
+bookXII_moon_1591_pp118-126.md	480	1591-03-22	19:57	7 57	clock	star	Cor Hydræ	center	hour_angle	9 51	deg	E				Armill.			no corrected time printed (corr. times ≈ clock − 12½ min on the rows above); orient. from line 463
+bookXII_moon_1591_pp118-126.md	498	1591-04-23	22:58	10 58	clock	moon		west	distance	27 27	deg		star	cor ♌	center				Diſt. inter cor ♌ & occ. limb. ☾ (header line 494)
+bookXII_moon_1591_pp118-126.md	498	1591-04-23	22:58	10 58	clock	moon		upper	decl	7 4½	deg					Armill.			ſup. (upper of stacked pair); N/S not printed (no reduction for this night)
+bookXII_moon_1591_pp118-126.md	499	1591-04-23	22:58	10 58	clock	moon		lower	decl	6 35	deg					Armill.			inf. (lower of stacked pair); N/S not printed (no reduction for this night)
+bookXII_moon_1591_pp118-126.md	498	1591-04-23	22:58	10 58	clock	moon		lower	alt	34 20	deg								Altit. inf. cornu
+bookXII_moon_1591_pp118-126.md	498	1591-04-23	22:58	10 58	clock	star	Spica ♍	center	hour_angle	10 13	deg	W				Armill.			Temp. in æquat. Spica ♍ occ.
+bookXII_moon_1591_pp118-126.md	500	1591-04-23	23:02:50	11 2 50	clock	moon		west	distance	27 30	deg		star	cor ♌	center				Diſt. inter cor ♌ & occ. limb. ☾ (header line 494)
+bookXII_moon_1591_pp118-126.md	500	1591-04-23	23:02:50	11 2 50	clock	moon		upper	decl	7 3⅔	deg					Armill.			ſup. (upper of stacked pair); N/S not printed (no reduction for this night)
+bookXII_moon_1591_pp118-126.md	501	1591-04-23	23:02:50	11 2 50	clock	moon		lower	decl	6 35	deg					Armill.			inf. (lower of stacked pair); N/S not printed (no reduction for this night)
+bookXII_moon_1591_pp118-126.md	500	1591-04-23	23:02:50	11 2 50	clock	moon		lower	alt	33 55	deg								Altit. inf. cornu
+bookXII_moon_1591_pp118-126.md	500	1591-04-23	23:02:50	11 2 50	clock	star	Spica ♍	center	hour_angle	11 23	deg	W				Armill.			Temp. in æquat. Spica ♍ occ.
+bookXII_moon_1591_pp118-126.md	502	1591-04-23	23:06:30	11 6 30	clock	moon		west	distance	27 29	deg		star	cor ♌	center				Diſt. inter cor ♌ & occ. limb. ☾ (header line 494)
+bookXII_moon_1591_pp118-126.md	502	1591-04-23	23:06:30	11 6 30	clock	moon		upper	decl	7 1	deg					Armill.			ſup. (upper of stacked pair); N/S not printed (no reduction for this night)
+bookXII_moon_1591_pp118-126.md	503	1591-04-23	23:06:30	11 6 30	clock	moon		lower	decl	6 33⅚	deg					Armill.			inf. (lower of stacked pair); N/S not printed (no reduction for this night)
+bookXII_moon_1591_pp118-126.md	502	1591-04-23	23:06:30	11 6 30	clock	moon		lower	alt	33 32	deg								Altit. inf. cornu
+bookXII_moon_1591_pp118-126.md	502	1591-04-23	23:06:30	11 6 30	clock	star	Spica ♍	center	hour_angle	12 32	deg	W				Armill.			Temp. in æquat. Spica ♍ occ.
+bookXII_moon_1591_pp118-126.md	504	1591-04-23	23:09:30	11 9 30	clock	moon		west	distance	27 30	deg		star	cor ♌	center				Diſt. inter cor ♌ & occ. limb. ☾ (header line 494)
+bookXII_moon_1591_pp118-126.md	504	1591-04-23	23:09:30	11 9 30	clock	moon		upper	decl	7 1¼	deg					Armill.			ſup. (upper of stacked pair); N/S not printed (no reduction for this night)
+bookXII_moon_1591_pp118-126.md	505	1591-04-23	23:09:30	11 9 30	clock	moon		lower	decl	6 32½	deg					Armill.			inf. (lower of stacked pair); N/S not printed (no reduction for this night)
+bookXII_moon_1591_pp118-126.md	504	1591-04-23	23:09:30	11 9 30	clock	moon		lower	alt	33 12	deg								Altit. inf. cornu
+bookXII_moon_1591_pp118-126.md	504	1591-04-23	23:09:30	11 9 30	clock	star	Spica ♍	center	hour_angle	13 9	deg	W				Armill.			Temp. in æquat. Spica ♍ occ.
+bookXII_moon_1591_pp118-126.md	515	1591-04-23	23:13:30	11 13 30	clock	moon		west	distance	27 13⅔	deg		star	Spica ♍	center				Viceverſa a Spica ♍; limb not printed there, taken as the occ. limb of the column header (line 494)
+bookXII_moon_1591_pp118-126.md	515	1591-04-23	23:13:30	11 13 30	clock	moon		upper	decl	7 0	deg					Armill.			ſup. (upper of stacked pair); N/S not printed (no reduction for this night)
+bookXII_moon_1591_pp118-126.md	516	1591-04-23	23:13:30	11 13 30	clock	moon		lower	decl	6 33	deg					Armill.			inf. (lower of stacked pair); N/S not printed (no reduction for this night)
+bookXII_moon_1591_pp118-126.md	515	1591-04-23	23:13:30	11 13 30	clock	moon		lower	alt	32 50	deg								Altit. inf. cornu
+bookXII_moon_1591_pp118-126.md	515	1591-04-23	23:13:30	11 13 30	clock	star	Spica ♍	center	hour_angle	14 18	deg	W				Armill.			Temp. in æquat. Spica ♍ occ.
+bookXII_moon_1591_pp118-126.md	517	1591-04-23	23:17:10	11 17 10	clock	moon		west	distance	27 13	deg		star	Spica ♍	center				Viceverſa a Spica ♍; limb not printed there, taken as the occ. limb of the column header (line 494)
+bookXII_moon_1591_pp118-126.md	517	1591-04-23	23:17:10	11 17 10	clock	moon		upper	decl	6 59½	deg					Armill.			ſup. (upper of stacked pair); N/S not printed (no reduction for this night)
+bookXII_moon_1591_pp118-126.md	518	1591-04-23	23:17:10	11 17 10	clock	moon		lower	decl	6 32⅔	deg					Armill.			inf. (lower of stacked pair); N/S not printed (no reduction for this night)
+bookXII_moon_1591_pp118-126.md	517	1591-04-23	23:17:10	11 17 10	clock	moon		lower	alt	32 25	deg								Altit. inf. cornu
+bookXII_moon_1591_pp118-126.md	519	1591-04-23	23:20:30	11 20 30	clock	moon		west	distance	27 12½	deg		star	Spica ♍	center				Viceverſa a Spica ♍; limb not printed there, taken as the occ. limb of the column header (line 494)
+bookXII_moon_1591_pp118-126.md	519	1591-04-23	23:20:30	11 20 30	clock	moon		upper	decl	7 0	deg					Armill.			ſup. (upper of stacked pair); N/S not printed (no reduction for this night)
+bookXII_moon_1591_pp118-126.md	520	1591-04-23	23:20:30	11 20 30	clock	moon		lower	decl	6 33	deg					Armill.			inf. (lower of stacked pair); N/S not printed (no reduction for this night)
+bookXII_moon_1591_pp118-126.md	519	1591-04-23	23:20:30	11 20 30	clock	moon		lower	alt	32 10	deg								Altit. inf. cornu
+bookXII_moon_1591_pp118-126.md	524	1591-04-23	22:22:20	H. 10 M. 22⅓	clock	star	Spica ♍	center	transit_time	H. 10 M. 22⅓	time								Spica ♍ tranſibat per meridianum
+bookXII_moon_1591_pp118-126.md	538	1591-04-25	00:08:30	12 8½	clock	moon		west	distance	39 44¾	deg		star	cor. ♌	center				DIE 24 APRILIS, VESPERI; H. 12+ = after midnight, civil 25 April; Inter occ. limb. & cor. ♌
+bookXII_moon_1591_pp118-126.md	538	1591-04-25	00:08:30	12 8½	clock	moon		upper	decl	2 27	deg	N				Armill.			ſup. cornu; dir N from Tycho's reduction (Declinatio centri ☾ 2 7 B., line 938)
+bookXII_moon_1591_pp118-126.md	539	1591-04-25	00:08:30	12 8½	clock	moon		lower	decl	1 54	deg	N				Armill.			inf. cornu; dir N from Tycho's reduction (Declinatio centri ☾ 2 7 B., line 938)
+bookXII_moon_1591_pp118-126.md	538	1591-04-25	00:08:30	12 8½	clock	moon		lower	alt	27 35	deg								Altit. inf. cor.
+bookXII_moon_1591_pp118-126.md	538	1591-04-25	00:08:30	12 8½	clock	star	Caput Ophiuchi	center	hour_angle	34 50	deg	E				Armill.			Caput Ophiuchi orient.
+bookXII_moon_1591_pp118-126.md	540	1591-04-25	00:15:30	12 15½	clock	moon		west	distance	39 43	deg		star	cor. ♌	center				DIE 24 APRILIS, VESPERI; H. 12+ = after midnight, civil 25 April; Inter occ. limb. & cor. ♌
+bookXII_moon_1591_pp118-126.md	540	1591-04-25	00:15:30	12 15½	clock	moon		upper	decl	2 25	deg	N				Armill.			ſup. cornu; dir N from Tycho's reduction (Declinatio centri ☾ 2 7 B., line 938)
+bookXII_moon_1591_pp118-126.md	541	1591-04-25	00:15:30	12 15½	clock	moon		lower	decl	1 54¾	deg	N				Armill.			inf. cornu; dir N from Tycho's reduction (Declinatio centri ☾ 2 7 B., line 938)
+bookXII_moon_1591_pp118-126.md	540	1591-04-25	00:15:30	12 15½	clock	moon		lower	alt	26 48	deg								Altit. inf. cor.
+bookXII_moon_1591_pp118-126.md	540	1591-04-25	00:15:30	12 15½	clock	star	Caput Ophiuchi	center	hour_angle	32 57	deg	E				Armill.			Caput Ophiuchi orient.
+bookXII_moon_1591_pp118-126.md	542	1591-04-25	00:25:30	12 25½	clock	moon		west	distance	39 42	deg		star	cor. ♌	center				DIE 24 APRILIS, VESPERI; H. 12+ = after midnight, civil 25 April; Inter occ. limb. & cor. ♌; editor footnote (line 634): 52 in codd. E et V; Tycho's reduction (line 934) uses 39 52 at H. 12 M. 29⅓
+bookXII_moon_1591_pp118-126.md	542	1591-04-25	00:25:30	12 25½	clock	moon		upper	decl	2 22½	deg	N				Armill.			ſup. cornu; dir N from Tycho's reduction (Declinatio centri ☾ 2 7 B., line 938)
+bookXII_moon_1591_pp118-126.md	542	1591-04-25	00:25:30	12 25½	clock	moon		lower	alt	25 38	deg								Altit. inf. cor.
+bookXII_moon_1591_pp118-126.md	542	1591-04-25	00:25:30	12 25½	clock	star	Caput Ophiuchi	center	hour_angle	30 13½	deg	E				Armill.			Caput Ophiuchi orient.
+bookXII_moon_1591_pp118-126.md	552	1591-04-25	00:35	12 35	clock	moon		west	distance	15 25½	deg		star	Spica	center				DIE 24 APRILIS, VESPERI; H. 12+ = after midnight, civil 25 April; Viceverſa: Occ. limb. ☾ a Spica
+bookXII_moon_1591_pp118-126.md	552	1591-04-25	00:35	12 35	clock	moon		upper	decl	2 21	deg	N				Armill.			single value, in the ſup. position and close to the other ſup. values; dir N from Tycho's reduction (Declinatio centri ☾ 2 7 B., line 938)
+bookXII_moon_1591_pp118-126.md	552	1591-04-25	00:35	12 35	clock	moon		lower	alt	24 40	deg								Altit. inf. cor.
+bookXII_moon_1591_pp118-126.md	552	1591-04-25	00:35	12 35	clock	star	Caput Ophiuchi	center	hour_angle	27 51	deg	E				Armill.			Caput Ophiuchi orient.
+bookXII_moon_1591_pp118-126.md	553	1591-04-25	00:38:30	12 38½	clock	moon		west	distance	15 25	deg		star	Spica	center				DIE 24 APRILIS, VESPERI; H. 12+ = after midnight, civil 25 April; Viceverſa: Occ. limb. ☾ a Spica
+bookXII_moon_1591_pp118-126.md	553	1591-04-25	00:38:30	12 38½	clock	moon		lower	alt	24 12	deg								Altit. inf. cor.
+bookXII_moon_1591_pp118-126.md	553	1591-04-25	00:38:30	12 38½	clock	star	Caput Ophiuchi	center	hour_angle	26 53	deg	E				Armill.			Caput Ophiuchi orient.
+bookXII_moon_1591_pp118-126.md	554	1591-04-25	00:42:30	12 42½	clock	moon		west	distance	15 24⅓	deg		star	Spica	center				DIE 24 APRILIS, VESPERI; H. 12+ = after midnight, civil 25 April; Viceverſa: Occ. limb. ☾ a Spica
+bookXII_moon_1591_pp118-126.md	554	1591-04-25	00:42:30	12 42½	clock	moon		upper	decl	2 19¼	deg	N				Armill.			ſup. cornu; dir N from Tycho's reduction (Declinatio centri ☾ 2 7 B., line 938)
+bookXII_moon_1591_pp118-126.md	555	1591-04-25	00:42:30	12 42½	clock	moon		lower	decl	1 49	deg	N				Armill.			inf. cornu; dir N from Tycho's reduction (Declinatio centri ☾ 2 7 B., line 938)
+bookXII_moon_1591_pp118-126.md	554	1591-04-25	00:42:30	12 42½	clock	moon		lower	alt	23 43	deg								Altit. inf. cor.
+bookXII_moon_1591_pp118-126.md	554	1591-04-25	00:42:30	12 42½	clock	star	Caput Ophiuchi	center	hour_angle	25 47	deg	E				Armill.			Caput Ophiuchi orient.
+bookXII_moon_1591_pp118-126.md	577	1591-08-23	20:51:50	8 51⅚	clock	moon		west	distance	33 14	deg		star	inf. in dext. cornu ♑	center				Inter occid. limb. ☾ & inf. in dext. cornu ♑ (header line 573)
+bookXII_moon_1591_pp118-126.md	577	1591-08-23	20:51:50	8 51⅚	clock	moon		upper	alt	10 57	deg								Altit. ſup. limbi
+bookXII_moon_1591_pp118-126.md	577	1591-08-23	20:51:50	8 51⅚	clock	star	Vult.	center	hour_angle	1 25	deg	W				Armill.			Vult. occid.
+bookXII_moon_1591_pp118-126.md	578	1591-08-23	20:57:50	8 57⅚	clock	moon		upper	decl	15 19	deg	S				Armill.			ſup. (upper of stacked pair); dir S from Tycho's reduction (Decl. viſa centri ☾ 15 19 M., line 969; he takes 15 19 as the centre)
+bookXII_moon_1591_pp118-126.md	579	1591-08-23	20:57:50	8 57⅚	clock	moon		lower	decl	15 51⅔	deg	S				Armill.			inf. (lower of stacked pair); dir S from Tycho's reduction (Decl. viſa centri ☾ 15 19 M., line 969; he takes 15 19 as the centre)
+bookXII_moon_1591_pp118-126.md	578	1591-08-23	20:57:50	8 57⅚	clock	moon		upper	alt	11 18	deg								Altit. ſup. limbi
+bookXII_moon_1591_pp118-126.md	578	1591-08-23	20:57:50	8 57⅚	clock	star	Vult.	center	hour_angle	2 50	deg	W				Armill.			Vult. occid.
+bookXII_moon_1591_pp118-126.md	580	1591-08-23	21:06	9 6	clock	moon		west	distance	33 19⅔	deg		star	inf. in dext. cornu ♑	center				Inter occid. limb. ☾ & inf. in dext. cornu ♑ (header line 573)
+bookXII_moon_1591_pp118-126.md	580	1591-08-23	21:06	9 6	clock	moon		upper	alt	12 20	deg								Altit. ſup. limbi
+bookXII_moon_1591_pp118-126.md	580	1591-08-23	21:06	9 6	clock	star	Vult.	center	hour_angle	4 50	deg	W				Armill.			Vult. occid.
+bookXII_moon_1591_pp118-126.md	581	1591-08-23	21:13:30	9 13½	clock	moon		west	distance	33 20	deg		star	inf. in dext. cornu ♑	center				Inter occid. limb. ☾ & inf. in dext. cornu ♑ (header line 573)
+bookXII_moon_1591_pp118-126.md	581	1591-08-23	21:13:30	9 13½	clock	moon		upper	decl	15 16½	deg	S				Armill.			ſup. (upper of stacked pair); dir S from Tycho's reduction (Decl. viſa centri ☾ 15 19 M., line 969; he takes 15 19 as the centre)
+bookXII_moon_1591_pp118-126.md	582	1591-08-23	21:13:30	9 13½	clock	moon		lower	decl	15 51½	deg	S				Armill.			inf. (lower of stacked pair); dir S from Tycho's reduction (Decl. viſa centri ☾ 15 19 M., line 969; he takes 15 19 as the centre)
+bookXII_moon_1591_pp118-126.md	582	1591-08-23	21:13:30	9 13½	clock	moon		lower	alt	12 28	deg								Inf. limb. (label line 581)
+bookXII_moon_1591_pp118-126.md	581	1591-08-23	21:13:30	9 13½	clock	star	Vult.	center	hour_angle	6 42	deg	W				Armill.			Vult. occid.
+bookXII_moon_1591_pp118-126.md	583	1591-08-23	21:19:30	9 19½	clock	moon		west	distance	33 23½	deg		star	inf. in dext. cornu ♑	center				Inter occid. limb. ☾ & inf. in dext. cornu ♑ (header line 573)
+bookXII_moon_1591_pp118-126.md	583	1591-08-23	21:19:30	9 19½	clock	moon		upper	alt	13 25	deg								Alt. ſup. limb.
+bookXII_moon_1591_pp118-126.md	603	1591-12-16	18:46	6 46	clock	moon		west	distance	16 17	deg		star	Aldebora	center				Diſt. occ. limb. ☾ ab Aldebora (header line 599)
+bookXII_moon_1591_pp118-126.md	603	1591-12-16	18:46	6 46	clock	moon		upper	decl	13 0	deg	N				Armill.			ſup. cornu (upper of stacked pair); dir N from Tycho's reduction (Declinatio centri ☾ 12 46 B., line 1043)
+bookXII_moon_1591_pp118-126.md	604	1591-12-16	18:46	6 46	clock	moon		lower	decl	12 27	deg	N				Armill.			inf. cornu (lower of stacked pair); dir N from Tycho's reduction (Declinatio centri ☾ 12 46 B., line 1043)
+bookXII_moon_1591_pp118-126.md	603	1591-12-16	18:46	6 46	clock	moon		upper	alt	41 2⅓	deg								Altit. ſup. limb.
+bookXII_moon_1591_pp118-126.md	605	1591-12-16	18:54:10	6 54⅙	clock	moon		west	distance	16 15⅙	deg		star	Aldebora	center				Diſt. occ. limb. ☾ ab Aldebora (header line 599)
+bookXII_moon_1591_pp118-126.md	605	1591-12-16	18:54:10	6 54⅙	clock	moon		upper	alt	41 46	deg								Altit. ſup. limb.
+bookXII_moon_1591_pp118-126.md	605	1591-12-16	18:54:10	6 54⅙	clock	star	Luc. mandibulæ Ceti	center	hour_angle	22 2	deg	E				Armill.			Luc. mandibulæ Ceti or.
+bookXII_moon_1591_pp118-126.md	606	1591-12-16	19:00	corr. 0	corr	moon		west	distance	16 11	deg		star	Aldebora	center				clock 19:00:15; Diſt. occ. limb. ☾ ab Aldebora (header line 599)
+bookXII_moon_1591_pp118-126.md	606	1591-12-16	19:00	corr. 0	corr	moon		upper	decl	13 2	deg	N				Armill.			clock 19:00:15; ſup. cornu (upper of stacked pair); dir N from Tycho's reduction (Declinatio centri ☾ 12 46 B., line 1043)
+bookXII_moon_1591_pp118-126.md	607	1591-12-16	19:00	corr. 0	corr	moon		lower	decl	12 30½	deg	N				Armill.			clock 19:00:15; inf. cornu (lower of stacked pair); dir N from Tycho's reduction (Declinatio centri ☾ 12 46 B., line 1043)
+bookXII_moon_1591_pp118-126.md	606	1591-12-16	19:00	corr. 0	corr	star	Luc. mandibulæ Ceti	center	hour_angle	20 28	deg	E				Armill.			clock 19:00:15; Luc. mandibulæ Ceti or.
+bookXII_moon_1591_pp118-126.md	608	1591-12-16	19:08:20	7 8⅓	clock	moon		west	distance	16 6⅔	deg		star	Aldebora	center				Diſt. occ. limb. ☾ ab Aldebora (header line 599)
+bookXII_moon_1591_pp118-126.md	610	1591-12-16	19:13:10	corr. 13⅙	corr	moon		west	distance	47 24½	deg		star	extrem. alæ Peg.	center				clock 19:14:50; occ. limb from header (line 599); ref ab extrem. alæ Peg. (line 609)
+bookXII_moon_1591_pp118-126.md	610	1591-12-16	19:13:10	corr. 13⅙	corr	moon		upper	alt	43 24	deg								clock 19:14:50; Altit. ſup. limb.
+bookXII_moon_1591_pp118-126.md	610	1591-12-16	19:13:10	corr. 13⅙	corr	star	Luc. mandibulæ Ceti	center	hour_angle	16 58	deg	E				Armill.			clock 19:14:50; Luc. mandibulæ Ceti or.
+bookXII_moon_1591_pp118-126.md	612	1591-12-16	19:20:45	corr. 20¾	corr	moon		west	distance	47 27	deg		star	extrem. alæ Peg.	center				clock 19:22:10; occ. limb from header (line 599); ref ab extrem. alæ Peg. (line 609)
+bookXII_moon_1591_pp118-126.md	612	1591-12-16	19:20:45	corr. 20¾	corr	moon		upper	decl	13 7½	deg	N				Armill.			clock 19:22:10; ſup. cornu (upper of stacked pair); dir N from Tycho's reduction (Declinatio centri ☾ 12 46 B., line 1043)
+bookXII_moon_1591_pp118-126.md	613	1591-12-16	19:20:45	corr. 20¾	corr	moon		lower	decl	12 34	deg	N				Armill.			clock 19:22:10; inf. cornu (lower of stacked pair); dir N from Tycho's reduction (Declinatio centri ☾ 12 46 B., line 1043)
+bookXII_moon_1591_pp118-126.md	612	1591-12-16	19:20:45	corr. 20¾	corr	moon		upper	alt	43 59½	deg								clock 19:22:10; Altit. ſup. limb.
+bookXII_moon_1591_pp118-126.md	623	1591-12-16	19:28	7 28	clock	moon		west	distance	47 31	deg		star	extrem. alæ Peg.	center				occ. limb from header (line 599); ref ab extrem. alæ Peg. (line 609)
+bookXII_moon_1591_pp118-126.md	624	1591-12-16	19:34:20	7 34⅓	clock	moon		west	distance	47 35	deg		star	extrem. alæ Peg.	center				occ. limb from header (line 599); ref ab extrem. alæ Peg. (line 609)
+bookXII_moon_1591_pp118-126.md	624	1591-12-16	19:34:20	7 34⅓	clock	moon		upper	decl	13 10	deg	N				Armill.			ſup. cornu (upper of stacked pair); dir N from Tycho's reduction (Declinatio centri ☾ 12 46 B., line 1043)
+bookXII_moon_1591_pp118-126.md	625	1591-12-16	19:34:20	7 34⅓	clock	moon		lower	decl	12 37½	deg	N				Armill.			inf. cornu (lower of stacked pair); dir N from Tycho's reduction (Declinatio centri ☾ 12 46 B., line 1043)
+bookXII_moon_1591_pp118-126.md	624	1591-12-16	19:34:20	7 34⅓	clock	moon		upper	alt	44 47	deg								Altit. ſup. limb.
+bookXII_moon_1591_pp118-126.md	627	1591-12-16	19:41:15	7 41¼	clock	moon		west	distance	15 51	deg		star	Aldebora	center				ab Aldebora (line 626); Diſt. occ. limb. ☾ ab Aldebora (header line 599)
+bookXII_moon_1591_pp118-126.md	627	1591-12-16	19:41:15	7 41¼	clock	moon		upper	alt	45 35	deg								Altit. ſup. limb.
+bookXII_moon_1591_pp118-126.md	627	1591-12-16	19:41:15	7 41¼	clock	star	Luc. mandibulæ Ceti	center	hour_angle	10 31½	deg	E				Armill.			Luc. mandibulæ Ceti or.
+bookXII_moon_1591_pp118-126.md	628	1591-12-16	19:48:05	7 48¹⁄₁₂	clock	moon		west	distance	15 49	deg		star	Aldebora	center				Diſt. occ. limb. ☾ ab Aldebora (header line 599)
+bookXII_moon_1591_pp118-126.md	628	1591-12-16	19:48:05	7 48¹⁄₁₂	clock	star	Luc. mandibulæ Ceti	center	hour_angle	8 50	deg	E				Armill.			Luc. mandibulæ Ceti or.
+bookXII_moon_1591_pp118-126.md	630	1591-12-16	19:53	7 53	clock	moon		lower	decl	12 38	deg	N				Armill.			ſup. not observed ('. . .', line 638: Superius cornu propter tignum obſeruari non poterat); inf. cornu (lower of stacked pair); dir N from Tycho's reduction (Declinatio centri ☾ 12 46 B., line 1043)
+bookXII_moon_1591_pp118-126.md	630	1591-12-16	19:53	7 53	clock	moon		upper	alt	45 52	deg								printed on the sub-row under 7 53; Altit. ſup. limb.
+bookXII_moon_1591_pp118-126.md	642	1591-12-16	20:02:20	8 2⅓	clock	moon		west	distance	15 42	deg		star	Aldebora	center				Diſt. occ. limb. ☾ ab Aldebora (header line 599)
+bookXII_moon_1591_pp118-126.md	642	1591-12-16	20:02:20	8 2⅓	clock	star	Luc. mandibulæ Ceti	center	hour_angle	5 17	deg	E				Armill.			Luc. mandibulæ Ceti or.
+bookXII_moon_1591_pp118-126.md	643	1591-12-16	20:48:30	8 48½	clock	moon		west	transit_time	8 48½	time					Volub.			Occ. limb. ☾ in Merid. in Volub.
+bookXII_moon_1591_pp118-126.md	644	1591-12-16	20:48:30	8 48½	clock	star	Luc. mandibulæ Ceti	center	hour_angle	7 3	deg	W				Armill.			occid. (line 643)
+bookXII_moon_1591_pp118-126.md	647	1591-12-16	20:50	8 50	clock	moon		upper	alt_merid	47 34	deg					Q. Chalyb.			Altit. Merid. cornu ſup.
+bookXII_moon_1591_pp118-126.md	647	1591-12-16	20:50	8 50	clock	moon		lower	alt_merid	46 57½	deg					Q. Chalyb.			Altit. Merid. cornu infer.
+bookXII_moon_1591_pp118-126.md	648	1591-12-16	20:50	8 50	clock	moon		upper	alt_merid	47 30	deg					Volub.			Altit. Merid. cornu ſup.
+bookXII_moon_1591_pp118-126.md	648	1591-12-16	20:50	8 50	clock	moon		lower	alt_merid	46 56	deg					Volub.			Altit. Merid. cornu infer.
+bookXII_moon_1591_pp118-126.md	649	1591-12-16	20:50	8 50	clock	moon		upper	other	13 26½	deg								ſup.; Declin. printed under the meridian altitudes; probably computed from them (mean ſup. alt 47 32 − 34 5½ = 13 26½), possibly armillary; not compared
+bookXII_moon_1591_pp118-126.md	649	1591-12-16	20:50	8 50	clock	moon		lower	other	12 52½	deg								infer.; Declin. printed under the meridian altitudes; probably computed from them (mean ſup. alt 47 32 − 34 5½ = 13 26½), possibly armillary; not compared
+bookXII_moon_1591_pp118-126.md	651	1591-12-16	20:24	H. 8 M. 24	clock	star	Lucida mandibulæ Ceti	center	transit_time	H. 8 M. 24	time								Pro horologio H. 8 M. 24 pertranſijt Meridianum; calculated H. 8 M. 21 (clock 3 min fast)
+bookXII_moon_1591_pp118-126.md	665	1591-12-22	01:46:45	H. 1 M. 46¾	clock	moon		east	transit_time	H. 1 M. 46¾	time								Pertranſijt orientalis limbus ☾ per Merid.; clock before the 8-min correction (line 675); DIE 21 DECEMBRIS P. M. N.: after midnight of the night of 21 Dec (Tycho dates nights by the evening, cf. 19 Dec eclipse 'poſt horam ſecundam p. m. n.'), civil 22 Dec
+bookXII_moon_1591_pp118-126.md	671	1591-12-22				moon		upper	alt_merid	55 25	deg					Chalyb.			Altit. ☾ Merid. cornu ſuper.; at or. limb transit H. 1 M. 46¾ (line 665)
+bookXII_moon_1591_pp118-126.md	671	1591-12-22				moon		lower	alt_merid	54 52⅙	deg					Chalyb.			cornu infer.
+bookXII_moon_1591_pp118-126.md	672	1591-12-22				moon		upper	alt_merid	55 24	deg					Volub.			cornu ſuper.
+bookXII_moon_1591_pp118-126.md	672	1591-12-22				moon		lower	alt_merid	54 52⅓	deg					Volub.			cornu infer.
+bookXII_moon_1591_pp118-126.md	675	1591-12-22	01:46:45		approx	star	Cor ♌	center	hour_angle	19 4	deg	E				Armill.			Cor ♌ orient.; time not printed: printed after the Moon's meridian transit H. 1 M. 46¾ and before the clock correction; clock before the 8-min correction (line 675)
+bookXII_moon_1591_pp118-126.md	679	1591-12-22	01:58:05	1 58 5	clock	moon		east	distance	25 48	deg		saturn		center				or. limb from column header (line 677)
+bookXII_moon_1591_pp118-126.md	679	1591-12-22	01:58:05	1 58 5	clock	moon		upper	decl	21 17½	deg	N				Armill.			Declinatio ☾ ſuper.; dir N from Tycho's reduction (Declinatio B. 21 3, line 1084)
+bookXII_moon_1591_pp118-126.md	679	1591-12-22	01:58:05	1 58 5	clock	moon		lower	decl	20 54½	deg	N				Armill.			infer.; dir N from Tycho's reduction (Declinatio B. 21 3, line 1084)
+bookXII_moon_1591_pp118-126.md	680	1591-12-22	02:03	2 3	clock	moon		east	distance	25 50	deg		saturn		center				or. limb from column header (line 677)
+bookXII_moon_1591_pp118-126.md	681	1591-12-22	02:13:40	2 13⅔	clock	moon		east	distance	25 55½	deg		saturn		center			♄ hic melius apparebat.	or. limb from column header (line 677)
+bookXII_moon_1591_pp118-126.md	681	1591-12-22	02:13:40	2 13⅔	clock	moon		upper	decl	21 18	deg	N				Armill.			Declinatio ☾ ſuper.; dir N from Tycho's reduction (Declinatio B. 21 3, line 1084)
+bookXII_moon_1591_pp118-126.md	681	1591-12-22	02:13:40	2 13⅔	clock	moon		lower	decl	20 50	deg	N				Armill.			infer.; dir N from Tycho's reduction (Declinatio B. 21 3, line 1084)
+bookXII_moon_1591_pp118-126.md	684	1591-12-22	02:26	corr. 26 }	corr	moon		east	distance	41 38⅓	deg		star	cauda ♌	center				clock 02:25:00; a cauda ♌ (line 683); or. limb from column header (line 677)
+bookXII_moon_1591_pp118-126.md	684	1591-12-22	02:26	corr. 26 }	corr	star	Arcturi	center	alt	27 40¼	deg					Vol.			clock 02:25:00; Altit. Arcturi per Vol. (lines 682-683)
+bookXII_moon_1591_pp118-126.md	691	1591-12-22	02:45	2 45	clock	star	Arctur.	center	hour_angle	66 45	deg	E				Armill.			Arctur. or. (header line 690)
+bookXII_moon_1591_pp118-126.md	692	1591-12-22	03:06:30	3 6½	clock	moon		east	distance	26 18	deg		saturn		center				a ♄ (line 691); or. limb from column header (line 677)
+bookXII_moon_1591_pp118-126.md	692	1591-12-22	03:06:30	3 6½	clock	moon		upper	decl	21 18	deg	N				Armill.			Declinatio ☾ ſuper.; dir N from Tycho's reduction (Declinatio B. 21 3, line 1084)
+bookXII_moon_1591_pp118-126.md	692	1591-12-22	03:06:30	3 6½	clock	moon		lower	decl	20 47½	deg	N				Armill.			infer.; dir N from Tycho's reduction (Declinatio B. 21 3, line 1084)
+bookXII_moon_1591_pp118-126.md	692	1591-12-22	03:06:30	3 6½	clock	star	Arctur.	center	hour_angle	62 45	deg	E				Armill.			Arctur. or. (header line 690)
+bookXII_moon_1591_pp118-126.md	694	1591-12-22	03:09:30	3 9½	clock	moon		east	distance	18 38⅙	deg		star	corde ♌	center				a corde ♌ (line 693); or. limb from column header (line 677)
+bookXII_moon_1591_pp118-126.md	695	1591-12-22	03:16:20	corr. 16⅓ }	corr	moon		east	distance	18 38⅓	deg		star	corde ♌	center				clock 03:11:20 (corr. printed 5 min later than clock); or. limb from column header (line 677)
+bookXII_moon_1591_pp118-126.md	695	1591-12-22	03:16:20	corr. 16⅓ }	corr	star	Arctur.	center	hour_angle	59 15	deg	E				Armill.			clock 03:11:20 (corr. printed 5 min later than clock); Arctur. or. (header line 690)
+bookXII_moon_1591_pp118-126.md	697	1591-12-22	03:16:12	3 16⅕	clock	moon		east	distance	18 37½	deg		star	corde ♌	center			Hæ duæ nubibus interceptæ.	or. limb from column header (line 677)
+bookXII_moon_1591_pp118-126.md	698	1591-12-22	03:19:20	3 19⅓	clock	moon		east	distance	18 35	deg		star	corde ♌	center			Hæ duæ nubibus interceptæ.	or. limb from column header (line 677)

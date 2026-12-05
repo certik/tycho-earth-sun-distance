@@ -1,0 +1,391 @@
+{
+  "repository": "https://github.com/certik/tycho-notebooks",
+  "commit": "dd9582d7e48d5fb406a7cfc9ac4fb1d8372069c1",
+  "transcriptions_dir": "transcriptions",
+  "files": {
+    "bookXIII_moon_1577_comet_supplement.md": {
+      "year": "1577",
+      "volume_pdf": "operaomniaedidit13brahuoft.pdf",
+      "first_pdf_page": 307,
+      "sha256": "87d8380fa1bf18d75d3648fc7fce403eeaa7cf00df9bf98e98c0daa6caf1ef22"
+    },
+    "bookXIII_moon_1580_comet_supplement.md": {
+      "year": "1580",
+      "volume_pdf": "operaomniaedidit13brahuoft.pdf",
+      "first_pdf_page": 323,
+      "sha256": "808bfd9041fc85ac491f2caa9bb190edaedc853ce7defe01bb485e5aa8dd4096"
+    },
+    "bookXIII_moon_1585_comet_supplement.md": {
+      "year": "1585",
+      "volume_pdf": "operaomniaedidit13brahuoft.pdf",
+      "first_pdf_page": 363,
+      "sha256": "a289402e6fc96600a2920aeae755936dc058b7713a39bdb18cc9780e1c8035f9"
+    },
+    "bookXIII_moon_1596_pp05-24.md": {
+      "year": "1596",
+      "volume_pdf": "operaomniaedidit13brahuoft.pdf",
+      "first_pdf_page": 23,
+      "sha256": "567de14cfd9bafa8f67e1baee2d20810e093ff7c012a492136b0133ed4013857"
+    },
+    "bookXIII_moon_1597_pp79-82.md": {
+      "year": "1597",
+      "volume_pdf": "operaomniaedidit13brahuoft.pdf",
+      "first_pdf_page": 97,
+      "sha256": "d5ce7ba81feb576a0263068cd61fceb425200bba01e6ddc4507fac447c1521aa"
+    },
+    "bookXIII_sun_1596_pp01-04.md": {
+      "year": "1596",
+      "volume_pdf": "operaomniaedidit13brahuoft.pdf",
+      "first_pdf_page": 19,
+      "sha256": "71573db85ad08f5254910f7e2e40112ca7a0fcf7747341af280ed9fab29456ab"
+    },
+    "bookXIII_sun_1597_pp78-79.md": {
+      "year": "1597",
+      "volume_pdf": "operaomniaedidit13brahuoft.pdf",
+      "first_pdf_page": 96,
+      "sha256": "3bb4928dafb9be13a06bfa3e7891f0fc86b0b6b9d5a9afc04ce571cb2a1546b2"
+    },
+    "bookXIII_sun_1598_hven_pp120-121.md": {
+      "year": "1598",
+      "volume_pdf": "operaomniaedidit13brahuoft.pdf",
+      "first_pdf_page": 138,
+      "sha256": "228b5d939e74692efae50e31a2ed72281a1ae925b1199b93e1c4e0e40f2b98cc"
+    },
+    "bookXIII_sun_moon_1590_comet_supplement.md": {
+      "year": "1590",
+      "volume_pdf": "operaomniaedidit13brahuoft.pdf",
+      "first_pdf_page": 393,
+      "sha256": "67e65a7ff3e45c61a257c4c728544b4344f47804b4abdba165518a95d147f902"
+    },
+    "bookXIII_sun_moon_1596_supplement.md": {
+      "year": "1596",
+      "volume_pdf": "operaomniaedidit13brahuoft.pdf",
+      "first_pdf_page": 43,
+      "sha256": "0f85aef40063e89547d4e5852f850baeaec11a31b01a38b519a4ab03f7b24f8a"
+    },
+    "bookXII_moon_1590_pp016-029.md": {
+      "year": "1590",
+      "volume_pdf": "operaomniaedidit12brahuoft.pdf",
+      "first_pdf_page": 30,
+      "sha256": "2adf1e542946c832e9aa73e300c820bd21e36dc26a24dbaeaeb480ba1fd8b328"
+    },
+    "bookXII_moon_1591_pp118-126.md": {
+      "year": "1591",
+      "volume_pdf": "operaomniaedidit12brahuoft.pdf",
+      "first_pdf_page": 132,
+      "sha256": "862b3a22660d7e2f6bcc7a1e436439af4dafa679773e47620f4d64c23c5b7d38"
+    },
+    "bookXII_moon_1592_pp188-211.md": {
+      "year": "1592",
+      "volume_pdf": "operaomniaedidit12brahuoft.pdf",
+      "first_pdf_page": 202,
+      "sha256": "130a0aee7fea5a18dc5b76ed3c424d00637325b77da8941a26ea83fccffbcaa9"
+    },
+    "bookXII_moon_1593_pp270-271.md": {
+      "year": "1593",
+      "volume_pdf": "operaomniaedidit12brahuoft.pdf",
+      "first_pdf_page": 284,
+      "sha256": "14c585334482ad34a5f40157f3b083df1482d6f9c7ed8d3e43a244cb9532d067"
+    },
+    "bookXII_moon_1594_pp316-331.md": {
+      "year": "1594",
+      "volume_pdf": "operaomniaedidit12brahuoft.pdf",
+      "first_pdf_page": 330,
+      "sha256": "d05804039db63bec9b6ce03a84273bf507a3a3f471ba39e7b49688086f5b6d9e"
+    },
+    "bookXII_moon_1595_pp374-419.md": {
+      "year": "1595",
+      "volume_pdf": "operaomniaedidit12brahuoft.pdf",
+      "first_pdf_page": 388,
+      "sha256": "46898732ac90030b606be3398fe3b9b615f7de18a8e271c7cf1b4141207dcb6f"
+    },
+    "bookXII_sun_1590_pp001-015.md": {
+      "year": "1590",
+      "volume_pdf": "operaomniaedidit12brahuoft.pdf",
+      "first_pdf_page": 15,
+      "sha256": "4dd9430d1ead3afeed194bc42ff1fb663b90fd16ee2b81c4878b67e1b4860001"
+    },
+    "bookXII_sun_1591_pp106-117.md": {
+      "year": "1591",
+      "volume_pdf": "operaomniaedidit12brahuoft.pdf",
+      "first_pdf_page": 120,
+      "sha256": "e1b70ca904b270c3b6da5bf0e2618a5d5dfd7ea940770b8b3e0cbaf3b5687bc9"
+    },
+    "bookXII_sun_1592_pp184-187.md": {
+      "year": "1592",
+      "volume_pdf": "operaomniaedidit12brahuoft.pdf",
+      "first_pdf_page": 198,
+      "sha256": "60c0099e9b9a38ae72eb44bc50c65bb0e4a0e0d7cb8aaf18abccbea2c8b243d4"
+    },
+    "bookXII_sun_1593_pp266-267.md": {
+      "year": "1593",
+      "volume_pdf": "operaomniaedidit12brahuoft.pdf",
+      "first_pdf_page": 280,
+      "sha256": "942249d622a63eea04e123efd250ae7368ade8ebb0e0b925c927eb64f60b7ade"
+    },
+    "bookXII_sun_1593_pp269-270.md": {
+      "year": "1593",
+      "volume_pdf": "operaomniaedidit12brahuoft.pdf",
+      "first_pdf_page": 283,
+      "sha256": "5fa0aa1664bd40eb8e4a0bbf16c3c1101e53391482c723639aec50f0bc9f56a1"
+    },
+    "bookXII_sun_1594_pp311-315.md": {
+      "year": "1594",
+      "volume_pdf": "operaomniaedidit12brahuoft.pdf",
+      "first_pdf_page": 325,
+      "sha256": "b216a5edde110edc6300e9bc1a92223cfdf969c4d1f8fe576f439ac625065b3c"
+    },
+    "bookXII_sun_1595_pp363-373.md": {
+      "year": "1595",
+      "volume_pdf": "operaomniaedidit12brahuoft.pdf",
+      "first_pdf_page": 377,
+      "sha256": "c24ef94a18bfca9d62268f5785a25b6a05f1015d1b6d8229b661f6c896b715ea"
+    },
+    "bookXII_sun_moon_1590_supplement.md": {
+      "year": "1590",
+      "volume_pdf": "operaomniaedidit12brahuoft.pdf",
+      "first_pdf_page": 46,
+      "sha256": "1a333c226c100fe95916a5ffd8838504a0aa03a814e10df9ca85b19ddae7e437"
+    },
+    "bookXII_sun_moon_1591_supplement.md": {
+      "year": "1591",
+      "volume_pdf": "operaomniaedidit12brahuoft.pdf",
+      "first_pdf_page": 152,
+      "sha256": "74287ed7a30aabaa68c40f477adf889cc0b21a11c0dbccc9b0898ddfc8079495"
+    },
+    "bookXII_sun_moon_1592_supplement.md": {
+      "year": "1592",
+      "volume_pdf": "operaomniaedidit12brahuoft.pdf",
+      "first_pdf_page": 232,
+      "sha256": "518ae2a6b509c9fb71de5b0efa81b7b2f8945ab2fc64994ae2ab0aecc099a68e"
+    },
+    "bookXII_sun_moon_1593_supplement.md": {
+      "year": "1593",
+      "volume_pdf": "operaomniaedidit12brahuoft.pdf",
+      "first_pdf_page": 314,
+      "sha256": "51f2e1ef0ddbf5c6ac68fd987857477ab5886b2fb712feb52fe94f2c5faf826d"
+    },
+    "bookXII_sun_moon_1594_supplement.md": {
+      "year": "1594",
+      "volume_pdf": "operaomniaedidit12brahuoft.pdf",
+      "first_pdf_page": 362,
+      "sha256": "40d312a76794bf6c86bec7f026422ab5394d511d981c4a1d84ca3613f25655f6"
+    },
+    "bookXII_sun_moon_1595_supplement.md": {
+      "year": "1595",
+      "volume_pdf": "operaomniaedidit12brahuoft.pdf",
+      "first_pdf_page": 437,
+      "sha256": "0e972730c4d1c9ee0c56d93fce5d0edcf60c0941141ef1cc9dba94d9e6fc2c5b"
+    },
+    "bookXI_moon_1586_pp19-29.md": {
+      "year": "1586",
+      "volume_pdf": "operaomniaedidit11brahuoft.pdf",
+      "first_pdf_page": 33,
+      "sha256": "4d372bb90bc7ee78338831498d3ec685c4867525b2bfb31ed1de56cdb88d19d0"
+    },
+    "bookXI_moon_1586_pp30-47.md": {
+      "year": "1586",
+      "volume_pdf": "operaomniaedidit11brahuoft.pdf",
+      "first_pdf_page": 44,
+      "sha256": "73f1a3c279fed1ae59ac8d396b308a58d8fbf44efadaebbbc71372beb3782353"
+    },
+    "bookXI_moon_1587_pp141-165.md": {
+      "year": "1587",
+      "volume_pdf": "operaomniaedidit11brahuoft.pdf",
+      "first_pdf_page": 155,
+      "sha256": "6de1e706636b329e1ac0d199fec031e80e94cdfdcec3ecafe738d5dcd7735523"
+    },
+    "bookXI_moon_1588_pp254-267.md": {
+      "year": "1588",
+      "volume_pdf": "operaomniaedidit11brahuoft.pdf",
+      "first_pdf_page": 268,
+      "sha256": "9cb098d576591411789fd9dedbad930ddb7d5e24280b2a026bbfbd81ed059a15"
+    },
+    "bookXI_moon_1589_pp325-326.md": {
+      "year": "1589",
+      "volume_pdf": "operaomniaedidit11brahuoft.pdf",
+      "first_pdf_page": 339,
+      "sha256": "20084c068ae9cfc5b5058de3f4a7049a3e22e0ece20c6d8019a5dc1309caf26b"
+    },
+    "bookXI_sun_1586_pp01-18.md": {
+      "year": "1586",
+      "volume_pdf": "operaomniaedidit11brahuoft.pdf",
+      "first_pdf_page": 15,
+      "sha256": "fc0a76a0d43397f1f8b3f729128f324548f5dafd80678c041893050386921c20"
+    },
+    "bookXI_sun_1587_pp129-140.md": {
+      "year": "1587",
+      "volume_pdf": "operaomniaedidit11brahuoft.pdf",
+      "first_pdf_page": 143,
+      "sha256": "90e167f2108cc4c831c7d2869a696f110179f8eff72ca3f77fb23eae88cfa4c8"
+    },
+    "bookXI_sun_1588_pp244-253.md": {
+      "year": "1588",
+      "volume_pdf": "operaomniaedidit11brahuoft.pdf",
+      "first_pdf_page": 258,
+      "sha256": "0db3d31e5b7945d6d8a31ed421819a4bcffcf9371d102c3de0d8a3cfca9bbea1"
+    },
+    "bookXI_sun_1589_pp311-325.md": {
+      "year": "1589",
+      "volume_pdf": "operaomniaedidit11brahuoft.pdf",
+      "first_pdf_page": 325,
+      "sha256": "355f229d4d00b10e8f42c8901932798c4e7affe21b4496517df31281bbacbdbd"
+    },
+    "bookXI_sun_moon_1586_supplement.md": {
+      "year": "1586",
+      "volume_pdf": "operaomniaedidit11brahuoft.pdf",
+      "first_pdf_page": 81,
+      "sha256": "3b7ae20d442c3bbf176ebcce4af6449f6304ccff878d780f147790b3b189993b"
+    },
+    "bookXI_sun_moon_1587_supplement.md": {
+      "year": "1587",
+      "volume_pdf": "operaomniaedidit11brahuoft.pdf",
+      "first_pdf_page": 192,
+      "sha256": "bc5cc446103a06c8a665a9e1c023a66ab588b5e995d0b5c791294a9d482b568d"
+    },
+    "bookXI_sun_moon_1588_supplement.md": {
+      "year": "1588",
+      "volume_pdf": "operaomniaedidit11brahuoft.pdf",
+      "first_pdf_page": 282,
+      "sha256": "1d89ac7bfc01c448cb4f64d249b5fa46a7ffac7a37b611c44d3935c27d07cf8a"
+    },
+    "bookXI_sun_moon_1589_supplement.md": {
+      "year": "1589",
+      "volume_pdf": "operaomniaedidit11brahuoft.pdf",
+      "first_pdf_page": 350,
+      "sha256": "ba25a1bb4b94f6fd189e4e35aecb251861a5502f55a42811be0938fa23c525f2"
+    },
+    "bookX_moon_1581_pp94-103.md": {
+      "year": "1581",
+      "volume_pdf": "operaomniaedidit10brahuoft.pdf",
+      "first_pdf_page": 136,
+      "sha256": "91c07ce7e696336b57ae8d25f448fdf4e6a2ac4075b72648c98e34346d14bef2"
+    },
+    "bookX_moon_1582_pp138-149.md": {
+      "year": "1582",
+      "volume_pdf": "operaomniaedidit10brahuoft.pdf",
+      "first_pdf_page": 180,
+      "sha256": "f3d916e2415acb37015f9e24990fa7d9b82d82fd96f665d4f04dbb4c9f46d9ab"
+    },
+    "bookX_moon_1583_pp239-242.md": {
+      "year": "1583",
+      "volume_pdf": "operaomniaedidit10brahuoft.pdf",
+      "first_pdf_page": 281,
+      "sha256": "53b60eeec2f36cc71062c5ecdae586b431f47fb0da8bb00bda16431137485c45"
+    },
+    "bookX_moon_1584_pp302-305.md": {
+      "year": "1584",
+      "volume_pdf": "operaomniaedidit10brahuoft.pdf",
+      "first_pdf_page": 344,
+      "sha256": "94964e3e4d1bb6ed0cc79b63a2630d3d91836e5897ba827d92dc489bc4561c56"
+    },
+    "bookX_moon_1584_pp309-314.md": {
+      "year": "1584",
+      "volume_pdf": "operaomniaedidit10brahuoft.pdf",
+      "first_pdf_page": 351,
+      "sha256": "bf9c732f1774359f9e5bcb03fa0e4063af288492461d647fa0c7e396b57bf501"
+    },
+    "bookX_moon_1585_pp363-377.md": {
+      "year": "1585",
+      "volume_pdf": "operaomniaedidit10brahuoft.pdf",
+      "first_pdf_page": 405,
+      "sha256": "966cbffa02ee48edef962bdeeaec78623c911f2ccd80d207af199b568feb9b5f"
+    },
+    "bookX_sun_1581_pp92-93.md": {
+      "year": "1581",
+      "volume_pdf": "operaomniaedidit10brahuoft.pdf",
+      "first_pdf_page": 134,
+      "sha256": "c72e01595264ab49798b8f5978695ea08dbe8c908d89f8a9ba79c2cc56dfd9b4"
+    },
+    "bookX_sun_1582_pp130-135.md": {
+      "year": "1582",
+      "volume_pdf": "operaomniaedidit10brahuoft.pdf",
+      "first_pdf_page": 172,
+      "sha256": "65f8355d2b7a2a0408faebdf6a439c94d00ea8572fdacda2d48ef39165bf4279"
+    },
+    "bookX_sun_1583_pp231-236.md": {
+      "year": "1583",
+      "volume_pdf": "operaomniaedidit10brahuoft.pdf",
+      "first_pdf_page": 273,
+      "sha256": "cc4f60385c23ad5e776d73bf14ed0fcb49f34a48c5efab5018db0dba351e93e5"
+    },
+    "bookX_sun_1584_pp289-297.md": {
+      "year": "1584",
+      "volume_pdf": "operaomniaedidit10brahuoft.pdf",
+      "first_pdf_page": 331,
+      "sha256": "c18bb69368d3ca91007b35d4779ad305f45afd10bed7a943aacb10d74b3a99a3"
+    },
+    "bookX_sun_1584_pp299-301.md": {
+      "year": "1584",
+      "volume_pdf": "operaomniaedidit10brahuoft.pdf",
+      "first_pdf_page": 341,
+      "sha256": "6867c68259238379523e8adf46a5098034b616d51464ca8db5cb7deb985f2a67"
+    },
+    "bookX_sun_1585_pp349-362.md": {
+      "year": "1585",
+      "volume_pdf": "operaomniaedidit10brahuoft.pdf",
+      "first_pdf_page": 391,
+      "sha256": "a85e67de6c261d9f3be596a330682edb047950633ea7650b1a5936ed08125729"
+    },
+    "bookX_sun_moon_1576_raw.md": {
+      "year": "1576",
+      "volume_pdf": "operaomniaedidit10brahuoft.pdf",
+      "first_pdf_page": 84,
+      "sha256": "dedf981055e6b3e36c053de627bf10f94b2ebce1267c0f514e3fd72fd837f14d"
+    },
+    "bookX_sun_moon_1577_raw.md": {
+      "year": "1577",
+      "volume_pdf": "operaomniaedidit10brahuoft.pdf",
+      "first_pdf_page": 86,
+      "sha256": "c539a089af2b65b9d2aa24fe09aaf1ec76a083ed1337907f28aa49255508c57e"
+    },
+    "bookX_sun_moon_1578_raw.md": {
+      "year": "1578",
+      "volume_pdf": "operaomniaedidit10brahuoft.pdf",
+      "first_pdf_page": 97,
+      "sha256": "ce784395f163bbc25d3b6da32d54d597f667a61303d1e3fac48e6927f9a7d4c3"
+    },
+    "bookX_sun_moon_1579_raw.md": {
+      "year": "1579",
+      "volume_pdf": "operaomniaedidit10brahuoft.pdf",
+      "first_pdf_page": 116,
+      "sha256": "217213f25cca20df9a9e98614cdfe5cad887b275586c5d11678b08b0f0a346f8"
+    },
+    "bookX_sun_moon_1580_raw.md": {
+      "year": "1580",
+      "volume_pdf": "operaomniaedidit10brahuoft.pdf",
+      "first_pdf_page": 122,
+      "sha256": "7b1c51d6576cd199eb6897fbb876557110cab76188fb25568e8bde21c792a606"
+    },
+    "bookX_sun_moon_1581_supplement.md": {
+      "year": "1581",
+      "volume_pdf": "operaomniaedidit10brahuoft.pdf",
+      "first_pdf_page": 146,
+      "sha256": "b0e469c53c6ebb50d9cb3ffe243d7d4a3396cadcb8bf49aae5a0afc3580e84fc"
+    },
+    "bookX_sun_moon_1582_supplement.md": {
+      "year": "1582",
+      "volume_pdf": "operaomniaedidit10brahuoft.pdf",
+      "first_pdf_page": 194,
+      "sha256": "fafffcc0f6ad9b764d068669927787988cc5ed0593d41f0306ef5f489acb92af"
+    },
+    "bookX_sun_moon_1583_supplement.md": {
+      "year": "1583",
+      "volume_pdf": "operaomniaedidit10brahuoft.pdf",
+      "first_pdf_page": 288,
+      "sha256": "5450b296cfc4e88b4210013b0fba9601d3d97b50a66805d486c79d13538fada9"
+    },
+    "bookX_sun_moon_1584_supplement.md": {
+      "year": "1584",
+      "volume_pdf": "operaomniaedidit10brahuoft.pdf",
+      "first_pdf_page": 356,
+      "sha256": "43b59d0364dcbb0c7cd5937777649542748c62c7a7e032a1de26644b0cf5f10a"
+    },
+    "bookX_sun_moon_1585_supplement.md": {
+      "year": "1585",
+      "volume_pdf": "operaomniaedidit10brahuoft.pdf",
+      "first_pdf_page": 434,
+      "sha256": "ca20526830fd5c78edf4187337c21c8ca9727feca1a6e62d13ba9c4a0545fee9"
+    }
+  }
+}

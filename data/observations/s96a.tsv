@@ -1,0 +1,223 @@
+file	line	date	time	time_raw	time_kind	body	name	point	quantity	value_raw	unit	dir	ref_body	ref_name	ref_point	instrument	pinnule	remark	note
+bookXIII_sun_1596_pp01-04.md	14	1596-01-02				sun		center	alt_merid	12 24⅓	deg					Chalyb.			
+bookXIII_sun_1596_pp01-04.md	15	1596-01-02				sun		center	alt_merid	12 23¾	deg					Volub.			
+bookXIII_sun_1596_pp01-04.md	16	1596-01-02				sun		center	decl	21 41½	deg					Armill.			
+bookXIII_sun_1596_pp01-04.md	17	1596-01-02				sun		center	decl	21 41⅙	deg					Armill.			
+bookXIII_sun_1596_pp01-04.md	27	1596-01-17				sun		center	alt_merid	15 32⅚	deg					Chalyb.			fraction reviewed on the scan 2026-11-19 (bookXIII_1596_review.json); alternatives listed before review: ⅝
+bookXIII_sun_1596_pp01-04.md	28	1596-01-17				sun		center	alt_merid	15 32½	deg					Volub.			
+bookXIII_sun_1596_pp01-04.md	29	1596-01-17				sun		center	decl	18 33	deg					Armill.			instrument not printed (armillae)
+bookXIII_sun_1596_pp01-04.md	30	1596-01-17				sun		center	decl	18 33½	deg					Armill.			instrument not printed (armillae)
+bookXIII_sun_1596_pp01-04.md	39	1596-02-04				sun		center	alt_merid	20 56¼	deg					Chalyb.			fraction reviewed on the scan 2026-11-19 (bookXIII_1596_review.json); alternatives listed before review: ½/⅓
+bookXIII_sun_1596_pp01-04.md	40	1596-02-04				sun		center	alt_merid	20 56¼	deg					Volub.			fraction reviewed on the scan 2026-11-19 (bookXIII_1596_review.json); alternatives listed before review: ½/⅓ (same entry as Chalyb.)
+bookXIII_sun_1596_pp01-04.md	41	1596-02-04				sun		center	decl	13 10½	deg					Armill.	vno		instrument not printed (armillae)
+bookXIII_sun_1596_pp01-04.md	42	1596-02-04				sun		center	decl	13 10⅙	deg					Armill.	altero		fraction reviewed on the scan 2026-11-19 (bookXIII_1596_review.json); alternatives listed before review: ⅕; instrument not printed (armillae)
+bookXIII_sun_1596_pp01-04.md	51	1596-02-21				sun		center	alt_merid	27 6	deg					Chalyb.			
+bookXIII_sun_1596_pp01-04.md	52	1596-02-21				sun		center	alt_merid	27 6	deg					Volub.			
+bookXIII_sun_1596_pp01-04.md	53	1596-02-21				sun		center	decl	7 1¼	deg					Armill.			
+bookXIII_sun_1596_pp01-04.md	54	1596-02-21				sun		center	decl	7 1⅙	deg					Armill.			fraction reviewed on the scan 2026-11-19 (bookXIII_1596_review.json); alternatives listed before review: ½
+bookXIII_sun_1596_pp01-04.md	63	1596-02-24				sun		center	alt_merid	28 15¼	deg					Chalyb.			
+bookXIII_sun_1596_pp01-04.md	64	1596-02-24				sun		center	alt_merid	28 15⅙	deg					Volub.			fraction reviewed on the scan 2026-11-19 (bookXIII_1596_review.json); alternatives listed before review: ⅕
+bookXIII_sun_1596_pp01-04.md	65	1596-02-24				sun		center	decl	5 49¾	deg					Armill.			fraction reviewed on the scan 2026-11-19 (bookXIII_1596_review.json); alternatives listed before review: ⅔
+bookXIII_sun_1596_pp01-04.md	66	1596-02-24				sun		center	decl	5 50¼	deg					Armill.			
+bookXIII_sun_1596_pp01-04.md	75	1596-02-25				sun		center	alt_merid	28 38⅔	deg					Chalyb.			
+bookXIII_sun_1596_pp01-04.md	76	1596-02-25				sun		center	alt_merid	28 39⅙	deg					Volub.			fraction reviewed on the scan 2026-11-19 (bookXIII_1596_review.json); alternatives listed before review: ⅕
+bookXIII_sun_1596_pp01-04.md	77	1596-02-25				sun		center	decl	5 26½	deg					Armill.			
+bookXIII_sun_1596_pp01-04.md	78	1596-02-25				sun		center	decl	5 26⅔	deg					Armill.			
+bookXIII_sun_1596_pp01-04.md	87	1596-02-26				sun		center	alt_merid	29 1	deg					Chalyb.			[fraction lost in scan: 26 Feb Chalyb 29 1; print has a fraction, integer only written (bookXIII_1596_uncertain_readings.md)] unusable until another copy is read
+bookXIII_sun_1596_pp01-04.md	88	1596-02-26				sun		center	alt_merid	29 1½	deg					Volub.			fraction reviewed on the scan 2026-11-19 (bookXIII_1596_review.json); alternatives listed before review: ¼
+bookXIII_sun_1596_pp01-04.md	89	1596-02-26				sun		center	decl	5 5	deg					Armill.			
+bookXIII_sun_1596_pp01-04.md	90	1596-02-26				sun		center	decl	5 4½	deg					Armill.			
+bookXIII_sun_1596_pp01-04.md	99	1596-03-07				sun		center	alt_merid	32 56½	deg					Chalyb.			
+bookXIII_sun_1596_pp01-04.md	100	1596-03-07				sun		center	alt_merid	32 56 0	deg					Volub.			
+bookXIII_sun_1596_pp01-04.md	101	1596-03-07				sun		center	decl	1 9 0	deg					Armill.			
+bookXIII_sun_1596_pp01-04.md	102	1596-03-07				sun		center	decl	1 9	deg					Armill.			source variant for review (not applied): printed 1 9 (l.102) kept as the primary reading; editor's footnote l.156 "Codex habet 1 9 0⅙" (codex), source-only provenance
+bookXIII_sun_1596_pp01-04.md	111	1596-03-08				sun		center	alt_merid	33 20½	deg					Chalyb.			
+bookXIII_sun_1596_pp01-04.md	112	1596-03-08				sun		center	alt_merid	33 20½	deg					Volub.			
+bookXIII_sun_1596_pp01-04.md	113	1596-03-08				sun		center	decl	0 46	deg					Armill.			[fraction lost in scan: 8 Mar first declination 0 46; print has a fraction, integer only written (bookXIII_1596_uncertain_readings.md)] unusable until another copy is read
+bookXIII_sun_1596_pp01-04.md	114	1596-03-08				sun		center	decl	0 46	deg					Armill.			
+bookXIII_sun_1596_pp01-04.md	123	1596-03-09				sun		center	alt_merid	33 43⅓	deg					Chalyb.			
+bookXIII_sun_1596_pp01-04.md	124	1596-03-09				sun		center	alt_merid	33 45	deg					Mural.		+	printed "33 45 +" (a little more)
+bookXIII_sun_1596_pp01-04.md	125	1596-03-09				sun		center	alt_merid	33 43½	deg					Volub.			
+bookXIII_sun_1596_pp01-04.md	126	1596-03-09				sun		center	decl	0 22½	deg					Armill.			instrument not printed (armillae)
+bookXIII_sun_1596_pp01-04.md	127	1596-03-09				sun		center	decl	0 22	deg					Armill.			instrument not printed (armillae)
+bookXIII_sun_1596_pp01-04.md	138	1596-03-11				sun		center	alt_merid	34 30⅔	deg					Chalyb.			
+bookXIII_sun_1596_pp01-04.md	139	1596-03-11				sun		center	alt_merid	34 30⅓	deg					Volub.			fraction reviewed on the scan 2026-11-19 (bookXIII_1596_review.json); alternatives listed before review: ⅔
+bookXIII_sun_1596_pp01-04.md	140	1596-03-11				sun		center	alt_merid	34 32	deg					Mural.			
+bookXIII_sun_1596_pp01-04.md	141	1596-03-11				sun		center	decl	0 25	deg	N				Armill.			B. printed; instrument not printed (armillae)
+bookXIII_sun_1596_pp01-04.md	142	1596-03-11				sun		center	decl	0 25	deg					Armill.			instrument not printed (armillae)
+bookXIII_sun_1596_pp01-04.md	151	1596-03-14				sun		center	alt_merid	35 41¼	deg					Chalyb.			fraction reviewed on the scan 2026-11-19 (bookXIII_1596_review.json); alternatives listed before review: ⅓/⅔
+bookXIII_sun_1596_pp01-04.md	152	1596-03-14				sun		center	alt_merid	35 41½	deg					Volub.			
+bookXIII_sun_1596_pp01-04.md	164	1596-03-14				sun		center	decl	1 35	deg					Armill.			instrument not printed (armillae)
+bookXIII_sun_1596_pp01-04.md	165	1596-03-14				sun		center	decl	1 35⅔	deg					Armill.			fraction reviewed on the scan 2026-11-19 (bookXIII_1596_review.json); alternatives listed before review: written ⅙, changed to ⅔ in review; ⅕; instrument not printed (armillae)
+bookXIII_sun_1596_pp01-04.md	174	1596-03-15				sun		center	alt_merid	36 6¼	deg					Chalyb.			fraction reviewed on the scan 2026-11-19 (bookXIII_1596_review.json); alternatives listed before review: ½
+bookXIII_sun_1596_pp01-04.md	175	1596-03-15				sun		center	alt_merid	36 4	deg					Volub.			[fraction lost in scan: 15 Mar Volub 36 4; print has a fraction, integer only written (bookXIII_1596_uncertain_readings.md)] unusable until another copy is read
+bookXIII_sun_1596_pp01-04.md	176	1596-03-15				sun		center	decl	2 0 0	deg					Armill.			instrument not printed (armillae)
+bookXIII_sun_1596_pp01-04.md	177	1596-03-15				sun		center	decl	1 59½	deg					Armill.			instrument not printed (armillae)
+bookXIII_sun_1596_pp01-04.md	186	1596-03-16				sun		center	alt_merid	36 28	deg					Chalyb.			[fraction lost in scan: 16 Mar Chalyb 36 28; print has a fraction, integer only written (bookXIII_1596_uncertain_readings.md)] unusable until another copy is read
+bookXIII_sun_1596_pp01-04.md	187	1596-03-16				sun		center	alt_merid	36 28	deg					Volub.			[fraction lost in scan: 16 Mar Volub 36 28; print has a fraction, integer only written (bookXIII_1596_uncertain_readings.md)] unusable until another copy is read
+bookXIII_sun_1596_pp01-04.md	188	1596-03-16				sun		center	decl	2 22⅙	deg					Armill.			fraction reviewed on the scan 2026-11-19 (bookXIII_1596_review.json); alternatives listed before review: ⅕; instrument not printed (armillae)
+bookXIII_sun_1596_pp01-04.md	189	1596-03-16				sun		center	decl	2 23	deg					Armill.			instrument not printed (armillae)
+bookXIII_sun_1596_pp01-04.md	196	1596-03-17				sun		center	alt_merid	36 53	deg					Chalyb.			
+bookXIII_sun_1596_pp01-04.md	197	1596-03-17				sun		center	alt_merid	36 52	deg					Volub.			[fraction lost in scan: 17 Mar Volub 36 52; print has a fraction, integer only written (bookXIII_1596_uncertain_readings.md)] unusable until another copy is read
+bookXIII_sun_1596_pp01-04.md	198	1596-03-17				sun		center	decl	2 46½	deg					Armill.			fraction reviewed on the scan 2026-11-19 (bookXIII_1596_review.json); alternatives listed before review: illegible; instrument not printed (armillae)
+bookXIII_sun_1596_pp01-04.md	199	1596-03-17				sun		center	decl	2 46	deg					Armill.			[fraction lost in scan: 17 Mar second declination 2 46; print has a fraction, integer only written (bookXIII_1596_uncertain_readings.md)] unusable until another copy is read; instrument not printed (armillae)
+bookXIII_sun_1596_pp01-04.md	206	1596-03-18				sun		center	alt_merid	37 15⅔	deg					Chalyb.			
+bookXIII_sun_1596_pp01-04.md	207	1596-03-18				sun		center	alt_merid	37 15½	deg					Volub.			
+bookXIII_sun_1596_pp01-04.md	208	1596-03-18				sun		center	decl	3 8	deg					Armill.			
+bookXIII_sun_1596_pp01-04.md	209	1596-03-18				sun		center	decl	3 8	deg					Armill.			[fraction lost in scan: 18 Mar per Armillas 3 8; print has a fraction, integer only written (bookXIII_1596_uncertain_readings.md)] unusable until another copy is read
+bookXIII_sun_1596_pp01-04.md	218	1596-03-23				sun		center	alt_merid	39 11¾	deg					Chalyb.			fraction reviewed on the scan 2026-11-19 (bookXIII_1596_review.json); alternatives listed before review: ⅚/⅔
+bookXIII_sun_1596_pp01-04.md	219	1596-03-23				sun		center	alt_merid	39 11½	deg					Volub.			fraction reviewed on the scan 2026-11-19 (bookXIII_1596_review.json); alternatives listed before review: ¼
+bookXIII_sun_1596_pp01-04.md	220	1596-03-23				sun		center	decl	5 6⅙	deg					Armill.			instrument not printed (armillae)
+bookXIII_sun_1596_pp01-04.md	221	1596-03-23				sun		center	decl	5 6	deg					Armill.			instrument not printed (armillae)
+bookXIII_sun_1596_pp01-04.md	230	1596-03-29				sun		center	alt_merid	41 28	deg					Chalyb.			[fraction lost in scan: 29 Mar Chalyb 41 28; print has a fraction, integer only written (bookXIII_1596_uncertain_readings.md)] unusable until another copy is read
+bookXIII_sun_1596_pp01-04.md	231	1596-03-29				sun		center	alt_merid	41 28	deg					Volub.			[fraction lost in scan: 29 Mar Volub 41 28; print has a fraction, integer only written (bookXIII_1596_uncertain_readings.md)] unusable until another copy is read
+bookXIII_sun_1596_pp01-04.md	232	1596-03-29				sun		center	decl	7 22⅔	deg					Armill.			instrument not printed (armillae)
+bookXIII_sun_1596_pp01-04.md	233	1596-03-29				sun		center	decl	7 22½	deg					Armill.			instrument not printed (armillae)
+bookXIII_sun_1596_pp01-04.md	240	1596-04-04				sun		center	alt_merid	43 40 0	deg					Chalyb.			
+bookXIII_sun_1596_pp01-04.md	241	1596-04-04				sun		center	alt_merid	43 40	deg					Volub.			[fraction lost in scan: 4 Apr Volub 43 40; print has a fraction, integer only written (bookXIII_1596_uncertain_readings.md)] unusable until another copy is read
+bookXIII_sun_1596_pp01-04.md	242	1596-04-04				sun		center	decl	9 33⅙	deg					Armill.			fraction reviewed on the scan 2026-11-19 (bookXIII_1596_review.json); alternatives listed before review: ⅕; instrument not printed (armillae)
+bookXIII_sun_1596_pp01-04.md	243	1596-04-04				sun		center	decl	9 33	deg					Armill.			[fraction lost in scan: 4 Apr second declination 9 33; print has a fraction, integer only written (bookXIII_1596_uncertain_readings.md)] unusable until another copy is read; instrument not printed (armillae)
+bookXIII_sun_1596_pp01-04.md	254	1596-04-07				sun		center	alt_merid	44 43⅓	deg					Chalyb.			
+bookXIII_sun_1596_pp01-04.md	255	1596-04-07				sun		center	alt_merid	44 43½	deg					Volub.			
+bookXIII_sun_1596_pp01-04.md	256	1596-04-07				sun		center	decl	10 37½	deg					Armill.			
+bookXIII_sun_1596_pp01-04.md	257	1596-04-07				sun		center	decl	10 38	deg					Armill.			
+bookXIII_sun_1596_pp01-04.md	266	1596-04-09				sun		center	alt_merid	45 24⅚	deg					Chalyb.			
+bookXIII_sun_1596_pp01-04.md	267	1596-04-09				sun		center	alt_merid	45 25	deg					Volub.			
+bookXIII_sun_1596_pp01-04.md	268	1596-04-09				sun		center	decl	11 20	deg					Armill.			instrument not printed (armillae)
+bookXIII_sun_1596_pp01-04.md	269	1596-04-09				sun		center	decl	11 19½	deg					Armill.			instrument not printed (armillae)
+bookXIII_sun_1596_pp01-04.md	278	1596-04-10				sun		center	alt_merid	45 46	deg					Chalyb.			
+bookXIII_sun_1596_pp01-04.md	279	1596-04-10				sun		center	alt_merid	45 46⅚	deg					Volub.			
+bookXIII_sun_1596_pp01-04.md	280	1596-04-10				sun		center	decl	11 40⅔	deg					Armill.			fraction reviewed on the scan 2026-11-19 (bookXIII_1596_review.json); alternatives listed before review: ⅓; instrument not printed (armillae)
+bookXIII_sun_1596_pp01-04.md	281	1596-04-10				sun		center	decl	11 40	deg					Armill.			instrument not printed (armillae)
+bookXIII_sun_1596_pp01-04.md	290	1596-04-19				sun		center	alt_merid	48 41⅔	deg					Chalyb.			
+bookXIII_sun_1596_pp01-04.md	291	1596-04-19				sun		center	alt_merid	48 42⅙	deg					Volub.			
+bookXIII_sun_1596_pp01-04.md	292	1596-04-19				sun		center	decl	15 23	deg					Armill.			instrument not printed (armillae)
+bookXIII_sun_1596_pp01-04.md	293	1596-04-19				sun		center	decl	15 23½	deg					Armill.			instrument not printed (armillae)
+bookXIII_sun_1596_pp01-04.md	302	1596-04-25				sun		center	alt_merid	50 28¾	deg					Chalyb.			fraction reviewed on the scan 2026-11-19 (bookXIII_1596_review.json); alternatives listed before review: ⅔
+bookXIII_sun_1596_pp01-04.md	303	1596-04-25				sun		center	alt_merid	50 29 0	deg					Volub.			
+bookXIII_sun_1596_pp01-04.md	304	1596-04-25				sun		center	decl	16 22¾	deg					Armill.			fraction reviewed on the scan 2026-11-19 (bookXIII_1596_review.json); alternatives listed before review: ⅔; instrument not printed (armillae)
+bookXIII_sun_1596_pp01-04.md	305	1596-04-25				sun		center	decl	16 22	deg					Armill.			instrument not printed (armillae)
+bookXIII_sun_1596_pp01-04.md	312	1596-04-26				sun		center	alt_merid	50 45⅙	deg					Chalyb.			
+bookXIII_sun_1596_pp01-04.md	313	1596-04-26				sun		center	alt_merid	50 45¼	deg					Volub.			fraction reviewed on the scan 2026-11-19 (bookXIII_1596_review.json); alternatives listed before review: ½
+bookXIII_sun_1596_pp01-04.md	314	1596-04-26				sun		center	decl	16 40	deg					Armill.			instrument not printed (armillae)
+bookXIII_sun_1596_pp01-04.md	315	1596-04-26				sun		center	decl	16 40⅓	deg					Armill.			instrument not printed (armillae)
+bookXIII_sun_1596_pp01-04.md	322	1596-04-28				sun		center	alt_merid	51 17¼	deg					Chalyb.			fraction reviewed on the scan 2026-11-19 (bookXIII_1596_review.json); alternatives listed before review: ½
+bookXIII_sun_1596_pp01-04.md	323	1596-04-28				sun		center	alt_merid	51 18	deg					Volub.			
+bookXIII_sun_1596_pp01-04.md	324	1596-04-28				sun		center	decl	17 12¾	deg					Armill.			fraction reviewed on the scan 2026-11-19 (bookXIII_1596_review.json); alternatives listed before review: ⅔; instrument not printed (armillae)
+bookXIII_sun_1596_pp01-04.md	325	1596-04-28				sun		center	decl	17 13	deg					Armill.			instrument not printed (armillae)
+bookXIII_sun_1596_pp01-04.md	340	1596-05-01				sun		center	alt_merid	52 6⅓	deg					Chalyb.			
+bookXIII_sun_1596_pp01-04.md	341	1596-05-01				sun		center	alt_merid	52 6	deg					Volub.			
+bookXIII_sun_1596_pp01-04.md	342	1596-05-01				sun		center	decl	18 0 0	deg					Armill.			instrument not printed (armillae)
+bookXIII_sun_1596_pp01-04.md	343	1596-05-01				sun		center	decl	18 1 0	deg					Armill.			instrument not printed (armillae)
+bookXIII_sun_1596_pp01-04.md	350	1596-05-02				sun		center	alt_merid	52 16½	deg					Chalyb.			
+bookXIII_sun_1596_pp01-04.md	351	1596-05-02				sun		center	alt_merid	52 17	deg					Volub.			
+bookXIII_sun_1596_pp01-04.md	352	1596-05-02				sun		center	decl	18 15⅔	deg					Armill.			instrument not printed (armillae)
+bookXIII_sun_1596_pp01-04.md	353	1596-05-02				sun		center	decl	18 15	deg					Armill.			instrument not printed (armillae)
+bookXIII_sun_1596_pp01-04.md	360	1596-05-03				sun		center	alt_merid	52 35⅙	deg					Chalyb.			
+bookXIII_sun_1596_pp01-04.md	361	1596-05-03				sun		center	alt_merid	52 35⅙	deg					Volub.			
+bookXIII_sun_1596_pp01-04.md	362	1596-05-03				sun		center	decl	18 30	deg					Armill.			instrument not printed (armillae)
+bookXIII_sun_1596_pp01-04.md	363	1596-05-03				sun		center	decl	18 29½	deg					Armill.			source variant for review (not applied): printed 18 29½ (l.363) kept as the primary reading; editor's footnote l.503 "Codex habet 19½" (codex), source-only provenance; instrument not printed (armillae)
+bookXIII_sun_1596_pp01-04.md	370	1596-05-04				sun		center	alt_merid	52 50 0	deg					Chalyb.			
+bookXIII_sun_1596_pp01-04.md	371	1596-05-04				sun		center	alt_merid	52 50 0	deg					Volub.			
+bookXIII_sun_1596_pp01-04.md	372	1596-05-04				sun		center	decl	18 45 0	deg					Armill.			instrument not printed (armillae)
+bookXIII_sun_1596_pp01-04.md	373	1596-05-04				sun		center	decl	18 45⅔	deg					Armill.			instrument not printed (armillae)
+bookXIII_sun_1596_pp01-04.md	382	1596-05-05				sun		center	alt_merid	53 4	deg					Chalyb.			
+bookXIII_sun_1596_pp01-04.md	383	1596-05-05				sun		center	alt_merid	53 3⅚	deg					Volub.			
+bookXIII_sun_1596_pp01-04.md	384	1596-05-05				sun		center	decl	18 59	deg					Armill.			instrument not printed (armillae)
+bookXIII_sun_1596_pp01-04.md	385	1596-05-05				sun		center	decl	18 58½	deg					Armill.			instrument not printed (armillae)
+bookXIII_sun_1596_pp01-04.md	392	1596-05-07				sun		center	alt_merid	53 30⅔	deg					Chalyb.			
+bookXIII_sun_1596_pp01-04.md	393	1596-05-07				sun		center	alt_merid	53 31⅙	deg					Volub.			
+bookXIII_sun_1596_pp01-04.md	394	1596-05-07				sun		center	decl	19 28	deg					Armill.			
+bookXIII_sun_1596_pp01-04.md	395	1596-05-07				sun		center	decl	19 27	deg					Armill.			[fraction lost in scan: 7 May per Armillas 19 27; print has a fraction, integer only written (bookXIII_1596_uncertain_readings.md)] unusable until another copy is read
+bookXIII_sun_1596_pp01-04.md	404	1596-05-08				sun		center	alt_merid	53 45	deg					Chalyb.			
+bookXIII_sun_1596_pp01-04.md	405	1596-05-08				sun		center	alt_merid	53 44⅓	deg					Volub.			
+bookXIII_sun_1596_pp01-04.md	412	1596-05-13				sun		center	alt_merid	54 58	deg					Chalyb.			
+bookXIII_sun_1596_pp01-04.md	413	1596-05-13				sun		center	alt_merid	54 57⅓	deg					Volub.			
+bookXIII_sun_1596_pp01-04.md	414	1596-05-13				sun		center	decl	20 52	deg					Armill.			instrument not printed (armillae)
+bookXIII_sun_1596_pp01-04.md	415	1596-05-13				sun		center	decl	20 52½	deg					Armill.			instrument not printed (armillae)
+bookXIII_sun_1596_pp01-04.md	424	1596-05-24				sun		center	alt_merid	56 29½	deg					Chalyb.			
+bookXIII_sun_1596_pp01-04.md	425	1596-05-24				sun		center	alt_merid	56 29	deg					Volub.			
+bookXIII_sun_1596_pp01-04.md	426	1596-05-24				sun		center	decl	22 25⅓	deg					Armill.			instrument not printed (armillae)
+bookXIII_sun_1596_pp01-04.md	427	1596-05-24				sun		center	decl	22 25⅙	deg					Armill.			instrument not printed (armillae)
+bookXIII_sun_1596_pp01-04.md	434	1596-06-04				sun		center	alt_merid	57 25⅔	deg					Chalyb.			
+bookXIII_sun_1596_pp01-04.md	435	1596-06-04				sun		center	alt_merid	57 25⅚	deg					Volub.			
+bookXIII_sun_1596_pp01-04.md	436	1596-06-04				sun		center	decl	23 20½	deg					Armill.			instrument not printed (armillae)
+bookXIII_sun_1596_pp01-04.md	437	1596-06-04				sun		center	decl	23 20⅔	deg					Armill.			instrument not printed (armillae)
+bookXIII_sun_1596_pp01-04.md	444	1596-06-05				sun		center	alt_merid	57 28¼	deg					Chalyb.			
+bookXIII_sun_1596_pp01-04.md	445	1596-06-05				sun		center	alt_merid	57 28	deg					Volub.			
+bookXIII_sun_1596_pp01-04.md	446	1596-06-05				sun		center	decl	23 23½	deg					Armill.			instrument not printed (armillae)
+bookXIII_sun_1596_pp01-04.md	447	1596-06-05				sun		center	decl	23 23	deg					Armill.			instrument not printed (armillae)
+bookXIII_sun_1596_pp01-04.md	456	1596-06-10				sun		center	alt_merid	57 35⅚	deg					Chalyb.			fraction reviewed on the scan 2026-11-19 (bookXIII_1596_review.json); alternatives listed before review: fairly sure
+bookXIII_sun_1596_pp01-04.md	457	1596-06-10				sun		center	alt_merid	57 35½	deg					Volub.			
+bookXIII_sun_1596_pp01-04.md	458	1596-06-10				sun		center	decl	23 30	deg					Armill.			instrument not printed (armillae)
+bookXIII_sun_1596_pp01-04.md	459	1596-06-10				sun		center	decl	23 30⅔	deg					Armill.			instrument not printed (armillae)
+bookXIII_sun_1596_pp01-04.md	466	1596-06-11				sun		center	alt_merid	57 35	deg					Chalyb.			
+bookXIII_sun_1596_pp01-04.md	467	1596-06-11				sun		center	alt_merid	57 35⅔	deg					Volub.			
+bookXIII_sun_1596_pp01-04.md	468	1596-06-11				sun		center	decl	23 29⅚	deg					Armill.			fraction reviewed on the scan 2026-11-19 (bookXIII_1596_review.json); alternatives listed before review: fairly sure; instrument not printed (armillae)
+bookXIII_sun_1596_pp01-04.md	469	1596-06-11				sun		center	decl	23 30	deg					Armill.			instrument not printed (armillae)
+bookXIII_sun_1596_pp01-04.md	476	1596-08-23				sun		center	alt_merid	41 55¾	deg					Chalyb.			fraction reviewed on the scan 2026-11-19 (bookXIII_1596_review.json); alternatives listed before review: written ¼, changed to ¾ in review
+bookXIII_sun_1596_pp01-04.md	477	1596-08-23				sun		center	alt_merid	41 55⅚	deg					Volub.			fraction reviewed on the scan 2026-11-19 (bookXIII_1596_review.json); alternatives listed before review: ⅙
+bookXIII_sun_1596_pp01-04.md	478	1596-08-23				sun		center	decl	7 50	deg					Armill.			instrument not printed (armillae)
+bookXIII_sun_1596_pp01-04.md	479	1596-08-23				sun		center	decl	7 50½	deg					Armill.			instrument not printed (armillae)
+bookXIII_sun_1596_pp01-04.md	486	1596-09-14				sun		center	alt_merid	33 29¾	deg					Chalyb.			
+bookXIII_sun_1596_pp01-04.md	487	1596-09-14				sun		center	alt_merid	33 30½	deg					Volub.			
+bookXIII_sun_1596_pp01-04.md	488	1596-09-14				sun		center	decl	0 37⅔	deg					Armill.			
+bookXIII_sun_1596_pp01-04.md	489	1596-09-14				sun		center	decl	0 38	deg	S				Armill.			M printed
+bookXIII_sun_1596_pp01-04.md	498	1596-09-16				sun		center	decl	1 23⅔	deg					Armill.			instrument not printed (armillae); printed with no meridian altitude (Obſervata non eſt)
+bookXIII_sun_1596_pp01-04.md	499	1596-09-16				sun		center	decl	1 23	deg					Armill.			instrument not printed (armillae); printed with no meridian altitude (Obſervata non eſt)
+bookXIII_sun_1596_pp01-04.md	516	1596-09-17				sun		center	alt_merid	32 20⅙	deg					Chalyb.			
+bookXIII_sun_1596_pp01-04.md	517	1596-09-17				sun		center	alt_merid	32 21	deg					Volub.			
+bookXIII_sun_1596_pp01-04.md	518	1596-09-17				sun		center	decl	1 46½	deg					Armill.			instrument not printed (armillae)
+bookXIII_sun_1596_pp01-04.md	519	1596-09-17				sun		center	decl	1 46	deg	S				Armill.			M. printed; instrument not printed (armillae)
+bookXIII_sun_1596_pp01-04.md	528	1596-09-21				sun		center	alt_merid	30 45½	deg					Chalyb.			fraction reviewed on the scan 2026-11-19 (bookXIII_1596_review.json); alternatives listed before review: written ⅙, changed to ½ in review; ⅕
+bookXIII_sun_1596_pp01-04.md	529	1596-09-21				sun		center	alt_merid	30 46	deg					Volub.			
+bookXIII_sun_1596_pp01-04.md	530	1596-09-21				sun		center	decl	3 19½	deg					Armill.			instrument not printed (armillae)
+bookXIII_sun_1596_pp01-04.md	531	1596-09-21				sun		center	decl	3 19	deg					Armill.			[fraction lost in scan: 21 Sep second declination 3 19; print has a fraction, integer only written (bookXIII_1596_uncertain_readings.md)] unusable until another copy is read; instrument not printed (armillae)
+bookXIII_sun_1596_pp01-04.md	540	1596-09-23				sun		center	alt_merid	30 0⅓	deg					Chalyb.			
+bookXIII_sun_1596_pp01-04.md	541	1596-09-23				sun		center	alt_merid	30 0 0	deg					Volub.			
+bookXIII_sun_1596_pp01-04.md	542	1596-09-23				sun		center	decl	4 5	deg					Armill.			instrument not printed (armillae)
+bookXIII_sun_1596_pp01-04.md	543	1596-09-23				sun		center	decl	4 5⅓	deg					Armill.			fraction reviewed on the scan 2026-11-19 (bookXIII_1596_review.json); alternatives listed before review: illegible; instrument not printed (armillae)
+bookXIII_sun_1596_pp01-04.md	552	1596-09-24				sun		center	alt_merid	30 23⅔	deg					Chalyb.			
+bookXIII_sun_1596_pp01-04.md	553	1596-09-24				sun		center	alt_merid	30 22⅚	deg					Volub.			
+bookXIII_sun_1596_pp01-04.md	554	1596-09-24				sun		center	decl	4 29½	deg					Armill.			instrument not printed (armillae)
+bookXIII_sun_1596_pp01-04.md	555	1596-09-24				sun		center	decl	4 29⅓	deg					Armill.			instrument not printed (armillae)
+bookXIII_sun_1596_pp01-04.md	562	1596-09-27				sun		center	alt_merid	28 28⅓	deg					Chalyb.			
+bookXIII_sun_1596_pp01-04.md	563	1596-09-27				sun		center	alt_merid	28 29 0	deg					Volub.			
+bookXIII_sun_1596_pp01-04.md	564	1596-09-27				sun		center	decl	5 40 0	deg					Armill.			instrument not printed (armillae)
+bookXIII_sun_1596_pp01-04.md	565	1596-09-27				sun		center	decl	5 39½	deg					Armill.			fraction reviewed on the scan 2026-11-19 (bookXIII_1596_review.json); alternatives listed before review: illegible; instrument not printed (armillae)
+bookXIII_sun_1596_pp01-04.md	572	1596-10-02				sun		center	alt_merid	26 32⅙	deg					Chalyb.			
+bookXIII_sun_1596_pp01-04.md	573	1596-10-02				sun		center	alt_merid	26 32⅚	deg					Volub.			fraction reviewed on the scan 2026-11-19 (bookXIII_1596_review.json); alternatives listed before review: ⅙
+bookXIII_sun_1596_pp01-04.md	574	1596-10-02				sun		center	decl	7 33	deg					Armill.			[fraction lost in scan: 2 Oct declination 7 33; print has a fraction, integer only written (bookXIII_1596_uncertain_readings.md)] unusable until another copy is read; instrument not printed (armillae)
+bookXIII_sun_1596_pp01-04.md	575	1596-10-02				sun		center	decl	7 34	deg					Armill.			[fraction lost in scan: 2 Oct declination 7 34; print has a fraction, integer only written (bookXIII_1596_uncertain_readings.md)] unusable until another copy is read; instrument not printed (armillae)
+bookXIII_sun_1596_pp01-04.md	582	1596-10-06				sun		center	alt_merid	25 2	deg					Chalyb.			source variant for review (not applied): printed 25 2 (l.582) kept as the primary reading; editor's footnote l.667 "Codex habet 2" (codex), source-only provenance; [fraction lost in scan: 6 Oct Chalyb 25 2 (footnote: Codex habet 2); print has a fraction, integer only written (bookXIII_1596_uncertain_readings.md)] unusable until another copy is read
+bookXIII_sun_1596_pp01-04.md	583	1596-10-06				sun		center	alt_merid	25 3	deg					Volub.			[fraction lost in scan: 6 Oct Volub 25 3; print has a fraction, integer only written (bookXIII_1596_uncertain_readings.md)] unusable until another copy is read
+bookXIII_sun_1596_pp01-04.md	584	1596-10-06				sun		center	decl	9 4	deg					Armill.			instrument not printed (armillae)
+bookXIII_sun_1596_pp01-04.md	585	1596-10-06				sun		center	decl	9 3	deg					Armill.			[fraction lost in scan: 6 Oct second declination 9 3; print has a fraction, integer only written (bookXIII_1596_uncertain_readings.md)] unusable until another copy is read; instrument not printed (armillae)
+bookXIII_sun_1596_pp01-04.md	594	1596-10-10				sun		center	alt_merid	23 35⅔	deg					Chalyb.			
+bookXIII_sun_1596_pp01-04.md	595	1596-10-10				sun		center	alt_merid	23 36⅙	deg					Volub.			
+bookXIII_sun_1596_pp01-04.md	596	1596-10-10				sun		center	decl	10 30	deg					Armill.			
+bookXIII_sun_1596_pp01-04.md	597	1596-10-10				sun		center	decl	10 30⅙	deg					Armill.			
+bookXIII_sun_1596_pp01-04.md	604	1596-10-12				sun		center	alt_merid	22 52⅙	deg					Chalyb.			
+bookXIII_sun_1596_pp01-04.md	605	1596-10-12				sun		center	alt_merid	22 52½	deg					Volub.			
+bookXIII_sun_1596_pp01-04.md	606	1596-10-12				sun		center	decl	11 11⅔	deg					Armill.			instrument not printed (armillae)
+bookXIII_sun_1596_pp01-04.md	607	1596-10-12				sun		center	decl	11 12⅙	deg					Armill.			instrument not printed (armillae)
+bookXIII_sun_1596_pp01-04.md	614	1596-10-27				sun		center	alt_merid	17 58⅔	deg					Chalyb.			
+bookXIII_sun_1596_pp01-04.md	615	1596-10-27				sun		center	alt_merid	17 59⅙	deg					Volub.			
+bookXIII_sun_1596_pp01-04.md	616	1596-10-27				sun		center	decl	16 8½	deg					Armill.			instrument not printed (armillae)
+bookXIII_sun_1596_pp01-04.md	617	1596-10-27				sun		center	decl	16 9 0	deg					Armill.			instrument not printed (armillae)
+bookXIII_sun_1596_pp01-04.md	624	1596-11-02				sun		center	alt_merid	16 15½	deg					Chalyb.			
+bookXIII_sun_1596_pp01-04.md	625	1596-11-02				sun		center	alt_merid	16 16½	deg					Volub.			
+bookXIII_sun_1596_pp01-04.md	626	1596-11-02				sun		center	decl	18 10	deg					Armill.			instrument not printed (armillae)
+bookXIII_sun_1596_pp01-04.md	627	1596-11-02				sun		center	decl	18 9⅚	deg					Armill.			instrument not printed (armillae)
+bookXIII_sun_1596_pp01-04.md	634	1596-12-01				sun		center	alt_merid	11 5	deg					Chalyb.			
+bookXIII_sun_1596_pp01-04.md	635	1596-12-01				sun		center	alt_merid	11 4¼	deg					Volub.			
+bookXIII_sun_1596_pp01-04.md	636	1596-12-01				sun		center	decl	23 1	deg					Armill. max.			
+bookXIII_sun_1596_pp01-04.md	637	1596-12-01				sun		center	decl	23 1⅔	deg					Armill. max.			
+bookXIII_sun_1596_pp01-04.md	646	1596-12-12				sun		center	alt_merid	10 41¼	deg					Chalyb.			
+bookXIII_sun_1596_pp01-04.md	647	1596-12-12				sun		center	alt_merid	10 41⅔	deg					Volub.			fraction reviewed on the scan 2026-11-19 (bookXIII_1596_review.json); alternatives listed before review: ¾/½
+bookXIII_sun_1596_pp01-04.md	648	1596-12-12				sun		center	decl	23 25½	deg					Armill.			instrument not printed (armillae)
+bookXIII_sun_1596_pp01-04.md	649	1596-12-12				sun		center	decl	23 26	deg					Armill.			instrument not printed (armillae)
+bookXIII_sun_1596_pp01-04.md	658	1596-12-24				sun		center	alt_merid	11 20¼	deg					Chalyb.			fraction reviewed on the scan 2026-11-19 (bookXIII_1596_review.json); alternatives listed before review: ¾
+bookXIII_sun_1596_pp01-04.md	659	1596-12-24				sun		center	alt_merid	11 20	deg					Volub.			
+bookXIII_sun_1596_pp01-04.md	660	1596-12-24				sun		center	decl	22 45½	deg					Armill. max.	vno		
+bookXIII_sun_1596_pp01-04.md	661	1596-12-24				sun		center	decl	22 46	deg					Armill. max.	altero		

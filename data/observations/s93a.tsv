@@ -1,0 +1,37 @@
+file	line	date	time	time_raw	time_kind	body	name	point	quantity	value_raw	unit	dir	ref_body	ref_name	ref_point	instrument	pinnule	remark	note
+bookXII_sun_1593_pp266-267.md	13	1593-02-27				sun		center	alt_merid	29 43	deg					Chalyb.			
+bookXII_sun_1593_pp266-267.md	14	1593-02-27				sun		center	alt_merid	29 42	deg					Volub.			
+bookXII_sun_1593_pp266-267.md	15	1593-02-27				sun		center	decl	4 23⅚	deg					Armillas	vno		
+bookXII_sun_1593_pp266-267.md	16	1593-02-27				sun		center	decl	4 24½	deg					Armillas	alt. pinn.		
+bookXII_sun_1593_pp266-267.md	22	1593-03-07				sun		center	alt_merid	32 51½	deg					Chalyb.			
+bookXII_sun_1593_pp266-267.md	23	1593-03-07				sun		center	alt_merid	32 50½	deg					Volub.			
+bookXII_sun_1593_pp266-267.md	24	1593-03-07				sun		center	decl	1 15⅓	deg					Armillas			
+bookXII_sun_1593_pp266-267.md	25	1593-03-07				sun		center	decl	1 15	deg	S				Armillas			label of l.24 continued; "A." printed after the value
+bookXII_sun_1593_pp266-267.md	35	1593-03-10				sun		center	alt_merid	34 1½	deg					Chalyb.			
+bookXII_sun_1593_pp266-267.md	37	1593-03-10				sun		center	alt_merid	34 0⅚	deg					Volub.			
+bookXII_sun_1593_pp266-267.md	38	1593-03-10				sun		center	decl	0 3	deg	S				Armillas			"M." printed after the value
+bookXII_sun_1593_pp266-267.md	39	1593-03-10				sun		center	decl	0 3½	deg					Armillas			label of l.38 continued
+bookXII_sun_1593_pp266-267.md	47	1593-03-12				sun		center	alt_merid	34 50	deg					Chalyb.			
+bookXII_sun_1593_pp266-267.md	48	1593-03-12				sun		center	alt_merid	34 49⅓	deg					Volub.			
+bookXII_sun_1593_pp266-267.md	49	1593-03-12				sun		center	decl	0 44½	deg					Armillas max.			
+bookXII_sun_1593_pp266-267.md	50	1593-03-12				sun		center	decl	0 44	deg					Armillas max.			label of l.49 continued
+bookXII_sun_1593_pp266-267.md	58	1593-03-14				sun		center	alt_merid	35 35½	deg					Chalyb.			
+bookXII_sun_1593_pp266-267.md	59	1593-03-14				sun		center	alt_merid	35 36	deg					Volub.		fere	"fere" printed beside the value
+bookXII_sun_1593_pp266-267.md	60	1593-03-14				sun		center	decl	1 30½	deg					Armill.			
+bookXII_sun_1593_pp266-267.md	61	1593-03-14				sun		center	decl	1 30	deg	N				Armill.			label of l.60 continued; "B." printed after the value
+bookXII_sun_1593_pp266-267.md	69	1593-03-16				sun		center	alt_merid	36 23	deg					Chalyb.			
+bookXII_sun_1593_pp266-267.md	70	1593-03-16				sun		center	alt_merid	36 22¾	deg					Volub.			
+bookXII_sun_1593_pp266-267.md	76	1593-03-16				sun		center	decl	2 18	deg					Armillas			
+bookXII_sun_1593_pp266-267.md	77	1593-03-16				sun		center	decl	2 18½	deg					Armillas			label of l.76 continued
+bookXII_sun_1593_pp266-267.md	85	1593-03-17				sun		center	alt_merid	37 47⅓	deg					Chalyb.			literal value as printed; not emended
+bookXII_sun_1593_pp266-267.md	86	1593-03-17				sun		center	alt_merid	37 46⅙	deg					Volub.			literal value as printed; not emended
+bookXII_sun_1593_pp266-267.md	87	1593-03-17				sun		center	decl	2 42¼	deg					Armill.			
+bookXII_sun_1593_pp266-267.md	88	1593-03-17				sun		center	decl	2 42½	deg					Armill.			label of l.87 continued
+bookXII_sun_1593_pp266-267.md	96	1593-05-15				sun		center	alt_merid	55 4⅚	deg					Chalyb.			
+bookXII_sun_1593_pp266-267.md	97	1593-05-15				sun		center	alt_merid	55 3¾	deg					Volub.			
+bookXII_sun_1593_pp266-267.md	98	1593-05-15				sun		center	decl	21 0	deg					Armillas			
+bookXII_sun_1593_pp266-267.md	99	1593-05-15				sun		center	decl	21 0	deg					Armillas			label of l.98 continued
+bookXII_sun_1593_pp266-267.md	107	1593-05-17				sun		center	alt_merid	55 26⅓	deg					Chalyb.			
+bookXII_sun_1593_pp266-267.md	108	1593-05-17				sun		center	alt_merid	55 26	deg					Volub.			
+bookXII_sun_1593_pp266-267.md	109	1593-05-17				sun		center	decl	21 22⅓	deg					Armillas			
+bookXII_sun_1593_pp266-267.md	110	1593-05-17				sun		center	decl	21 22¼	deg					Armillas			label of l.109 continued

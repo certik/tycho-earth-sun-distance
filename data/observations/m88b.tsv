@@ -1,0 +1,132 @@
+file	line	date	time	time_raw	time_kind	body	name	point	quantity	value_raw	unit	dir	ref_body	ref_name	ref_point	instrument	pinnule	remark	note
+bookXI_moon_1588_pp254-267.md	705	1588-04-25				star	Canis min.	center	hour_angle	73 46	deg	W				Armill.			printed "a Merid."; dir W inferred: hour angle grows row by row; untimed
+bookXI_moon_1588_pp254-267.md	706	1588-04-25				star	Canis min.	center	hour_angle	75 17	deg	W				Armill.			printed "a Merid."; dir W inferred: hour angle grows row by row; untimed
+bookXI_moon_1588_pp254-267.md	707	1588-04-25				star	Canis min.	center	hour_angle	75 54	deg	W				Armill.			printed "a Merid."; dir W inferred: hour angle grows row by row; untimed
+bookXI_moon_1588_pp254-267.md	708	1588-04-25				star	Canis min.	center	hour_angle	76 28	deg	W				Armill.			printed "a Merid."; dir W inferred: hour angle grows row by row; untimed
+bookXI_moon_1588_pp254-267.md	710	1588-04-25				star	Cor. ♌	center	hour_angle	40 45	deg	W				Armill.			printed "a Mer."; dir W inferred: hour angle grows row by row; untimed
+bookXI_moon_1588_pp254-267.md	711	1588-04-25				star	Cor. ♌	center	hour_angle	41 21	deg	W				Armill.			printed "a Mer."; dir W inferred: hour angle grows row by row; untimed
+bookXI_moon_1588_pp254-267.md	712	1588-04-25				star	Cor. ♌	center	hour_angle	41 46	deg	W				Armill.			printed "a Mer."; dir W inferred: hour angle grows row by row; untimed
+bookXI_moon_1588_pp254-267.md	706	1588-04-25				moon		upper	decl	7 14	deg	N				Armill.			braced to rows Canis min. 75 17 and 75 54; N inferred: sup. > inf.; no reduction for this day
+bookXI_moon_1588_pp254-267.md	706	1588-04-25				moon		lower	decl	6 45½	deg	N				Armill.			braced to rows Canis min. 75 17 and 75 54; N inferred: sup. > inf.; no reduction for this day
+bookXI_moon_1588_pp254-267.md	708	1588-04-25				moon		upper	decl	7 10½	deg	N				Armill.			with Canis min. 76 28; N inferred: sup. > inf.; no reduction for this day
+bookXI_moon_1588_pp254-267.md	708	1588-04-25				moon		lower	decl	6 42½	deg	N				Armill.			with Canis min. 76 28; N inferred: sup. > inf.; no reduction for this day
+bookXI_moon_1588_pp254-267.md	705	1588-04-25				moon		west	distance	14 5¾	deg		star	corde ♌	center				with Canis min. 73 46; untimed
+bookXI_moon_1588_pp254-267.md	706	1588-04-25				moon		west	distance	14 10	deg		star	corde ♌	center				with Canis min. 75 17; untimed
+bookXI_moon_1588_pp254-267.md	707	1588-04-25				moon		west	distance	14 11⅓	deg		star	corde ♌	center				with Canis min. 75 54; untimed
+bookXI_moon_1588_pp254-267.md	710	1588-04-25				moon		west	distance	39 56⅓	deg		star	Spica	center				with Cor. ♌ 40 45; untimed
+bookXI_moon_1588_pp254-267.md	711	1588-04-25				moon		west	distance	39 55¾	deg		star	Spica	center				with Cor. ♌ 41 21; untimed
+bookXI_moon_1588_pp254-267.md	712	1588-04-25				moon		west	distance	39 54¾	deg		star	Spica	center				with Cor. ♌ 41 46; untimed
+bookXI_moon_1588_pp254-267.md	705	1588-04-25				moon		upper	alt	38 0	deg								Altit. ſup. cor.; with Canis min. 73 46; untimed
+bookXI_moon_1588_pp254-267.md	706	1588-04-25				moon		upper	alt	37 20	deg								Altit. ſup. cor.; with Canis min. 75 17; untimed
+bookXI_moon_1588_pp254-267.md	707	1588-04-25				moon		upper	alt	37 12	deg								Altit. ſup. cor.; with Canis min. 75 54; untimed
+bookXI_moon_1588_pp254-267.md	710	1588-04-25				moon		upper	alt	36 40	deg								Altit. ſup. cor.; with Cor. ♌ 40 45; untimed; header not repeated in lower block
+bookXI_moon_1588_pp254-267.md	711	1588-04-25				moon		upper	alt	36 15	deg								Altit. ſup. cor.; with Cor. ♌ 41 21; untimed; header not repeated in lower block
+bookXI_moon_1588_pp254-267.md	712	1588-04-25				moon		upper	alt	36 0	deg								Altit. ſup. cor.; with Cor. ♌ 41 46; untimed; header not repeated in lower block
+bookXI_moon_1588_pp254-267.md	720	1588-05-23	16:50:30	4 50½	clock	moon		upper	decl	5 34	deg	N				Armill.			N from reduction l.967 (Declin. ☾ 5 16 B.) and sup. > inf.
+bookXI_moon_1588_pp254-267.md	721	1588-05-23	16:50:30	4 50½	clock	moon		lower	decl	5 5	deg	N				Armill.			N from reduction l.967 (Declin. ☾ 5 16 B.) and sup. > inf.; time of l.720
+bookXI_moon_1588_pp254-267.md	722	1588-05-23	16:50:30	4 50½	clock	moon		center	diameter	0 29	deg					Armill.			difference of the two declinations; time of l.720
+bookXI_moon_1588_pp254-267.md	728	1588-05-23	16:54:30	4 54½	clock	moon		west	hour_angle	21 47½	deg	E				Armill.			Occ. limb. ☾ or.
+bookXI_moon_1588_pp254-267.md	728	1588-05-23	16:54:30	4 54½	clock	sun		center	hour_angle	73 19	deg	W				Armill.			
+bookXI_moon_1588_pp254-267.md	728	1588-05-23	16:54:30	4 54½	clock	moon		west	ra_diff	95 6½	deg	E	sun		center	Armill.			Diff. Aſc. R. = sum of the two hour angles on this row (derived)
+bookXI_moon_1588_pp254-267.md	728	1588-05-23	16:54:30	4 54½	clock	sun		center	alt	27⅔	deg								
+bookXI_moon_1588_pp254-267.md	729	1588-05-23	16:59	4 59	clock	moon		west	hour_angle	20 50	deg	E				Armill.			Occ. limb. ☾ or.
+bookXI_moon_1588_pp254-267.md	729	1588-05-23	16:59	4 59	clock	sun		center	hour_angle	74 19	deg	W				Armill.			
+bookXI_moon_1588_pp254-267.md	729	1588-05-23	16:59	4 59	clock	moon		west	ra_diff	95 9	deg	E	sun		center	Armill.			Diff. Aſc. R. = sum of the two hour angles on this row (derived)
+bookXI_moon_1588_pp254-267.md	730	1588-05-23	17:01:35	5 1 35	clock	moon		west	hour_angle	20 16½	deg	E				Armill.			Occ. limb. ☾ or.
+bookXI_moon_1588_pp254-267.md	730	1588-05-23	17:01:35	5 1 35	clock	sun		center	hour_angle	74 53½	deg	W				Armill.			
+bookXI_moon_1588_pp254-267.md	730	1588-05-23	17:01:35	5 1 35	clock	moon		west	ra_diff	95 10	deg	E	sun		center	Armill.			Diff. Aſc. R. = sum of the two hour angles on this row (derived)
+bookXI_moon_1588_pp254-267.md	731	1588-05-23	17:03:50	5 3⅚	clock	moon		west	hour_angle	19 46½	deg	E				Armill.			Occ. limb. ☾ or.
+bookXI_moon_1588_pp254-267.md	731	1588-05-23	17:03:50	5 3⅚	clock	sun		center	hour_angle	75 24½	deg	W				Armill.			
+bookXI_moon_1588_pp254-267.md	731	1588-05-23	17:03:50	5 3⅚	clock	moon		west	ra_diff	95 11	deg	E	sun		center	Armill.			Diff. Aſc. R. = sum of the two hour angles on this row (derived)
+bookXI_moon_1588_pp254-267.md	731	1588-05-23	17:03:50	5 3⅚	clock	sun		center	alt	26 10	deg								
+bookXI_moon_1588_pp254-267.md	739	1588-05-23	17:06:50	5 6⅚	clock	moon		west	hour_angle	19 10⅓	deg	E				Armill.			Occ. limb. ☾ or.
+bookXI_moon_1588_pp254-267.md	739	1588-05-23	17:06:50	5 6⅚	clock	sun		center	hour_angle	76 1¾	deg	W				Armill.			
+bookXI_moon_1588_pp254-267.md	739	1588-05-23	17:06:50	5 6⅚	clock	moon		west	ra_diff	95 12	deg	E	sun		center	Armill.			Diff. Aſc. R. = sum of the two hour angles on this row (derived)
+bookXI_moon_1588_pp254-267.md	750	1588-05-23	17:15:30	5 15½	clock	moon		west	hour_angle	17 21	deg	E				Armill.			Occ. limb. ☾ or.; header "☾ or."; occ. limb per first table l.726 and reduction l.963
+bookXI_moon_1588_pp254-267.md	750	1588-05-23	17:15:30	5 15½	clock	sun		center	hour_angle	77 53⅔	deg	W				Armill.			
+bookXI_moon_1588_pp254-267.md	750	1588-05-23	17:15:30	5 15½	clock	moon		west	ra_diff	95 14⅔	deg	E	sun		center	Armill.			Diff. Aſc. R. = sum of the two hour angles on this row (derived); column unlabeled here
+bookXI_moon_1588_pp254-267.md	750	1588-05-23	17:15:30	5 15½	clock	sun		center	alt	24⅚	deg								
+bookXI_moon_1588_pp254-267.md	751	1588-05-23	17:17:45	5 17¾	clock	moon		west	hour_angle	16 51⅚	deg	E				Armill.			Occ. limb. ☾ or.; header "☾ or."; occ. limb per first table l.726 and reduction l.963
+bookXI_moon_1588_pp254-267.md	751	1588-05-23	17:17:45	5 17¾	clock	sun		center	hour_angle	78 23½	deg	W				Armill.			
+bookXI_moon_1588_pp254-267.md	751	1588-05-23	17:17:45	5 17¾	clock	moon		west	ra_diff	95 15⅓	deg	E	sun		center	Armill.			Diff. Aſc. R. = sum of the two hour angles on this row (derived); column unlabeled here
+bookXI_moon_1588_pp254-267.md	751	1588-05-23	17:17:45	5 17¾	clock	sun		center	alt	24½	deg								
+bookXI_moon_1588_pp254-267.md	743	1588-05-23	17:08:50	5 8⅚	clock	moon		upper	decl	5 31½	deg	N				Armill.			N from reduction l.967 (Declin. ☾ 5 16 B.) and sup. > inf.
+bookXI_moon_1588_pp254-267.md	744	1588-05-23	17:10:10	5 10⅙	clock	moon		lower	decl	5 2	deg	N				Armill.			N from reduction l.967 (Declin. ☾ 5 16 B.) and sup. > inf.
+bookXI_moon_1588_pp254-267.md	745	1588-05-23	17:10:10		approx	moon		center	diameter	0 29½	deg					Armill.			unlabeled; difference of decl. at 5 8⅚ and 5 10⅙
+bookXI_moon_1588_pp254-267.md	746	1588-05-23	17:10:10		approx	moon		upper	alt	37½	deg					Q. min.			untimed; printed after 5 10⅙
+bookXI_moon_1588_pp254-267.md	755	1588-05-23	17:20	5 20	clock	moon		upper	decl	5 29¾	deg	N				Armill.			N from reduction l.967 (Declin. ☾ 5 16 B.) and sup. > inf.
+bookXI_moon_1588_pp254-267.md	756	1588-05-23	17:20	5 20	clock	moon		lower	decl	5 0¼	deg	N				Armill.			N from reduction l.967 (Declin. ☾ 5 16 B.) and sup. > inf.; time of l.755
+bookXI_moon_1588_pp254-267.md	757	1588-05-23	17:20	5 20	clock	moon		center	diameter	29½	min					Armill.			unlabeled; difference of the two declinations; time of l.755
+bookXI_moon_1588_pp254-267.md	758	1588-05-23	17:20		approx	moon		upper	alt	37⅔	deg					Q. min.			untimed; printed after 5 20
+bookXI_moon_1588_pp254-267.md	759	1588-05-23	22:05:20	10 5⅓	clock	moon		upper	decl	4 50	deg	N				Armill.			N: B. printed l.774 and reduction l.999 (Declin. centri ☾ 4 34 Sep.)
+bookXI_moon_1588_pp254-267.md	760	1588-05-23	22:05:20	10 5⅓	clock	moon		lower	decl	4 19	deg	N				Armill.			N: B. printed l.774 and reduction l.999 (Declin. centri ☾ 4 34 Sep.); time of l.759
+bookXI_moon_1588_pp254-267.md	761	1588-05-23	22:05:20	10 5⅓	clock	moon		center	diameter	31	min					Armill.			unlabeled; difference of the two declinations; time of l.759
+bookXI_moon_1588_pp254-267.md	765	1588-05-23	22:08	10 8	clock	moon		west	distance	34 20¼	deg		jupiter		center	Sext.			reduction l.998 puts the Jupiter distance (centre 34 37) at "H. 9 M. 22"
+bookXI_moon_1588_pp254-267.md	766	1588-05-23	22:13:45	10 13¾	clock	moon		west	distance	34 21	deg		jupiter		center	Sext.			reduction l.998 puts the Jupiter distance (centre 34 37) at "H. 9 M. 22"
+bookXI_moon_1588_pp254-267.md	767	1588-05-23	22:17:10	10 17⅙	clock	moon		west	distance	34 21½	deg		jupiter		center	Sext.			reduction l.998 puts the Jupiter distance (centre 34 37) at "H. 9 M. 22"
+bookXI_moon_1588_pp254-267.md	768	1588-05-23	22:20:20	10 20⅓	clock	moon		west	distance	34 22½	deg		jupiter		center	Sext.			reduction l.998 puts the Jupiter distance (centre 34 37) at "H. 9 M. 22"
+bookXI_moon_1588_pp254-267.md	769	1588-05-23	22:23:15	10 23¼	clock	moon		west	distance	34 24	deg		jupiter		center	Sext.			reduction l.998 puts the Jupiter distance (centre 34 37) at "H. 9 M. 22"
+bookXI_moon_1588_pp254-267.md	770	1588-05-23	22:26:05	10 26¹⁄₁₂	clock	moon		west	distance	34 24½	deg		jupiter		center	Sext.			reduction l.998 puts the Jupiter distance (centre 34 37) at "H. 9 M. 22"
+bookXI_moon_1588_pp254-267.md	766	1588-05-23	22:13:45	10 13¾	clock	jupiter		center	hour_angle	77 33	deg	W				Arm. æquat.			printed "♃ a Mer."; dir W inferred: grows with time
+bookXI_moon_1588_pp254-267.md	770	1588-05-23	22:26:05	10 26¹⁄₁₂	clock	jupiter		center	hour_angle	80 0	deg	W				Arm. æquat.			printed "♃ a Mer."; dir W inferred: grows with time
+bookXI_moon_1588_pp254-267.md	767	1588-05-23	22:17:10	10 17⅙	clock	moon		upper	alt	27	deg					Q. min.			Altit. ſup. cor.
+bookXI_moon_1588_pp254-267.md	769	1588-05-23	22:23:15	10 23¼	clock	moon		upper	alt	26	deg					Q. min.			Altit. ſup. cor.
+bookXI_moon_1588_pp254-267.md	768	1588-05-23	22:20:20	10 20⅓	clock	jupiter		center	alt	20½	deg					Q. min.			
+bookXI_moon_1588_pp254-267.md	770	1588-05-23	22:26:05	10 26¹⁄₁₂	clock	jupiter		center	alt	20	deg					Q. min.			
+bookXI_moon_1588_pp254-267.md	774	1588-05-23	22:36:10	10 36⅙	clock	moon		upper	decl	4 46½	deg	N				Armill.			
+bookXI_moon_1588_pp254-267.md	775	1588-05-23	22:36:10	10 36⅙	clock	moon		lower	decl	4 14	deg	N				Armill.			N: B. printed for sup. (l.774), sup. > inf.; time of l.774
+bookXI_moon_1588_pp254-267.md	776	1588-05-23	22:36:10	10 36⅙	clock	moon		center	diameter	0 32½	deg					Armill.			difference of the two declinations; time of l.774
+bookXI_moon_1588_pp254-267.md	782	1588-05-24	22:31:38	10 31 38	clock	star	Cor ♌	center	hour_angle	73 30	deg	W				Armill.			P.M. inferred: night star readings (cf. 23 May evening)
+bookXI_moon_1588_pp254-267.md	782	1588-05-24	22:31:38	10 31 38	clock	moon		upper	decl	0 30	deg	N				Armill.			P.M. inferred: night star readings (cf. 23 May evening); N inferred: sup. B. at 10 54 25 (l.790) and inf. only 0 2
+bookXI_moon_1588_pp254-267.md	782	1588-05-24	22:31:38	10 31 38	clock	moon		lower	decl	0 2	deg					Armill.			P.M. inferred: night star readings (cf. 23 May evening); N/S not printed: Diam. 0 28 implies B., cod. V correction to 32 implies M. (footnote l.794)
+bookXI_moon_1588_pp254-267.md	782	1588-05-24	22:31:38	10 31 38	clock	moon		center	diameter	0 28	deg					Armill.			P.M. inferred: night star readings (cf. 23 May evening); footnote l.794: Codex D 28, cod. V corrected to 32
+bookXI_moon_1588_pp254-267.md	784	1588-05-24	22:38:15	10 38 15	clock	star	Cor ♌	center	hour_angle	75 0	deg	W				Armill.			P.M. inferred: night star readings (cf. 23 May evening); column "Cor ♌ occ."
+bookXI_moon_1588_pp254-267.md	784	1588-05-24	22:38:15	10 38 15	clock	moon		west	distance	36 14½	deg		star	cor ♌	center				P.M. inferred: night star readings (cf. 23 May evening)
+bookXI_moon_1588_pp254-267.md	785	1588-05-24	22:43:22	10 43 22	clock	star	Cor ♌	center	hour_angle	76 11	deg	W				Armill.			P.M. inferred: night star readings (cf. 23 May evening); column "Cor ♌ occ."
+bookXI_moon_1588_pp254-267.md	785	1588-05-24	22:43:22	10 43 22	clock	moon		west	distance	36 15	deg		star	cor ♌	center				P.M. inferred: night star readings (cf. 23 May evening)
+bookXI_moon_1588_pp254-267.md	786	1588-05-24	22:46:20	10 46 20	clock	star	Cor ♌	center	hour_angle	76 54	deg	W				Armill.			P.M. inferred: night star readings (cf. 23 May evening); column "Cor ♌ occ."
+bookXI_moon_1588_pp254-267.md	786	1588-05-24	22:46:20	10 46 20	clock	moon		west	distance	36 17½	deg		star	cor ♌	center				P.M. inferred: night star readings (cf. 23 May evening)
+bookXI_moon_1588_pp254-267.md	787	1588-05-24	22:51:57	10 51 57	clock	star	Cor ♌	center	hour_angle	78 2	deg	W				Armill.			P.M. inferred: night star readings (cf. 23 May evening); column "Cor ♌ occ."
+bookXI_moon_1588_pp254-267.md	787	1588-05-24	22:51:57	10 51 57	clock	moon		west	distance	36 18¾	deg		star	cor ♌	center				P.M. inferred: night star readings (cf. 23 May evening)
+bookXI_moon_1588_pp254-267.md	790	1588-05-24	22:54:25	10 54 25	clock	moon		upper	decl	0 28	deg	N				Armill.			P.M. inferred: night star readings (cf. 23 May evening)
+bookXI_moon_1588_pp254-267.md	790	1588-05-24	22:54:25	10 54 25	clock	moon		lower	decl	0 3½	deg	S				Armill.			P.M. inferred: night star readings (cf. 23 May evening)
+bookXI_moon_1588_pp254-267.md	790	1588-05-24	22:54:25	10 54 25	clock	moon		center	diameter	0 31½	deg					Armill.			P.M. inferred: night star readings (cf. 23 May evening)
+bookXI_moon_1588_pp254-267.md	804	1588-11-06	07:32:30	7 32½	clock	moon		east	distance	10 38½	deg		venus		center				morning: Venus obs. of this day (p. 284) "Sequentia mane obſeruabantur"; clock see footnote l.887
+bookXI_moon_1588_pp254-267.md	804	1588-11-06	07:32:30	7 32½	clock	moon		upper	decl	5 47	deg	S				Armill.			S inferred: inf. > sup.; morning: Venus obs. of this day (p. 284) "Sequentia mane obſeruabantur"; clock see footnote l.887
+bookXI_moon_1588_pp254-267.md	804	1588-11-06	07:32:30	7 32½	clock	moon		lower	decl	6 10	deg	S				Armill.			S inferred: inf. > sup.; morning: Venus obs. of this day (p. 284) "Sequentia mane obſeruabantur"; clock see footnote l.887
+bookXI_moon_1588_pp254-267.md	804	1588-11-06	07:32:30	7 32½	clock	moon		lower	alt	20 46	deg								inf. cornu; morning: Venus obs. of this day (p. 284) "Sequentia mane obſeruabantur"; clock see footnote l.887
+bookXI_moon_1588_pp254-267.md	804	1588-11-06	07:32:30	7 32½	clock	moon		east	azimuth	40 16	deg	E							E inferred: altitude rising; Venus azimuths that morning counted "a mer. verſus ortum"; morning: Venus obs. of this day (p. 284) "Sequentia mane obſeruabantur"; clock see footnote l.887
+bookXI_moon_1588_pp254-267.md	805	1588-11-06	07:36:30	7 36½	clock	moon		east	distance	10 39	deg		venus		center				morning: Venus obs. of this day (p. 284) "Sequentia mane obſeruabantur"; clock see footnote l.887
+bookXI_moon_1588_pp254-267.md	805	1588-11-06	07:36:30	7 36½	clock	moon		upper	decl	5 48	deg	S				Armill.			S inferred: inf. > sup.; morning: Venus obs. of this day (p. 284) "Sequentia mane obſeruabantur"; clock see footnote l.887
+bookXI_moon_1588_pp254-267.md	805	1588-11-06	07:36:30	7 36½	clock	moon		lower	decl	6 10	deg	S				Armill.			S inferred: inf. > sup.; morning: Venus obs. of this day (p. 284) "Sequentia mane obſeruabantur"; clock see footnote l.887
+bookXI_moon_1588_pp254-267.md	805	1588-11-06	07:36:30	7 36½	clock	moon		lower	alt	21 5	deg								inf. cornu; morning: Venus obs. of this day (p. 284) "Sequentia mane obſeruabantur"; clock see footnote l.887
+bookXI_moon_1588_pp254-267.md	805	1588-11-06	07:36:30	7 36½	clock	moon		east	azimuth	39 20	deg	E							E inferred: altitude rising; Venus azimuths that morning counted "a mer. verſus ortum"; morning: Venus obs. of this day (p. 284) "Sequentia mane obſeruabantur"; clock see footnote l.887
+bookXI_moon_1588_pp254-267.md	806	1588-11-06	07:39:50	7 39⅚	clock	moon		east	distance	10 40	deg		venus		center				morning: Venus obs. of this day (p. 284) "Sequentia mane obſeruabantur"; clock see footnote l.887
+bookXI_moon_1588_pp254-267.md	806	1588-11-06	07:39:50	7 39⅚	clock	moon		upper	decl	5 49	deg	S				Armill.			S inferred: inf. > sup.; morning: Venus obs. of this day (p. 284) "Sequentia mane obſeruabantur"; clock see footnote l.887
+bookXI_moon_1588_pp254-267.md	806	1588-11-06	07:39:50	7 39⅚	clock	moon		lower	decl	6 11	deg	S				Armill.			S inferred: inf. > sup.; morning: Venus obs. of this day (p. 284) "Sequentia mane obſeruabantur"; clock see footnote l.887
+bookXI_moon_1588_pp254-267.md	818	1588-11-29	07:58:15	7 58¼	clock	moon		east	distance	21 46½	deg		jupiter		center				clock see footnote l.887
+bookXI_moon_1588_pp254-267.md	819	1588-11-29	08:00:45	8 0¾	clock	moon		east	distance	21 45⅔	deg		jupiter		center				clock see footnote l.887; label on l.818-819
+bookXI_moon_1588_pp254-267.md	822	1588-11-29	08:03	8 3	clock	moon		east	distance	21 44⅓	deg		jupiter		center				clock see footnote l.887
+bookXI_moon_1588_pp254-267.md	820	1588-11-29	08:02:30	8 2½	clock	moon		upper	decl	11 55	deg	N				Armill.			
+bookXI_moon_1588_pp254-267.md	821	1588-11-29	08:02:30	8 2½	clock	moon		lower	decl	11 29	deg	N				Armill.			N: B. printed l.820; time of l.820
+bookXI_moon_1588_pp254-267.md	823	1588-11-29	08:03	8 3	clock	moon		upper	decl	11 54	deg	N				Armill.			N: B. printed l.820; "Fuit tunc", time of l.822
+bookXI_moon_1588_pp254-267.md	824	1588-11-29	08:03	8 3	clock	moon		lower	decl	11 28	deg	N				Armill.			N: B. printed l.820; time of l.822
+bookXI_moon_1588_pp254-267.md	825	1588-11-29	08:10:30	8 10½	clock	moon		upper	decl	11 53	deg	N				Armill.			N: B. printed l.820
+bookXI_moon_1588_pp254-267.md	826	1588-11-29	08:10:30	8 10½	clock	moon		lower	decl	11 26	deg	N				Armill.			N: B. printed l.820; time of l.825
+bookXI_moon_1588_pp254-267.md	837	1588-12-28	07:44:30	7 44½	clock	moon		center	distance	1 20	deg		jupiter		center	Radium			limb nearest Jupiter, not named; per radium (l.855); time printed l.836
+bookXI_moon_1588_pp254-267.md	838	1588-12-28	07:48	7 48	clock	moon		center	distance	1 19	deg		jupiter		center	Radium			limb nearest Jupiter, not named; per radium (l.855)
+bookXI_moon_1588_pp254-267.md	839	1588-12-28	07:51	7 51	clock	moon		center	distance	1 20	deg		jupiter		center	Radium			limb nearest Jupiter, not named; per radium (l.855)
+bookXI_moon_1588_pp254-267.md	840	1588-12-28	07:51	7 51	clock	moon		lower	alt	23 54½	deg								time of l.839
+bookXI_moon_1588_pp254-267.md	841	1588-12-28	07:51	7 51	clock	moon		east	azimuth	65 16	deg	W							W inferred: altitude falls (23 54½ to 21 17); time of l.839
+bookXI_moon_1588_pp254-267.md	842	1588-12-28	07:51	7 51	clock	moon		upper	decl	6 2½	deg	N				Armill.		bona	N inferred: sup. > inf.; time of l.839
+bookXI_moon_1588_pp254-267.md	843	1588-12-28	07:51	7 51	clock	moon		upper	decl	6 2⅚	deg	N				Armill.	altero		"alt. pin."; N inferred: sup. > inf.; time of l.839
+bookXI_moon_1588_pp254-267.md	844	1588-12-28	07:58:30	7 58½	clock	moon		center	distance	1 15	deg		jupiter		center	Radium			limb nearest Jupiter, not named; per radium (l.855); "vt prius"
+bookXI_moon_1588_pp254-267.md	845	1588-12-28	07:58:30	7 58½	clock	moon		lower	alt	21 17	deg								limb not printed here, taken as "vt prius" (infer. limbi, l.840)
+bookXI_moon_1588_pp254-267.md	845	1588-12-28	07:58:30	7 58½	clock	moon		east	azimuth	67 45	deg	W							limb not printed here, taken as orient. (l.841); W inferred: altitude falls
+bookXI_moon_1588_pp254-267.md	846	1588-12-28	07:58:30	7 58½	clock	moon		lower	decl	5 34	deg	N				Armill.			N inferred: sup. > inf.
+bookXI_moon_1588_pp254-267.md	847	1588-12-28	07:58:30	7 58½	clock	moon		lower	decl	5 34	deg	N				Armill.	altero		"alt. pin."; N inferred: sup. > inf.
+bookXI_moon_1588_pp254-267.md	848	1588-12-28	08:04	8 4	clock	moon		center	distance	1 5	deg		jupiter		center	Radium			limb nearest Jupiter, not named; per radium (l.855); "vt prius"
+bookXI_moon_1588_pp254-267.md	849	1588-12-28	08:04	8 4	clock	moon		upper	decl	6 0	deg	N				Armill.			N inferred: sup. > inf.
+bookXI_moon_1588_pp254-267.md	850	1588-12-28	08:04	8 4	clock	moon		lower	decl	5 30½	deg	N				Armill.			N inferred: sup. > inf.; time of l.848
+bookXI_moon_1588_pp254-267.md	851	1588-12-28	08:10	8 10	clock	moon		upper	decl	5 59¾	deg	N				Armill.			N inferred: sup. > inf.
+bookXI_moon_1588_pp254-267.md	852	1588-12-28	08:10	8 10	clock	moon		lower	decl	5 30	deg	N				Armill.			N inferred: sup. > inf.; time of l.851; centre 5 45 (l.853) is their mean, excluded

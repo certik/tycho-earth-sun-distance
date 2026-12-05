@@ -1,0 +1,58 @@
+file	line	date	time	time_raw	time_kind	body	name	point	quantity	value_raw	unit	dir	ref_body	ref_name	ref_point	instrument	pinnule	remark	note
+bookXII_sun_1593_pp269-270.md	13	1593-06-11				sun		center	alt_merid	57 35⅙	deg					Chalyb.			
+bookXII_sun_1593_pp269-270.md	14	1593-06-11				sun		center	alt_merid	57 34¾	deg					Volub.			
+bookXII_sun_1593_pp269-270.md	15	1593-06-11				sun		center	decl	23 30	deg					Armillas			
+bookXII_sun_1593_pp269-270.md	16	1593-06-11				sun		center	decl	23 29⅔	deg					Armillas			label of l.15 continued
+bookXII_sun_1593_pp269-270.md	26	1593-06-13				sun		center	alt_merid	57 34¾	deg					Chalyb.			
+bookXII_sun_1593_pp269-270.md	27	1593-06-13				sun		center	alt_merid	57 34	deg					Volub.			
+bookXII_sun_1593_pp269-270.md	28	1593-06-13				sun		center	decl	23 29⅔	deg					Armillas mai.			
+bookXII_sun_1593_pp269-270.md	29	1593-06-13				sun		center	decl	23 29¾	deg					Armillas mai.			label of l.28 continued
+bookXII_sun_1593_pp269-270.md	37	1593-06-14				sun		center	alt_merid	57 34⅙	deg					Chalyb.			
+bookXII_sun_1593_pp269-270.md	38	1593-06-14				sun		center	alt_merid	57 34	deg					Volub.			
+bookXII_sun_1593_pp269-270.md	39	1593-06-14				sun		center	decl	23 28¾	deg					Armillas			
+bookXII_sun_1593_pp269-270.md	40	1593-06-14				sun		center	decl	23 29	deg					Armillas			label of l.39 continued
+bookXII_sun_1593_pp269-270.md	48	1593-06-18				sun		center	alt_merid	57 26⅓	deg					Chalyb.			
+bookXII_sun_1593_pp269-270.md	49	1593-06-18				sun		center	alt_merid	57 26	deg					Volub.			
+bookXII_sun_1593_pp269-270.md	50	1593-06-18				sun		center	decl	23 21¼	deg					Armillas			
+bookXII_sun_1593_pp269-270.md	51	1593-06-18				sun		center	decl	23 20¾	deg					Armillas			label of l.50 continued
+bookXII_sun_1593_pp269-270.md	59	1593-07-03				sun		center	alt_merid	55 59⅚	deg					Chalyb.			
+bookXII_sun_1593_pp269-270.md	60	1593-07-03				sun		center	alt_merid	56 0⅙	deg					Volub.			
+bookXII_sun_1593_pp269-270.md	61	1593-07-03				sun		center	decl	21 55	deg					Armillas			
+bookXII_sun_1593_pp269-270.md	62	1593-07-03				sun		center	decl	21 54½	deg					Armillas			label of l.61 continued
+bookXII_sun_1593_pp269-270.md	72	1593-08-20				sun		center	alt_merid	43 7?	deg					Chalyb.			fraction damaged in the scan: '?' kept (not read)
+bookXII_sun_1593_pp269-270.md	73	1593-08-20				sun		center	alt_merid	43 7	deg					Volub.			
+bookXII_sun_1593_pp269-270.md	74	1593-08-20				sun		center	decl	9 2	deg	N				Armillas			"B." printed after the value
+bookXII_sun_1593_pp269-270.md	75	1593-08-20				sun		center	decl	9 2?	deg					Armillas			label of l.74 continued; fraction damaged in the scan: '?' kept (not read)
+bookXII_sun_1593_pp269-270.md	87	1593-08-24	11:52	11 52	clock	sun		center	decl	7 34	deg								"fuit declinatio ☉"; N/S not printed
+bookXII_sun_1593_pp269-270.md	88	1593-08-24	11:52	11 52	clock	sun		center	decl	7 34⅓	deg								second value (other pinnule, not labelled); time of l.87
+bookXII_sun_1593_pp269-270.md	89	1593-08-24	11:57	11 57	clock	sun		center	decl	7 34⅙	deg								"repetita declinatio ☉"
+bookXII_sun_1593_pp269-270.md	90	1593-08-24	11:57	11 57	clock	sun		center	decl	7 34⅓	deg								second value (not labelled); time of l.89
+bookXII_sun_1593_pp269-270.md	91	1593-08-24				sun		center	alt_merid	41 40⅓	deg					Mural.	vno		untimed meridian reading (printed between 11 57 and 12 3)
+bookXII_sun_1593_pp269-270.md	92	1593-08-24				sun		center	alt_merid	41 40⅓	deg					Mural.	altero		untimed meridian reading
+bookXII_sun_1593_pp269-270.md	93	1593-08-24				sun		center	alt_merid	41 40	deg					Chalyb.			untimed meridian reading
+bookXII_sun_1593_pp269-270.md	94	1593-08-24				sun		center	alt_merid	41 39⅓	deg					Volub.			untimed meridian reading
+bookXII_sun_1593_pp269-270.md	95	1593-08-24	12:03	12 3	clock	sun		center	decl	7 34	deg						vtroque pinn.		"Decl. ☉ vtroque pinn."; after noon
+bookXII_sun_1593_pp269-270.md	103	1593-09-13				sun		center	decl	0 5½	deg	S				Armill. mai. ſubterr.			"M" printed after the value; untimed; the Sun 1° 24′ east of the meridian (l.106)
+bookXII_sun_1593_pp269-270.md	104	1593-09-13				sun		center	decl	0 5⅔	deg					Armill. mai. ſubterr.			label of l.103 continued; untimed; the Sun 1° 24′ east of the meridian (l.106)
+bookXII_sun_1593_pp269-270.md	106	1593-09-13				sun		center	hour_angle	1° 24′	deg	E							"cum ☉ eßet in æquatore ad ortum a merid." at the declinations of l.103-104; untimed
+bookXII_sun_1593_pp269-270.md	110	1593-09-13				sun		center	decl	0 5⅔	deg								"Repetita" (repeated declination); untimed; the Sun 3° 0′ west of the meridian (l.113)
+bookXII_sun_1593_pp269-270.md	111	1593-09-13				sun		center	decl	0 6	deg	S							label of l.110 continued; "M" printed after the value; untimed; the Sun 3° 0′ west of the meridian (l.113)
+bookXII_sun_1593_pp269-270.md	113	1593-09-13				sun		center	hour_angle	3° 0′	deg	W							"cum ☉ eßet in æquatore 3° 0′ occidentalis" at the repeated declinations of l.110-111; untimed
+bookXII_sun_1593_pp269-270.md	119	1593-10-01				sun		center	alt_merid	26 17	deg					Chalyb.			date as printed (DIE 1 OCTOBRIS); a later note (footnote l.126) argues for 3 October by a calculation: source-only variant, not applied
+bookXII_sun_1593_pp269-270.md	120	1593-10-01				sun		center	alt_merid	26 16⅔	deg					Volub.			date as printed (DIE 1 OCTOBRIS); footnote l.126 variant source-only
+bookXII_sun_1593_pp269-270.md	121	1593-10-01				sun		center	decl	7 50	deg					Armillas			date as printed (DIE 1 OCTOBRIS); footnote l.126 variant source-only
+bookXII_sun_1593_pp269-270.md	122	1593-10-01				sun		center	decl	7 49⅓	deg					Armillas			label of l.121 continued; date as printed (DIE 1 OCTOBRIS); footnote l.126 variant source-only
+bookXII_sun_1593_pp269-270.md	136	1593-11-26				sun		center	alt_merid	11 34⅚	deg					Muralem			
+bookXII_sun_1593_pp269-270.md	137	1593-11-26				sun		center	alt_merid	11 35	deg					Chalyb.			
+bookXII_sun_1593_pp269-270.md	138	1593-11-26				sun		center	alt_merid	11 35¼	deg					Volub.			
+bookXII_sun_1593_pp269-270.md	146	1593-11-26				sun		center	decl	22 31	deg					Armillas			
+bookXII_sun_1593_pp269-270.md	147	1593-11-26				sun		center	decl	22 31⅔	deg					Armillas			label of l.146 continued
+bookXII_sun_1593_pp269-270.md	157	1593-12-04				sun		center	alt_merid	10 57¼	deg					Mural.			
+bookXII_sun_1593_pp269-270.md	158	1593-12-04				sun		center	alt_merid	10 57	deg					Chalyb.			
+bookXII_sun_1593_pp269-270.md	159	1593-12-04				sun		center	alt_merid	10 56¾	deg					Volub.			
+bookXII_sun_1593_pp269-270.md	160	1593-12-04				sun		center	decl	23 9½	deg					Armillas			
+bookXII_sun_1593_pp269-270.md	161	1593-12-04				sun		center	decl	23 10	deg					Armillas			label of l.160 continued
+bookXII_sun_1593_pp269-270.md	169	1593-12-30				sun		center	alt_merid	12 1⅚	deg					Chalyb.			
+bookXII_sun_1593_pp269-270.md	170	1593-12-30				sun		center	alt_merid	12 1½	deg					Volub.			
+bookXII_sun_1593_pp269-270.md	171	1593-12-30				sun		center	decl	22 5½	deg					Armillas			
+bookXII_sun_1593_pp269-270.md	172	1593-12-30				sun		center	decl	22 5	deg					Armillas			label of l.171 continued

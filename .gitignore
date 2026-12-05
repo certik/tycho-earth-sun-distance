@@ -1,0 +1,7 @@
+build/
+.pixi/
+__pycache__/
+*.pyc
+*.mod
+*.o
+.DS_Store

@@ -1,0 +1,217 @@
+file	line	date	time	time_raw	time_kind	body	name	point	quantity	value_raw	unit	dir	ref_body	ref_name	ref_point	instrument	pinnule	remark	note
+bookXIII_moon_1597_pp79-82.md	15	1597-01-17		5 26½	clock	moon		west	distance	43 1	deg		star	inf. Cap. ♊					"Obſeruabatur ☾ circa 90 gr. & merid."; dense clouds (l.47); AM/PM not printed for this date: no time given (raw clock reading kept in time_raw); "Diſt. occ. limbi ☾ ab inf. Cap. ♊"
+bookXIII_moon_1597_pp79-82.md	15	1597-01-17		5 26½	clock	moon		center	decl	25 5	deg								"Obſeruabatur ☾ circa 90 gr. & merid."; dense clouds (l.47); AM/PM not printed for this date: no time given (raw clock reading kept in time_raw); N/S not printed; first of two stacked values; limb not printed
+bookXIII_moon_1597_pp79-82.md	15	1597-01-17		5 26½	clock	moon		center	decl	25 35	deg								"Obſeruabatur ☾ circa 90 gr. & merid."; dense clouds (l.47); AM/PM not printed for this date: no time given (raw clock reading kept in time_raw); N/S not printed; second of two stacked values; limb not printed
+bookXIII_moon_1597_pp79-82.md	16	1597-01-17		5 28½	clock	moon		west	distance	42 57½	deg		star	inf. Cap. ♊					"Obſeruabatur ☾ circa 90 gr. & merid."; dense clouds (l.47); AM/PM not printed for this date: no time given (raw clock reading kept in time_raw); "Diſt. occ. limbi ☾ ab inf. Cap. ♊"
+bookXIII_moon_1597_pp79-82.md	16	1597-01-17		5 28½	clock	moon		center	decl	25 34⅚	deg								"Obſeruabatur ☾ circa 90 gr. & merid."; dense clouds (l.47); AM/PM not printed for this date: no time given (raw clock reading kept in time_raw); N/S not printed; first of two stacked values; limb not printed
+bookXIII_moon_1597_pp79-82.md	16	1597-01-17		5 28½	clock	moon		center	decl	25 6	deg								"Obſeruabatur ☾ circa 90 gr. & merid."; dense clouds (l.47); AM/PM not printed for this date: no time given (raw clock reading kept in time_raw); N/S not printed; second of two stacked values; limb not printed
+bookXIII_moon_1597_pp79-82.md	16	1597-01-17		5 28½	clock	star	Luc. pes Orionis	center	hour_angle	30 44	deg	E							"Obſeruabatur ☾ circa 90 gr. & merid."; dense clouds (l.47); AM/PM not printed for this date: no time given (raw clock reading kept in time_raw); column "Luc. pes Orionis orient."
+bookXIII_moon_1597_pp79-82.md	17	1597-01-17		5 34 0	clock	moon		west	distance	42 56½	deg		star	inf. Cap. ♊				dubia	"Obſeruabatur ☾ circa 90 gr. & merid."; dense clouds (l.47); AM/PM not printed for this date: no time given (raw clock reading kept in time_raw); "Diſt. occ. limbi ☾ ab inf. Cap. ♊"
+bookXIII_moon_1597_pp79-82.md	17	1597-01-17		5 34 0	clock	moon		center	decl	25 6	deg								"Obſeruabatur ☾ circa 90 gr. & merid."; dense clouds (l.47); AM/PM not printed for this date: no time given (raw clock reading kept in time_raw); N/S not printed; first of two stacked values; limb not printed
+bookXIII_moon_1597_pp79-82.md	17	1597-01-17		5 34 0	clock	moon		center	decl	25 35	deg								"Obſeruabatur ☾ circa 90 gr. & merid."; dense clouds (l.47); AM/PM not printed for this date: no time given (raw clock reading kept in time_raw); N/S not printed; second of two stacked values; limb not printed
+bookXIII_moon_1597_pp79-82.md	18	1597-01-17		5 40?	clock	moon		west	distance	42 55½	deg		star	inf. Cap. ♊					"Obſeruabatur ☾ circa 90 gr. & merid."; dense clouds (l.47); AM/PM not printed for this date: no time given (raw clock reading kept in time_raw); "Diſt. occ. limbi ☾ ab inf. Cap. ♊"; raw time fraction damaged: '?' kept
+bookXIII_moon_1597_pp79-82.md	18	1597-01-17		5 40?	clock	moon		center	decl	25 6½	deg								"Obſeruabatur ☾ circa 90 gr. & merid."; dense clouds (l.47); AM/PM not printed for this date: no time given (raw clock reading kept in time_raw); N/S not printed; first of two stacked values; limb not printed; raw time fraction damaged: '?' kept
+bookXIII_moon_1597_pp79-82.md	18	1597-01-17		5 40?	clock	moon		center	decl	25 35⅓	deg								"Obſeruabatur ☾ circa 90 gr. & merid."; dense clouds (l.47); AM/PM not printed for this date: no time given (raw clock reading kept in time_raw); N/S not printed; second of two stacked values; limb not printed; raw time fraction damaged: '?' kept
+bookXIII_moon_1597_pp79-82.md	19	1597-01-17		5 43⅓	clock	moon		west	distance	42 51½	deg		star	inf. Cap. ♊					"Obſeruabatur ☾ circa 90 gr. & merid."; dense clouds (l.47); AM/PM not printed for this date: no time given (raw clock reading kept in time_raw); "Diſt. occ. limbi ☾ ab inf. Cap. ♊"
+bookXIII_moon_1597_pp79-82.md	25	1597-01-17		5 50⅙	clock	moon		center	distance	43 52	deg		star	lucido Cingulo Andromedae					dense clouds (l.47); AM/PM not printed for this date: no time given (raw clock reading kept in time_raw); "Viceverſa a lucido Cingulo Andromedae" (l.21): limb not printed
+bookXIII_moon_1597_pp79-82.md	25	1597-01-17		5 50⅙	clock	moon		center	decl	25 7½	deg								dense clouds (l.47); AM/PM not printed for this date: no time given (raw clock reading kept in time_raw); N/S not printed; first of two stacked values; limb not printed
+bookXIII_moon_1597_pp79-82.md	25	1597-01-17		5 50⅙	clock	moon		center	decl	25 37	deg								dense clouds (l.47); AM/PM not printed for this date: no time given (raw clock reading kept in time_raw); N/S not printed; second of two stacked values; limb not printed
+bookXIII_moon_1597_pp79-82.md	26	1597-01-17		5 52 0	clock	moon		center	distance	43 49½	deg		star	lucido Cingulo Andromedae					dense clouds (l.47); AM/PM not printed for this date: no time given (raw clock reading kept in time_raw); "Viceverſa a lucido Cingulo Andromedae" (l.21): limb not printed
+bookXIII_moon_1597_pp79-82.md	27	1597-01-17		5 54	clock	moon		center	distance	43 48	deg		star	lucido Cingulo Andromedae					dense clouds (l.47); AM/PM not printed for this date: no time given (raw clock reading kept in time_raw); "Viceverſa a lucido Cingulo Andromedae" (l.21): limb not printed
+bookXIII_moon_1597_pp79-82.md	31	1597-01-17		5 58	clock	star	dexter humerus Orionis	center	hour_angle	23 30	deg	E							"Pro corrigendo horologio obſeruabatur dexter humerus Orionis orientalis"; AM/PM not printed for this date: no time given (raw clock reading kept in time_raw)
+bookXIII_moon_1597_pp79-82.md	32	1597-01-17		6 25⅓	clock	star	Lucidus pes Orion.	center	hour_angle	13 40	deg	E							"Lucidus pes Orion. orient."; AM/PM not printed for this date: no time given (raw clock reading kept in time_raw)
+bookXIII_moon_1597_pp79-82.md	38	1597-01-17				moon		center	alt_merid	59 47	deg					Chalyb.		dubia	"Tranſijt occident. limb. ☾ per Meridianum habens Altitud." (l.34): no transit time printed; limb of the altitude not printed (pairs per instrument); untimed meridian reading
+bookXIII_moon_1597_pp79-82.md	39	1597-01-17				moon		center	alt_merid	59 32	deg					Chalyb.		mediocr. per vmbram	"Tranſijt occident. limb. ☾ per Meridianum habens Altitud." (l.34): no transit time printed; limb of the altitude not printed (pairs per instrument); untimed meridian reading
+bookXIII_moon_1597_pp79-82.md	40	1597-01-17				moon		center	alt_merid	59 49½	deg					Volub.			"Tranſijt occident. limb. ☾ per Meridianum habens Altitud." (l.34): no transit time printed; limb of the altitude not printed (pairs per instrument); untimed meridian reading
+bookXIII_moon_1597_pp79-82.md	41	1597-01-17				moon		center	alt_merid	59 18	deg					Volub.			"Tranſijt occident. limb. ☾ per Meridianum habens Altitud." (l.34): no transit time printed; limb of the altitude not printed (pairs per instrument); untimed meridian reading
+bookXIII_moon_1597_pp79-82.md	45	1597-01-17		6 33½	clock	moon		center	decl	25 13	deg								AM/PM not printed for this date: no time given (raw clock reading kept in time_raw); N/S not printed; first of two stacked values; limb not printed
+bookXIII_moon_1597_pp79-82.md	45	1597-01-17		6 33½	clock	moon		center	decl	25 40	deg								AM/PM not printed for this date: no time given (raw clock reading kept in time_raw); N/S not printed; second of two stacked values; limb not printed
+bookXIII_moon_1597_pp79-82.md	45	1597-01-17		6 33½	clock	star	Luc. pes Orionis	center	hour_angle	11 49	deg	E							AM/PM not printed for this date: no time given (raw clock reading kept in time_raw); column "Luc. pes Orionis orient."
+bookXIII_moon_1597_pp79-82.md	59	1597-01-18				star	Orionis Lucidus pes	center	hour_angle	4 49½	deg								"Cum Orionis Lucidus pes eſſet 4 49½": the star serves as the time of the azimuth of l.60; no clock printed; side not printed
+bookXIII_moon_1597_pp79-82.md	60	1597-01-18				moon		west	azimuth	5 14	deg	W							"erat Azimuth occid. limbi ☾ a meridie ad occaſum"; timed only by the star of l.59 (no clock printed)
+bookXIII_moon_1597_pp79-82.md	64	1597-01-18		9 0	clock	moon		center	decl	27 19	deg								"☾ obſeruabatur poſt 90 gradum"; AM/PM not printed for this date: no time given (raw clock reading kept in time_raw); N/S not printed; first of two stacked values; limb not printed
+bookXIII_moon_1597_pp79-82.md	64	1597-01-18		9 0	clock	moon		center	decl	27 50	deg								"☾ obſeruabatur poſt 90 gradum"; AM/PM not printed for this date: no time given (raw clock reading kept in time_raw); N/S not printed; second of two stacked values; limb not printed
+bookXIII_moon_1597_pp79-82.md	64	1597-01-18		9 0	clock	moon		upper	alt	61 49	deg								"☾ obſeruabatur poſt 90 gradum"; AM/PM not printed for this date: no time given (raw clock reading kept in time_raw); "Altit. ſup."
+bookXIII_moon_1597_pp79-82.md	65	1597-01-18		9 5	clock	moon		center	distance	30 6	deg		star	inf. cap. ♊					"☾ obſeruabatur poſt 90 gradum"; AM/PM not printed for this date: no time given (raw clock reading kept in time_raw); "Diſt. ab inf. cap. ♊": limb not printed
+bookXIII_moon_1597_pp79-82.md	65	1597-01-18		9 5	clock	star	Luc. pes Orion.	center	hour_angle	11 30	deg	W							"☾ obſeruabatur poſt 90 gradum"; AM/PM not printed for this date: no time given (raw clock reading kept in time_raw); column "Luc. pes Orion. occ."
+bookXIII_moon_1597_pp79-82.md	66	1597-01-18		9 6?	clock	moon		center	distance	30 5	deg		star	inf. cap. ♊				fere	"☾ obſeruabatur poſt 90 gradum"; AM/PM not printed for this date: no time given (raw clock reading kept in time_raw); "Diſt. ab inf. cap. ♊": limb not printed; raw time fraction damaged: '?' kept
+bookXIII_moon_1597_pp79-82.md	66	1597-01-18		9 6?	clock	star	Luc. pes Orion.	center	hour_angle	12 0	deg	W							"☾ obſeruabatur poſt 90 gradum"; AM/PM not printed for this date: no time given (raw clock reading kept in time_raw); column "Luc. pes Orion. occ."; raw time fraction damaged: '?' kept
+bookXIII_moon_1597_pp79-82.md	70	1597-01-18		9 7½	clock	moon		center	distance	30 4⅙	deg		star	inf. cap. ♊					AM/PM not printed for this date: no time given (raw clock reading kept in time_raw); "Diſt. ab inf. cap. ♊": limb not printed
+bookXIII_moon_1597_pp79-82.md	70	1597-01-18		9 7½	clock	star	Luc. hum. Orion.	center	hour_angle	2 36	deg	W							AM/PM not printed for this date: no time given (raw clock reading kept in time_raw); column "Luc. hum. Orion. occ."
+bookXIII_moon_1597_pp79-82.md	76	1597-01-18		9 13½	clock	moon		center	distance	45 28½	deg		star	Lucida ♈					AM/PM not printed for this date: no time given (raw clock reading kept in time_raw); "Viceverſa a Lucida ♈" (l.72): limb not printed
+bookXIII_moon_1597_pp79-82.md	76	1597-01-18		9 13½	clock	moon		center	decl	27 20	deg								AM/PM not printed for this date: no time given (raw clock reading kept in time_raw); N/S not printed; first of two stacked values; limb not printed
+bookXIII_moon_1597_pp79-82.md	76	1597-01-18		9 13½	clock	moon		center	decl	27 50	deg								AM/PM not printed for this date: no time given (raw clock reading kept in time_raw); N/S not printed; second of two stacked values; limb not printed
+bookXIII_moon_1597_pp79-82.md	76	1597-01-18		9 13½	clock	star	Can. mai.	center	hour_angle	10 42	deg	E							AM/PM not printed for this date: no time given (raw clock reading kept in time_raw); column "Can. mai. or."
+bookXIII_moon_1597_pp79-82.md	88	1597-01-20	22:01:30	10ᴴ 1½ᴹ	clock	moon		west	transit_time	10ᴴ 1½ᴹ	time								"Tranſijt occid. limb. ☾ per Meridianum"; Veſperi (l.84)
+bookXIII_moon_1597_pp79-82.md	92	1597-01-20				moon		upper	alt_merid	61 39½	deg					Chalyb.			"ſup."/"inf." columns; at the transit of l.88; untimed meridian reading; clouds (l.97)
+bookXIII_moon_1597_pp79-82.md	92	1597-01-20				moon		lower	alt_merid	61 5	deg					Chalyb.			"ſup."/"inf." columns; at the transit of l.88; untimed meridian reading; clouds (l.97)
+bookXIII_moon_1597_pp79-82.md	93	1597-01-20				moon		upper	alt_merid	61 40	deg					Volub.		bona	"ſup."/"inf." columns; at the transit of l.88; untimed meridian reading; clouds (l.97)
+bookXIII_moon_1597_pp79-82.md	93	1597-01-20				moon		lower	alt_merid	61 4½	deg					Volub.			"ſup."/"inf." columns; at the transit of l.88; untimed meridian reading; clouds (l.97); footnote ¹ (l.95) "Codex habet 14.": codex variant kept as source-only provenance, not applied; the printed value is primary (variant for review)
+bookXIII_moon_1597_pp79-82.md	109	1597-01-20	21:55:30	9 55½	clock	star	Canis maior	center	hour_angle	5 53	deg	W							"Pro horologio corrigendo acceptus eſt ante tranſitum ☾ ... Sirius" (l.105); "Canis maior occidentalis"
+bookXIII_moon_1597_pp79-82.md	110	1597-01-20	21:59:30	9 59½	clock	star	Canis maior	center	hour_angle	6 54	deg	W							"Pro horologio corrigendo acceptus eſt ante tranſitum ☾ ... Sirius" (l.105); "Canis maior occidentalis"
+bookXIII_moon_1597_pp79-82.md	118	1597-02-10	18:18:40	6 18⅔	clock	moon		center	distance	12 26	deg		jupiter						Veſperi (l.114); "Diſt. ☾ a ♃": limb not printed
+bookXIII_moon_1597_pp79-82.md	118	1597-02-10	18:18:40	6 18⅔	clock	moon		center	decl	11 27½	deg								Veſperi (l.114); N/S not printed; first of two stacked values; limb not printed; fraction damaged in the scan: '?' kept
+bookXIII_moon_1597_pp79-82.md	118	1597-02-10	18:18:40	6 18⅔	clock	moon		center	decl	11 2?	deg								Veſperi (l.114); N/S not printed; second of two stacked values; limb not printed; fraction damaged in the scan: '?' kept
+bookXIII_moon_1597_pp79-82.md	118	1597-02-10	18:18:40	6 18⅔	clock	star	Lucidus pes Orionis	center	hour_angle	2 54	deg	E							Veſperi (l.114); column "Lucidus pes Orionis orient."
+bookXIII_moon_1597_pp79-82.md	119	1597-02-10	18:20:10	6 20⅙	clock	moon		center	distance	12 24	deg		jupiter						Veſperi (l.114); "Diſt. ☾ a ♃": limb not printed
+bookXIII_moon_1597_pp79-82.md	119	1597-02-10	18:20:10	6 20⅙	clock	star	Lucidus pes Orionis	center	hour_angle	2 24	deg	E							Veſperi (l.114); column "Lucidus pes Orionis orient."
+bookXIII_moon_1597_pp79-82.md	120	1597-02-10	18:22	6 22 0	clock	moon		center	distance	12 23½	deg		jupiter						Veſperi (l.114); "Diſt. ☾ a ♃": limb not printed
+bookXIII_moon_1597_pp79-82.md	120	1597-02-10	18:22	6 22 0	clock	moon		center	decl	11 3	deg								Veſperi (l.114); N/S not printed; first of two stacked values; limb not printed
+bookXIII_moon_1597_pp79-82.md	120	1597-02-10	18:22	6 22 0	clock	moon		center	decl	11 30	deg								Veſperi (l.114); N/S not printed; second of two stacked values; limb not printed
+bookXIII_moon_1597_pp79-82.md	120	1597-02-10	18:22	6 22 0	clock	star	Lucidus pes Orionis	center	hour_angle	1 58	deg	E							Veſperi (l.114); column "Lucidus pes Orionis orient."
+bookXIII_moon_1597_pp79-82.md	126	1597-02-10	18:24:40	6 24⅔	clock	moon		center	distance	27 33	deg		star	Capite Andromedae					Veſperi; "Viceverſa a Capite Andromedae" (l.122): limb not printed
+bookXIII_moon_1597_pp79-82.md	126	1597-02-10	18:24:40	6 24⅔	clock	star	Lucidus pes Orionis	center	hour_angle	1 5	deg	E							Veſperi; column "Lucidus pes Orionis orient."
+bookXIII_moon_1597_pp79-82.md	127	1597-02-10	18:25:30	6 25½	clock	moon		center	distance	27 34¼	deg		star	Capite Andromedae					Veſperi; "Viceverſa a Capite Andromedae" (l.122): limb not printed
+bookXIII_moon_1597_pp79-82.md	127	1597-02-10	18:25:30	6 25½	clock	star	Lucidus pes Orionis	center	hour_angle	0 54	deg	E							Veſperi; column "Lucidus pes Orionis orient."
+bookXIII_moon_1597_pp79-82.md	128	1597-02-10	18:26?	6 26?	clock	moon		center	distance	27 35	deg		star	Capite Andromedae					Veſperi; "Viceverſa a Capite Andromedae" (l.122): limb not printed; raw time fraction damaged: '?' kept
+bookXIII_moon_1597_pp79-82.md	128	1597-02-10	18:26?	6 26?	clock	moon		center	decl	11 24	deg								Veſperi; N/S not printed; first of two stacked values; limb not printed; raw time fraction damaged: '?' kept
+bookXIII_moon_1597_pp79-82.md	128	1597-02-10	18:26?	6 26?	clock	moon		center	decl	11 2½	deg								Veſperi; N/S not printed; second of two stacked values; limb not printed; raw time fraction damaged: '?' kept
+bookXIII_moon_1597_pp79-82.md	128	1597-02-10	18:26?	6 26?	clock	star	Lucidus pes Orionis	center	hour_angle	0 29	deg	E							Veſperi; column "Lucidus pes Orionis orient."; raw time fraction damaged: '?' kept
+bookXIII_moon_1597_pp79-82.md	128	1597-02-10	18:26?	6 26?	clock	moon		lower	alt	30?	deg								Veſperi; "Alt. inf. limb. ☾"; raw time fraction damaged: '?' kept; altitude fraction damaged: '?' kept
+bookXIII_moon_1597_pp79-82.md	134	1597-02-10				star	Lucidae ♈	center	decl	21 33	deg								"Pro corrigendis armillis obſeruabatur Declinatio Lucidae ♈"; untimed; N/S not printed
+bookXIII_moon_1597_pp79-82.md	135	1597-02-10				star	Lucidae ♈	center	decl	21 32	deg								second value (not labelled); untimed; N/S not printed
+bookXIII_moon_1597_pp79-82.md	149	1597-02-15	18:55?	6 55?	clock	moon		west	distance	22 37	deg		star	Aldebora					Veſperi (l.143); "Diſt. occ. limbi ☾ ab Aldebora"; raw time fraction damaged: '?' kept
+bookXIII_moon_1597_pp79-82.md	149	1597-02-15	18:55?	6 55?	clock	moon		center	decl	28 33	deg								Veſperi (l.143); N/S not printed; first of two stacked values; limb not printed; raw time fraction damaged: '?' kept; second declination's fraction damaged: '?' kept
+bookXIII_moon_1597_pp79-82.md	149	1597-02-15	18:55?	6 55?	clock	moon		center	decl	28 1?	deg								Veſperi (l.143); N/S not printed; second of two stacked values; limb not printed; raw time fraction damaged: '?' kept; second declination's fraction damaged: '?' kept
+bookXIII_moon_1597_pp79-82.md	149	1597-02-15	18:55?	6 55?	clock	star	Luc. pes Orion.	center	hour_angle	2 52	deg	W							Veſperi (l.143); column "Luc. pes Orion. occ."; raw time fraction damaged: '?' kept
+bookXIII_moon_1597_pp79-82.md	150	1597-02-15	18:58	6 58	clock	moon		west	distance	22 38	deg		star	Aldebora					Veſperi (l.143); "Diſt. occ. limbi ☾ ab Aldebora"
+bookXIII_moon_1597_pp79-82.md	150	1597-02-15	18:58	6 58	clock	star	Luc. pes Orion.	center	hour_angle	3 28	deg	W							Veſperi (l.143); column "Luc. pes Orion. occ."
+bookXIII_moon_1597_pp79-82.md	151	1597-02-15	18:59:10	6 59⅙	clock	moon		west	distance	22 39½	deg		star	Aldebora					Veſperi (l.143); "Diſt. occ. limbi ☾ ab Aldebora"
+bookXIII_moon_1597_pp79-82.md	151	1597-02-15	18:59:10	6 59⅙	clock	moon		center	decl	28 31	deg								Veſperi (l.143); N/S not printed; first of two stacked values; limb not printed
+bookXIII_moon_1597_pp79-82.md	151	1597-02-15	18:59:10	6 59⅙	clock	moon		center	decl	28 0	deg								Veſperi (l.143); N/S not printed; second of two stacked values; limb not printed
+bookXIII_moon_1597_pp79-82.md	151	1597-02-15	18:59:10	6 59⅙	clock	star	Luc. pes Orion.	center	hour_angle	3 43	deg	W							Veſperi (l.143); column "Luc. pes Orion. occ."
+bookXIII_moon_1597_pp79-82.md	157	1597-02-15	19:05:30	7 5½	clock	moon		west	distance	23 6½	deg		star	inferiore capite ♊					Veſperi; "Viceverſa ab inferiore capite ♊" (l.153); column "Diſt. occ. limbi ☾"
+bookXIII_moon_1597_pp79-82.md	157	1597-02-15	19:05:30	7 5½	clock	moon		center	decl	28 33	deg								Veſperi; N/S not printed; first of two stacked values; limb not printed
+bookXIII_moon_1597_pp79-82.md	157	1597-02-15	19:05:30	7 5½	clock	moon		center	decl	28 0½	deg								Veſperi; N/S not printed; second of two stacked values; limb not printed
+bookXIII_moon_1597_pp79-82.md	157	1597-02-15	19:05:30	7 5½	clock	star	Luc. pes Orion.	center	hour_angle	5 25	deg	W							Veſperi; column "Luc. pes Orion. occ."
+bookXIII_moon_1597_pp79-82.md	158	1597-02-15	19:07:10	7 7⅙	clock	moon		west	distance	23 4⅚	deg		star	inferiore capite ♊					Veſperi; "Viceverſa ab inferiore capite ♊" (l.153); column "Diſt. occ. limbi ☾"
+bookXIII_moon_1597_pp79-82.md	158	1597-02-15	19:07:10	7 7⅙	clock	moon		center	decl	28 30	deg								Veſperi; N/S not printed; first of two stacked values; limb not printed
+bookXIII_moon_1597_pp79-82.md	158	1597-02-15	19:07:10	7 7⅙	clock	moon		center	decl	28 2½	deg								Veſperi; N/S not printed; second of two stacked values; limb not printed
+bookXIII_moon_1597_pp79-82.md	158	1597-02-15	19:07:10	7 7⅙	clock	star	Luc. pes Orion.	center	hour_angle	6 0	deg	W							Veſperi; column "Luc. pes Orion. occ."
+bookXIII_moon_1597_pp79-82.md	159	1597-02-15	19:08?	7 8?	clock	moon		west	distance	23 4 0	deg		star	inferiore capite ♊					Veſperi; "Viceverſa ab inferiore capite ♊" (l.153); column "Diſt. occ. limbi ☾"; raw time fraction damaged: '?' kept
+bookXIII_moon_1597_pp79-82.md	159	1597-02-15	19:08?	7 8?	clock	star	Luc. pes Orion.	center	hour_angle	6 17	deg	W							Veſperi; column "Luc. pes Orion. occ."; raw time fraction damaged: '?' kept
+bookXIII_moon_1597_pp79-82.md	161	1597-02-15	19:23:30	7 23½	clock	moon		west	transit_time	7 23½	time								"Tranſijt occidentalis limbus ☾ per Meridianum"
+bookXIII_moon_1597_pp79-82.md	165	1597-02-15				moon		center	alt_merid	62 34½	deg					Chalyb.			first of two stacked values; limb not printed; at the transit of l.161; untimed meridian reading
+bookXIII_moon_1597_pp79-82.md	165	1597-02-15				moon		center	alt_merid	62 1 0	deg					Chalyb.			second of two stacked values; limb not printed; at the transit of l.161; untimed meridian reading
+bookXIII_moon_1597_pp79-82.md	165	1597-02-15				moon		center	decl	28 29½	deg					Chalyb.			first of two stacked values; limb and N/S not printed; at the transit of l.161 (untimed)
+bookXIII_moon_1597_pp79-82.md	165	1597-02-15				moon		center	decl	28 1⅙	deg					Chalyb.			second of two stacked values; limb and N/S not printed; at the transit of l.161 (untimed)
+bookXIII_moon_1597_pp79-82.md	166	1597-02-15				moon		center	alt_merid	62 34	deg					Volub.			first of two stacked values; limb not printed; at the transit of l.161; untimed meridian reading
+bookXIII_moon_1597_pp79-82.md	166	1597-02-15				moon		center	alt_merid	62 3⅚	deg					Volub.			second of two stacked values; limb not printed; at the transit of l.161; untimed meridian reading
+bookXIII_moon_1597_pp79-82.md	168	1597-02-15	19:23:30	tunc (7 23½)	approx	star	luc. pes Orionis	center	hour_angle	10 18	deg	W							"Tunc fuit luc. pes Orionis occid. 10 18." (at the transit of l.161)
+bookXIII_moon_1597_pp79-82.md	182	1597-02-22	02:04?	2 4?	clock	moon		east	distance	20 18	deg		star	Corde ♌					MANE (heading); "Diſt. or. limbi ☾ a Corde ♌"; raw time fraction damaged: '?' kept
+bookXIII_moon_1597_pp79-82.md	182	1597-02-22	02:04?	2 4?	clock	moon		center	decl	6 45	deg								MANE (heading); N/S not printed; first of two stacked values; limb not printed; raw time fraction damaged: '?' kept
+bookXIII_moon_1597_pp79-82.md	182	1597-02-22	02:04?	2 4?	clock	moon		center	decl	6 14½	deg								MANE (heading); N/S not printed; second of two stacked values; limb not printed; raw time fraction damaged: '?' kept
+bookXIII_moon_1597_pp79-82.md	182	1597-02-22	02:04?	2 4?	clock	star	Spica ♍	center	hour_angle	1 4	deg	E							MANE (heading); column "Spica ♍ orient."; raw time fraction damaged: '?' kept
+bookXIII_moon_1597_pp79-82.md	183	1597-02-22	02:08:30	2 8½	clock	moon		east	distance	20 20	deg		star	Corde ♌				incertae	MANE (heading); "Diſt. or. limbi ☾ a Corde ♌"
+bookXIII_moon_1597_pp79-82.md	183	1597-02-22	02:08:30	2 8½	clock	moon		center	decl	6 42	deg								MANE (heading); N/S not printed; first of two stacked values; limb not printed
+bookXIII_moon_1597_pp79-82.md	183	1597-02-22	02:08:30	2 8½	clock	moon		center	decl	6 13	deg								MANE (heading); N/S not printed; second of two stacked values; limb not printed
+bookXIII_moon_1597_pp79-82.md	183	1597-02-22	02:08:30	2 8½	clock	star	Spica ♍	center	hour_angle	0 9	deg	E							MANE (heading); column "Spica ♍ orient."
+bookXIII_moon_1597_pp79-82.md	187	1597-02-22	02:11:20	2 11⅓	clock	moon		east	distance	20 21	deg		star	Corde ♌				incertae	MANE (heading); "Diſt. or. limbi ☾ a Corde ♌"
+bookXIII_moon_1597_pp79-82.md	187	1597-02-22	02:11:20	2 11⅓	clock	star	Spica ♍	center	hour_angle	0 34	deg	W							MANE (heading); column "Spica ♍ occid."
+bookXIII_moon_1597_pp79-82.md	193	1597-02-22	02:16	2 16	clock	moon		center	distance	22 19	deg		star	lucida Ceruice ♌					MANE (heading); "A lucida Ceruice ♌" (l.189): limb not printed
+bookXIII_moon_1597_pp79-82.md	193	1597-02-22	02:16	2 16	clock	star	Spica ♍	center	hour_angle	1 37	deg	W							MANE (heading); column "Spica ♍ occid."
+bookXIII_moon_1597_pp79-82.md	199	1597-02-22	02:19	2 19	clock	moon		east	distance	20 24⅚	deg		star	Corde ♌				bona	MANE (heading); "Or. limb. a Corde ♌" (l.195)
+bookXIII_moon_1597_pp79-82.md	199	1597-02-22	02:19	2 19	clock	moon		center	decl	6 42	deg								MANE (heading); N/S not printed; first of two stacked values; limb not printed
+bookXIII_moon_1597_pp79-82.md	199	1597-02-22	02:19	2 19	clock	moon		center	decl	6 10	deg								MANE (heading); N/S not printed; second of two stacked values; limb not printed
+bookXIII_moon_1597_pp79-82.md	199	1597-02-22	02:19	2 19	clock	star	Spica ♍	center	hour_angle	2 16	deg	W							MANE (heading); column "Spica ♍ occid."
+bookXIII_moon_1597_pp79-82.md	200	1597-02-22	02:22:30	2 22½	clock	moon		east	distance	20 25	deg		star	Corde ♌					MANE (heading); "Or. limb. a Corde ♌" (l.195); corr. 2 17 printed beside (Tycho's corrected time, source-only)
+bookXIII_moon_1597_pp79-82.md	200	1597-02-22	02:22:30	2 22½	clock	star	Spica ♍	center	hour_angle	3 1	deg	W							MANE (heading); column "Spica ♍ occid."; corr. 2 17 printed beside (Tycho's corrected time, source-only)
+bookXIII_moon_1597_pp79-82.md	206	1597-02-22	02:25	2 25	clock	moon		west	distance	34 14?	deg		star	Spica ♍					MANE (heading); "Viceverſa a Spica ♍ occid. limb. ☾" (l.202); corr. 2 18 printed beside (Tycho's corrected time, source-only); distance fraction damaged: '?' kept
+bookXIII_moon_1597_pp79-82.md	206	1597-02-22	02:25	2 25	clock	star	Spica ♍	center	hour_angle	3 45	deg	W							MANE (heading); column "Spica ♍ occid."; corr. 2 18 printed beside (Tycho's corrected time, source-only)
+bookXIII_moon_1597_pp79-82.md	207	1597-02-22	02:26	2 26	clock	moon		west	distance	34 13	deg		star	Spica ♍					MANE (heading); "Viceverſa a Spica ♍ occid. limb. ☾" (l.202)
+bookXIII_moon_1597_pp79-82.md	207	1597-02-22	02:26	2 26	clock	star	Spica ♍	center	hour_angle	4 10	deg	W							MANE (heading); column "Spica ♍ occid."
+bookXIII_moon_1597_pp79-82.md	208	1597-02-22	02:29	2 29	clock	moon		west	distance	34 12½	deg		star	Spica ♍					MANE (heading); "Viceverſa a Spica ♍ occid. limb. ☾" (l.202)
+bookXIII_moon_1597_pp79-82.md	208	1597-02-22	02:29	2 29	clock	moon		center	decl	6 41	deg								MANE (heading); N/S not printed; first of two stacked values; limb not printed
+bookXIII_moon_1597_pp79-82.md	208	1597-02-22	02:29	2 29	clock	moon		center	decl	6 5	deg								MANE (heading); N/S not printed; second of two stacked values; limb not printed
+bookXIII_moon_1597_pp79-82.md	208	1597-02-22	02:29	2 29	clock	star	Spica ♍	center	hour_angle	4 43	deg	W							MANE (heading); column "Spica ♍ occid."
+bookXIII_moon_1597_pp79-82.md	218	1597-02-22	02:30:30	2 30½	clock	moon		west	distance	34 11	deg		star	Spica ♍					MANE (heading); "Diſt. a Spica ♍, occid. limb. ☾"
+bookXIII_moon_1597_pp79-82.md	218	1597-02-22	02:30:30	2 30½	clock	star	Spica ♍	center	hour_angle	5 9	deg	W							MANE (heading); column "Spica ♍ occid."
+bookXIII_moon_1597_pp79-82.md	219	1597-02-22	02:32:30	2 32½	clock	moon		center	decl	6 40	deg								MANE (heading); N/S not printed; first of two stacked values; limb not printed
+bookXIII_moon_1597_pp79-82.md	219	1597-02-22	02:32:30	2 32½	clock	moon		center	decl	6 5	deg								MANE (heading); N/S not printed; second of two stacked values; limb not printed
+bookXIII_moon_1597_pp79-82.md	219	1597-02-22	02:32:30	2 32½	clock	star	Spica ♍	center	hour_angle	5 34	deg	W							MANE (heading); column "Spica ♍ occid."
+bookXIII_moon_1597_pp79-82.md	225	1597-02-22	02:40:40	2 40⅔	clock	saturn		center	decl	6 54	deg								MANE (heading); "Pro Declinatione corrigenda obſeruabatur ♄"; N/S not printed; first of two stacked values
+bookXIII_moon_1597_pp79-82.md	225	1597-02-22	02:40:40	2 40⅔	clock	saturn		center	decl	6 53½	deg								MANE (heading); "Pro Declinatione corrigenda obſeruabatur ♄"; N/S not printed; second of two stacked values
+bookXIII_moon_1597_pp79-82.md	225	1597-02-22	02:40:40	2 40⅔	clock	star	Spica ♍	center	hour_angle	7⅔	deg	W							MANE (heading); column "Spica ♍ occid."
+bookXIII_moon_1597_pp79-82.md	239	1597-03-14				star	pedis Erichtonij	center	decl	28 12½	deg								"Declin. pedis Erichtonij" for correcting the Moon's declinations (l.242); untimed; N/S not printed
+bookXIII_moon_1597_pp79-82.md	240	1597-03-14				star	pedis Erichtonij	center	decl	28 12	deg								second value (not labelled); untimed
+bookXIII_moon_1597_pp79-82.md	246	1597-03-14	19:30	7 30	clock	moon		upper	decl	28 18	deg								Veſperi (l.235); N/S not printed; first value under the 'ſup./inf.' header (upper)
+bookXIII_moon_1597_pp79-82.md	246	1597-03-14	19:30	7 30	clock	moon		lower	decl	27 42½	deg								Veſperi (l.235); N/S not printed; second value under the 'ſup./inf.' header (lower)
+bookXIII_moon_1597_pp79-82.md	246	1597-03-14	19:30	7 30	clock	moon		lower	alt	50 52	deg							dubia propter trabem	Veſperi (l.235); second value under the 'ſup./inf.' header (lower); the upper altitude cell prints "…" (not read; no row); "dubia propter trabem" on the lower
+bookXIII_moon_1597_pp79-82.md	246	1597-03-14	19:30	7 30	clock	moon		center	azimuth	60 0	deg								Veſperi (l.235); "Azim."; side and limb not printed
+bookXIII_moon_1597_pp79-82.md	246	1597-03-14	19:30	7 30	clock	star	Canis mai.	center	hour_angle	20 28	deg	W							Veſperi (l.235); column "Canis mai. occid."
+bookXIII_moon_1597_pp79-82.md	247	1597-03-14	19:34	7 34	clock	moon		upper	decl	28 15	deg								Veſperi (l.235); N/S not printed; first value under the 'ſup./inf.' header (upper)
+bookXIII_moon_1597_pp79-82.md	247	1597-03-14	19:34	7 34	clock	moon		lower	decl	27 43	deg								Veſperi (l.235); N/S not printed; second value under the 'ſup./inf.' header (lower)
+bookXIII_moon_1597_pp79-82.md	247	1597-03-14	19:34	7 34	clock	moon		upper	alt	51 3?	deg								Veſperi (l.235); first value under the 'ſup./inf.' header (upper); upper altitude fraction damaged: '?' kept
+bookXIII_moon_1597_pp79-82.md	247	1597-03-14	19:34	7 34	clock	moon		lower	alt	50 28	deg								Veſperi (l.235); second value under the 'ſup./inf.' header (lower); upper altitude fraction damaged: '?' kept
+bookXIII_moon_1597_pp79-82.md	247	1597-03-14	19:34	7 34	clock	moon		center	azimuth	61 0	deg								Veſperi (l.235); "Azim."; side and limb not printed
+bookXIII_moon_1597_pp79-82.md	247	1597-03-14	19:34	7 34	clock	star	Canis mai.	center	hour_angle	21 22	deg	W							Veſperi (l.235); column "Canis mai. occid."
+bookXIII_moon_1597_pp79-82.md	248	1597-03-14	19:37	7 37	clock	moon		upper	decl	28 15	deg								Veſperi (l.235); N/S not printed; first value under the 'ſup./inf.' header (upper)
+bookXIII_moon_1597_pp79-82.md	248	1597-03-14	19:37	7 37	clock	moon		lower	decl	27 41	deg								Veſperi (l.235); N/S not printed; second value under the 'ſup./inf.' header (lower)
+bookXIII_moon_1597_pp79-82.md	248	1597-03-14	19:37	7 37	clock	moon		upper	alt	50 39	deg								Veſperi (l.235); first value under the 'ſup./inf.' header (upper)
+bookXIII_moon_1597_pp79-82.md	248	1597-03-14	19:37	7 37	clock	moon		lower	alt	50 4	deg								Veſperi (l.235); second value under the 'ſup./inf.' header (lower)
+bookXIII_moon_1597_pp79-82.md	248	1597-03-14	19:37	7 37	clock	moon		center	azimuth	62 0	deg								Veſperi (l.235); "Azim."; side and limb not printed
+bookXIII_moon_1597_pp79-82.md	248	1597-03-14	19:37	7 37	clock	star	Canis mai.	center	hour_angle	22 11	deg	W							Veſperi (l.235); column "Canis mai. occid."
+bookXIII_moon_1597_pp79-82.md	254	1597-03-14	19:44:30	7 44½	clock	moon		west	distance	10 51½	deg		star	ſiniſtro pede Erichtonij					Veſperi; "Diſt. ☾ a ſiniſt. pede Erichtonij"; "in occid. limbo" (l.250)
+bookXIII_moon_1597_pp79-82.md	254	1597-03-14	19:44:30	7 44½	clock	star	Can. maior	center	hour_angle	23 46	deg	W							Veſperi; column "Can. maior occid."
+bookXIII_moon_1597_pp79-82.md	255	1597-03-14	19:47	7 47	clock	moon		west	distance	10 54	deg		star	ſiniſtro pede Erichtonij					Veſperi; "Diſt. ☾ a ſiniſt. pede Erichtonij"; "in occid. limbo" (l.250)
+bookXIII_moon_1597_pp79-82.md	255	1597-03-14	19:47	7 47	clock	moon		upper	decl	28 16⅓	deg								Veſperi; N/S not printed; first value under the 'ſup. inf.' header (upper)
+bookXIII_moon_1597_pp79-82.md	255	1597-03-14	19:47	7 47	clock	moon		lower	decl	27 42½	deg								Veſperi; N/S not printed; second value under the 'ſup. inf.' header (lower)
+bookXIII_moon_1597_pp79-82.md	255	1597-03-14	19:47	7 47	clock	star	Can. maior	center	hour_angle	24 16	deg	W							Veſperi; column "Can. maior occid."
+bookXIII_moon_1597_pp79-82.md	261	1597-03-14	19:50:50	7 50⅚	clock	moon		west	distance	27 0½	deg		star	infer. Capite ♊					Veſperi; "Viceverſa ab infer. Capite ♊ capiebatur occidentalis limbus ☾" (l.257)
+bookXIII_moon_1597_pp79-82.md	261	1597-03-14	19:50:50	7 50⅚	clock	star	Can. maior	center	hour_angle	25 0	deg	W							Veſperi; column "Can. maior occid."
+bookXIII_moon_1597_pp79-82.md	262	1597-03-14	19:55:10	7 55⅙	clock	moon		west	distance	27 0	deg		star	infer. Capite ♊					Veſperi; "Viceverſa ab infer. Capite ♊ capiebatur occidentalis limbus ☾" (l.257)
+bookXIII_moon_1597_pp79-82.md	262	1597-03-14	19:55:10	7 55⅙	clock	moon		upper	decl	28 16	deg								Veſperi; N/S not printed; first value under the 'ſup. inf.' header (upper)
+bookXIII_moon_1597_pp79-82.md	262	1597-03-14	19:55:10	7 55⅙	clock	moon		lower	decl	27 43	deg								Veſperi; N/S not printed; second value under the 'ſup. inf.' header (lower)
+bookXIII_moon_1597_pp79-82.md	262	1597-03-14	19:55:10	7 55⅙	clock	star	Can. maior	center	hour_angle	25 50	deg	W							Veſperi; column "Can. maior occid."
+bookXIII_moon_1597_pp79-82.md	276	1597-03-15	17:07:30	5 7½	clock	moon		west	distance	86 32	deg		sun						P. M. (heading); "Diſt. occ. limbi ☾ a ☉"; the Sun's limb not printed
+bookXIII_moon_1597_pp79-82.md	276	1597-03-15	17:07:30	5 7½	clock	moon		upper	decl	28 33	deg								P. M. (heading); N/S not printed; first value under the 'ſup./inf.' header (upper)
+bookXIII_moon_1597_pp79-82.md	276	1597-03-15	17:07:30	5 7½	clock	moon		lower	decl	28 4½	deg								P. M. (heading); N/S not printed; second value under the 'ſup./inf.' header (lower)
+bookXIII_moon_1597_pp79-82.md	277	1597-03-15	17:10:30	5 10½	clock	moon		west	distance	86 31½	deg		sun						P. M. (heading); "Diſt. occ. limbi ☾ a ☉"; the Sun's limb not printed
+bookXIII_moon_1597_pp79-82.md	278	1597-03-15	17:13:10	5 13⅙	clock	moon		west	distance	86 32	deg		sun						P. M. (heading); "Diſt. occ. limbi ☾ a ☉"; the Sun's limb not printed
+bookXIII_moon_1597_pp79-82.md	278	1597-03-15	17:13:10	5 13⅙	clock	sun		center	alt	9 47	deg								P. M. (heading); "Altit. ☉"
+bookXIII_moon_1597_pp79-82.md	278	1597-03-15	17:13:10	5 13⅙	clock	sun		center	hour_angle	76 1	deg								P. M. (heading); "☉ in aequatore"; side not printed
+bookXIII_moon_1597_pp79-82.md	279	1597-03-15	17:17:20	5 17⅓	clock	moon		west	distance	86 30½	deg		sun						P. M. (heading); "Diſt. occ. limbi ☾ a ☉"; the Sun's limb not printed
+bookXIII_moon_1597_pp79-82.md	279	1597-03-15	17:17:20	5 17⅓	clock	moon		center	decl	28 34	deg								P. M. (heading); N/S not printed; single declination under the 'ſup./inf.' header: limb not determinable from the layout (point left unstated)
+bookXIII_moon_1597_pp79-82.md	279	1597-03-15	17:17:20	5 17⅓	clock	sun		center	alt	9 10	deg								P. M. (heading); "Altit. ☉"
+bookXIII_moon_1597_pp79-82.md	279	1597-03-15	17:17:20	5 17⅓	clock	sun		center	hour_angle	76 54	deg								P. M. (heading); "☉ in aequatore"; side not printed
+bookXIII_moon_1597_pp79-82.md	280	1597-03-15	17:26?	5 26?	clock	moon		upper	decl	28 32	deg								P. M. (heading); N/S not printed; first value under the 'ſup./inf.' header (upper); raw time fraction damaged: '?' kept
+bookXIII_moon_1597_pp79-82.md	280	1597-03-15	17:26?	5 26?	clock	moon		lower	decl	28 7	deg								P. M. (heading); N/S not printed; second value under the 'ſup./inf.' header (lower); raw time fraction damaged: '?' kept
+bookXIII_moon_1597_pp79-82.md	280	1597-03-15	17:26?	5 26?	clock	sun		center	alt	8 3	deg								P. M. (heading); "Altit. ☉"; raw time fraction damaged: '?' kept
+bookXIII_moon_1597_pp79-82.md	280	1597-03-15	17:26?	5 26?	clock	sun		center	hour_angle	78 37	deg								P. M. (heading); "☉ in aequatore"; side not printed; raw time fraction damaged: '?' kept
+bookXIII_moon_1597_pp79-82.md	281	1597-03-15	17:54	5 54	clock	sun		center	alt	5 30	deg								P. M. (heading); "Altit. ☉"
+bookXIII_moon_1597_pp79-82.md	281	1597-03-15	17:54	5 54	clock	sun		center	hour_angle	83 52	deg								P. M. (heading); "☉ in aequatore"; side not printed
+bookXIII_moon_1597_pp79-82.md	282	1597-03-15	18:03	6 3	clock	sun		center	alt	4 40	deg								P. M. (heading); "Altit. ☉"
+bookXIII_moon_1597_pp79-82.md	282	1597-03-15	18:03	6 3	clock	sun		center	hour_angle	85 21	deg								P. M. (heading); "☉ in aequatore"; side not printed
+bookXIII_moon_1597_pp79-82.md	283	1597-03-15	18:14	6 14	clock	sun		center	alt	3¼	deg								P. M. (heading); "Altit. ☉"; 3¼ by source revision text/provenance/hven/revisions/1597-solar-altitude-quarter (was transcribed 3½; confirmed by the original transcriber)
+bookXIII_moon_1597_pp79-82.md	283	1597-03-15	18:14	6 14	clock	sun		center	hour_angle	87 31	deg								P. M. (heading); "☉ in aequatore"; side not printed
+bookXIII_moon_1597_pp79-82.md	285	1597-03-15	18:14	6 14	clock	moon		west	transit_time	6 14	time								"Tranſijt occid. limbus ☾ per Meridianum"
+bookXIII_moon_1597_pp79-82.md	289	1597-03-15				moon		upper	alt_merid	62 36¾	deg					Chalyb.			"ſuper." column; at the transit of l.285; untimed meridian reading
+bookXIII_moon_1597_pp79-82.md	289	1597-03-15				moon		lower	alt_merid	62 8 0	deg					Chalyb.			"infer." column; at the transit of l.285; untimed meridian reading
+bookXIII_moon_1597_pp79-82.md	290	1597-03-15				moon		upper	alt_merid	62 37⅔	deg					Volub.			"ſuper." column; at the transit of l.285; untimed meridian reading
+bookXIII_moon_1597_pp79-82.md	290	1597-03-15				moon		lower	alt_merid	62 9½	deg					Volub.			"infer." column; at the transit of l.285; untimed meridian reading
+bookXIII_moon_1597_pp79-82.md	294	1597-03-15				moon		center	decl	28 33	deg								"Decl. ☾" after the transit (untimed); limb and N/S not printed
+bookXIII_moon_1597_pp79-82.md	295	1597-03-15				moon		center	decl	28 5	deg								second value; limb and N/S not printed; untimed
+bookXIII_moon_1597_pp79-82.md	299	1597-03-15	18:42:30	6 42½	clock	moon		center	alt	62 24⅙	deg					Volub.			P. M.; first of two stacked values; limb not printed
+bookXIII_moon_1597_pp79-82.md	299	1597-03-15	18:42:30	6 42½	clock	moon		center	alt	61 55	deg					Volub.			P. M.; second of two stacked values; limb not printed
+bookXIII_moon_1597_pp79-82.md	299	1597-03-15	18:42:30	6 42½	clock	moon		center	azimuth	10°	deg							in Vol.	P. M.; "10° in Vol.": side and limb not printed
+bookXIII_moon_1597_pp79-82.md	299	1597-03-15	18:42:30	6 42½	clock	moon		center	decl	28 32	deg								P. M.; N/S not printed; first of two stacked values; limb not printed; second declination's fraction damaged: '?' kept
+bookXIII_moon_1597_pp79-82.md	299	1597-03-15	18:42:30	6 42½	clock	moon		center	decl	28 9?	deg								P. M.; N/S not printed; second of two stacked values; limb not printed; second declination's fraction damaged: '?' kept
+bookXIII_moon_1597_pp79-82.md	311	1597-03-15	19:26	7 26	clock	moon		west	distance	50 18½	deg		jupiter						P. M.; "Poſtea obſeruabatur ☾ a Ioue" (l.307); "Diſt. occid. limbi ☾ a ♃"; corr. 6 43 printed beside (Tycho's corrected time, source-only)
+bookXIII_moon_1597_pp79-82.md	311	1597-03-15	19:26	7 26	clock	jupiter		center	alt	25 40	deg								P. M.; "Poſtea obſeruabatur ☾ a Ioue" (l.307); "Altit. ♃"; corr. 6 43 printed beside (Tycho's corrected time, source-only)
+bookXIII_moon_1597_pp79-82.md	311	1597-03-15	19:26	7 26	clock	star	Can. mai.	center	hour_angle	8 48	deg	W							P. M.; "Poſtea obſeruabatur ☾ a Ioue" (l.307); column "Can. mai. occid."; corr. 6 43 printed beside (Tycho's corrected time, source-only)
+bookXIII_moon_1597_pp79-82.md	312	1597-03-15	19:30	7 30	clock	moon		west	distance	50 21	deg		jupiter						P. M.; "Poſtea obſeruabatur ☾ a Ioue" (l.307); "Diſt. occid. limbi ☾ a ♃"; corr. 6 46 printed beside (Tycho's corrected time, source-only)
+bookXIII_moon_1597_pp79-82.md	312	1597-03-15	19:30	7 30	clock	jupiter		center	alt	25 0	deg								P. M.; "Poſtea obſeruabatur ☾ a Ioue" (l.307); "Altit. ♃"; corr. 6 46 printed beside (Tycho's corrected time, source-only)
+bookXIII_moon_1597_pp79-82.md	312	1597-03-15	19:30	7 30	clock	star	Can. mai.	center	hour_angle	9 36	deg	W							P. M.; "Poſtea obſeruabatur ☾ a Ioue" (l.307); column "Can. mai. occid."; corr. 6 46 printed beside (Tycho's corrected time, source-only)
+bookXIII_moon_1597_pp79-82.md	316	1597-03-15	19:34:10	7 34⅙	clock	moon		west	distance	50 21⅔	deg		jupiter						P. M.; "Diſt. occid. limbi ☾ a ♃"
+bookXIII_moon_1597_pp79-82.md	316	1597-03-15	19:34:10	7 34⅙	clock	moon		center	decl	28 4½	deg								P. M.; N/S not printed; first of two stacked values; limb not printed
+bookXIII_moon_1597_pp79-82.md	316	1597-03-15	19:34:10	7 34⅙	clock	moon		center	decl	28 33½	deg								P. M.; N/S not printed; second of two stacked values; limb not printed
+bookXIII_moon_1597_pp79-82.md	316	1597-03-15	19:34:10	7 34⅙	clock	jupiter		center	alt	24 35	deg								P. M.; "Altit. ♃"
+bookXIII_moon_1597_pp79-82.md	316	1597-03-15	19:34:10	7 34⅙	clock	star	Can. min.	center	hour_angle	2 24	deg	E							P. M.; column "Can. min. or."
+bookXIII_moon_1597_pp79-82.md	322	1597-03-15	19:37:10	7 37⅙	clock	moon		west	distance	15 31½	deg		star	inf. Cap. ♊					P. M.; "Viceverſa ab inf. Cap. ♊" (l.318); column "Diſt. occid. limbi ☾"
+bookXIII_moon_1597_pp79-82.md	322	1597-03-15	19:37:10	7 37⅙	clock	star	Can. min.	center	hour_angle	1 28	deg	E							P. M.; column "Can. min. or."
+bookXIII_moon_1597_pp79-82.md	323	1597-03-15	19:40:50	7 40⅚	clock	moon		west	distance	15 29⅓	deg		star	inf. Cap. ♊					P. M.; "Viceverſa ab inf. Cap. ♊" (l.318); column "Diſt. occid. limbi ☾"
+bookXIII_moon_1597_pp79-82.md	323	1597-03-15	19:40:50	7 40⅚	clock	moon		center	decl	28 5	deg								P. M.; N/S not printed; first of two stacked values; limb not printed
+bookXIII_moon_1597_pp79-82.md	323	1597-03-15	19:40:50	7 40⅚	clock	moon		center	decl	28 33½	deg								P. M.; N/S not printed; second of two stacked values; limb not printed
+bookXIII_moon_1597_pp79-82.md	323	1597-03-15	19:40:50	7 40⅚	clock	star	Can. min.	center	hour_angle	0 40	deg	E							P. M.; column "Can. min. or."
+bookXIII_moon_1597_pp79-82.md	324	1597-03-15	19:43:30	7 43½	clock	moon		west	distance	15 29	deg		star	inf. Cap. ♊					P. M.; "Viceverſa ab inf. Cap. ♊" (l.318); column "Diſt. occid. limbi ☾"
+bookXIII_moon_1597_pp79-82.md	324	1597-03-15	19:43:30	7 43½	clock	star	Can. min.	center	hour_angle	0 8	deg	E							P. M.; column "Can. min. or."

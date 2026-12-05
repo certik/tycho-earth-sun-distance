@@ -1,0 +1,77 @@
+file	line	date	time	time_raw	time_kind	body	name	point	quantity	value_raw	unit	dir	ref_body	ref_name	ref_point	instrument	pinnule	remark	note
+bookXII_moon_1592_pp188-211.md	1864	1592-08-21	06:11:45	6 11¾	clock	moon		center	azimuth	22 0	deg	E							Moon E of meridian (approaching meridian, transit 7 5); limb not printed; clock ~6 min fast (l.1975: 6 18½ -> 6 12 15 corr.)
+bookXII_moon_1592_pp188-211.md	1865	1592-08-21	06:11:45	6 11¾	clock	moon		lower	alt	55 15⅔	deg								limb by value (smaller alt = lower); clock ~6 min fast (l.1975: 6 18½ -> 6 12 15 corr.)
+bookXII_moon_1592_pp188-211.md	1866	1592-08-21	06:11:45	6 11¾	clock	moon		upper	alt	55 45⅔	deg								limb by value (larger alt = upper); clock ~6 min fast (l.1975: 6 18½ -> 6 12 15 corr.)
+bookXII_moon_1592_pp188-211.md	1864	1592-08-21	06:11:45	6 11¾	clock	moon		lower	decl	22 36⅓	deg	N				Armill.			printed inf.; dir N from Tycho reduction (l.1999 Declinatio ☾ viſa B.); clock ~6 min fast (l.1975: 6 18½ -> 6 12 15 corr.)
+bookXII_moon_1592_pp188-211.md	1865	1592-08-21	06:11:45	6 11¾	clock	moon		upper	decl	23 6	deg	N				Armill.			printed ſup.; dir N from Tycho reduction (l.1999 Declinatio ☾ viſa B.); clock ~6 min fast (l.1975: 6 18½ -> 6 12 15 corr.)
+bookXII_moon_1592_pp188-211.md	1867	1592-08-21	06:18:30	6 18½	clock	sun		center	azimuth	92 19	deg	E							Sun E (MANE; "Diſt. ☉ orient."); clock ~6 min fast (l.1975: 6 18½ -> 6 12 15 corr.)
+bookXII_moon_1592_pp188-211.md	1868	1592-08-21	06:18:30	6 18½	clock	sun		center	alt	8 55	deg								clock ~6 min fast (l.1975: 6 18½ -> 6 12 15 corr.)
+bookXII_moon_1592_pp188-211.md	1868	1592-08-21	06:18:30	6 18½	clock	sun		center	hour_angle	86 54	deg	E				Armill.			"Diſt. ☉ orient."; clock ~6 min fast (l.1975: 6 18½ -> 6 12 15 corr.)
+bookXII_moon_1592_pp188-211.md	1869	1592-08-21	06:20:45	6 20¾	clock	sun		center	azimuth	91 49	deg	E							Sun E (MANE; "Diſt. ☉ orient."); clock ~6 min fast (l.1975: 6 18½ -> 6 12 15 corr.)
+bookXII_moon_1592_pp188-211.md	1870	1592-08-21	06:20:45	6 20¾	clock	sun		center	alt	9 16	deg								clock ~6 min fast (l.1975: 6 18½ -> 6 12 15 corr.)
+bookXII_moon_1592_pp188-211.md	1869	1592-08-21	06:20:45	6 20¾	clock	sun		center	hour_angle	86 18	deg	E				Armill.			"Diſt. ☉ orient."; clock ~6 min fast (l.1975: 6 18½ -> 6 12 15 corr.)
+bookXII_moon_1592_pp188-211.md	1880	1592-08-21	06:26:40	6 26⅔	clock	moon		center	azimuth	15 55	deg	E							Moon E of meridian (approaching meridian, transit 7 5); limb not printed; clock ~6 min fast (l.1975: 6 18½ -> 6 12 15 corr.)
+bookXII_moon_1592_pp188-211.md	1880	1592-08-21	06:26:40	6 26⅔	clock	moon		lower	alt	55 55⅔	deg								limb by value (smaller alt = lower); clock ~6 min fast (l.1975: 6 18½ -> 6 12 15 corr.)
+bookXII_moon_1592_pp188-211.md	1881	1592-08-21	06:26:40	6 26⅔	clock	moon		upper	alt	56 27⅓	deg								limb by value (larger alt = upper); clock ~6 min fast (l.1975: 6 18½ -> 6 12 15 corr.)
+bookXII_moon_1592_pp188-211.md	1880	1592-08-21	06:26:40	6 26⅔	clock	moon		upper	decl	23 7¾	deg	N				Armill.			limb by value (N decl: larger = upper, cf. l.1864-65); dir N from Tycho reduction (l.1999 Declinatio ☾ viſa B.); clock ~6 min fast (l.1975: 6 18½ -> 6 12 15 corr.)
+bookXII_moon_1592_pp188-211.md	1881	1592-08-21	06:26:40	6 26⅔	clock	moon		lower	decl	22 37	deg	N				Armill.			limb by value (N decl: smaller = lower); dir N from Tycho reduction (l.1999 Declinatio ☾ viſa B.); clock ~6 min fast (l.1975: 6 18½ -> 6 12 15 corr.)
+bookXII_moon_1592_pp188-211.md	1882	1592-08-21	06:32:00	6 32 0	clock	moon		center	azimuth	13 43	deg	E							Moon E of meridian (approaching meridian, transit 7 5); limb not printed; clock ~6 min fast (l.1975: 6 18½ -> 6 12 15 corr.)
+bookXII_moon_1592_pp188-211.md	1882	1592-08-21	06:32:00	6 32 0	clock	moon		lower	alt	56 3	deg								limb by value (smaller alt = lower); clock ~6 min fast (l.1975: 6 18½ -> 6 12 15 corr.)
+bookXII_moon_1592_pp188-211.md	1883	1592-08-21	06:32:00	6 32 0	clock	moon		upper	alt	56 33	deg								limb by value (larger alt = upper); clock ~6 min fast (l.1975: 6 18½ -> 6 12 15 corr.)
+bookXII_moon_1592_pp188-211.md	1882	1592-08-21	06:32:00	6 32 0	clock	moon		upper	decl	23 7	deg	N				Armill.		fere	limb by value (N decl: larger = upper, cf. l.1864-65); dir N from Tycho reduction (l.1999 Declinatio ☾ viſa B.); clock ~6 min fast (l.1975: 6 18½ -> 6 12 15 corr.)
+bookXII_moon_1592_pp188-211.md	1883	1592-08-21	06:32:00	6 32 0	clock	moon		lower	decl	22 37⅓	deg	N				Armill.			limb by value (N decl: smaller = lower); dir N from Tycho reduction (l.1999 Declinatio ☾ viſa B.); clock ~6 min fast (l.1975: 6 18½ -> 6 12 15 corr.)
+bookXII_moon_1592_pp188-211.md	1884	1592-08-21	06:38:50	6 38⅚	clock	moon		center	azimuth	10 54	deg	E							Moon E of meridian (approaching meridian, transit 7 5); limb not printed; clock ~6 min fast (l.1975: 6 18½ -> 6 12 15 corr.)
+bookXII_moon_1592_pp188-211.md	1884	1592-08-21	06:38:50	6 38⅚	clock	moon		lower	alt	56 21½	deg								limb by value (smaller alt = lower); clock ~6 min fast (l.1975: 6 18½ -> 6 12 15 corr.)
+bookXII_moon_1592_pp188-211.md	1885	1592-08-21	06:38:50	6 38⅚	clock	moon		upper	alt	56 53⅓	deg								limb by value (larger alt = upper); clock ~6 min fast (l.1975: 6 18½ -> 6 12 15 corr.)
+bookXII_moon_1592_pp188-211.md	1884	1592-08-21	06:38:50	6 38⅚	clock	moon		upper	decl	23 7½	deg	N				Armill.		bona	limb by value (N decl: larger = upper, cf. l.1864-65); dir N from Tycho reduction (l.1999 Declinatio ☾ viſa B.); clock ~6 min fast (l.1975: 6 18½ -> 6 12 15 corr.)
+bookXII_moon_1592_pp188-211.md	1885	1592-08-21	06:38:50	6 38⅚	clock	moon		lower	decl	22 38	deg	N				Armill.			limb by value (N decl: smaller = lower); dir N from Tycho reduction (l.1999 Declinatio ☾ viſa B.); clock ~6 min fast (l.1975: 6 18½ -> 6 12 15 corr.)
+bookXII_moon_1592_pp188-211.md	1897	1592-08-21	06:40:45	6 40¾ corr.	corr	moon		center	azimuth	7 58	deg	E							clock 06:45:45; Moon E of meridian (approaching meridian, transit 7 5); limb not printed
+bookXII_moon_1592_pp188-211.md	1897	1592-08-21	06:40:45	6 40¾ corr.	corr	moon		lower	alt	56 29	deg								clock 06:45:45; limb by value (smaller alt = lower)
+bookXII_moon_1592_pp188-211.md	1898	1592-08-21	06:40:45	6 40¾ corr.	corr	moon		upper	alt	56 53	deg								clock 06:45:45; limb by value (larger alt = upper)
+bookXII_moon_1592_pp188-211.md	1897	1592-08-21	06:40:45	6 40¾ corr.	corr	moon		upper	decl	23 8⅙	deg	N				Armill.			clock 06:45:45; limb by value (N decl: larger = upper); dir N from Tycho reduction (l.1999 Declinatio ☾ viſa B.)
+bookXII_moon_1592_pp188-211.md	1898	1592-08-21	06:40:45	6 40¾ corr.	corr	moon		lower	decl	22 39	deg	N				Armill.			clock 06:45:45; limb by value (N decl: smaller = lower); dir N from Tycho reduction (l.1999 Declinatio ☾ viſa B.)
+bookXII_moon_1592_pp188-211.md	1897	1592-08-21	06:40:45	6 40¾ corr.	corr	sun		center	hour_angle	79 48½	deg	E				Armill.			clock 06:45:45; "☉ in æquat."; E from MANE (all other Sun hour angles this morning "orient.")
+bookXII_moon_1592_pp188-211.md	1904	1592-08-21	06:47:40	6 47 40 corr.	corr	moon		center	azimuth	5 4	deg	E							clock 06:53:00; Moon E of meridian (approaching meridian, transit 7 5); limb not printed
+bookXII_moon_1592_pp188-211.md	1904	1592-08-21	06:47:40	6 47 40 corr.	corr	moon		lower	alt	56 49½	deg								clock 06:53:00; limb by value (smaller alt = lower)
+bookXII_moon_1592_pp188-211.md	1905	1592-08-21	06:47:40	6 47 40 corr.	corr	moon		upper	alt	57 7⅔	deg								clock 06:53:00; limb by value (larger alt = upper)
+bookXII_moon_1592_pp188-211.md	1904	1592-08-21	06:47:40	6 47 40 corr.	corr	moon		upper	decl	23 9	deg	N				Armill.			clock 06:53:00; limb by value (N decl: larger = upper); dir N from Tycho reduction (l.1999 Declinatio ☾ viſa B.)
+bookXII_moon_1592_pp188-211.md	1905	1592-08-21	06:47:40	6 47 40 corr.	corr	moon		lower	decl	22 40	deg	N				Armill.			clock 06:53:00; limb by value (N decl: smaller = lower); dir N from Tycho reduction (l.1999 Declinatio ☾ viſa B.)
+bookXII_moon_1592_pp188-211.md	1904	1592-08-21	06:47:40	6 47 40 corr.	corr	sun		center	hour_angle	78 4	deg	E				Armill.			clock 06:53:00; "☉ in æquat."; E from MANE (all other Sun hour angles this morning "orient."); column header from l.1895
+bookXII_moon_1592_pp188-211.md	1909	1592-08-21	07:04:20	7 4 20	clock	moon		center	transit_time	7 4 20	time								"Tranſibant cornua ☾ per meridianum" (horns); l.1984 gives corrected centre transit H. 6 59 0
+bookXII_moon_1592_pp188-211.md	1911	1592-08-21	07:05:20	7 5 20	clock	moon		east	transit_time	7 5 20	time								"Tranſiuit orient. limb. per mer."
+bookXII_moon_1592_pp188-211.md	1913	1592-08-21	07:05:20	7 5 20	clock	moon		upper	alt_merid	57 13½	deg					Volub.			at transit of orient. limb
+bookXII_moon_1592_pp188-211.md	1914	1592-08-21	07:05:20	7 5 20	clock	moon		upper	alt_merid	57 14	deg					Chalyb.			at transit of orient. limb
+bookXII_moon_1592_pp188-211.md	1915	1592-08-21	07:05:20	7 5 20	clock	moon		lower	alt_merid	56 43⅓	deg					Volub.			at transit of orient. limb
+bookXII_moon_1592_pp188-211.md	1916	1592-08-21	07:05:20	7 5 20	clock	moon		lower	alt_merid	56 44	deg					Chalyb.			at transit of orient. limb
+bookXII_moon_1592_pp188-211.md	1917	1592-08-21	07:05:20	7 5 20	clock	moon		upper	decl	23 9½	deg	N				Armill.		vel ⅔	alternative reading 23 9⅔; dir N from Tycho reduction (l.1999 Declinatio ☾ viſa B.)
+bookXII_moon_1592_pp188-211.md	1918	1592-08-21	07:05:20	7 5 20	clock	moon		lower	decl	22 40½	deg	N				Armill.			dir N from Tycho reduction (l.1999 Declinatio ☾ viſa B.)
+bookXII_moon_1592_pp188-211.md	1925	1592-08-21	07:06:40	7 6⅔ corr.	corr	sun		center	azimuth	80 52	deg	E							clock 07:12:00; Sun E (MANE, "Diſt. æquat or.")
+bookXII_moon_1592_pp188-211.md	1925	1592-08-21	07:06:40	7 6⅔ corr.	corr	sun		center	alt	16 31	deg								clock 07:12:00
+bookXII_moon_1592_pp188-211.md	1925	1592-08-21	07:06:40	7 6⅔ corr.	corr	sun		center	hour_angle	73 28	deg	E				Armill.			clock 07:12:00; "Diſt. æquat or."
+bookXII_moon_1592_pp188-211.md	1927	1592-08-21	07:13:30	7 13 30	clock	sun		center	azimuth	80 32	deg	E							uncorrected (clock ~5-6 min fast, cf. braced corr. rows); Sun E (MANE, "Diſt. æquat or.")
+bookXII_moon_1592_pp188-211.md	1927	1592-08-21	07:13:30	7 13 30	clock	sun		center	alt	16 43	deg								uncorrected (clock ~5-6 min fast, cf. braced corr. rows)
+bookXII_moon_1592_pp188-211.md	1927	1592-08-21	07:13:30	7 13 30	clock	sun		center	hour_angle	72 52	deg	E				Armill.			uncorrected (clock ~5-6 min fast, cf. braced corr. rows); "Diſt. æquat or."
+bookXII_moon_1592_pp188-211.md	1928	1592-08-21	07:16:00	7 16 0	clock	sun		center	azimuth	79 58	deg	E							uncorrected (clock ~5-6 min fast, cf. braced corr. rows); Sun E (MANE, "Diſt. æquat or.")
+bookXII_moon_1592_pp188-211.md	1928	1592-08-21	07:16:00	7 16 0	clock	sun		center	alt	17 2	deg								uncorrected (clock ~5-6 min fast, cf. braced corr. rows)
+bookXII_moon_1592_pp188-211.md	1928	1592-08-21	07:16:00	7 16 0	clock	sun		center	hour_angle	72 14	deg	E				Armill.			uncorrected (clock ~5-6 min fast, cf. braced corr. rows); "Diſt. æquat or."
+bookXII_moon_1592_pp188-211.md	1929	1592-08-21	07:12:40	7 12 40 corr.	corr	sun		center	azimuth	79 38	deg	E							clock 07:17:30; Sun E (MANE, "Diſt. æquat or.")
+bookXII_moon_1592_pp188-211.md	1929	1592-08-21	07:12:40	7 12 40 corr.	corr	sun		center	alt	17 17	deg								clock 07:17:30
+bookXII_moon_1592_pp188-211.md	1929	1592-08-21	07:12:40	7 12 40 corr.	corr	sun		center	hour_angle	71 50	deg	E				Armill.			clock 07:17:30; "Diſt. æquat or."
+bookXII_moon_1592_pp188-211.md	1936	1592-08-21				sun		center	alt_merid	42 40 50	deg					Chalyb.			"☉ in meridie ſequente" (noon after the morning session)
+bookXII_moon_1592_pp188-211.md	1937	1592-08-21				sun		center	alt_merid	42 40	deg					Volub.			"☉ in meridie ſequente"
+bookXII_moon_1592_pp188-211.md	2099	1592-08-25				star	Roſtri Cygni	center	alt_merid	61 14¹¹⁄₁₂	deg					Chalyb.			
+bookXII_moon_1592_pp188-211.md	2099	1592-08-25				star	Roſtri Cygni	center	alt_merid	61 15¼	deg					Volub.			
+bookXII_moon_1592_pp188-211.md	2099	1592-08-25				star	Roſtri Cygni	center	decl	27 11½	deg					Armill.			"Pro Armillarum correctione"; dir not printed
+bookXII_moon_1592_pp188-211.md	2100	1592-08-25				star	Roſtri Cygni	center	decl	27 11	deg					Armill.			"Pro Armillarum correctione"; dir not printed
+bookXII_moon_1592_pp188-211.md	2101	1592-08-25				star	5 in ſuper. ala Vult.	center	alt_merid	43 46½	deg					Chalyb.			name printed over two lines (l.2101-2102)
+bookXII_moon_1592_pp188-211.md	2101	1592-08-25				star	5 in ſuper. ala Vult.	center	alt_merid	43 47⅔	deg					Volub.			name printed over two lines (l.2101-2102)
+bookXII_moon_1592_pp188-211.md	2101	1592-08-25				star	5 in ſuper. ala Vult.	center	decl	9 42⅔	deg					Armill.			name printed over two lines (l.2101-2102); "Pro Armillarum correctione"; dir not printed
+bookXII_moon_1592_pp188-211.md	2102	1592-08-25				star	5 in ſuper. ala Vult.	center	decl	9 43½	deg					Armill.			name printed over two lines (l.2101-2102); "Pro Armillarum correctione"; dir not printed
+bookXII_moon_1592_pp188-211.md	2103	1592-08-25				star	Lucidæ Vult.	center	alt_merid	41 57¼	deg					Chalyb.			
+bookXII_moon_1592_pp188-211.md	2103	1592-08-25				star	Lucidæ Vult.	center	alt_merid	41 58⅚	deg					Volub.			
+bookXII_moon_1592_pp188-211.md	2103	1592-08-25				star	Lucidæ Vult.	center	decl	7 52	deg					Armill.			"Pro Armillarum correctione"; dir not printed
+bookXII_moon_1592_pp188-211.md	2104	1592-08-25				star	Lucidæ Vult.	center	decl	7 52⅓	deg					Armill.			"Pro Armillarum correctione"; dir not printed
+bookXII_moon_1592_pp188-211.md	2105	1592-08-25				star	Capitis Delphini	center	alt_merid	48 48	deg					Chalyb.			name printed over two lines (l.2105-2106)
+bookXII_moon_1592_pp188-211.md	2105	1592-08-25				star	Capitis Delphini	center	alt_merid	48 48¹⁄₁₂	deg					Volub.			name printed over two lines (l.2105-2106)
+bookXII_moon_1592_pp188-211.md	2105	1592-08-25				star	Capitis Delphini	center	decl	14 44	deg					Armill.			name printed over two lines (l.2105-2106); "Pro Armillarum correctione"; dir not printed
+bookXII_moon_1592_pp188-211.md	2106	1592-08-25				star	Capitis Delphini	center	decl	14 43¼	deg					Armill.			name printed over two lines (l.2105-2106); "Pro Armillarum correctione"; dir not printed

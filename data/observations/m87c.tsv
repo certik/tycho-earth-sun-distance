@@ -1,0 +1,294 @@
+file	line	date	time	time_raw	time_kind	body	name	point	quantity	value_raw	unit	dir	ref_body	ref_name	ref_point	instrument	pinnule	remark	note
+bookXI_moon_1587_pp141-165.md	1580	1587-08-04	20:58:10	8 58⅙	clock	moon		west	transit_time	8 58⅙	time								"Tranſiuit occid. limb. ☾ Merid."
+bookXI_moon_1587_pp141-165.md	1582	1587-08-04	20:58:10	8 58⅙	clock	moon		upper	alt_merid	15 20½	deg					Volub.			ſuperius cornu
+bookXI_moon_1587_pp141-165.md	1583	1587-08-04	20:58:10	8 58⅙	clock	moon		lower	alt_merid	14 47½	deg					Volub.			inferius cornu
+bookXI_moon_1587_pp141-165.md	1584	1587-08-04	20:58:10	8 58⅙	clock	moon		center	diameter	0 33	deg					Volub.			
+bookXI_moon_1587_pp141-165.md	1585	1587-08-04	20:58:10	8 58⅙	clock	moon		upper	alt_merid	15 20	deg					Q. Tychon.			printed "Per Tychon."; ſuper. cornu
+bookXI_moon_1587_pp141-165.md	1586	1587-08-04	20:58:10	8 58⅙	clock	moon		lower	alt_merid	14 46½	deg					Q. Tychon.			printed "Per Tychon."; inferius cornu
+bookXI_moon_1587_pp141-165.md	1587	1587-08-04	20:58:10	8 58⅙	clock	moon		center	diameter	0 33½	deg					Q. Tychon.			printed "Per Tychon."
+bookXI_moon_1587_pp141-165.md	1588	1587-08-04	21:01	9 1	clock	moon		upper	decl	18 47½	deg	S				Armill.			printed "Au."
+bookXI_moon_1587_pp141-165.md	1589	1587-08-04	21:01	9 1	clock	moon		lower	decl	19 20	deg	S				Armill.			S: "Au." printed with the superior limb
+bookXI_moon_1587_pp141-165.md	1590	1587-08-04	21:01	9 1	clock	moon		center	diameter	0 32½	deg					Armill.			Diameter ☾ app. (from the declinations)
+bookXI_moon_1587_pp141-165.md	1598	1587-08-04	21:13	9 13	clock	moon		west	distance	36 57	deg		star	caput Ophiuchi	center	Sext. △			
+bookXI_moon_1587_pp141-165.md	1599	1587-08-04	21:14	9 14	clock	moon		west	distance	36 58	deg		star	caput Ophiuchi	center	Sext. △			
+bookXI_moon_1587_pp141-165.md	1600	1587-08-04	21:15	9 15	clock	moon		west	distance	36 59½	deg		star	caput Ophiuchi	center	Sext. △			
+bookXI_moon_1587_pp141-165.md	1601	1587-08-04	21:17	9 17	clock	moon		west	distance	50 15½	deg		star	Os Pegaſi	center	Sext. △			
+bookXI_moon_1587_pp141-165.md	1602	1587-08-04	21:18	9 18	clock	moon		west	distance	50 15¼	deg		star	Os Pegaſi	center	Sext. △			
+bookXI_moon_1587_pp141-165.md	1603	1587-08-04	21:20	9 20	clock	moon		west	distance	50 15	deg		star	Os Pegaſi	center	Sext. △			
+bookXI_moon_1587_pp141-165.md	1604	1587-08-04	21:21	9 21	clock	moon		west	distance	50 14½	deg		star	Os Pegaſi	center	Sext. △			
+bookXI_moon_1587_pp141-165.md	1605	1587-08-04	21:24	9 24	clock	moon		upper	decl	18 46	deg	S				Armill.			S: "Au." printed at 9 1 (same entry)
+bookXI_moon_1587_pp141-165.md	1606	1587-08-04	21:24	9 24	clock	moon		lower	decl	19 19	deg	S				Armill.			S: "Au." printed at 9 1 (same entry)
+bookXI_moon_1587_pp141-165.md	1618	1587-08-05	21:08:30	9 8½	clock	moon		upper	decl	17 35¾	deg	S				Armill.			printed "M."
+bookXI_moon_1587_pp141-165.md	1619	1587-08-05	21:09:15	9 9¼	clock	moon		lower	decl	18 8¾	deg	S				Armill.			S: "M." printed with the superior limb
+bookXI_moon_1587_pp141-165.md	1620	1587-08-05	21:09:15	9 9¼	clock	moon		center	diameter	0 33	deg					Armill.			unlabelled; difference of the two declinations
+bookXI_moon_1587_pp141-165.md	1626	1587-08-05	21:18:05	9 18 5	clock	moon		west	distance	45 15	deg		star	Caput Ophiuchi	center	Sext. Vet.			
+bookXI_moon_1587_pp141-165.md	1627	1587-08-05	21:19:10	9 19 10	clock	moon		west	distance	45 15½	deg		star	Caput Ophiuchi	center	Sext. Vet.			
+bookXI_moon_1587_pp141-165.md	1628	1587-08-05	21:20:20	9 20 20	clock	moon		west	distance	45 15⅔	deg		star	Caput Ophiuchi	center	Sext. Vet.			
+bookXI_moon_1587_pp141-165.md	1629	1587-08-05	21:25:15	9 25 15	clock	moon		west	distance	38 8¾	deg		star	Os Pegaſi	center	Sext. Vet.			
+bookXI_moon_1587_pp141-165.md	1630	1587-08-05	21:28:45	9 28 45	clock	moon		west	distance	38 8	deg		star	Os Pegaſi	center	Sext. Vet.			
+bookXI_moon_1587_pp141-165.md	1631	1587-08-05	21:31:00	9 31 0	clock	moon		west	distance	38 7¼	deg		star	Os Pegaſi	center	Sext. Vet.			
+bookXI_moon_1587_pp141-165.md	1632	1587-08-05	21:32	9 32	clock	moon		upper	decl	17 34¾	deg	S				Armill.			printed "A."
+bookXI_moon_1587_pp141-165.md	1633	1587-08-05	21:32	9 32	clock	moon		lower	decl	18 7¾	deg	S				Armill.			S: "A." printed with the superior limb
+bookXI_moon_1587_pp141-165.md	1634	1587-08-05	21:32	9 32	clock	moon		center	diameter	0 33	deg					Armill.			Diameter ☾ apparens (declinations)
+bookXI_moon_1587_pp141-165.md	1635	1587-08-05	21:48:18	9 48 18	clock	star	Luc. Vult.	center	transit_time	9 48 18	time								"Tranſiuit Luc. Vult. per Mer."
+bookXI_moon_1587_pp141-165.md	1636	1587-08-05	21:48:18	9 48 18	clock	star	Luc. Vult.	center	alt_merid	41 58	deg								instrument not printed
+bookXI_moon_1587_pp141-165.md	1637	1587-08-05	21:49:01	9 49 1	clock	moon		west	transit_time	9 49 1	time								"Tranſiuit ☾ occ. limb. per Merid."; 43 s after Vultur (Inquiſitio l.1786)
+bookXI_moon_1587_pp141-165.md	1639	1587-08-05	21:49:01	9 49 1	clock	moon		upper	alt_merid	16 32½	deg					Volub.			
+bookXI_moon_1587_pp141-165.md	1640	1587-08-05	21:49:01	9 49 1	clock	moon		lower	alt_merid	16 2	deg					Volub.			
+bookXI_moon_1587_pp141-165.md	1641	1587-08-05	21:49:01	9 49 1	clock	moon		center	diameter	0 30½	deg					Volub.			
+bookXI_moon_1587_pp141-165.md	1643	1587-08-05	21:49:01	9 49 1	clock	moon		upper	alt_merid	16 32½	deg					Q. Tychon.			
+bookXI_moon_1587_pp141-165.md	1644	1587-08-05	21:49:01	9 49 1	clock	moon		lower	alt_merid	15 59½	deg					Q. Tychon.			
+bookXI_moon_1587_pp141-165.md	1645	1587-08-05	21:49:01	9 49 1	clock	moon		center	diameter	0 33	deg					Q. Tychon.			
+bookXI_moon_1587_pp141-165.md	1647	1587-08-05	21:52:30	9 52½	clock	moon		upper	decl	17 33	deg	S				Armill.			Repetita declin.; S: "Au." printed with the inferior limb
+bookXI_moon_1587_pp141-165.md	1648	1587-08-05	21:52:30	9 52½	clock	moon		lower	decl	18 5½	deg	S				Armill.			printed "Au."
+bookXI_moon_1587_pp141-165.md	1650	1587-08-05	21:57:10	9 57 10	clock	moon		center	distance	37 56½	deg		star	Os Pegaſi	center	Sext. △			Repetita diſtantia "inter ☾ et Os Pegaſi"; limb not printed (earlier ones from the occ. limb); "per Sext. △" printed with the next value (l.1652)
+bookXI_moon_1587_pp141-165.md	1652	1587-08-05	21:59:20	9 59 20	clock	moon		center	distance	37 56	deg		star	Os Pegaſi	center	Sext. △			time on l.1651; limb not printed (earlier ones from the occ. limb)
+bookXI_moon_1587_pp141-165.md	1814	1587-08-17	03:59:45	3ᴴ59¾'	clock	moon		upper	decl	17 4	deg	N				Armill.			printed "Bor."; time on l.1813
+bookXI_moon_1587_pp141-165.md	1815	1587-08-17	03:59:45	3ᴴ59¾'	clock	moon		lower	decl	16 33½	deg	N				Armill.			N: "Bor." printed at 3 59¾ (same entry)
+bookXI_moon_1587_pp141-165.md	1816	1587-08-17	03:59:45	3ᴴ59¾'	clock	moon		center	diameter	0 30½	deg					Armill.			Diameter apparens (declinations)
+bookXI_moon_1587_pp141-165.md	1818	1587-08-17	04:04	4 4	clock	moon		east	distance	9 4½	deg		star	Aldeb.	center	Sext.			time on l.1817; instrument printed "per Sextantem" (l.1819)
+bookXI_moon_1587_pp141-165.md	1819	1587-08-17	04:06	4 6	clock	moon		east	distance	9 6	deg		star	Aldeb.	center	Sext.			printed "per Sextantem"
+bookXI_moon_1587_pp141-165.md	1820	1587-08-17	04:07	4 7	clock	moon		east	distance	9 6⅔	deg		star	Aldeb.	center	Sext.			Eadem diſt. repetita
+bookXI_moon_1587_pp141-165.md	1822	1587-08-17	04:10	4 10	clock	moon		upper	decl	17 6	deg	N				Armill.			ſuper. cornu; N: "Bor." printed at 3 59¾ (same entry)
+bookXI_moon_1587_pp141-165.md	1823	1587-08-17	04:11	4 11	clock	moon		lower	decl	16 35	deg	N				Armill.			N: "Bor." printed at 3 59¾ (same entry)
+bookXI_moon_1587_pp141-165.md	1825	1587-08-17	04:11		approx	moon		upper	alt	43½	deg								"Altit. ſuper. cornu ☾ iuxta hæc tempora" (4 10–4 11); time approximate; instrument not printed
+bookXI_moon_1587_pp141-165.md	1827	1587-08-17	04:16:30	4 16½	clock	moon		upper	decl	17 6½	deg	N				Armill.			N: "Bor." printed at 3 59¾ (same entry)
+bookXI_moon_1587_pp141-165.md	1828	1587-08-17	04:17	4 17	clock	moon		lower	decl	16 35½	deg	N				Armill.			N: "Bor." printed at 3 59¾ (same entry)
+bookXI_moon_1587_pp141-165.md	1834	1587-08-17	04:17		approx	moon		upper	alt	44⅙	deg								"Fuit tunc Alt. ſuper. cornu" after the 4 17 declination; time approximate
+bookXI_moon_1587_pp141-165.md	1839	1587-08-17	04:21	4 21	clock	moon		east	distance	9 10½	deg		star	Aldeb.	center	Sext.			instrument as at 4 4 ("per Sextantem"); aurora light hindered (l.1843)
+bookXI_moon_1587_pp141-165.md	1840	1587-08-17	04:22:30	4 22½	clock	moon		east	distance	9 12	deg		star	Aldeb.	center	Sext.			instrument as at 4 4 ("per Sextantem"); aurora light hindered (l.1843)
+bookXI_moon_1587_pp141-165.md	1841	1587-08-17	04:24:30	4 24½	clock	moon		east	distance	9 14	deg		star	Aldeb.	center	Sext.			instrument as at 4 4 ("per Sextantem"); aurora light hindered (l.1843)
+bookXI_moon_1587_pp141-165.md	1848	1587-08-17	04:27	4 27	clock	moon		upper	decl	17 6¾	deg	N				Armill.			N: "Bor." printed at 3 59¾ (same entry)
+bookXI_moon_1587_pp141-165.md	1849	1587-08-17	04:28	4 28	clock	moon		lower	decl	16 36	deg	N				Armill.			N: "Bor." printed at 3 59¾ (same entry)
+bookXI_moon_1587_pp141-165.md	1850	1587-08-17	04:28	4 28	clock	moon		center	diameter	0 30¾	deg					Armill.			unlabelled; difference of the declinations
+bookXI_moon_1587_pp141-165.md	1851	1587-08-17	04:28		approx	moon		upper	alt	45⅙	deg								"Fuit circa hæc tempora Alt. ſuper. cornu"; time approximate
+bookXI_moon_1587_pp141-165.md	1857	1587-08-17	06:02	6 2	clock	moon		upper	decl	17 12	deg	N				Armill.			ſuper. cornu; N: "Bor." printed at 3 59¾ (same entry)
+bookXI_moon_1587_pp141-165.md	1858	1587-08-17	06:02	6 2	clock	moon		lower	decl	16 40	deg	N				Armill.			N: "Bor." printed at 3 59¾ (same entry)
+bookXI_moon_1587_pp141-165.md	1859	1587-08-17	06:02	6 2	clock	moon		center	diameter	32	min					Armill.			unlabelled; difference of the declinations
+bookXI_moon_1587_pp141-165.md	1860	1587-08-17	06:04	6 4	clock	moon		upper	decl	17 12	deg	N				Armill.			N: "Bor." printed at 3 59¾ (same entry)
+bookXI_moon_1587_pp141-165.md	1861	1587-08-17	06:04	6 4	clock	moon		lower	decl	16 41	deg	N				Armill.			N: "Bor." printed at 3 59¾ (same entry)
+bookXI_moon_1587_pp141-165.md	1862	1587-08-17	06:04	6 4	clock	moon		center	diameter	0 31	deg					Armill.			unlabelled; difference of the declinations
+bookXI_moon_1587_pp141-165.md	1863	1587-08-17	06:04	6 4	clock	moon		upper	alt	51 0	deg								Altitudo ſuper. limbi, stacked under 6 4; instrument not printed
+bookXI_moon_1587_pp141-165.md	1867	1587-08-17	06:07:30	6 7½	clock	sun		center	hour_angle	87 26	deg	E				Armill.			"Diſt. ☉ a Mer. per æquat."; orient. not printed (A.M., values decrease with time; ☉ orient. in the like series of 18 Aug)
+bookXI_moon_1587_pp141-165.md	1867	1587-08-17	06:07:30	6 7½	clock	moon		east	ra_diff	81 48½	deg	W	sun		center	Armill.			"Diſt. orient. limb. ☾ et ☉" (equatorial: Inquiſitio l.2128 "Diſt. æquat."); W: Tycho subtracts it from the Sun's RA (l.2146)
+bookXI_moon_1587_pp141-165.md	1867	1587-08-17	06:07:30	6 7½	clock	moon		upper	alt	51¼	deg								printed "51¼ G."; "Fuit tunc Alt. ſup. cornu ☾"
+bookXI_moon_1587_pp141-165.md	1868	1587-08-17	06:09:20	6 9⅓	clock	moon		east	ra_diff	81 48	deg	W	sun		center	Armill.			"Diſt. orient. limb. ☾ et ☉" (equatorial: Inquiſitio l.2128 "Diſt. æquat."); W: Tycho subtracts it from the Sun's RA (l.2146)
+bookXI_moon_1587_pp141-165.md	1869	1587-08-17	06:10:15	6 10¼	clock	sun		center	hour_angle	86 45	deg	E				Armill.			"Diſt. ☉ a Mer. per æquat."; orient. not printed (A.M., values decrease with time; ☉ orient. in the like series of 18 Aug)
+bookXI_moon_1587_pp141-165.md	1869	1587-08-17	06:10:15	6 10¼	clock	moon		east	ra_diff	81 47	deg	W	sun		center	Armill.			"Diſt. orient. limb. ☾ et ☉" (equatorial: Inquiſitio l.2128 "Diſt. æquat."); W: Tycho subtracts it from the Sun's RA (l.2146)
+bookXI_moon_1587_pp141-165.md	1870	1587-08-17	06:11:45	6 11¾	clock	sun		center	hour_angle	86 20	deg	E				Armill.			"Diſt. ☉ a Mer. per æquat."; orient. not printed (A.M., values decrease with time; ☉ orient. in the like series of 18 Aug)
+bookXI_moon_1587_pp141-165.md	1870	1587-08-17	06:11:45	6 11¾	clock	moon		east	ra_diff	81 47	deg	W	sun		center	Armill.			"Diſt. orient. limb. ☾ et ☉" (equatorial: Inquiſitio l.2128 "Diſt. æquat."); W: Tycho subtracts it from the Sun's RA (l.2146)
+bookXI_moon_1587_pp141-165.md	1871	1587-08-17	06:13	6 13	clock	sun		center	hour_angle	86 0	deg	E				Armill.			"Diſt. ☉ a Mer. per æquat."; orient. not printed (A.M., values decrease with time; ☉ orient. in the like series of 18 Aug)
+bookXI_moon_1587_pp141-165.md	1871	1587-08-17	06:13	6 13	clock	moon		east	ra_diff	81 45¾	deg	W	sun		center	Armill.			"Diſt. orient. limb. ☾ et ☉" (equatorial: Inquiſitio l.2128 "Diſt. æquat."); W: Tycho subtracts it from the Sun's RA (l.2146)
+bookXI_moon_1587_pp141-165.md	1872	1587-08-17	06:14:40	6 14⅔	clock	sun		center	hour_angle	85 35	deg	E				Armill.			"Diſt. ☉ a Mer. per æquat."; orient. not printed (A.M., values decrease with time; ☉ orient. in the like series of 18 Aug)
+bookXI_moon_1587_pp141-165.md	1872	1587-08-17	06:14:40	6 14⅔	clock	moon		east	ra_diff	81 45	deg	W	sun		center	Armill.			"Diſt. orient. limb. ☾ et ☉" (equatorial: Inquiſitio l.2128 "Diſt. æquat."); W: Tycho subtracts it from the Sun's RA (l.2146)
+bookXI_moon_1587_pp141-165.md	1873	1587-08-17	06:15:40	6 15⅔	clock	sun		center	hour_angle	85 20	deg	E				Armill.			"Diſt. ☉ a Mer. per æquat."; orient. not printed (A.M., values decrease with time; ☉ orient. in the like series of 18 Aug)
+bookXI_moon_1587_pp141-165.md	1873	1587-08-17	06:15:40	6 15⅔	clock	moon		east	ra_diff	81 44½	deg	W	sun		center	Armill.			"Diſt. orient. limb. ☾ et ☉" (equatorial: Inquiſitio l.2128 "Diſt. æquat."); W: Tycho subtracts it from the Sun's RA (l.2146)
+bookXI_moon_1587_pp141-165.md	1877	1587-08-17	06:17	6 17	clock	moon		upper	decl	17 12½	deg	N				Armill.			N: "Bor." printed at 3 59¾ (same entry)
+bookXI_moon_1587_pp141-165.md	1878	1587-08-17	06:17	6 17	clock	moon		lower	decl	16 42	deg	N				Armill.			N: "Bor." printed at 3 59¾ (same entry)
+bookXI_moon_1587_pp141-165.md	1879	1587-08-17	06:17	6 17	clock	moon		center	diameter	30½	min					Armill.			unlabelled; difference of the declinations
+bookXI_moon_1587_pp141-165.md	1880	1587-08-17	06:12		approx	sun		center	alt	11¼	deg								"Nota. Alt. Solis iuxta has obſ." (6 7½–6 17); time approximate; instrument not printed; possibly estimated
+bookXI_moon_1587_pp141-165.md	1881	1587-08-17	06:12		approx	sun		center	decl	10 26¼	deg					Armill.			"Declin. ☉" under the Nota (iuxta has obſ.); time approximate; N/S not printed; possibly not observed
+bookXI_moon_1587_pp141-165.md	1882	1587-08-17	06:33:20	Hor. 6 M. 33 20"	corr	moon		east	transit_time	6 30 35	time								clock 06:30:35; corrected time printed l.1888 (from the Sun 8°20' beyond the 6-hour circle)
+bookXI_moon_1587_pp141-165.md	1884	1587-08-17	06:33:20	Hor. 6 M. 33 20"	corr	moon		upper	alt_merid	51 19¼	deg								clock 06:30:35; instrument not printed
+bookXI_moon_1587_pp141-165.md	1885	1587-08-17	06:33:20	Hor. 6 M. 33 20"	corr	moon		lower	alt_merid	50 49½	deg								clock 06:30:35; instrument not printed
+bookXI_moon_1587_pp141-165.md	1886	1587-08-17	06:33:20	Hor. 6 M. 33 20"	corr	moon		center	diameter	0 29¾	deg								clock 06:30:35; from the two meridian altitudes
+bookXI_moon_1587_pp141-165.md	1888	1587-08-17	06:30:35	6 30 35	clock	sun		center	other	8 M. 20	deg					Armill.			"☉ vltra 6 Horam in æquatore grad. 8 M. 20" at the Moon's transit = hour angle 81°40' E; gives corrected time 6 33 20
+bookXI_moon_1587_pp141-165.md	1903	1587-08-18	01:56:50	H. 1 56' 50"	clock	moon		upper	decl	17 45	deg	N				Armill.			ſuperioris cornu; Moon near the prime vertical east; N: Tycho's reduction "Declin. B." (l.2180); not printed here
+bookXI_moon_1587_pp141-165.md	1904	1587-08-18	01:59:15	1 59 15	clock	moon		lower	decl	17 12½	deg	N				Armill.			N: Tycho's reduction "Declin. B." (l.2180); not printed here
+bookXI_moon_1587_pp141-165.md	1909	1587-08-18	01:58:00	1 58 0	clock	moon		east	azimuth	89 0	deg	E							"Or. limb. ☾" (Nota l.1922: orientalis & impletus orbis); reckoning not printed: 90 0 at the prime vertical and values rise with time, so perhaps counted from the north
+bookXI_moon_1587_pp141-165.md	1909	1587-08-18	01:58:00	1 58 0	clock	moon		lower	alt	20 22¾	deg								inferior limb per Nota l.1922
+bookXI_moon_1587_pp141-165.md	1910	1587-08-18	02:00:50	2 0 50	clock	moon		east	azimuth	89 30	deg	E							"Or. limb. ☾" (Nota l.1922: orientalis & impletus orbis); reckoning not printed: 90 0 at the prime vertical and values rise with time, so perhaps counted from the north
+bookXI_moon_1587_pp141-165.md	1910	1587-08-18	02:00:50	2 0 50	clock	moon		lower	alt	20 44	deg								inferior limb per Nota l.1922
+bookXI_moon_1587_pp141-165.md	1911	1587-08-18	02:03:15	2 3 15	clock	moon		east	azimuth	90 0	deg	E							"Or. limb. ☾" (Nota l.1922: orientalis & impletus orbis); reckoning not printed: 90 0 at the prime vertical and values rise with time, so perhaps counted from the north
+bookXI_moon_1587_pp141-165.md	1911	1587-08-18	02:03:15	2 3 15	clock	moon		lower	alt	21 7	deg								inferior limb per Nota l.1922
+bookXI_moon_1587_pp141-165.md	1913	1587-08-18	02:02:45	2 2 45	clock	moon		lower	decl	17 12	deg	N				Armill.			N: Tycho's reduction "Declin. B." (l.2180); not printed here
+bookXI_moon_1587_pp141-165.md	1914	1587-08-18	02:05:15	2 5 15	clock	moon		upper	decl	17 48	deg	N				Armill.			N: Tycho's reduction "Declin. B." (l.2180); not printed here
+bookXI_moon_1587_pp141-165.md	1915	1587-08-18	02:05:45	2 5 45	clock	moon		east	azimuth	90 30	deg	E							"Or. limb. ☾" (Nota l.1922: orientalis & impletus orbis); reckoning not printed: 90 0 at the prime vertical and values rise with time, so perhaps counted from the north
+bookXI_moon_1587_pp141-165.md	1915	1587-08-18	02:05:45	2 5 45	clock	moon		lower	alt	21 28¼	deg								inferior limb per Nota l.1922
+bookXI_moon_1587_pp141-165.md	1916	1587-08-18	02:08:15	2 8 15	clock	moon		east	azimuth	91 0	deg	E							"Or. limb. ☾" (Nota l.1922: orientalis & impletus orbis); reckoning not printed: 90 0 at the prime vertical and values rise with time, so perhaps counted from the north
+bookXI_moon_1587_pp141-165.md	1916	1587-08-18	02:08:15	2 8 15	clock	moon		lower	alt	21 48⅔	deg								inferior limb per Nota l.1922
+bookXI_moon_1587_pp141-165.md	1917	1587-08-18	02:08:45	2 8 45	clock	moon		upper	decl	17 47	deg	N				Armill.		bonæ	"bonæ" bracketed with the next row; N: Tycho's reduction "Declin. B." (l.2180); not printed here
+bookXI_moon_1587_pp141-165.md	1918	1587-08-18	02:10:00	2 10 0	clock	moon		lower	decl	17 14½	deg	N				Armill.		bonæ	"bonæ" bracketed with the previous row; N: Tycho's reduction "Declin. B." (l.2180); not printed here
+bookXI_moon_1587_pp141-165.md	1919	1587-08-18	02:11	2 11	clock	moon		east	azimuth	92 0	deg	E							"Or. limb. ☾" (Nota l.1922: orientalis & impletus orbis); reckoning not printed: 90 0 at the prime vertical and values rise with time, so perhaps counted from the north
+bookXI_moon_1587_pp141-165.md	1919	1587-08-18	02:11	2 11	clock	moon		lower	alt	22 11¼	deg								Nota l.1922: at H. 2 M. 11 the first lower western horn tip was taken instead of the inferior limb (or this refers to the 2 12 "Primum cornu" row)
+bookXI_moon_1587_pp141-165.md	1920	1587-08-18	02:12	2 12	clock	moon		lower	alt	22 24¼	deg								"Primum cornu" = first lower western horn tip (Nota l.1922)
+bookXI_moon_1587_pp141-165.md	1926	1587-08-18	02:12	2 12	clock	moon		upper	decl	17 47¼	deg	N				Armill.			N: Tycho's reduction "Declin. B." (l.2180); not printed here
+bookXI_moon_1587_pp141-165.md	1927	1587-08-18	02:14:20	2 14⅓	clock	moon		lower	decl	17 14¾	deg	N				Armill.			N: Tycho's reduction "Declin. B." (l.2180); not printed here
+bookXI_moon_1587_pp141-165.md	1928	1587-08-18	02:19	2 19	clock	star	Calcis ♊	center	decl	22 40¼	deg					Armill.			
+bookXI_moon_1587_pp141-165.md	1929	1587-08-18	02:22:30	2 22½	clock	star	Calcis ♊	center	decl	22 40¼	deg					Armill.			star from l.1928
+bookXI_moon_1587_pp141-165.md	1930	1587-08-18	02:25	2 25	clock	moon		upper	decl	17 47	deg	N				Armill.			N: Tycho's reduction "Declin. B." (l.2180); not printed here
+bookXI_moon_1587_pp141-165.md	1931	1587-08-18	02:25	2 25	clock	moon		lower	decl	17 15½	deg	N				Armill.			N: Tycho's reduction "Declin. B." (l.2180); not printed here
+bookXI_moon_1587_pp141-165.md	1932	1587-08-18	02:25	2 25	clock	moon		lower	alt	24⅙	deg								"Alt. inferioris limbi ☾", stacked under 2 25
+bookXI_moon_1587_pp141-165.md	1933	1587-08-18	02:30	2 30	clock	star	Luc. ped. ♊	center	decl	16 42¾	deg					Armill.			
+bookXI_moon_1587_pp141-165.md	1934	1587-08-18	02:32:07	2 32 7	clock	star	Luc. ped. ♊	center	decl	16 43	deg					Armill.			star from l.1933
+bookXI_moon_1587_pp141-165.md	1935	1587-08-18	02:32:07	2 32 7	clock	star	Extr. ped. ♊	center	decl	22 35	deg					Armill.			stacked under 2 32 7
+bookXI_moon_1587_pp141-165.md	1942	1587-08-18	02:32:07	2ᴴ 32' 7"	clock	star	Extrema pedis ♊	center	alt	27 31½	deg								altitude at its transit through azimuth 90 (prime vertical, l.1937); time and name on l.1941
+bookXI_moon_1587_pp141-165.md	1943	1587-08-18	02:37:30	2 37 30	clock	star	Luc. pes ♊	center	alt	20 14¾	deg								altitude at its transit through azimuth 90 (prime vertical, l.1937)
+bookXI_moon_1587_pp141-165.md	1944	1587-08-18	02:40:25	2 40 25	clock	star	Calx pedis ♊	center	alt	27 38½	deg								altitude at its transit through azimuth 90 (prime vertical, l.1937)
+bookXI_moon_1587_pp141-165.md	1953	1587-08-18	02:43	2 43	clock	star	Extr. ped. ♊	center	decl	22 33½	deg					Armill.			
+bookXI_moon_1587_pp141-165.md	1953	1587-08-18	02:43	2 43	clock	star	Calcis	center	alt	28½	deg								printed "Calcis 28½" (Calx pedis ♊)
+bookXI_moon_1587_pp141-165.md	1954	1587-08-18	02:43	2 43	clock	star	Extr. ped. ♊	center	decl	22 33½	deg					Armill.			"Repetita", no own time
+bookXI_moon_1587_pp141-165.md	1955	1587-08-18	02:46	2 46	clock	star	Luc. pedis	center	decl	16 42	deg					Armill.			Luc. pes ♊
+bookXI_moon_1587_pp141-165.md	1956	1587-08-18	02:46	2 46	clock	star	Luc. ped.	center	alt	21 40	deg								Luc. pes ♊; stacked under 2 46
+bookXI_moon_1587_pp141-165.md	1958	1587-08-18	02:48:30	2 48½	clock	star	Calcis ped. ♊	center	decl	22 40	deg					Armill.			time on l.1957
+bookXI_moon_1587_pp141-165.md	1959	1587-08-18	02:50:15	2 50¼	clock	star	Calcis ped. ♊	center	decl	22 40⅙	deg					Armill.			"Ead. repet." (Calx pedis ♊)
+bookXI_moon_1587_pp141-165.md	1959	1587-08-18	02:50:15	2 50¼	clock	star	Calcis	center	alt	28 50	deg								printed "Calcis 28 50" (Calx pedis ♊)
+bookXI_moon_1587_pp141-165.md	1961	1587-08-18	02:51:55	2 51 55	clock	moon		upper	decl	17 47¼	deg	N				Armill.			time on l.1960; N: Tycho's reduction "Declin. B." (l.2180); not printed here
+bookXI_moon_1587_pp141-165.md	1962	1587-08-18	02:51:55	2 51 55	clock	moon		lower	decl	17 17½	deg	N				Armill.			N: Tycho's reduction "Declin. B." (l.2180); not printed here
+bookXI_moon_1587_pp141-165.md	1962	1587-08-18	02:51:55	2 51 55	clock	moon		center	alt	27⅔	deg								Moon altitude, limb not printed (inferior limb taken at 2 25 and in the earlier series, Nota l.1922)
+bookXI_moon_1587_pp141-165.md	1964	1587-08-18	02:53:55	2 53 55	clock	moon		upper	decl	17 48	deg	N				Armill.			time on l.1963; N: Tycho's reduction "Declin. B." (l.2180); not printed here
+bookXI_moon_1587_pp141-165.md	1965	1587-08-18	02:53:55	2 53 55	clock	moon		lower	decl	17 17¾	deg	N				Armill.			N: Tycho's reduction "Declin. B." (l.2180); not printed here
+bookXI_moon_1587_pp141-165.md	1965	1587-08-18	02:53:55	2 53 55	clock	moon		center	alt	28	deg								Moon altitude, limb not printed (inferior limb taken at 2 25 and in the earlier series, Nota l.1922)
+bookXI_moon_1587_pp141-165.md	1967	1587-08-18	02:56	2 56	clock	moon		upper	decl	17 48¼	deg	N				Armill.			time on l.1966; N: Tycho's reduction "Declin. B." (l.2180); not printed here
+bookXI_moon_1587_pp141-165.md	1967	1587-08-18	02:56	2 56	clock	moon		center	alt	28⅙	deg								Moon altitude, limb not printed (inferior limb taken at 2 25 and in the earlier series, Nota l.1922)
+bookXI_moon_1587_pp141-165.md	1968	1587-08-18	02:56	2 56	clock	moon		lower	decl	17 18	deg	N				Armill.			N: Tycho's reduction "Declin. B." (l.2180); not printed here
+bookXI_moon_1587_pp141-165.md	1974	1587-08-18				star	Aldeb.	center	distance	35 31½	deg		star	luc. ♈	center	Sext.			Pro examine ſextantis (l.1970), reading I; untimed, during the 18 Aug morning series
+bookXI_moon_1587_pp141-165.md	1975	1587-08-18				star	Aldeb.	center	distance	35 32	deg		star	luc. ♈	center	Sext.			Pro examine ſextantis (l.1970), reading II; untimed, during the 18 Aug morning series
+bookXI_moon_1587_pp141-165.md	1976	1587-08-18				star	Aldeb.	center	distance	35 32	deg		star	luc. ♈	center	Sext.			Pro examine ſextantis (l.1970), reading III; untimed, during the 18 Aug morning series
+bookXI_moon_1587_pp141-165.md	1986	1587-08-18	04:42:20	4 42⅓	clock	moon		lower	decl	17 21	deg	N				Armill.			N: Tycho's reduction "Declin. B." (l.2180); not printed here; time on l.1985
+bookXI_moon_1587_pp141-165.md	1986	1587-08-18	04:42:20	4 42⅓	clock	moon		lower	alt	41 20	deg								column "Altit. infer. limbi"
+bookXI_moon_1587_pp141-165.md	1987	1587-08-18	04:42:50	4 42⅚	clock	moon		upper	decl	17 51½	deg	N				Armill.			N: Tycho's reduction "Declin. B." (l.2180); not printed here
+bookXI_moon_1587_pp141-165.md	1987	1587-08-18	04:42:50	4 42⅚	clock	moon		lower	alt	41 25	deg								column "Altit. infer. limbi"
+bookXI_moon_1587_pp141-165.md	1988	1587-08-18	04:43:50	4 43⅚	clock	moon		lower	decl	17 21	deg	N				Armill.			N: Tycho's reduction "Declin. B." (l.2180); not printed here
+bookXI_moon_1587_pp141-165.md	1988	1587-08-18	04:43:50	4 43⅚	clock	moon		lower	alt	41 30	deg								column "Altit. infer. limbi"
+bookXI_moon_1587_pp141-165.md	1989	1587-08-18	04:43:50	4 43⅚	clock	moon		upper	decl	17 51	deg	N				Armill.			N: Tycho's reduction "Declin. B." (l.2180); not printed here
+bookXI_moon_1587_pp141-165.md	1990	1587-08-18	04:45	4 45	clock	moon		lower	decl	17 21¼	deg	N				Armill.			N: Tycho's reduction "Declin. B." (l.2180); not printed here
+bookXI_moon_1587_pp141-165.md	1990	1587-08-18	04:45	4 45	clock	moon		lower	alt	41 35	deg								column "Altit. infer. limbi"
+bookXI_moon_1587_pp141-165.md	1991	1587-08-18	04:45	4 45	clock	moon		upper	decl	17 51¼	deg	N				Armill.			N: Tycho's reduction "Declin. B." (l.2180); not printed here
+bookXI_moon_1587_pp141-165.md	1992	1587-08-18	04:45	4 45	clock	moon		center	diameter	30	min					Armill.			unlabelled; difference of the declinations
+bookXI_moon_1587_pp141-165.md	2005	1587-08-18	06:51	6 51	clock	sun		center	decl	10 4	deg					Armill.			N/S not printed
+bookXI_moon_1587_pp141-165.md	2005	1587-08-18	06:51	6 51	clock	sun		center	alt	15¼	deg								instrument not printed
+bookXI_moon_1587_pp141-165.md	2006	1587-08-18	06:52:30	6 52½	clock	sun		center	decl	10 3¼	deg					Armill.			N/S not printed
+bookXI_moon_1587_pp141-165.md	2007	1587-08-18	06:53	6 53	clock	sun		center	decl	10 3¼	deg					Armill.			N/S not printed
+bookXI_moon_1587_pp141-165.md	2009	1587-08-18	06:54	6 54	clock	moon		lower	decl	17 25	deg	N				Armill.			Infer. cornu; N: Tycho's reduction "Declin. B." (l.2180); not printed here
+bookXI_moon_1587_pp141-165.md	2010	1587-08-18	06:54	6 54	clock	moon		upper	decl	17 54¾	deg	N				Armill.			N: Tycho's reduction "Declin. B." (l.2180); not printed here
+bookXI_moon_1587_pp141-165.md	2011	1587-08-18	06:54	6 54	clock	moon		center	diameter	0 29¾	deg					Armill.			
+bookXI_moon_1587_pp141-165.md	2012	1587-08-18	06:56	6 56	clock	moon		lower	decl	17 24½	deg	N				Armill.			N: Tycho's reduction "Declin. B." (l.2180); not printed here
+bookXI_moon_1587_pp141-165.md	2012	1587-08-18	06:56	6 56	clock	moon		center	alt	51⅙	deg								limb not printed
+bookXI_moon_1587_pp141-165.md	2013	1587-08-18	06:56	6 56	clock	moon		upper	decl	17 54½	deg	N				Armill.			N: Tycho's reduction "Declin. B." (l.2180); not printed here
+bookXI_moon_1587_pp141-165.md	2014	1587-08-18	06:56	6 56	clock	moon		center	diameter	30	min					Armill.			unlabelled; difference of the declinations
+bookXI_moon_1587_pp141-165.md	2015	1587-08-18	06:59:50	6 59⅚	clock	moon		lower	decl	17 23½	deg	N				Armill.			N: Tycho's reduction "Declin. B." (l.2180); not printed here
+bookXI_moon_1587_pp141-165.md	2015	1587-08-18	06:59:50	6 59⅚	clock	moon		center	alt	51¼	deg								limb not printed
+bookXI_moon_1587_pp141-165.md	2016	1587-08-18	06:59:50	6 59⅚	clock	moon		upper	decl	17 53¾	deg	N				Armill.			N: Tycho's reduction "Declin. B." (l.2180); not printed here
+bookXI_moon_1587_pp141-165.md	2022	1587-08-18	07:03:30	7 3½	clock	moon		east	hour_angle	5 32½	deg	E				Armill.			"☾ orient."; Orient. limb. ☾ (Nota l.2088 "Vbique")
+bookXI_moon_1587_pp141-165.md	2022	1587-08-18	07:03:30	7 3½	clock	sun		center	hour_angle	75 8½	deg	E				Armill.			"☉ orient."
+bookXI_moon_1587_pp141-165.md	2022	1587-08-18	07:03:30	7 3½	clock	moon		east	ra_diff	69 36	deg	W	sun		center	Armill.			duplicate: printed Diſt. æquat. = difference of the two printed hour angles; Moon west of the Sun
+bookXI_moon_1587_pp141-165.md	2023	1587-08-18	07:04:30	7 4½	clock	moon		east	hour_angle	5 22½	deg	E				Armill.			"☾ orient."; Orient. limb. ☾ (Nota l.2088 "Vbique")
+bookXI_moon_1587_pp141-165.md	2023	1587-08-18	07:04:30	7 4½	clock	sun		center	hour_angle	74 58	deg	E				Armill.			"☉ orient."
+bookXI_moon_1587_pp141-165.md	2023	1587-08-18	07:04:30	7 4½	clock	moon		east	ra_diff	69 35½	deg	W	sun		center	Armill.			duplicate: printed Diſt. æquat. = difference of the two printed hour angles; Moon west of the Sun
+bookXI_moon_1587_pp141-165.md	2024	1587-08-18	07:06:20	7 6⅓	clock	moon		east	hour_angle	4 57¼	deg	E				Armill.			"☾ orient."; Orient. limb. ☾ (Nota l.2088 "Vbique")
+bookXI_moon_1587_pp141-165.md	2024	1587-08-18	07:06:20	7 6⅓	clock	sun		center	hour_angle	74 31½	deg	E				Armill.			"☉ orient."
+bookXI_moon_1587_pp141-165.md	2024	1587-08-18	07:06:20	7 6⅓	clock	moon		east	ra_diff	69 34¼	deg	W	sun		center	Armill.			duplicate: printed Diſt. æquat. = difference of the two printed hour angles; Moon west of the Sun
+bookXI_moon_1587_pp141-165.md	2025	1587-08-18	07:08:10	7 8⅙	clock	moon		east	hour_angle	4 30½	deg	E				Armill.			"☾ orient."; Orient. limb. ☾ (Nota l.2088 "Vbique")
+bookXI_moon_1587_pp141-165.md	2025	1587-08-18	07:08:10	7 8⅙	clock	sun		center	hour_angle	74 5	deg	E				Armill.			"☉ orient."
+bookXI_moon_1587_pp141-165.md	2025	1587-08-18	07:08:10	7 8⅙	clock	moon		east	ra_diff	69 34½	deg	W	sun		center	Armill.			duplicate: printed Diſt. æquat. = difference of the two printed hour angles; Moon west of the Sun
+bookXI_moon_1587_pp141-165.md	2030	1587-08-18	07:10:30	7 10½	clock	moon		lower	decl	17 24⅚	deg	N				Armill.			Infer. cornu; N: Tycho's reduction "Declin. B." (l.2180); not printed here
+bookXI_moon_1587_pp141-165.md	2031	1587-08-18	07:10:30	7 10½	clock	moon		upper	decl	17 54	deg	N				Armill.			N: Tycho's reduction "Declin. B." (l.2180); not printed here
+bookXI_moon_1587_pp141-165.md	2031	1587-08-18	07:10:30	7 10½	clock	moon		center	alt	51 25	deg								printed "☾ 51 25"; limb not printed
+bookXI_moon_1587_pp141-165.md	2032	1587-08-18	07:10:30	7 10½	clock	moon		center	diameter	29⅙	min					Armill.			unlabelled; difference of the declinations
+bookXI_moon_1587_pp141-165.md	2033	1587-08-18	07:13	7 13	clock	moon		upper	decl	17 54¼	deg	N				Armill.			N: Tycho's reduction "Declin. B." (l.2180); not printed here
+bookXI_moon_1587_pp141-165.md	2034	1587-08-18	07:13	7 13	clock	moon		lower	decl	17 24¾	deg	N				Armill.			N: Tycho's reduction "Declin. B." (l.2180); not printed here
+bookXI_moon_1587_pp141-165.md	2034	1587-08-18	07:13	7 13	clock	moon		center	alt	51 25	deg								limb not printed
+bookXI_moon_1587_pp141-165.md	2035	1587-08-18	07:13	7 13	clock	moon		center	diameter	0 29½	deg					Armill.			unlabelled; difference of the declinations
+bookXI_moon_1587_pp141-165.md	2036	1587-08-18	07:15:20	7 15⅓	clock	moon		upper	decl	17 54½	deg	N				Armill.			N: Tycho's reduction "Declin. B." (l.2180); not printed here
+bookXI_moon_1587_pp141-165.md	2037	1587-08-18	07:15:20	7 15⅓	clock	moon		lower	decl	17 24¾	deg	N				Armill.			N: Tycho's reduction "Declin. B." (l.2180); not printed here
+bookXI_moon_1587_pp141-165.md	2037	1587-08-18	07:15:20	7 15⅓	clock	moon		center	alt	51 25	deg								limb not printed
+bookXI_moon_1587_pp141-165.md	2038	1587-08-18	07:15:20	7 15⅓	clock	moon		center	diameter	0 29¾	deg					Armill.			unlabelled; difference of the declinations
+bookXI_moon_1587_pp141-165.md	2042	1587-08-18	07:18:30	7 18½	clock	moon		east	hour_angle	2 10	deg	E				Armill.			"☾ orient."; Orient. limb. ☾ (Nota l.2088 "Vbique")
+bookXI_moon_1587_pp141-165.md	2042	1587-08-18	07:18:30	7 18½	clock	sun		center	hour_angle	71 40	deg	E				Armill.			"☉ orient."
+bookXI_moon_1587_pp141-165.md	2042	1587-08-18	07:18:30	7 18½	clock	moon		east	ra_diff	69 30	deg	W	sun		center	Armill.			duplicate: printed Diſt. æquat. = difference of the two printed hour angles; Moon west of the Sun
+bookXI_moon_1587_pp141-165.md	2043	1587-08-18	07:19:30	7 19½	clock	moon		east	hour_angle	1 52¾	deg	E				Armill.			"☾ orient."; Orient. limb. ☾ (Nota l.2088 "Vbique")
+bookXI_moon_1587_pp141-165.md	2043	1587-08-18	07:19:30	7 19½	clock	sun		center	hour_angle	71 24	deg	E				Armill.			"☉ orient."
+bookXI_moon_1587_pp141-165.md	2043	1587-08-18	07:19:30	7 19½	clock	moon		east	ra_diff	69 31¼	deg	W	sun		center	Armill.			duplicate: printed Diſt. æquat. = difference of the two printed hour angles; Moon west of the Sun
+bookXI_moon_1587_pp141-165.md	2044	1587-08-18	07:21	7 21	clock	moon		east	hour_angle	1 33¼	deg	E				Armill.		vna ſaltem rimula, igitur dubia	"☾ orient."; Orient. limb. ☾ (Nota l.2088 "Vbique")
+bookXI_moon_1587_pp141-165.md	2044	1587-08-18	07:21	7 21	clock	sun		center	hour_angle	71 2	deg	E				Armill.		vna ſaltem rimula, igitur dubia	"☉ orient."
+bookXI_moon_1587_pp141-165.md	2049	1587-08-18	07:23	7 23	clock	moon		upper	decl	17 54½	deg	N				Armill.			N: Tycho's reduction "Declin. B." (l.2180); not printed here
+bookXI_moon_1587_pp141-165.md	2050	1587-08-18	07:23	7 23	clock	moon		lower	decl	17 24¾	deg	N				Armill.			N: Tycho's reduction "Declin. B." (l.2180); not printed here
+bookXI_moon_1587_pp141-165.md	2051	1587-08-18	07:23	7 23	clock	moon		center	diameter	30	min					Armill.			unlabelled; difference of the declinations
+bookXI_moon_1587_pp141-165.md	2052	1587-08-18	07:25:40	7 25⅔	clock	moon		lower	decl	17 25	deg	N				Armill.			N: Tycho's reduction "Declin. B." (l.2180); not printed here
+bookXI_moon_1587_pp141-165.md	2053	1587-08-18	07:25:40	7 25⅔	clock	moon		upper	decl	17 54¼	deg	N				Armill.			N: Tycho's reduction "Declin. B." (l.2180); not printed here
+bookXI_moon_1587_pp141-165.md	2054	1587-08-18	07:25:40	7 25⅔	clock	moon		center	diameter	29¼	min					Armill.			unlabelled; difference of the declinations
+bookXI_moon_1587_pp141-165.md	2055	1587-08-18	07:27:45	7 27 45	clock	moon		east	transit_time	7 27 45	time								"Tranſiuit Orient. limbus ☾ per Meridianum"
+bookXI_moon_1587_pp141-165.md	2057	1587-08-18	07:27:45	7 27 45	clock	moon		upper	alt_merid	52 0	deg								printed "52 0¹" (fn. l.2063); instrument not printed
+bookXI_moon_1587_pp141-165.md	2058	1587-08-18	07:27:45	7 27 45	clock	moon		lower	alt_merid	51 29¾	deg								instrument not printed
+bookXI_moon_1587_pp141-165.md	2059	1587-08-18	07:27:45	7 27 45	clock	moon		center	diameter	0 30¼	deg								from the two meridian altitudes
+bookXI_moon_1587_pp141-165.md	2069	1587-08-18	07:27:45	7 27 45	clock	moon		lower	decl	17 25	deg	N				Armill.			"eodem inſtanti" (transit); N: Tycho's reduction "Declin. B." (l.2180); not printed here
+bookXI_moon_1587_pp141-165.md	2070	1587-08-18	07:27:45	7 27 45	clock	moon		upper	decl	17 55	deg	N				Armill.			"eodem inſtanti" (transit); N: Tycho's reduction "Declin. B." (l.2180); not printed here
+bookXI_moon_1587_pp141-165.md	2072	1587-08-18	07:27:45	7 27 45	clock	moon		lower	alt_merid	51 27½	deg					Mural.		non ſatis certa	printed "per Muralem" (l.2073)
+bookXI_moon_1587_pp141-165.md	2074	1587-08-18	07:29	7 29	clock	moon		lower	decl	17 25	deg	N				Armill.			N: Tycho's reduction "Declin. B." (l.2180); not printed here
+bookXI_moon_1587_pp141-165.md	2075	1587-08-18	07:29	7 29	clock	moon		upper	decl	17 55	deg	N				Armill.			N: Tycho's reduction "Declin. B." (l.2180); not printed here
+bookXI_moon_1587_pp141-165.md	2076	1587-08-18	07:29	7 29	clock	moon		center	diameter	0 30	deg					Armill.			
+bookXI_moon_1587_pp141-165.md	2080	1587-08-18	07:33:30	7 33½	clock	moon		east	hour_angle	1 21	deg	W				Armill.			"☾ occid."; Orient. limb. ☾ (Nota l.2088 "Vbique")
+bookXI_moon_1587_pp141-165.md	2080	1587-08-18	07:33:30	7 33½	clock	sun		center	hour_angle	68 3	deg	E				Armill.			"☉ orient."
+bookXI_moon_1587_pp141-165.md	2080	1587-08-18	07:33:30	7 33½	clock	moon		east	ra_diff	69 24	deg	W	sun		center	Armill.			duplicate: printed Diſt. æquat. = difference of the two printed hour angles; Moon west of the Sun
+bookXI_moon_1587_pp141-165.md	2081	1587-08-18	07:34:30	7 34½	clock	moon		east	hour_angle	1 37½	deg	W				Armill.			"☾ occid."; Orient. limb. ☾ (Nota l.2088 "Vbique")
+bookXI_moon_1587_pp141-165.md	2081	1587-08-18	07:34:30	7 34½	clock	sun		center	hour_angle	67 49	deg	E				Armill.			"☉ orient."
+bookXI_moon_1587_pp141-165.md	2081	1587-08-18	07:34:30	7 34½	clock	moon		east	ra_diff	69 26½	deg	W	sun		center	Armill.			duplicate: printed Diſt. æquat. = difference of the two printed hour angles; Moon west of the Sun
+bookXI_moon_1587_pp141-165.md	2082	1587-08-18	07:36	7 36	clock	moon		east	hour_angle	1 56½	deg	W				Armill.			"☾ occid."; Orient. limb. ☾ (Nota l.2088 "Vbique")
+bookXI_moon_1587_pp141-165.md	2082	1587-08-18	07:36	7 36	clock	sun		center	hour_angle	67 27	deg	E				Armill.			"☉ orient."
+bookXI_moon_1587_pp141-165.md	2082	1587-08-18	07:36	7 36	clock	moon		east	ra_diff	69 23½	deg	W	sun		center	Armill.			duplicate: printed Diſt. æquat. = difference of the two printed hour angles; Moon west of the Sun
+bookXI_moon_1587_pp141-165.md	2083	1587-08-18	07:37:15	7 37¼	clock	moon		east	hour_angle	2 15½	deg	W				Armill.			"☾ occid."; Orient. limb. ☾ (Nota l.2088 "Vbique")
+bookXI_moon_1587_pp141-165.md	2083	1587-08-18	07:37:15	7 37¼	clock	sun		center	hour_angle	67 7	deg	E				Armill.			"☉ orient."
+bookXI_moon_1587_pp141-165.md	2083	1587-08-18	07:37:15	7 37¼	clock	moon		east	ra_diff	69 22½	deg	W	sun		center	Armill.			duplicate: printed Diſt. æquat. = difference of the two printed hour angles; Moon west of the Sun
+bookXI_moon_1587_pp141-165.md	2084	1587-08-18	07:38:15	7 38¼	clock	moon		east	hour_angle	2 31¾	deg	W				Armill.		dubia	"☾ occid."; Orient. limb. ☾ (Nota l.2088 "Vbique")
+bookXI_moon_1587_pp141-165.md	2084	1587-08-18	07:38:15	7 38¼	clock	sun		center	hour_angle	66 52	deg	E				Armill.		dubia	"☉ orient."
+bookXI_moon_1587_pp141-165.md	2084	1587-08-18	07:38:15	7 38¼	clock	moon		east	ra_diff	69 23¾	deg	W	sun		center	Armill.		dubia	duplicate: printed Diſt. æquat. = difference of the two printed hour angles; Moon west of the Sun
+bookXI_moon_1587_pp141-165.md	2086	1587-08-18	07:39:20	7 39⅓	clock	moon		east	hour_angle	2 45¼	deg	W				Armill.			"☾ occid."; Orient. limb. ☾ (Nota l.2088 "Vbique")
+bookXI_moon_1587_pp141-165.md	2086	1587-08-18	07:39:20	7 39⅓	clock	sun		center	hour_angle	66 37	deg	E				Armill.			"☉ orient."
+bookXI_moon_1587_pp141-165.md	2086	1587-08-18	07:39:20	7 39⅓	clock	moon		east	ra_diff	69 22¼	deg	W	sun		center	Armill.			duplicate: printed Diſt. æquat. = difference of the two printed hour angles; Moon west of the Sun
+bookXI_moon_1587_pp141-165.md	2094	1587-08-18	07:42	7 42	clock	moon		lower	decl	17 25¼	deg	N				Armill.			N: Tycho's reduction "Declin. B." (l.2180); not printed here
+bookXI_moon_1587_pp141-165.md	2095	1587-08-18	07:42	7 42	clock	moon		upper	decl	17 55	deg	N				Armill.			N: Tycho's reduction "Declin. B." (l.2180); not printed here
+bookXI_moon_1587_pp141-165.md	2096	1587-08-18	07:43:25	7 43 25	clock	sun		center	decl	10 2¼	deg					Armill.			N/S not printed
+bookXI_moon_1587_pp141-165.md	2097	1587-08-18	07:45:25	7 45 25	clock	sun		center	decl	10 2¼	deg					Armill.			Eadem repetita; N/S not printed
+bookXI_moon_1587_pp141-165.md	2099	1587-08-18	07:47:30	7 47½	clock	moon		lower	decl	17 25½	deg	N				Armill.			printed "ſup. limb."; labels apparently swapped (7 42: infer. 17 25¼, super. 17 55); time on l.2098; N: Tycho's reduction "Declin. B." (l.2180); not printed here
+bookXI_moon_1587_pp141-165.md	2100	1587-08-18	07:48:10	7 48⅙	clock	moon		upper	decl	17 55¼	deg	N				Armill.			printed "Inferioris"; labels apparently swapped (7 42: infer. 17 25¼, super. 17 55); N: Tycho's reduction "Declin. B." (l.2180); not printed here
+bookXI_moon_1587_pp141-165.md	2108	1587-08-18	14:44:05	2 44 5	clock	moon		east	azimuth	77½	deg	W							"Azimuth or. limbi ☾"; dir not printed, W from P.M. and "in occaſu" (l.2112); values fall as the Moon sets, so perhaps counted from the north
+bookXI_moon_1587_pp141-165.md	2108	1587-08-18	14:44:05	2 44 5	clock	moon		upper	decl	17 47	deg	N				Armill.			P. M.; N: Tycho's reduction "Declin. B." (l.2180); not printed here
+bookXI_moon_1587_pp141-165.md	2108	1587-08-18	14:44:05	2 44 5	clock	moon		lower	decl	17 17¾	deg	N				Armill.			P. M.; N: Tycho's reduction "Declin. B." (l.2180); not printed here
+bookXI_moon_1587_pp141-165.md	2108	1587-08-18	14:44:05	2 44 5	clock	moon		upper	alt	13 4	deg								P. M.; "Altitud. ſuper. cornu"
+bookXI_moon_1587_pp141-165.md	2109	1587-08-18	14:48:55	2 48 55	clock	moon		east	azimuth	76 42	deg	W							"Azimuth or. limbi ☾"; dir not printed, W from P.M. and "in occaſu" (l.2112); values fall as the Moon sets, so perhaps counted from the north
+bookXI_moon_1587_pp141-165.md	2109	1587-08-18	14:48:55	2 48 55	clock	moon		upper	decl	17 47	deg	N				Armill.			P. M.; N: Tycho's reduction "Declin. B." (l.2180); not printed here
+bookXI_moon_1587_pp141-165.md	2109	1587-08-18	14:48:55	2 48 55	clock	moon		lower	decl	17 18½	deg	N				Armill.			P. M.; N: Tycho's reduction "Declin. B." (l.2180); not printed here
+bookXI_moon_1587_pp141-165.md	2109	1587-08-18	14:48:55	2 48 55	clock	moon		upper	alt	12 23	deg								P. M.; "Altitud. ſuper. cornu"
+bookXI_moon_1587_pp141-165.md	2110	1587-08-18	14:53	2 53	clock	moon		east	azimuth	75 50	deg	W							"Azimuth or. limbi ☾"; dir not printed, W from P.M. and "in occaſu" (l.2112); values fall as the Moon sets, so perhaps counted from the north
+bookXI_moon_1587_pp141-165.md	2110	1587-08-18	14:53	2 53	clock	moon		upper	decl	17 46½	deg	N				Armill.			P. M.; N: Tycho's reduction "Declin. B." (l.2180); not printed here
+bookXI_moon_1587_pp141-165.md	2110	1587-08-18	14:53	2 53	clock	moon		lower	decl	17 17¼	deg	N				Armill.			P. M.; N: Tycho's reduction "Declin. B." (l.2180); not printed here
+bookXI_moon_1587_pp141-165.md	2110	1587-08-18	14:53	2 53	clock	moon		upper	alt	11 53	deg								P. M.; "Altitud. ſuper. cornu"
+bookXI_moon_1587_pp141-165.md	2227	1587-08-31				moon		west	azimuth	4° 12'	deg	W							"in Azimutho a Merid. verſus occ."; time not printed (before 7 13 41)
+bookXI_moon_1587_pp141-165.md	2227	1587-08-31				moon		upper	alt	15° 14'	deg								"ſup. cornu Alt."; time not printed (before 7 13 41)
+bookXI_moon_1587_pp141-165.md	2231	1587-08-31	19:13:41	7 13 41	clock	moon		west	azimuth	6 52	deg	W							Azimuth occ. limbi ☾ (a Mer. ad occ.)
+bookXI_moon_1587_pp141-165.md	2231	1587-08-31	19:13:41	7 13 41	clock	moon		upper	alt	15 5¾	deg								Altitudo ſuper. cornu
+bookXI_moon_1587_pp141-165.md	2232	1587-08-31	19:15:05	7 15 5	clock	moon		west	azimuth	7 10	deg	W							Azimuth occ. limbi ☾ (a Mer. ad occ.)
+bookXI_moon_1587_pp141-165.md	2232	1587-08-31	19:15:05	7 15 5	clock	moon		upper	alt	15 3	deg								Altitudo ſuper. cornu
+bookXI_moon_1587_pp141-165.md	2233	1587-08-31	19:16:18	7 16 18	clock	moon		west	azimuth	7 22½	deg	W							Azimuth occ. limbi ☾ (a Mer. ad occ.)
+bookXI_moon_1587_pp141-165.md	2233	1587-08-31	19:16:18	7 16 18	clock	moon		upper	alt	15 1½	deg								Altitudo ſuper. cornu
+bookXI_moon_1587_pp141-165.md	2240	1587-08-31	19:20:20	7 20⅓	clock	moon		west	distance	54 8½	deg		star	os Pegaſi	center	Sext. △			printed "occ. iimb."; time on l.2239
+bookXI_moon_1587_pp141-165.md	2241	1587-08-31	19:22	7 22	clock	moon		west	distance	54 7	deg		star	os Pegaſi	center	Sext. △			
+bookXI_moon_1587_pp141-165.md	2242	1587-08-31	19:23:30	7 23½	clock	moon		west	distance	54 6½	deg		star	os Pegaſi	center	Sext. △			
+bookXI_moon_1587_pp141-165.md	2243	1587-08-31	19:25	7 25	clock	moon		west	distance	54 6	deg		star	os Pegaſi	center	Sext. △			
+bookXI_moon_1587_pp141-165.md	2247	1587-08-31	19:28:01	7 28 1	clock	moon		west	azimuth	10 10	deg	W							Azimuth occ. limbi ☾ (a Mer. ad occ.)
+bookXI_moon_1587_pp141-165.md	2247	1587-08-31	19:28:01	7 28 1	clock	moon		upper	alt	14 50	deg								Altitudo ſuper. cornu
+bookXI_moon_1587_pp141-165.md	2248	1587-08-31	19:28:59	7 28 59	clock	moon		west	azimuth	10 25	deg	W							Azimuth occ. limbi ☾ (a Mer. ad occ.)
+bookXI_moon_1587_pp141-165.md	2248	1587-08-31	19:28:59	7 28 59	clock	moon		upper	alt	14 49	deg								Altitudo ſuper. cornu
+bookXI_moon_1587_pp141-165.md	2249	1587-08-31	19:30:00	7 30 0	clock	moon		west	azimuth	10 38	deg	W							Azimuth occ. limbi ☾ (a Mer. ad occ.)
+bookXI_moon_1587_pp141-165.md	2249	1587-08-31	19:30:00	7 30 0	clock	moon		upper	alt	14 46½	deg								Altitudo ſuper. cornu
+bookXI_moon_1587_pp141-165.md	2263	1587-09-06	19:53:45	H. 7 M. 53¾	corr	star	lucida Vulturis	center	azimuth	0 25	deg	E				Quad. volub.			eclipse; times printed as corrected (verificata ad ſtellas, l.2257/2263); obſeruatorium ſubterraneum
+bookXI_moon_1587_pp141-165.md	2263	1587-09-06	19:53:45	H. 7 M. 53¾	corr	star	lucida Vulturis	center	alt	41 58½	deg					Quad. volub.			eclipse; times printed as corrected (verificata ad ſtellas, l.2257/2263)
+bookXI_moon_1587_pp141-165.md	2265	1587-09-06	20:30:10	H. 8 M. 30⅙	corr	star	lucida vulturis	center	azimuth	11 G. 41'	deg	W				Quad. volub.			eclipse; times printed as corrected (verificata ad ſtellas, l.2257/2263)
+bookXI_moon_1587_pp141-165.md	2265	1587-09-06	20:30:10	H. 8 M. 30⅙	corr	star	lucida vulturis	center	alt	41 G. 28¼'	deg					Quad. volub.			eclipse; times printed as corrected (verificata ad ſtellas, l.2257/2263)
+bookXI_moon_1587_pp141-165.md	2269	1587-09-06	20:38:40	8 38⅔	corr	star	lucidæ vulturis	center	azimuth	14 15	deg	W				Quad. volub.			eclipse; times printed as corrected (verificata ad ſtellas, l.2257/2263); "etiam ad occaſum"
+bookXI_moon_1587_pp141-165.md	2269	1587-09-06	20:38:40	8 38⅔	corr	star	lucidæ vulturis	center	alt	41 14	deg					Quad. volub.			eclipse; times printed as corrected (verificata ad ſtellas, l.2257/2263)
+bookXI_moon_1587_pp141-165.md	2293	1587-09-06	20:47	H. 8 M. 47	corr	star	Vult. ſtella	center	azimuth	17 G. 5'	deg	W				Quad. volub.			eclipse; times printed as corrected (verificata ad ſtellas, l.2257/2263)
+bookXI_moon_1587_pp141-165.md	2293	1587-09-06	20:47	H. 8 M. 47	corr	star	Vult. ſtella	center	alt	40 45¼	deg					Quad. volub.			eclipse; times printed as corrected (verificata ad ſtellas, l.2257/2263)
+bookXI_moon_1587_pp141-165.md	2295	1587-09-06	21:44	H. 9 M. 44	corr	moon		upper	alt	25 G. 4'	deg					Quad. volub.			eclipse; times printed as corrected (verificata ad ſtellas, l.2257/2263); Moon eclipsed (about ¾)
+bookXI_moon_1587_pp141-165.md	2307	1587-09-06	23:36:50	11ᴴ36⅚ᴹ	corr	moon		east	azimuth	7 40	deg	E				Quad. volub.			eclipse; times not for clock: assigned from the Moon's position (l.2303)
+bookXI_moon_1587_pp141-165.md	2307	1587-09-06	23:36:50	11ᴴ36⅚ᴹ	corr	moon		upper	alt	31 33	deg					Quad. volub.			eclipse; times not for clock: assigned from the Moon's position (l.2303)
+bookXI_moon_1587_pp141-165.md	2308	1587-09-06	23:38:07.5	11 38⅛	corr	moon		east	azimuth	7 10	deg	E				Quad. volub.			eclipse; times not for clock: assigned from the Moon's position (l.2303)
+bookXI_moon_1587_pp141-165.md	2308	1587-09-06	23:38:07.5	11 38⅛	corr	moon		upper	alt	31 35	deg					Quad. volub.			eclipse; times not for clock: assigned from the Moon's position (l.2303)
+bookXI_moon_1587_pp141-165.md	2314	1587-09-06	19:53:10	H. 7 M. 53⅙	corr	star	Caput Ophiuchi	center	hour_angle	33 G. 0'	deg	W				Armillas auſtrales			Petrus Jacobi (obſeruatorium auſtrale, horologium maius); eclipse; times verificata
+bookXI_moon_1587_pp141-165.md	2316	1587-09-06	20:27:30	H. 8 M. 27½	corr	star	Aquila	center	hour_angle	7 54	deg	W				Armillas auſtrales			Petrus Jacobi (obſeruatorium auſtrale, horologium maius); eclipse; times verificata
+bookXI_moon_1587_pp141-165.md	2318	1587-09-06	20:32:20	H. 8 M. 32⅓	corr	star	Aquila	center	hour_angle	9 8	deg	W				Armillas auſtrales			Petrus Jacobi (obſeruatorium auſtrale, horologium maius); eclipse; times verificata
+bookXI_moon_1587_pp141-165.md	2320	1587-09-06	23:25	H. 11 M. 25	corr	moon		west	hour_angle	9 G. 17'	deg	E				Armillas auſtrales		non erat certa obſeruatio propter nubes intercurrentes	Petrus Jacobi (obſeruatorium auſtrale, horologium maius); eclipse; times verificata; "iuxta limbum occid."
+bookXI_moon_1587_pp141-165.md	2322	1587-09-06	23:37	H. 11 M. 37	corr	moon		east	hour_angle	4 min. 59	deg	E				Armillas auſtrales		Hæc certior priore.	Petrus Jacobi (obſeruatorium auſtrale, horologium maius); eclipse; times verificata; printed "grad. 4 min. 59" = 4°59'; "iuxta limbum Orientalem"
+bookXI_moon_1587_pp141-165.md	2326	1587-09-06	19:53:30	H. 7 M. 53½	corr	star	Caput Ophiuchi	center	hour_angle	33 G. 10'	deg	W				Armillas Bor.			Gellius (obſeruatorium boreale, horologium medium); eclipse; times verificata (l.2257)
+bookXI_moon_1587_pp141-165.md	2328	1587-09-06	19:58:20	H. 7 M. 58⅓	corr	star	Caput Ophiuchi	center	hour_angle	34 21	deg	W				Armillas Bor.			Gellius (obſeruatorium boreale, horologium medium); eclipse; times verificata (l.2257)

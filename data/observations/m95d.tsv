@@ -1,0 +1,544 @@
+file	line	date	time	time_raw	time_kind	body	name	point	quantity	value_raw	unit	dir	ref_body	ref_name	ref_point	instrument	pinnule	remark	note
+bookXII_moon_1595_pp374-419.md	2213	1595-09-10	01:25:40	1 25⅔	clock	moon		east	distance	52 15	deg		star	oculo ♉	center				
+bookXII_moon_1595_pp374-419.md	2213	1595-09-10	01:25:40	1 25⅔	clock	star	Os Pegaſi	center	hour_angle	52 55	deg	W				Armill.			4th column = "Os Pegaſi occ." from preceding table header
+bookXII_moon_1595_pp374-419.md	2214	1595-09-10	01:29:10	1 29⅙	clock	moon		east	distance	52 14	deg		star	oculo ♉	center				
+bookXII_moon_1595_pp374-419.md	2214	1595-09-10	01:29:10	1 29⅙	clock	moon		upper	decl	3 17	deg					Armill.			
+bookXII_moon_1595_pp374-419.md	2214	1595-09-10	01:29:10	1 29⅙	clock	star	Os Pegaſi	center	hour_angle	53 45	deg	W				Armill.			4th column = "Os Pegaſi occ." from preceding table header
+bookXII_moon_1595_pp374-419.md	2215	1595-09-10	01:29:10	1 29⅙	clock	moon		lower	decl	2 51	deg					Armill.			
+bookXII_moon_1595_pp374-419.md	2216	1595-09-10	01:33:10	1 33⅙	clock	moon		east	distance	52 12	deg		star	oculo ♉	center				
+bookXII_moon_1595_pp374-419.md	2216	1595-09-10	01:33:10	1 33⅙	clock	star	Os Pegaſi	center	hour_angle	54 52	deg	W				Armill.			4th column = "Os Pegaſi occ." from preceding table header
+bookXII_moon_1595_pp374-419.md	2221	1595-09-10				star	Lucidæ Mandibulæ Cete	center	decl	2 27½	deg					Armill.			pro corrigendis Armillis; untimed; 1st of two readings
+bookXII_moon_1595_pp374-419.md	2222	1595-09-10				star	Lucidæ Mandibulæ Cete	center	decl	2 27⅙	deg					Armill.			pro corrigendis Armillis; untimed; 2nd of two readings
+bookXII_moon_1595_pp374-419.md	2226	1595-09-10				star	Vultur	center	alt_merid	41 58⅚	deg					Chalyb.			die 10 vesperi (evening); editor/author: debuit 41 58 0
+bookXII_moon_1595_pp374-419.md	2226	1595-09-10				star	Vultur	center	alt_merid	41 57⅔	deg					Volub.			die 10 vesperi (evening); debuit 41 58 0
+bookXII_moon_1595_pp374-419.md	2235	1595-09-11	01:39:40	1 39⅔ corr.	corr	moon		east	transit_time	1 39⅔	time								clock 01:34:30; heading has no MANE, after-midnight morning assumed
+bookXII_moon_1595_pp374-419.md	2239	1595-09-11	01:39:40	1 39⅔ corr.	corr	moon		upper	alt_merid	43 4⅙	deg					Chalyb.			clock 01:34:30; heading has no MANE, after-midnight morning assumed
+bookXII_moon_1595_pp374-419.md	2239	1595-09-11	01:39:40	1 39⅔ corr.	corr	moon		upper	alt_merid	43 3	deg					Volub.			clock 01:34:30; heading has no MANE, after-midnight morning assumed
+bookXII_moon_1595_pp374-419.md	2240	1595-09-11	01:39:40	1 39⅔ corr.	corr	moon		lower	alt_merid	42 37	deg					Chalyb.			clock 01:34:30; heading has no MANE, after-midnight morning assumed; same value in both columns
+bookXII_moon_1595_pp374-419.md	2240	1595-09-11	01:39:40	1 39⅔ corr.	corr	moon		lower	alt_merid	42 37	deg					Volub.			clock 01:34:30; heading has no MANE, after-midnight morning assumed; same value in both columns
+bookXII_moon_1595_pp374-419.md	2244	1595-09-11	01:39:40	1 39⅔ corr.	corr	star	Luc. mandib. Cete	center	hour_angle	17 50	deg	E				Armill.			clock 01:34:30; heading has no MANE, after-midnight morning assumed; at transit of Moon east limb
+bookXII_moon_1595_pp374-419.md	2311	1595-09-12	02:29:50	H. 2 M. 29⅚	clock	moon		east	transit_time	H. 2 M. 29⅚	time								
+bookXII_moon_1595_pp374-419.md	2315	1595-09-12	02:29:50	H. 2 M. 29⅚	clock	moon		upper	alt_merid	48 27½	deg					Chalyb.			
+bookXII_moon_1595_pp374-419.md	2315	1595-09-12	02:29:50	H. 2 M. 29⅚	clock	moon		upper	alt_merid	48 26	deg					Volub.			
+bookXII_moon_1595_pp374-419.md	2316	1595-09-12	02:29:50	H. 2 M. 29⅚	clock	moon		lower	alt_merid	47 57	deg					Chalyb.			
+bookXII_moon_1595_pp374-419.md	2316	1595-09-12	02:29:50	H. 2 M. 29⅚	clock	moon		lower	alt_merid	47 58	deg					Volub.			
+bookXII_moon_1595_pp374-419.md	2321	1595-09-12	02:29:50	H. 2 M. 29⅚	clock	star	Lucidus humerus Orionis	center	hour_angle	49 43	deg	E				Armill.			at transit of Moon east limb
+bookXII_moon_1595_pp374-419.md	2329	1595-09-13				moon		upper	decl	19 58	deg					Armill.			untimed; precedes the 8 50 series (Sun HA suggests ~8:17)
+bookXII_moon_1595_pp374-419.md	2330	1595-09-13				moon		lower	decl	19 32½	deg					Armill.			untimed; precedes the 8 50 series (Sun HA suggests ~8:17)
+bookXII_moon_1595_pp374-419.md	2331	1595-09-13				sun		center	decl	0 9¼	deg	N				Armill.			untimed; precedes the 8 50 series (Sun HA suggests ~8:17)
+bookXII_moon_1595_pp374-419.md	2332	1595-09-13				sun		center	hour_angle	55 57	deg	E				Armill.			untimed; precedes the 8 50 series (Sun HA suggests ~8:17)
+bookXII_moon_1595_pp374-419.md	2338	1595-09-13	08:50	8 50	clock	moon		east	distance	128 52	deg		sun		center	Semicirc.			per ſemicirculum
+bookXII_moon_1595_pp374-419.md	2338	1595-09-13	08:50	8 50	clock	moon		upper	decl	20 3	deg					Armill.			
+bookXII_moon_1595_pp374-419.md	2338	1595-09-13	08:50	8 50	clock	sun		center	decl	0 8	deg	N				Armill.			Sun decl column; N from "Declinatio ☉ borea" earlier in entry; 1st of two values
+bookXII_moon_1595_pp374-419.md	2338	1595-09-13	08:50	8 50	clock	sun		center	hour_angle	47 15	deg	E				Armill.			
+bookXII_moon_1595_pp374-419.md	2339	1595-09-13	08:50	8 50	clock	moon		lower	decl	19 36	deg					Armill.			
+bookXII_moon_1595_pp374-419.md	2339	1595-09-13	08:50	8 50	clock	sun		center	decl	0 7½	deg	N				Armill.			Sun decl column; N from "Declinatio ☉ borea" earlier in entry; 2nd value on stacked sub-row
+bookXII_moon_1595_pp374-419.md	2340	1595-09-13	08:57	8 57	clock	moon		east	distance	128 48	deg		sun		center	Semicirc.			per ſemicirculum
+bookXII_moon_1595_pp374-419.md	2340	1595-09-13	08:57	8 57	clock	moon		upper	decl	20 4	deg					Armill.			
+bookXII_moon_1595_pp374-419.md	2340	1595-09-13	08:57	8 57	clock	sun		center	decl	0 7½	deg	N				Armill.			Sun decl column; N from "Declinatio ☉ borea" earlier in entry; 1st of two values
+bookXII_moon_1595_pp374-419.md	2340	1595-09-13	08:57	8 57	clock	sun		center	hour_angle	45 45	deg	E				Armill.			
+bookXII_moon_1595_pp374-419.md	2341	1595-09-13	08:57	8 57	clock	moon		lower	decl	19 38	deg					Armill.			
+bookXII_moon_1595_pp374-419.md	2341	1595-09-13	08:57	8 57	clock	sun		center	decl	0 7½	deg	N				Armill.			Sun decl column; N from "Declinatio ☉ borea" earlier in entry; 2nd value on stacked sub-row
+bookXII_moon_1595_pp374-419.md	2342	1595-09-13	09:03	9 3	clock	moon		east	distance	128 44	deg		sun		center	Semicirc.			per ſemicirculum
+bookXII_moon_1595_pp374-419.md	2342	1595-09-13	09:03	9 3	clock	moon		upper	decl	20 4½	deg					Armill.			
+bookXII_moon_1595_pp374-419.md	2342	1595-09-13	09:03	9 3	clock	sun		center	decl	0 7⅓	deg	N				Armill.			Sun decl column; N from "Declinatio ☉ borea" earlier in entry; 1st of two values
+bookXII_moon_1595_pp374-419.md	2342	1595-09-13	09:03	9 3	clock	sun		center	hour_angle	44 3	deg	E				Armill.			
+bookXII_moon_1595_pp374-419.md	2343	1595-09-13	09:03	9 3	clock	moon		lower	decl	19 38½	deg					Armill.			
+bookXII_moon_1595_pp374-419.md	2343	1595-09-13	09:03	9 3	clock	sun		center	decl	0 7½	deg	N				Armill.			Sun decl column; N from "Declinatio ☉ borea" earlier in entry; 2nd value on stacked sub-row
+bookXII_moon_1595_pp374-419.md	2347	1595-09-13	08:50	8 50	clock	sun		center	alt	22 30	deg								
+bookXII_moon_1595_pp374-419.md	2348	1595-09-13	08:57	8 57	clock	sun		center	alt	23 13	deg								
+bookXII_moon_1595_pp374-419.md	2349	1595-09-13	09:03	9 3	clock	sun		center	alt	24 0	deg								
+bookXII_moon_1595_pp374-419.md	2355	1595-09-13	09:03		approx	moon		upper	alt	17 43	deg								superioris cornu; "ad tempus vltimæ obſeruationis" = 9 3
+bookXII_moon_1595_pp374-419.md	2367	1595-09-14	07:25	7 25	clock	moon		east	other	2 12	deg					Armill. Zodiac.			ecliptic longitude of E limb read on zodiacal armillae (Sun set at 0 30 ♎); degrees of ♊
+bookXII_moon_1595_pp374-419.md	2367	1595-09-14	07:25	7 25	clock	sun		center	hour_angle	68 45	deg	E				Armill.			☉ ante Merid.
+bookXII_moon_1595_pp374-419.md	2367	1595-09-14	07:25	7 25	clock	sun		center	alt	11 40	deg					Volub.			
+bookXII_moon_1595_pp374-419.md	2368	1595-09-14	07:30	7 30	clock	moon		east	other	2 14½	deg					Armill. Zodiac.			ecliptic longitude of E limb read on zodiacal armillae (Sun set at 0 30 ♎); degrees of ♊
+bookXII_moon_1595_pp374-419.md	2368	1595-09-14	07:30	7 30	clock	moon		upper	decl	23 37⅓	deg					Armill.			
+bookXII_moon_1595_pp374-419.md	2368	1595-09-14	07:30	7 30	clock	sun		center	hour_angle	67 27	deg	E				Armill.			☉ ante Merid.
+bookXII_moon_1595_pp374-419.md	2368	1595-09-14	07:30	7 30	clock	sun		center	alt	12 15	deg					Volub.			
+bookXII_moon_1595_pp374-419.md	2369	1595-09-14	07:37	7 37	clock	moon		east	other	2 18	deg					Armill. Zodiac.			ecliptic longitude of E limb read on zodiacal armillae (Sun set at 0 30 ♎); degrees of ♊
+bookXII_moon_1595_pp374-419.md	2369	1595-09-14	07:37	7 37	clock	moon		upper	alt	38	deg								whole degrees+fraction (e.g. 37⅓ = 37°20')
+bookXII_moon_1595_pp374-419.md	2369	1595-09-14	07:37	7 37	clock	sun		center	alt	13 10	deg					Volub.			
+bookXII_moon_1595_pp374-419.md	2370	1595-09-14	07:45	7 45	clock	moon		east	other	2 21½	deg					Armill. Zodiac.			ecliptic longitude of E limb read on zodiacal armillae (Sun set at 0 30 ♎); degrees of ♊
+bookXII_moon_1595_pp374-419.md	2370	1595-09-14	07:45	7 45	clock	moon		upper	decl	23 40	deg					Armill.			
+bookXII_moon_1595_pp374-419.md	2370	1595-09-14	07:45	7 45	clock	moon		lower	decl	23 12	deg					Armill.			
+bookXII_moon_1595_pp374-419.md	2370	1595-09-14	07:45	7 45	clock	moon		upper	alt	37⅓	deg								whole degrees+fraction (e.g. 37⅓ = 37°20')
+bookXII_moon_1595_pp374-419.md	2370	1595-09-14	07:45	7 45	clock	sun		center	hour_angle	63 45	deg	E				Armill.			☉ ante Merid.
+bookXII_moon_1595_pp374-419.md	2370	1595-09-14	07:45	7 45	clock	sun		center	alt	14 15	deg					Volub.			
+bookXII_moon_1595_pp374-419.md	2371	1595-09-14	07:52	7 52	clock	moon		east	other	2 23½	deg					Armill. Zodiac.			ecliptic longitude of E limb read on zodiacal armillae (Sun set at 0 30 ♎); degrees of ♊
+bookXII_moon_1595_pp374-419.md	2371	1595-09-14	07:52	7 52	clock	moon		upper	decl	23 40⅓	deg					Armill.			
+bookXII_moon_1595_pp374-419.md	2371	1595-09-14	07:52	7 52	clock	moon		lower	decl	23 12	deg					Armill.			
+bookXII_moon_1595_pp374-419.md	2371	1595-09-14	07:52	7 52	clock	moon		upper	alt	36⅓	deg								whole degrees+fraction (e.g. 37⅓ = 37°20')
+bookXII_moon_1595_pp374-419.md	2371	1595-09-14	07:52	7 52	clock	sun		center	hour_angle	61 52	deg	E				Armill.			☉ ante Merid.
+bookXII_moon_1595_pp374-419.md	2371	1595-09-14	07:52	7 52	clock	sun		center	alt	15 10	deg					Volub.			
+bookXII_moon_1595_pp374-419.md	2372	1595-09-14	07:56	7 56	clock	moon		east	other	2 24	deg					Armill. Zodiac.			ecliptic longitude of E limb read on zodiacal armillae (Sun set at 0 30 ♎); degrees of ♊
+bookXII_moon_1595_pp374-419.md	2372	1595-09-14	07:56	7 56	clock	moon		upper	decl	23 41	deg					Armill.			
+bookXII_moon_1595_pp374-419.md	2372	1595-09-14	07:56	7 56	clock	moon		lower	decl	23 12½	deg					Armill.			
+bookXII_moon_1595_pp374-419.md	2372	1595-09-14	07:56	7 56	clock	moon		upper	alt	36	deg								whole degrees+fraction (e.g. 37⅓ = 37°20')
+bookXII_moon_1595_pp374-419.md	2372	1595-09-14	07:56	7 56	clock	sun		center	alt	15 45	deg					Volub.			
+bookXII_moon_1595_pp374-419.md	2373	1595-09-14	08:04	8 4	clock	moon		east	other	2 27	deg					Armill. Zodiac.			ecliptic longitude of E limb read on zodiacal armillae (Sun set at 0 30 ♎); degrees of ♊
+bookXII_moon_1595_pp374-419.md	2373	1595-09-14	08:04	8 4	clock	moon		upper	decl	23 42½	deg					Armill.			
+bookXII_moon_1595_pp374-419.md	2373	1595-09-14	08:04	8 4	clock	moon		lower	decl	23 13⅓	deg					Armill.			
+bookXII_moon_1595_pp374-419.md	2373	1595-09-14	08:04	8 4	clock	moon		upper	alt	35	deg								whole degrees+fraction (e.g. 37⅓ = 37°20')
+bookXII_moon_1595_pp374-419.md	2373	1595-09-14	08:04	8 4	clock	sun		center	hour_angle	59 0	deg	E				Armill.			☉ ante Merid.
+bookXII_moon_1595_pp374-419.md	2373	1595-09-14	08:04	8 4	clock	sun		center	alt	16 35	deg					Volub.			
+bookXII_moon_1595_pp374-419.md	2374	1595-09-14	08:08	8 8	clock	moon		east	other	2 29	deg					Armill. Zodiac.			ecliptic longitude of E limb read on zodiacal armillae (Sun set at 0 30 ♎); degrees of ♊
+bookXII_moon_1595_pp374-419.md	2374	1595-09-14	08:08	8 8	clock	moon		upper	decl	23 42⅔	deg					Armill.			
+bookXII_moon_1595_pp374-419.md	2374	1595-09-14	08:08	8 8	clock	moon		lower	decl	23 13	deg					Armill.			
+bookXII_moon_1595_pp374-419.md	2374	1595-09-14	08:08	8 8	clock	moon		upper	alt	34½	deg								whole degrees+fraction (e.g. 37⅓ = 37°20')
+bookXII_moon_1595_pp374-419.md	2374	1595-09-14	08:08	8 8	clock	sun		center	hour_angle	58 2	deg	E				Armill.			☉ ante Merid.
+bookXII_moon_1595_pp374-419.md	2374	1595-09-14	08:08	8 8	clock	sun		center	alt	17 5	deg					Volub.			
+bookXII_moon_1595_pp374-419.md	2375	1595-09-14	08:11	8 11	clock	moon		east	other	2 30½	deg					Armill. Zodiac.			ecliptic longitude of E limb read on zodiacal armillae (Sun set at 0 30 ♎); degrees of ♊
+bookXII_moon_1595_pp374-419.md	2375	1595-09-14	08:11	8 11	clock	moon		upper	alt	34⅙	deg								whole degrees+fraction (e.g. 37⅓ = 37°20')
+bookXII_moon_1595_pp374-419.md	2375	1595-09-14	08:11	8 11	clock	sun		center	hour_angle	57 17	deg	E				Armill.			☉ ante Merid.
+bookXII_moon_1595_pp374-419.md	2375	1595-09-14	08:11	8 11	clock	sun		center	alt	17 30	deg					Volub.			
+bookXII_moon_1595_pp374-419.md	2376	1595-09-14	08:14	8 14	clock	moon		east	other	2 32	deg					Armill. Zodiac.			ecliptic longitude of E limb read on zodiacal armillae (Sun set at 0 30 ♎); degrees of ♊
+bookXII_moon_1595_pp374-419.md	2376	1595-09-14	08:14	8 14	clock	moon		upper	decl	23 43	deg					Armill.			
+bookXII_moon_1595_pp374-419.md	2376	1595-09-14	08:14	8 14	clock	moon		lower	decl	23 14	deg					Armill.			
+bookXII_moon_1595_pp374-419.md	2376	1595-09-14	08:14	8 14	clock	moon		upper	alt	33⅔	deg								whole degrees+fraction (e.g. 37⅓ = 37°20')
+bookXII_moon_1595_pp374-419.md	2376	1595-09-14	08:14	8 14	clock	sun		center	hour_angle	56 40	deg	E				Armill.			☉ ante Merid.
+bookXII_moon_1595_pp374-419.md	2376	1595-09-14	08:14	8 14	clock	sun		center	alt	17 50	deg					Volub.			
+bookXII_moon_1595_pp374-419.md	2377	1595-09-14	08:18	8 18	clock	moon		east	other	2 33½	deg					Armill. Zodiac.		aut ad ſummum 34'	ecliptic longitude of E limb read on zodiacal armillae (Sun set at 0 30 ♎); degrees of ♊; alternative "aut ad summum 34'" on line 2378 (= 2 34)
+bookXII_moon_1595_pp374-419.md	2377	1595-09-14	08:18	8 18	clock	moon		upper	decl	23 43¼	deg					Armill.			
+bookXII_moon_1595_pp374-419.md	2377	1595-09-14	08:18	8 18	clock	moon		lower	decl	23 15½	deg					Armill.			
+bookXII_moon_1595_pp374-419.md	2377	1595-09-14	08:18	8 18	clock	moon		upper	alt	33	deg								whole degrees+fraction (e.g. 37⅓ = 37°20')
+bookXII_moon_1595_pp374-419.md	2377	1595-09-14	08:18	8 18	clock	sun		center	hour_angle	55 36	deg	E				Armill.			☉ ante Merid.
+bookXII_moon_1595_pp374-419.md	2377	1595-09-14	08:18	8 18	clock	sun		center	alt	18 20	deg					Volub.			
+bookXII_moon_1595_pp374-419.md	2384	1595-09-14	08:21	8 21	clock	sun		center	hour_angle	54 47½	deg	E				Armill.			per Armillam æquatoriam
+bookXII_moon_1595_pp374-419.md	2384	1595-09-14	08:21	8 21	clock	moon		east	hour_angle	66 1	deg	W				Armill.			"☾ occident." (west of the meridian, not the limb); east limb: Tycho's reduction below (lines 2391-2394) adds the 14' semidiameter to the equatorial distance 120 48½ to get 121 2½ for the centre, and the zodiacal readings before are of the east limb (checked on the scan, Tomus XII printed p. 395, Nov 2026)
+bookXII_moon_1595_pp374-419.md	2384	1595-09-14	08:21	8 21	clock	moon		upper	decl	23 43½	deg					Armill.			
+bookXII_moon_1595_pp374-419.md	2384	1595-09-14	08:21	8 21	clock	moon		lower	decl	23 17½	deg					Armill.			
+bookXII_moon_1595_pp374-419.md	2384	1595-09-14	08:21	8 21	clock	moon		center	alt	32	deg								Altit. ☾, limb not stated
+bookXII_moon_1595_pp374-419.md	2385	1595-09-14	08:27	8 27	clock	sun		center	hour_angle	53 10⅚	deg	E				Armill.			per Armillam æquatoriam
+bookXII_moon_1595_pp374-419.md	2385	1595-09-14	08:27	8 27	clock	moon		east	hour_angle	67 33¾	deg	W				Armill.			"☾ occident." (west of the meridian, not the limb); east limb: Tycho's reduction below (lines 2391-2394) adds the 14' semidiameter to the equatorial distance 120 48½ to get 121 2½ for the centre, and the zodiacal readings before are of the east limb (checked on the scan, Tomus XII printed p. 395, Nov 2026)
+bookXII_moon_1595_pp374-419.md	2385	1595-09-14	08:27	8 27	clock	moon		upper	decl	23 44	deg					Armill.			
+bookXII_moon_1595_pp374-419.md	2385	1595-09-14	08:27	8 27	clock	moon		lower	decl	23 17⅚	deg					Armill.			
+bookXII_moon_1595_pp374-419.md	2385	1595-09-14	08:27	8 27	clock	moon		center	alt	31½	deg								Altit. ☾, limb not stated
+bookXII_moon_1595_pp374-419.md	2385	1595-09-14	08:27	8 27	clock	sun		center	alt	19⅚	deg								
+bookXII_moon_1595_pp374-419.md	2386	1595-09-14	08:32:40	8 32⅔	clock	sun		center	hour_angle	51 52¾	deg	E				Armill.			per Armillam æquatoriam
+bookXII_moon_1595_pp374-419.md	2386	1595-09-14	08:32:40	8 32⅔	clock	moon		east	hour_angle	68 49½	deg	W				Armill.			"☾ occident." (west of the meridian, not the limb); east limb: Tycho's reduction below (lines 2391-2394) adds the 14' semidiameter to the equatorial distance 120 48½ to get 121 2½ for the centre, and the zodiacal readings before are of the east limb (checked on the scan, Tomus XII printed p. 395, Nov 2026)
+bookXII_moon_1595_pp374-419.md	2386	1595-09-14	08:32:40	8 32⅔	clock	moon		upper	decl	23 45	deg					Armill.			
+bookXII_moon_1595_pp374-419.md	2386	1595-09-14	08:32:40	8 32⅔	clock	moon		lower	decl	23 18	deg					Armill.			
+bookXII_moon_1595_pp374-419.md	2386	1595-09-14	08:32:40	8 32⅔	clock	moon		center	alt	31⅙	deg								Altit. ☾, limb not stated
+bookXII_moon_1595_pp374-419.md	2386	1595-09-14	08:32:40	8 32⅔	clock	sun		center	alt	20 33	deg								
+bookXII_moon_1595_pp374-419.md	2411	1595-09-15	02:56:39	2 56 39	corr	moon		east	distance	41 14	deg		star	Luc. ♈	center				clock 02:46:20
+bookXII_moon_1595_pp374-419.md	2411	1595-09-15	02:56:39	2 56 39	corr	star	Luc. hum. Orion.	center	hour_angle	27 7	deg	E				Armill.			clock 02:46:20
+bookXII_moon_1595_pp374-419.md	2412	1595-09-15	02:59:07	2 59 7	corr	moon		east	distance	41 15	deg		star	Luc. ♈	center				clock 02:48:00
+bookXII_moon_1595_pp374-419.md	2412	1595-09-15	02:59:07	2 59 7	corr	star	Luc. hum. Orion.	center	hour_angle	26 30	deg	E				Armill.			clock 02:48:00
+bookXII_moon_1595_pp374-419.md	2413	1595-09-15	03:02:20	3 2⅓	corr	moon		east	distance	41 16½	deg		star	Luc. ♈	center				clock 02:51:50
+bookXII_moon_1595_pp374-419.md	2413	1595-09-15	03:02:20	3 2⅓	corr	moon		upper	decl	26 12	deg					Armill.			clock 02:51:50
+bookXII_moon_1595_pp374-419.md	2413	1595-09-15	03:02:20	3 2⅓	corr	star	Luc. hum. Orion.	center	hour_angle	25 42	deg	E				Armill.			clock 02:51:50
+bookXII_moon_1595_pp374-419.md	2414	1595-09-15	03:02:20	3 2⅓	corr	moon		lower	decl	25 37½	deg					Armill.			clock 02:51:50
+bookXII_moon_1595_pp374-419.md	2415	1595-09-15	03:05:36	3 5³⁄₅	corr	moon		east	distance	41 17½	deg		star	Luc. ♈	center				clock 02:55:00
+bookXII_moon_1595_pp374-419.md	2415	1595-09-15	03:05:36	3 5³⁄₅	corr	star	Luc. hum. Orion.	center	hour_angle	24 53	deg	E				Armill.			clock 02:55:00
+bookXII_moon_1595_pp374-419.md	2429	1595-09-15	03:09:07	3 9 7	corr	moon		east	distance	34 25	deg		star	infer. capite ♊	center				clock 03:00:00
+bookXII_moon_1595_pp374-419.md	2429	1595-09-15	03:09:07	3 9 7	corr	star	Luc. hum. Orion.	center	hour_angle	24 0	deg	E				Armill.			clock 03:00:00
+bookXII_moon_1595_pp374-419.md	2430	1595-09-15	03:13:07	3 13 7	corr	moon		east	distance	34 23⅓	deg		star	infer. capite ♊	center				clock 03:02:00
+bookXII_moon_1595_pp374-419.md	2430	1595-09-15	03:13:07	3 13 7	corr	moon		upper	decl	26 12	deg					Armill.			clock 03:02:00
+bookXII_moon_1595_pp374-419.md	2430	1595-09-15	03:13:07	3 13 7	corr	star	Luc. hum. Orion.	center	hour_angle	23 0	deg	E				Armill.			clock 03:02:00
+bookXII_moon_1595_pp374-419.md	2431	1595-09-15	03:13:07	3 13 7	corr	moon		lower	decl	12 39	deg					Armill.			clock 03:02:00; printed 12 39, evidently an error for 25 39
+bookXII_moon_1595_pp374-419.md	2432	1595-09-15	03:14:07	3 14 7	corr	moon		east	distance	34 21⅔	deg		star	infer. capite ♊	center				clock 03:05:00
+bookXII_moon_1595_pp374-419.md	2432	1595-09-15	03:14:07	3 14 7	corr	star	Luc. hum. Orion.	center	hour_angle	22 45	deg	E				Armill.			clock 03:05:00
+bookXII_moon_1595_pp374-419.md	2433	1595-09-15	03:18:30	3 18½	corr	moon		east	distance	34 21	deg		star	infer. capite ♊	center				clock 03:08:00
+bookXII_moon_1595_pp374-419.md	2433	1595-09-15	03:18:30	3 18½	corr	moon		upper	decl	26 12⅓	deg					Armill.			clock 03:08:00
+bookXII_moon_1595_pp374-419.md	2433	1595-09-15	03:18:30	3 18½	corr	star	Luc. hum. Orion.	center	hour_angle	21 39	deg	E				Armill.			clock 03:08:00
+bookXII_moon_1595_pp374-419.md	2434	1595-09-15	03:18:30	3 18½	corr	moon		lower	decl	25 39½	deg					Armill.			clock 03:08:00
+bookXII_moon_1595_pp374-419.md	2442	1595-09-15	03:58:55	3 58 55	corr	moon		east	transit_time	3 58 55	time								clock 03:46:00
+bookXII_moon_1595_pp374-419.md	2446	1595-09-15	03:58:55	3 58 55	corr	moon		upper	alt_merid	60 23	deg					Chal.			clock 03:46:00; ſuper. cornu
+bookXII_moon_1595_pp374-419.md	2446	1595-09-15	03:58:55	3 58 55	corr	moon		upper	alt_merid	60 22½	deg					Volub.			clock 03:46:00; ſuper. cornu
+bookXII_moon_1595_pp374-419.md	2447	1595-09-15	03:58:55	3 58 55	corr	moon		lower	alt_merid	59 50	deg					Chal.			clock 03:46:00
+bookXII_moon_1595_pp374-419.md	2447	1595-09-15	03:58:55	3 58 55	corr	moon		lower	alt_merid	59 51	deg					Volub.			clock 03:46:00
+bookXII_moon_1595_pp374-419.md	2451	1595-09-15	03:58:55	3 58 55	corr	star	Lucido humero Orionis	center	hour_angle	11 33	deg	E				Armill.			clock 03:46:00; at transit of Moon east limb
+bookXII_moon_1595_pp374-419.md	2453	1595-09-15				star	Cor ♌	center	distance	37 19¾	deg		star	Cane minore	center				eodem die mane; untimed; 1st of two values
+bookXII_moon_1595_pp374-419.md	2454	1595-09-15				star	Cor ♌	center	distance	37 19⅓	deg		star	Cane minore	center				untimed; 2nd value
+bookXII_moon_1595_pp374-419.md	2458	1595-09-15				star	Cordis ♌	center	decl	13 57⅛	deg					Armill.			untimed; 1st of two values
+bookXII_moon_1595_pp374-419.md	2459	1595-09-15				star	Cordis ♌	center	decl	13 58	deg					Armill.			untimed; 2nd value
+bookXII_moon_1595_pp374-419.md	2459	1595-09-15				star	Cordis ♌	center	alt	15 50	deg								Altit. Cordis ♌; untimed
+bookXII_moon_1595_pp374-419.md	2465	1595-09-16				star	Lucidus pes Erichtonij	center	decl	28 9	deg					Armill.	vno	bis	propter Armillas; same value obtained twice ("bis")
+bookXII_moon_1595_pp374-419.md	2471	1595-09-16	03:29:30	3 29½	clock	moon		east	distance	23 53	deg		star	Aldeb.	center				
+bookXII_moon_1595_pp374-419.md	2471	1595-09-16	03:29:30	3 29½	clock	moon		upper	decl	27 57	deg					Armill.			
+bookXII_moon_1595_pp374-419.md	2471	1595-09-16	03:29:30	3 29½	clock	moon		lower	decl	27 20½	deg					Armill.			
+bookXII_moon_1595_pp374-419.md	2472	1595-09-16	03:35:40	3 35⅔	clock	moon		east	distance	24 2	deg		star	Aldeb.	center				
+bookXII_moon_1595_pp374-419.md	2472	1595-09-16	03:35:40	3 35⅔	clock	moon		upper	decl	27 54	deg					Armill.			
+bookXII_moon_1595_pp374-419.md	2472	1595-09-16	03:35:40	3 35⅔	clock	moon		lower	decl	27 22	deg					Armill.			
+bookXII_moon_1595_pp374-419.md	2472	1595-09-16	03:35:40	3 35⅔	clock	star	Luc. pes Orion.	center	hour_angle	7 12	deg	E				Armill.			
+bookXII_moon_1595_pp374-419.md	2473	1595-09-16	03:39:45	3 39¾	clock	moon		east	distance	23 58	deg		star	Aldeb.	center				
+bookXII_moon_1595_pp374-419.md	2473	1595-09-16	03:39:45	3 39¾	clock	moon		upper	decl	27 53⅚	deg					Armill.			
+bookXII_moon_1595_pp374-419.md	2473	1595-09-16	03:39:45	3 39¾	clock	moon		lower	decl	27 20	deg					Armill.			
+bookXII_moon_1595_pp374-419.md	2473	1595-09-16	03:39:45	3 39¾	clock	star	Luc. pes Orion.	center	hour_angle	6 11	deg	E				Armill.			
+bookXII_moon_1595_pp374-419.md	2474	1595-09-16	03:42:10	3 42⅙	clock	moon		east	distance	24 0	deg		star	Aldeb.	center				
+bookXII_moon_1595_pp374-419.md	2474	1595-09-16	03:42:10	3 42⅙	clock	moon		upper	decl	27 54	deg					Armill.			
+bookXII_moon_1595_pp374-419.md	2474	1595-09-16	03:42:10	3 42⅙	clock	moon		lower	decl	27 22½	deg					Armill.			
+bookXII_moon_1595_pp374-419.md	2474	1595-09-16	03:42:10	3 42⅙	clock	star	Luc. pes Orion.	center	hour_angle	5 35	deg	E				Armill.			
+bookXII_moon_1595_pp374-419.md	2476	1595-09-16	03:50:20	3 50⅓	clock	moon		east	distance	21 33	deg		star	infer. capite ♊	center				
+bookXII_moon_1595_pp374-419.md	2476	1595-09-16	03:50:20	3 50⅓	clock	moon		upper	decl	27 53	deg					Armill.			
+bookXII_moon_1595_pp374-419.md	2476	1595-09-16	03:50:20	3 50⅓	clock	moon		lower	decl	27 22½	deg					Armill.			
+bookXII_moon_1595_pp374-419.md	2476	1595-09-16	03:50:20	3 50⅓	clock	star	Luc. pes Orion.	center	hour_angle	3 30	deg	E				Armill.			
+bookXII_moon_1595_pp374-419.md	2477	1595-09-16	03:54:08	3 54 8	clock	moon		east	distance	21 32	deg		star	infer. capite ♊	center				
+bookXII_moon_1595_pp374-419.md	2477	1595-09-16	03:54:08	3 54 8	clock	moon		upper	decl	27 53⅔	deg					Armill.			
+bookXII_moon_1595_pp374-419.md	2477	1595-09-16	03:54:08	3 54 8	clock	moon		lower	decl	27 22⅓	deg					Armill.			
+bookXII_moon_1595_pp374-419.md	2477	1595-09-16	03:54:08	3 54 8	clock	star	Luc. pes Orion.	center	hour_angle	2 33	deg	E				Armill.			
+bookXII_moon_1595_pp374-419.md	2478	1595-09-16	03:56:08	3 56 8	clock	moon		east	distance	21 30	deg		star	infer. capite ♊	center				
+bookXII_moon_1595_pp374-419.md	2478	1595-09-16	03:56:08	3 56 8	clock	moon		upper	decl	27 54	deg					Armill.			
+bookXII_moon_1595_pp374-419.md	2478	1595-09-16	03:56:08	3 56 8	clock	moon		lower	decl	27 22½	deg					Armill.			
+bookXII_moon_1595_pp374-419.md	2478	1595-09-16	03:56:08	3 56 8	clock	star	Luc. pes Orion.	center	hour_angle	2 3	deg	E				Armill.			
+bookXII_moon_1595_pp374-419.md	2490	1595-09-16				moon		east	distance	24 9	deg		star	Aldeb.	center				time printed ". . ."
+bookXII_moon_1595_pp374-419.md	2491	1595-09-16	04:59	4 59	clock	moon		east	distance	24 10½	deg		star	Aldeb.	center				
+bookXII_moon_1595_pp374-419.md	2491	1595-09-16	04:59	4 59	clock	star	Luc. pes Orion.	center	hour_angle	3 5	deg	W				Armill.			star HAs imply this series runs ~40 min ahead of the 3h series clock
+bookXII_moon_1595_pp374-419.md	2492	1595-09-16	05:02	5 2	clock	moon		east	distance	24 12⅓	deg		star	Aldeb.	center				
+bookXII_moon_1595_pp374-419.md	2492	1595-09-16	05:02	5 2	clock	moon		upper	decl	27 55	deg					Armill.			
+bookXII_moon_1595_pp374-419.md	2492	1595-09-16	05:02	5 2	clock	moon		lower	decl	27 23	deg					Armill.			
+bookXII_moon_1595_pp374-419.md	2492	1595-09-16	05:02	5 2	clock	star	Luc. pes Orion.	center	hour_angle	3 50	deg	W				Armill.			star HAs imply this series runs ~40 min ahead of the 3h series clock
+bookXII_moon_1595_pp374-419.md	2493	1595-09-16	05:06	5 6	clock	moon		east	distance	24 13⅔	deg		star	Aldeb.	center				
+bookXII_moon_1595_pp374-419.md	2493	1595-09-16	05:06	5 6	clock	moon		upper	decl	27 55	deg					Armill.			
+bookXII_moon_1595_pp374-419.md	2493	1595-09-16	05:06	5 6	clock	moon		lower	decl	27 24	deg					Armill.			
+bookXII_moon_1595_pp374-419.md	2493	1595-09-16	05:06	5 6	clock	star	Luc. pes Orion.	center	hour_angle	4 46	deg	W				Armill.			star HAs imply this series runs ~40 min ahead of the 3h series clock
+bookXII_moon_1595_pp374-419.md	2494	1595-09-16	05:09	5 9	clock	moon		east	distance	24 14¾	deg		star	Aldeb.	center				
+bookXII_moon_1595_pp374-419.md	2494	1595-09-16	05:09	5 9	clock	moon		upper	decl	27 56	deg					Armill.			
+bookXII_moon_1595_pp374-419.md	2494	1595-09-16	05:09	5 9	clock	moon		lower	decl	27 24½	deg					Armill.			
+bookXII_moon_1595_pp374-419.md	2494	1595-09-16	05:09	5 9	clock	star	Luc. pes Orion.	center	hour_angle	5 33	deg	W				Armill.			star HAs imply this series runs ~40 min ahead of the 3h series clock
+bookXII_moon_1595_pp374-419.md	2506	1595-09-16				moon		east	distance	21 20	deg		star	infer. Cap. ♊	center				E limb implied ("viceverſa", same limb as before); time printed ". . ."
+bookXII_moon_1595_pp374-419.md	2506	1595-09-16				moon		upper	decl	27 55	deg					Armill.			time printed ". . ."
+bookXII_moon_1595_pp374-419.md	2506	1595-09-16				moon		lower	decl	27 23½	deg					Armill.			time printed ". . ."
+bookXII_moon_1595_pp374-419.md	2508	1595-09-16	05:25:15	5 25¼	clock	moon		east	distance	21 17	deg		star	infer. Cap. ♊	center				E limb implied ("viceverſa", same limb as before)
+bookXII_moon_1595_pp374-419.md	2508	1595-09-16	05:25:15	5 25¼	clock	star	Luc. hum. Orion.	center	hour_angle	0 8	deg	W				Armill.			star HAs imply this series runs ~40 min ahead of the 3h series clock
+bookXII_moon_1595_pp374-419.md	2509	1595-09-16	05:28:40	5 28⅔	clock	moon		east	distance	21 15	deg		star	infer. Cap. ♊	center				E limb implied ("viceverſa", same limb as before)
+bookXII_moon_1595_pp374-419.md	2509	1595-09-16	05:28:40	5 28⅔	clock	star	Luc. hum. Orion.	center	hour_angle	0 59	deg	W				Armill.			star HAs imply this series runs ~40 min ahead of the 3h series clock
+bookXII_moon_1595_pp374-419.md	2510	1595-09-16	05:30	5 30	clock	moon		east	distance	21 14	deg		star	infer. Cap. ♊	center				E limb implied ("viceverſa", same limb as before)
+bookXII_moon_1595_pp374-419.md	2510	1595-09-16	05:30	5 30	clock	moon		upper	decl	27 54¾	deg					Armill.			
+bookXII_moon_1595_pp374-419.md	2510	1595-09-16	05:30	5 30	clock	moon		lower	decl	27 23	deg					Armill.			
+bookXII_moon_1595_pp374-419.md	2510	1595-09-16	05:30	5 30	clock	star	Luc. hum. Orion.	center	hour_angle	1 16	deg	W				Armill.			star HAs imply this series runs ~40 min ahead of the 3h series clock
+bookXII_moon_1595_pp374-419.md	2511	1595-09-16	05:33	5 33	clock	moon		east	distance	21 12	deg		star	infer. Cap. ♊	center				E limb implied ("viceverſa", same limb as before)
+bookXII_moon_1595_pp374-419.md	2511	1595-09-16	05:33	5 33	clock	star	Luc. hum. Orion.	center	hour_angle	2 5	deg	W				Armill.			star HAs imply this series runs ~40 min ahead of the 3h series clock
+bookXII_moon_1595_pp374-419.md	2519	1595-09-16	05:36:30	H. 5 M. 36½	clock	moon		east	transit_time	H. 5 M. 36½	time								
+bookXII_moon_1595_pp374-419.md	2523	1595-09-16	05:36:30	H. 5 M. 36½	clock	moon		upper	alt_merid	62 4	deg					Chalyb.			
+bookXII_moon_1595_pp374-419.md	2523	1595-09-16	05:36:30	H. 5 M. 36½	clock	moon		upper	alt_merid	62 4¾	deg					Volub.			
+bookXII_moon_1595_pp374-419.md	2524	1595-09-16	05:36:30	H. 5 M. 36½	clock	moon		lower	alt_merid	61 32⅚	deg					Chalyb.			same value in both columns
+bookXII_moon_1595_pp374-419.md	2524	1595-09-16	05:36:30	H. 5 M. 36½	clock	moon		lower	alt_merid	61 32⅚	deg					Volub.			same value in both columns
+bookXII_moon_1595_pp374-419.md	2529	1595-09-16	05:36:30	H. 5 M. 36½	clock	star	Lucidus humerus Orionis	center	hour_angle	2 50	deg	W				Armill.			at transit of Moon east limb
+bookXII_moon_1595_pp374-419.md	2535	1595-09-16	05:42	H 5 M. 42	clock	moon		upper	decl	27 56⅙	deg					Armill.			
+bookXII_moon_1595_pp374-419.md	2536	1595-09-16	05:42	H 5 M. 42	clock	moon		lower	decl	27 23¼	deg					Armill.			
+bookXII_moon_1595_pp374-419.md	2542	1595-09-16				star	Pes Erichtonij	center	alt_merid	62 16¼	deg					Chalyb.			
+bookXII_moon_1595_pp374-419.md	2543	1595-09-16				star	Pes Erichtonij	center	alt_merid	62 15¼	deg					Volub.			
+bookXII_moon_1595_pp374-419.md	2546	1595-09-16				star	Pes Erichtonij	center	other	28 8¾	deg					Armill.			declination near meridian per Armillas maximas, called "limitata" (adjusted/adopted?); author: true should be 28 11¼
+bookXII_moon_1595_pp374-419.md	2558	1595-09-16	05:52	Hora quaſi 5 M. 52	approx	moon		east	distance	75 35	deg		venus		center	Semicirc.			per ſemicirculum
+bookXII_moon_1595_pp374-419.md	2559	1595-09-16	05:52	Hora quaſi 5 M. 52	approx	venus		center	decl	8 17	deg	N				Armill.			"Fuit vero tunc Declin. ♀ B."
+bookXII_moon_1595_pp374-419.md	2571	1595-09-16	06:00	H. 6 M. 0	clock	moon		upper	decl	27 57½	deg					Armill.			Repetita Declinatio ☾
+bookXII_moon_1595_pp374-419.md	2571	1595-09-16	06:00	H. 6 M. 0	clock	moon		lower	decl	27 25⅔	deg					Armill.			Repetita Declinatio ☾
+bookXII_moon_1595_pp374-419.md	2572	1595-09-16	06:05	6 5	clock	moon		upper	decl	27 58¼	deg					Armill.		Repetita	Repetita Declinatio ☾
+bookXII_moon_1595_pp374-419.md	2572	1595-09-16	06:05	6 5	clock	moon		lower	decl	27 26⅙	deg					Armill.		Repetita	Repetita Declinatio ☾
+bookXII_moon_1595_pp374-419.md	2573	1595-09-16	06:08	6 8	clock	moon		upper	decl	27 59	deg					Armill.			Repetita Declinatio ☾
+bookXII_moon_1595_pp374-419.md	2573	1595-09-16	06:08	6 8	clock	moon		lower	decl	27 26¼	deg					Armill.			Repetita Declinatio ☾
+bookXII_moon_1595_pp374-419.md	2574	1595-09-16	06:10	6 10	clock	moon		upper	decl	27 58⅔	deg					Armill.		Repetita	Repetita Declinatio ☾
+bookXII_moon_1595_pp374-419.md	2574	1595-09-16	06:10	6 10	clock	moon		lower	decl	27 26¼	deg					Armill.		Repetita	Repetita Declinatio ☾
+bookXII_moon_1595_pp374-419.md	2584	1595-09-16	08:05	8 5	clock	moon		east	distance	94 59½	deg		sun		center	Semicirc.			per ſemicirculum
+bookXII_moon_1595_pp374-419.md	2584	1595-09-16	08:05	8 5	clock	moon		upper	decl	27 59½	deg					Armill.			
+bookXII_moon_1595_pp374-419.md	2584	1595-09-16	08:05	8 5	clock	moon		lower	decl	27 27⅔	deg					Armill.			
+bookXII_moon_1595_pp374-419.md	2584	1595-09-16	08:05	8 5	clock	moon		upper	alt	51½	deg								51½ = 51°30'
+bookXII_moon_1595_pp374-419.md	2584	1595-09-16	08:05	8 5	clock	sun		center	alt	16 30	deg								
+bookXII_moon_1595_pp374-419.md	2584	1595-09-16	08:05	8 5	clock	sun		center	hour_angle	58⅔	deg	E				Armill.			58⅔ = 58°40'
+bookXII_moon_1595_pp374-419.md	2585	1595-09-16	08:13	8 13	clock	moon		east	distance	94 56	deg		sun		center	Semicirc.			per ſemicirculum
+bookXII_moon_1595_pp374-419.md	2585	1595-09-16	08:13	8 13	clock	sun		center	alt	17 15	deg								
+bookXII_moon_1595_pp374-419.md	2585	1595-09-16	08:13	8 13	clock	sun		center	hour_angle	56 40½	deg	E				Armill.			
+bookXII_moon_1595_pp374-419.md	2586	1595-09-16	08:16	8 16	clock	moon		east	distance	94 54½	deg		sun		center	Semicirc.			per ſemicirculum
+bookXII_moon_1595_pp374-419.md	2586	1595-09-16	08:16	8 16	clock	moon		upper	decl	27 59⅔	deg					Armill.			
+bookXII_moon_1595_pp374-419.md	2586	1595-09-16	08:16	8 16	clock	moon		lower	decl	27 27⅔	deg					Armill.			
+bookXII_moon_1595_pp374-419.md	2586	1595-09-16	08:16	8 16	clock	moon		upper	alt	50 0	deg								
+bookXII_moon_1595_pp374-419.md	2586	1595-09-16	08:16	8 16	clock	sun		center	alt	17 40	deg								
+bookXII_moon_1595_pp374-419.md	2587	1595-09-16	08:21:40	8 21⅔	clock	moon		east	distance	94 52⅔	deg		sun		center	Semicirc.			per ſemicirculum
+bookXII_moon_1595_pp374-419.md	2587	1595-09-16	08:21:40	8 21⅔	clock	sun		center	alt	18 10	deg								
+bookXII_moon_1595_pp374-419.md	2587	1595-09-16	08:21:40	8 21⅔	clock	sun		center	hour_angle	54 29	deg	E				Armill.			
+bookXII_moon_1595_pp374-419.md	2588	1595-09-16	08:29	8 29	clock	moon		upper	decl	27 59⅚	deg					Armill.			
+bookXII_moon_1595_pp374-419.md	2588	1595-09-16	08:29	8 29	clock	moon		lower	decl	27 28	deg					Armill.			
+bookXII_moon_1595_pp374-419.md	2588	1595-09-16	08:29	8 29	clock	moon		upper	alt	48 52	deg								
+bookXII_moon_1595_pp374-419.md	2588	1595-09-16	08:29	8 29	clock	sun		center	hour_angle	52 38	deg	E				Armill.			
+bookXII_moon_1595_pp374-419.md	2589	1595-09-16	08:34	8 34	clock	moon		east	distance	94 46½	deg		sun		center	Semicirc.			per ſemicirculum
+bookXII_moon_1595_pp374-419.md	2589	1595-09-16	08:34	8 34	clock	sun		center	alt	20 5	deg								
+bookXII_moon_1595_pp374-419.md	2589	1595-09-16	08:34	8 34	clock	sun		center	hour_angle	51 16	deg	E				Armill.			
+bookXII_moon_1595_pp374-419.md	2590	1595-09-16	08:35	8 35	clock	moon		east	distance	94 45½	deg		sun		center	Semicirc.			per ſemicirculum
+bookXII_moon_1595_pp374-419.md	2590	1595-09-16	08:35	8 35	clock	moon		upper	decl	27 58	deg					Armill.			
+bookXII_moon_1595_pp374-419.md	2590	1595-09-16	08:35	8 35	clock	moon		lower	decl	27 28	deg					Armill.			
+bookXII_moon_1595_pp374-419.md	2590	1595-09-16	08:35	8 35	clock	moon		upper	alt	47 10	deg								
+bookXII_moon_1595_pp374-419.md	2590	1595-09-16	08:35	8 35	clock	sun		center	alt	20 20	deg								
+bookXII_moon_1595_pp374-419.md	2590	1595-09-16	08:35	8 35	clock	sun		center	hour_angle	50 56	deg	E				Armill.			
+bookXII_moon_1595_pp374-419.md	2591	1595-09-16	08:42	8 42	clock	moon		east	distance	94 44	deg		sun		center	Semicirc.			per ſemicirculum
+bookXII_moon_1595_pp374-419.md	2591	1595-09-16	08:42	8 42	clock	moon		upper	decl	27 58⅙	deg					Armill.			
+bookXII_moon_1595_pp374-419.md	2591	1595-09-16	08:42	8 42	clock	moon		lower	decl	¼	min								printed "27 _ ¼" with minute digits missing (Sic in codice); full 27 ?¼, unusable; excluded: unusable
+bookXII_moon_1595_pp374-419.md	2591	1595-09-16	08:42	8 42	clock	moon		upper	alt	46 45	deg								
+bookXII_moon_1595_pp374-419.md	2591	1595-09-16	08:42	8 42	clock	sun		center	hour_angle	49 12	deg	E				Armill.			
+bookXII_moon_1595_pp374-419.md	2592	1595-09-16	08:45:10	8 45⅙	clock	moon		east	distance	94 42	deg		sun		center	Semicirc.			per ſemicirculum
+bookXII_moon_1595_pp374-419.md	2592	1595-09-16	08:45:10	8 45⅙	clock	sun		center	alt	21 25	deg								
+bookXII_moon_1595_pp374-419.md	2592	1595-09-16	08:45:10	8 45⅙	clock	sun		center	hour_angle	48 26	deg	E				Armill.			
+bookXII_moon_1595_pp374-419.md	2593	1595-09-16	08:50:50	8 50⅚	clock	moon		east	distance	94 38½	deg		sun		center	Semicirc.			per ſemicirculum
+bookXII_moon_1595_pp374-419.md	2593	1595-09-16	08:50:50	8 50⅚	clock	moon		upper	decl	27 58½	deg					Armill.			
+bookXII_moon_1595_pp374-419.md	2593	1595-09-16	08:50:50	8 50⅚	clock	moon		lower	decl	27 27⅔	deg					Armill.			
+bookXII_moon_1595_pp374-419.md	2593	1595-09-16	08:50:50	8 50⅚	clock	sun		center	alt	21 45	deg								
+bookXII_moon_1595_pp374-419.md	2593	1595-09-16	08:50:50	8 50⅚	clock	sun		center	hour_angle	47 1	deg	E				Armill.			
+bookXII_moon_1595_pp374-419.md	2594	1595-09-16	08:54	8 54	clock	moon		east	distance	94 37	deg		sun		center	Semicirc.			per ſemicirculum
+bookXII_moon_1595_pp374-419.md	2594	1595-09-16	08:54	8 54	clock	moon		upper	alt	45 21	deg								
+bookXII_moon_1595_pp374-419.md	2594	1595-09-16	08:54	8 54	clock	sun		center	alt	22 15	deg								
+bookXII_moon_1595_pp374-419.md	2594	1595-09-16	08:54	8 54	clock	sun		center	hour_angle	46 15	deg	E				Armill.			
+bookXII_moon_1595_pp374-419.md	2595	1595-09-16	08:57	8 57	clock	moon		east	distance	94 35½	deg		sun		center	Semicirc.			per ſemicirculum
+bookXII_moon_1595_pp374-419.md	2595	1595-09-16	08:57	8 57	clock	moon		upper	decl	27 57¼	deg					Armill.			
+bookXII_moon_1595_pp374-419.md	2595	1595-09-16	08:57	8 57	clock	moon		lower	decl	27 27½	deg					Armill.			
+bookXII_moon_1595_pp374-419.md	2596	1595-09-16	09:14	9 14	clock	moon		east	distance	94 31	deg		sun		center	Semicirc.			per ſemicirculum
+bookXII_moon_1595_pp374-419.md	2596	1595-09-16	09:14	9 14	clock	moon		upper	decl	27 57⅓	deg					Armill.			
+bookXII_moon_1595_pp374-419.md	2596	1595-09-16	09:14	9 14	clock	moon		lower	decl	27 27¼	deg					Armill.			
+bookXII_moon_1595_pp374-419.md	2596	1595-09-16	09:14	9 14	clock	moon		upper	alt	42 55	deg								
+bookXII_moon_1595_pp374-419.md	2596	1595-09-16	09:14	9 14	clock	sun		center	alt	24 10	deg								
+bookXII_moon_1595_pp374-419.md	2596	1595-09-16	09:14	9 14	clock	sun		center	hour_angle	42 37	deg	E				Armill.			
+bookXII_moon_1595_pp374-419.md	2597	1595-09-16	09:18	9 18	clock	moon		east	distance	94 29	deg		sun		center	Semicirc.			per ſemicirculum
+bookXII_moon_1595_pp374-419.md	2597	1595-09-16	09:18	9 18	clock	moon		upper	alt	42 15	deg								
+bookXII_moon_1595_pp374-419.md	2597	1595-09-16	09:18	9 18	clock	sun		center	alt	24 30	deg								
+bookXII_moon_1595_pp374-419.md	2597	1595-09-16	09:18	9 18	clock	sun		center	hour_angle	41 30	deg	E				Armill.			
+bookXII_moon_1595_pp374-419.md	2598	1595-09-16	09:21	9 21	clock	moon		east	distance	94 28	deg		sun		center	Semicirc.			per ſemicirculum
+bookXII_moon_1595_pp374-419.md	2598	1595-09-16	09:21	9 21	clock	moon		upper	decl	27 55⅓	deg					Armill.			
+bookXII_moon_1595_pp374-419.md	2598	1595-09-16	09:21	9 21	clock	moon		lower	decl	27 26	deg					Armill.			
+bookXII_moon_1595_pp374-419.md	2598	1595-09-16	09:21	9 21	clock	sun		center	alt	24 50	deg								
+bookXII_moon_1595_pp374-419.md	2598	1595-09-16	09:21	9 21	clock	sun		center	hour_angle	40 21	deg	E				Armill.			
+bookXII_moon_1595_pp374-419.md	2599	1595-09-16	09:27	9 27	clock	moon		east	distance	94 26⅓	deg		sun		center	Semicirc.			per ſemicirculum
+bookXII_moon_1595_pp374-419.md	2599	1595-09-16	09:27	9 27	clock	sun		center	alt	25 25	deg								
+bookXII_moon_1595_pp374-419.md	2599	1595-09-16	09:27	9 27	clock	sun		center	hour_angle	39 56	deg	E				Armill.			
+bookXII_moon_1595_pp374-419.md	2600	1595-09-16	09:29	9 29	clock	moon		east	distance	94 25⅓	deg		sun		center	Semicirc.			per ſemicirculum
+bookXII_moon_1595_pp374-419.md	2600	1595-09-16	09:29	9 29	clock	moon		upper	decl	27 55	deg					Armill.			
+bookXII_moon_1595_pp374-419.md	2600	1595-09-16	09:29	9 29	clock	moon		lower	decl	27 26	deg					Armill.			
+bookXII_moon_1595_pp374-419.md	2600	1595-09-16	09:29	9 29	clock	moon		upper	alt	41 11	deg								
+bookXII_moon_1595_pp374-419.md	2600	1595-09-16	09:29	9 29	clock	sun		center	alt	25 40	deg								
+bookXII_moon_1595_pp374-419.md	2600	1595-09-16	09:29	9 29	clock	sun		center	hour_angle	38 27	deg	E				Armill.			
+bookXII_moon_1595_pp374-419.md	2601	1595-09-16	09:33	9 33	clock	moon		east	distance	94 24	deg		sun		center	Semicirc.			per ſemicirculum
+bookXII_moon_1595_pp374-419.md	2601	1595-09-16	09:33	9 33	clock	moon		upper	decl	27 57	deg					Armill.			
+bookXII_moon_1595_pp374-419.md	2601	1595-09-16	09:33	9 33	clock	moon		lower	decl	27 27	deg					Armill.			
+bookXII_moon_1595_pp374-419.md	2601	1595-09-16	09:33	9 33	clock	moon		upper	alt	40 25	deg								
+bookXII_moon_1595_pp374-419.md	2601	1595-09-16	09:33	9 33	clock	sun		center	alt	26 0	deg								
+bookXII_moon_1595_pp374-419.md	2601	1595-09-16	09:33	9 33	clock	sun		center	hour_angle	37 24	deg	E				Armill.			
+bookXII_moon_1595_pp374-419.md	2602	1595-09-16	09:37	9 37	clock	moon		east	distance	94 23	deg		sun		center	Semicirc.			per ſemicirculum
+bookXII_moon_1595_pp374-419.md	2602	1595-09-16	09:37	9 37	clock	moon		upper	alt	39 31	deg								
+bookXII_moon_1595_pp374-419.md	2602	1595-09-16	09:37	9 37	clock	sun		center	alt	26 30	deg								
+bookXII_moon_1595_pp374-419.md	2602	1595-09-16	09:37	9 37	clock	sun		center	hour_angle	36 42	deg	E				Armill.			
+bookXII_moon_1595_pp374-419.md	2603	1595-09-16	09:42	9 42	clock	moon		east	distance	94 21½	deg		sun		center	Semicirc.			per ſemicirculum
+bookXII_moon_1595_pp374-419.md	2603	1595-09-16	09:42	9 42	clock	moon		upper	decl	27 56½	deg					Armill.			
+bookXII_moon_1595_pp374-419.md	2603	1595-09-16	09:42	9 42	clock	moon		lower	decl	27 28	deg					Armill.			
+bookXII_moon_1595_pp374-419.md	2603	1595-09-16	09:42	9 42	clock	moon		upper	alt	38 56	deg								
+bookXII_moon_1595_pp374-419.md	2603	1595-09-16	09:42	9 42	clock	sun		center	alt	26 55	deg								
+bookXII_moon_1595_pp374-419.md	2603	1595-09-16	09:42	9 42	clock	sun		center	hour_angle	35 44	deg	E				Armill.			
+bookXII_moon_1595_pp374-419.md	2604	1595-09-16	09:49	9 49	clock	moon		east	distance	94 18¼	deg		sun		center	Semicirc.			per ſemicirculum
+bookXII_moon_1595_pp374-419.md	2604	1595-09-16	09:49	9 49	clock	moon		upper	alt	38 16	deg								
+bookXII_moon_1595_pp374-419.md	2604	1595-09-16	09:49	9 49	clock	sun		center	alt	27 30	deg								
+bookXII_moon_1595_pp374-419.md	2604	1595-09-16	09:49	9 49	clock	sun		center	hour_angle	33 35	deg	E				Armill.			
+bookXII_moon_1595_pp374-419.md	2605	1595-09-16	09:56	9 56	clock	moon		east	distance	94 16	deg		sun		center	Semicirc.			per ſemicirculum
+bookXII_moon_1595_pp374-419.md	2605	1595-09-16	09:56	9 56	clock	moon		upper	decl	27 56½	deg					Armill.			
+bookXII_moon_1595_pp374-419.md	2605	1595-09-16	09:56	9 56	clock	moon		lower	decl	27 26⅔	deg					Armill.			
+bookXII_moon_1595_pp374-419.md	2605	1595-09-16	09:56	9 56	clock	moon		upper	alt	37 18	deg								
+bookXII_moon_1595_pp374-419.md	2605	1595-09-16	09:56	9 56	clock	sun		center	alt	28 0	deg								
+bookXII_moon_1595_pp374-419.md	2605	1595-09-16	09:56	9 56	clock	sun		center	hour_angle	31 6	deg	E				Armill.			
+bookXII_moon_1595_pp374-419.md	2606	1595-09-16	10:00	10 0	clock	moon		east	distance	94 14	deg		sun		center	Semicirc.			per ſemicirculum
+bookXII_moon_1595_pp374-419.md	2606	1595-09-16	10:00	10 0	clock	moon		upper	decl	27 57	deg					Armill.			
+bookXII_moon_1595_pp374-419.md	2606	1595-09-16	10:00	10 0	clock	moon		lower	decl	27 27⅙	deg					Armill.			
+bookXII_moon_1595_pp374-419.md	2606	1595-09-16	10:00	10 0	clock	moon		upper	alt	36 40	deg								
+bookXII_moon_1595_pp374-419.md	2606	1595-09-16	10:00	10 0	clock	sun		center	alt	28 25	deg								
+bookXII_moon_1595_pp374-419.md	2606	1595-09-16	10:00	10 0	clock	sun		center	hour_angle	30 18	deg	E				Armill.			
+bookXII_moon_1595_pp374-419.md	2612	1595-09-16	12:27:00	12 27 0	clock	moon		east	distance	93 5⅚	deg		sun		center	Semicirc.			"Diſt. ☾ a ☉", limb not printed; "quemadmodum antea" (E limb, per ſemicirculum)
+bookXII_moon_1595_pp374-419.md	2612	1595-09-16	12:27:00	12 27 0	clock	moon		upper	decl	27 53	deg					Armill.			
+bookXII_moon_1595_pp374-419.md	2612	1595-09-16	12:27:00	12 27 0	clock	moon		lower	decl	27 24½	deg					Armill.			
+bookXII_moon_1595_pp374-419.md	2612	1595-09-16	12:27:00	12 27 0	clock	moon		upper	alt	18	deg							circiter	
+bookXII_moon_1595_pp374-419.md	2613	1595-09-16	12:33:30	12 33½	clock	moon		east	distance	93 0½	deg		sun		center	Semicirc.			"Diſt. ☾ a ☉", limb not printed; "quemadmodum antea" (E limb, per ſemicirculum)
+bookXII_moon_1595_pp374-419.md	2613	1595-09-16	12:33:30	12 33½	clock	moon		upper	alt	17 49	deg								
+bookXII_moon_1595_pp374-419.md	2614	1595-09-16	12:48:50	12 48 50	clock	moon		east	distance	92 54⅓	deg		sun		center	Semicirc.			"Diſt. ☾ a ☉", limb not printed; "quemadmodum antea" (E limb, per ſemicirculum)
+bookXII_moon_1595_pp374-419.md	2614	1595-09-16	12:48:50	12 48 50	clock	moon		upper	decl	27 52½	deg					Armill.			
+bookXII_moon_1595_pp374-419.md	2614	1595-09-16	12:48:50	12 48 50	clock	moon		lower	decl	27 25	deg					Armill.			
+bookXII_moon_1595_pp374-419.md	2614	1595-09-16	12:48:50	12 48 50	clock	moon		upper	alt	15 5	deg								
+bookXII_moon_1595_pp374-419.md	2615	1595-09-16	12:52:20	12 52 20	clock	moon		east	distance	92 50½	deg		sun		center	Semicirc.			"Diſt. ☾ a ☉", limb not printed; "quemadmodum antea" (E limb, per ſemicirculum)
+bookXII_moon_1595_pp374-419.md	2615	1595-09-16	12:52:20	12 52 20	clock	moon		upper	alt	14 0	deg								
+bookXII_moon_1595_pp374-419.md	2616	1595-09-16	12:58:20	12 58 20	clock	moon		east	distance	92 44½	deg		sun		center	Semicirc.			"Diſt. ☾ a ☉", limb not printed; "quemadmodum antea" (E limb, per ſemicirculum)
+bookXII_moon_1595_pp374-419.md	2616	1595-09-16	12:58:20	12 58 20	clock	moon		upper	decl	27 52⅔	deg					Armill.			
+bookXII_moon_1595_pp374-419.md	2616	1595-09-16	12:58:20	12 58 20	clock	moon		lower	decl	27 23¼	deg					Armill.			
+bookXII_moon_1595_pp374-419.md	2616	1595-09-16	12:58:20	12 58 20	clock	moon		upper	alt	13 33	deg								
+bookXII_moon_1595_pp374-419.md	2617	1595-09-16	13:02:00	1 2 0	clock	moon		east	distance	92 43½	deg		sun		center	Semicirc.			"Diſt. ☾ a ☉", limb not printed; "quemadmodum antea" (E limb, per ſemicirculum)
+bookXII_moon_1595_pp374-419.md	2617	1595-09-16	13:02:00	1 2 0	clock	moon		upper	decl	27 52	deg					Armill.			
+bookXII_moon_1595_pp374-419.md	2617	1595-09-16	13:02:00	1 2 0	clock	moon		lower	decl	27 22½	deg					Armill.			
+bookXII_moon_1595_pp374-419.md	2617	1595-09-16	13:02:00	1 2 0	clock	moon		upper	alt	13 21	deg								
+bookXII_moon_1595_pp374-419.md	2651	1595-09-18	04:09	4 9	clock	moon		east	distance	32 3⅔	deg		star	corde ♌	center				clock 37 min fast per note "circa Horam 8 corrigebatur Horologium"
+bookXII_moon_1595_pp374-419.md	2651	1595-09-18	04:09	4 9	clock	star	inf. cap. ♊	center	decl	28 59½	deg					Armill.			per corr. arm.; 1st of two identical values
+bookXII_moon_1595_pp374-419.md	2651	1595-09-18	04:09	4 9	clock	star	inf. cap. ♊	center	decl	28 59½	deg					Armill.			per corr. arm.; 2nd value (stacked)
+bookXII_moon_1595_pp374-419.md	2651	1595-09-18	04:09	4 9	clock	star	Luc. pes Orion.	center	hour_angle	4 56	deg	E				Armill.			clock 37 min fast per note "circa Horam 8 corrigebatur Horologium"
+bookXII_moon_1595_pp374-419.md	2652	1595-09-18	04:12	4 12	clock	moon		east	distance	32 2½	deg		star	corde ♌	center				clock 37 min fast per note "circa Horam 8 corrigebatur Horologium"
+bookXII_moon_1595_pp374-419.md	2652	1595-09-18	04:12	4 12	clock	star	Luc. pes Orion.	center	hour_angle	4 15	deg	E				Armill.			clock 37 min fast per note "circa Horam 8 corrigebatur Horologium"
+bookXII_moon_1595_pp374-419.md	2653	1595-09-18	04:18:45	4 18¾	clock	moon		upper	decl	26 41⅙	deg					Armill.			stacked pair, upper assumed; clock 37 min fast per note "circa Horam 8 corrigebatur Horologium"
+bookXII_moon_1595_pp374-419.md	2653	1595-09-18	04:18:45	4 18¾	clock	moon		lower	decl	26 7⅙	deg					Armill.			stacked pair, lower assumed; clock 37 min fast per note "circa Horam 8 corrigebatur Horologium"
+bookXII_moon_1595_pp374-419.md	2653	1595-09-18	04:18:45	4 18¾	clock	star	Luc. pes Orion.	center	hour_angle	3 31	deg	E				Armill.			clock 37 min fast per note "circa Horam 8 corrigebatur Horologium"
+bookXII_moon_1595_pp374-419.md	2654	1595-09-18	04:23	4 23	clock	moon		east	distance	32 1¾	deg		star	corde ♌	center			inter nubes	clock 37 min fast per note "circa Horam 8 corrigebatur Horologium"
+bookXII_moon_1595_pp374-419.md	2654	1595-09-18	04:23	4 23	clock	moon		upper	decl	26 41	deg					Armill.		inter nubes	stacked pair, upper assumed; clock 37 min fast per note "circa Horam 8 corrigebatur Horologium"
+bookXII_moon_1595_pp374-419.md	2655	1595-09-18	04:23	4 23	clock	moon		lower	decl	26 6	deg					Armill.		inter nubes	stacked pair, lower assumed; clock 37 min fast per note "circa Horam 8 corrigebatur Horologium"
+bookXII_moon_1595_pp374-419.md	2655	1595-09-18	04:23	4 23	clock	moon		lower	alt	46 50	deg							inter nubes	column relabelled "Alt. inf. limbi ☾"; clock 37 min fast per note "circa Horam 8 corrigebatur Horologium"
+bookXII_moon_1595_pp374-419.md	2665	1595-09-18	05:56:30	5 56½	clock	moon		east	distance	51 36	deg		venus		center				clock 37 min fast per note "circa Horam 8 corrigebatur Horologium"
+bookXII_moon_1595_pp374-419.md	2665	1595-09-18	05:56:30	5 56½	clock	venus		center	hour_angle	76 48	deg	E				Armill.			clock 37 min fast per note "circa Horam 8 corrigebatur Horologium"
+bookXII_moon_1595_pp374-419.md	2666	1595-09-18	05:57	5 57	clock	moon		east	distance	51 35	deg		venus		center				clock 37 min fast per note "circa Horam 8 corrigebatur Horologium"
+bookXII_moon_1595_pp374-419.md	2666	1595-09-18	05:57	5 57	clock	moon		upper	decl	26 35½	deg					Armill.			stacked pair, upper assumed; clock 37 min fast per note "circa Horam 8 corrigebatur Horologium"
+bookXII_moon_1595_pp374-419.md	2666	1595-09-18	05:57	5 57	clock	moon		lower	decl	26 3	deg					Armill.			stacked pair, lower assumed; clock 37 min fast per note "circa Horam 8 corrigebatur Horologium"
+bookXII_moon_1595_pp374-419.md	2666	1595-09-18	05:57	5 57	clock	moon		lower	alt	55 7	deg								clock 37 min fast per note "circa Horam 8 corrigebatur Horologium"
+bookXII_moon_1595_pp374-419.md	2666	1595-09-18	05:57	5 57	clock	venus		center	hour_angle	75 55	deg	E				Armill.			clock 37 min fast per note "circa Horam 8 corrigebatur Horologium"
+bookXII_moon_1595_pp374-419.md	2667	1595-09-18	06:02	6 2	clock	moon		upper	decl	26 32⅓	deg					Armill.			stacked pair, upper assumed; clock 37 min fast per note "circa Horam 8 corrigebatur Horologium"
+bookXII_moon_1595_pp374-419.md	2667	1595-09-18	06:02	6 2	clock	moon		lower	decl	26 1	deg					Armill.			stacked pair, lower assumed; clock 37 min fast per note "circa Horam 8 corrigebatur Horologium"
+bookXII_moon_1595_pp374-419.md	2667	1595-09-18	06:02	6 2	clock	moon		lower	alt	55 30	deg								clock 37 min fast per note "circa Horam 8 corrigebatur Horologium"
+bookXII_moon_1595_pp374-419.md	2668	1595-09-18	06:06:45	6 6¾	clock	moon		upper	decl	26 33½	deg					Armill.			stacked pair, upper assumed; clock 37 min fast per note "circa Horam 8 corrigebatur Horologium"
+bookXII_moon_1595_pp374-419.md	2668	1595-09-18	06:06:45	6 6¾	clock	moon		lower	decl	26 1⅙	deg					Armill.			stacked pair, lower assumed; clock 37 min fast per note "circa Horam 8 corrigebatur Horologium"
+bookXII_moon_1595_pp374-419.md	2668	1595-09-18	06:06:45	6 6¾	clock	moon		lower	alt	55 55	deg								clock 37 min fast per note "circa Horam 8 corrigebatur Horologium"
+bookXII_moon_1595_pp374-419.md	2669	1595-09-18	06:12	6 12	clock	moon		lower	alt	56 20	deg								clock 37 min fast per note "circa Horam 8 corrigebatur Horologium"
+bookXII_moon_1595_pp374-419.md	2669	1595-09-18	06:12	6 12	clock	moon		east	azimuth	37 0	deg	E							"Azim. or. limbi ☾"; clock 37 min fast per note "circa Horam 8 corrigebatur Horologium"
+bookXII_moon_1595_pp374-419.md	2670	1595-09-18	06:17	6 17	clock	moon		upper	decl	26 31½	deg					Armill.			stacked pair, upper assumed; clock 37 min fast per note "circa Horam 8 corrigebatur Horologium"
+bookXII_moon_1595_pp374-419.md	2670	1595-09-18	06:17	6 17	clock	moon		lower	decl	26 1½	deg					Armill.			stacked pair, lower assumed; clock 37 min fast per note "circa Horam 8 corrigebatur Horologium"
+bookXII_moon_1595_pp374-419.md	2670	1595-09-18	06:17	6 17	clock	moon		lower	alt	56 45	deg								clock 37 min fast per note "circa Horam 8 corrigebatur Horologium"
+bookXII_moon_1595_pp374-419.md	2670	1595-09-18	06:17	6 17	clock	moon		east	azimuth	35 0	deg	E							"Azim. or. limbi ☾"; clock 37 min fast per note "circa Horam 8 corrigebatur Horologium"; ☉ quaſi ortus at this time
+bookXII_moon_1595_pp374-419.md	2671	1595-09-18	06:22	6 22	clock	moon		upper	decl	26 31⅓	deg					Armill.			stacked pair, upper assumed; clock 37 min fast per note "circa Horam 8 corrigebatur Horologium"
+bookXII_moon_1595_pp374-419.md	2671	1595-09-18	06:22	6 22	clock	moon		lower	decl	25 59⅔	deg					Armill.			stacked pair, lower assumed; clock 37 min fast per note "circa Horam 8 corrigebatur Horologium"
+bookXII_moon_1595_pp374-419.md	2671	1595-09-18	06:22	6 22	clock	moon		lower	alt	57 4	deg								clock 37 min fast per note "circa Horam 8 corrigebatur Horologium"
+bookXII_moon_1595_pp374-419.md	2672	1595-09-18	06:25	6 25	clock	moon		upper	decl	26 31⅔	deg					Armill.			stacked pair, upper assumed; clock 37 min fast per note "circa Horam 8 corrigebatur Horologium"
+bookXII_moon_1595_pp374-419.md	2672	1595-09-18	06:25	6 25	clock	moon		lower	decl	25 59¾	deg					Armill.			stacked pair, lower assumed; clock 37 min fast per note "circa Horam 8 corrigebatur Horologium"
+bookXII_moon_1595_pp374-419.md	2672	1595-09-18	06:25	6 25	clock	moon		lower	alt	57 20	deg								clock 37 min fast per note "circa Horam 8 corrigebatur Horologium"
+bookXII_moon_1595_pp374-419.md	2682	1595-09-18	07:16	7 16	clock	moon		east	distance	70 52	deg		sun		center				clock 37 min fast per note "circa Horam 8 corrigebatur Horologium"
+bookXII_moon_1595_pp374-419.md	2682	1595-09-18	07:16	7 16	clock	sun		center	hour_angle	71 3½	deg	E				Armill.			clock 37 min fast per note "circa Horam 8 corrigebatur Horologium"
+bookXII_moon_1595_pp374-419.md	2683	1595-09-18	07:18	7 18	clock	moon		east	distance	70 51	deg		sun		center				clock 37 min fast per note "circa Horam 8 corrigebatur Horologium"
+bookXII_moon_1595_pp374-419.md	2683	1595-09-18	07:18	7 18	clock	sun		center	hour_angle	70 33	deg	E				Armill.			clock 37 min fast per note "circa Horam 8 corrigebatur Horologium"
+bookXII_moon_1595_pp374-419.md	2684	1595-09-18	07:21	7 21	clock	moon		upper	decl	26 25⅔	deg					Armill.			clock 37 min fast per note "circa Horam 8 corrigebatur Horologium"
+bookXII_moon_1595_pp374-419.md	2684	1595-09-18	07:21	7 21	clock	sun		center	hour_angle	69 48½	deg	E				Armill.			clock 37 min fast per note "circa Horam 8 corrigebatur Horologium"
+bookXII_moon_1595_pp374-419.md	2685	1595-09-18	07:21	7 21	clock	moon		lower	decl	25 54	deg					Armill.			clock 37 min fast per note "circa Horam 8 corrigebatur Horologium"
+bookXII_moon_1595_pp374-419.md	2691	1595-09-18	07:29:30	H.7 M. 29½	clock	moon		east	transit_time	H.7 M. 29½	time								clock 37 min fast per note "circa Horam 8 corrigebatur Horologium"
+bookXII_moon_1595_pp374-419.md	2695	1595-09-18	07:29:30	H.7 M. 29½	clock	moon		upper	alt_merid	60 31	deg								instrument not stated (Chalyb. given separately for inf.); clock 37 min fast per note "circa Horam 8 corrigebatur Horologium"
+bookXII_moon_1595_pp374-419.md	2696	1595-09-18	07:29:30	H.7 M. 29½	clock	moon		lower	alt_merid	60 1½	deg								unlabelled, presumably inf.; instrument not stated; clock 37 min fast per note "circa Horam 8 corrigebatur Horologium"
+bookXII_moon_1595_pp374-419.md	2698	1595-09-18	07:29:30	H.7 M. 29½	clock	moon		lower	alt_merid	60 3	deg					Chalyb.		dubia	clock 37 min fast per note "circa Horam 8 corrigebatur Horologium"
+bookXII_moon_1595_pp374-419.md	2704	1595-09-18	07:34	H. 7 M. 34	clock	sun		center	hour_angle	66 24	deg	E				Armill.			"Hinc verifica tempora"; clock 37 min fast per note "circa Horam 8 corrigebatur Horologium"
+bookXII_moon_1595_pp374-419.md	2710	1595-09-18	07:36:30	H. 7 M. 36½	clock	moon		upper	alt	60 30½	deg								"Repetita ſup." ~7 min after transit; instrument not stated; clock 37 min fast per note "circa Horam 8 corrigebatur Horologium"
+bookXII_moon_1595_pp374-419.md	2711	1595-09-18	07:36:30	H. 7 M. 36½	clock	moon		lower	alt	59 59½	deg								unlabelled, presumably inf. (repetition); instrument not stated; clock 37 min fast per note "circa Horam 8 corrigebatur Horologium"
+bookXII_moon_1595_pp374-419.md	2713	1595-09-18	07:36:30	H. 7 M. 36½	clock	moon		east	azimuth	2 45	deg								"Orient. limbi Azimuth"; side not printed (E limb transited 7 29½, so probably W); clock 37 min fast per note "circa Horam 8 corrigebatur Horologium"
+bookXII_moon_1595_pp374-419.md	2714	1595-09-18	07:36:30	H. 7 M. 36½	clock	sun		center	hour_angle	65 51	deg	E				Armill.			clock 37 min fast per note "circa Horam 8 corrigebatur Horologium"
+bookXII_moon_1595_pp374-419.md	2716	1595-09-18	07:36:30	H. 7 M. 36½	clock	moon		lower	alt	59 59⅓	deg					Chalyb.			repetition after transit; clock 37 min fast per note "circa Horam 8 corrigebatur Horologium"
+bookXII_moon_1595_pp374-419.md	2747	1595-09-18	08:38	8 38	clock	moon		upper	decl	26 15⅓	deg					Armill.		melior	stacked pair, upper assumed; clock was corrected to Sun ~8h
+bookXII_moon_1595_pp374-419.md	2747	1595-09-18	08:38	8 38	clock	moon		lower	decl	25 44	deg					Armill.			stacked pair, lower assumed; clock was corrected to Sun ~8h
+bookXII_moon_1595_pp374-419.md	2748	1595-09-18	08:40	8 40 corr.	corr	moon		upper	decl	26 14	deg					Armill.			stacked pair, upper assumed; clock was corrected to Sun ~8h
+bookXII_moon_1595_pp374-419.md	2748	1595-09-18	08:40	8 40 corr.	corr	moon		lower	decl	25 45	deg					Armill.			stacked pair, lower assumed; clock was corrected to Sun ~8h
+bookXII_moon_1595_pp374-419.md	2748	1595-09-18	08:40	8 40 corr.	corr	moon		upper	alt	57 51	deg					Volub.			stacked pair, upper assumed; clock was corrected to Sun ~8h
+bookXII_moon_1595_pp374-419.md	2748	1595-09-18	08:40	8 40 corr.	corr	moon		lower	alt	57 20	deg					Volub.			stacked pair, lower assumed; clock was corrected to Sun ~8h
+bookXII_moon_1595_pp374-419.md	2748	1595-09-18	08:40	8 40 corr.	corr	sun		center	hour_angle	50 0	deg	E				Armill.			clock was corrected to Sun ~8h
+bookXII_moon_1595_pp374-419.md	2749	1595-09-18	09:06	9 6	clock	moon		center	distance	70 12	deg		sun		center			melior	"Diſt. ☾ & ☉", limb not stated; clock was corrected to Sun ~8h
+bookXII_moon_1595_pp374-419.md	2749	1595-09-18	09:06	9 6	clock	moon		upper	decl	26 13½	deg					Armill.			stacked pair, upper assumed; clock was corrected to Sun ~8h
+bookXII_moon_1595_pp374-419.md	2749	1595-09-18	09:06	9 6	clock	moon		lower	decl	25 42¼	deg					Armill.			stacked pair, lower assumed; clock was corrected to Sun ~8h
+bookXII_moon_1595_pp374-419.md	2749	1595-09-18	09:06	9 6	clock	moon		center	alt	55⅓	deg					Volub.			single value, limb not stated; clock was corrected to Sun ~8h
+bookXII_moon_1595_pp374-419.md	2749	1595-09-18	09:06	9 6	clock	sun		center	hour_angle	43 34¼	deg	E				Armill.			clock was corrected to Sun ~8h
+bookXII_moon_1595_pp374-419.md	2750	1595-09-18	09:13	9 13	clock	moon		upper	decl	26 10½	deg					Armill.			stacked pair, upper assumed; clock was corrected to Sun ~8h
+bookXII_moon_1595_pp374-419.md	2750	1595-09-18	09:13	9 13	clock	moon		lower	decl	25 41½	deg					Armill.			stacked pair, lower assumed; clock was corrected to Sun ~8h
+bookXII_moon_1595_pp374-419.md	2750	1595-09-18	09:13	9 13	clock	moon		center	alt	54 55	deg					Volub.			single value, limb not stated; clock was corrected to Sun ~8h
+bookXII_moon_1595_pp374-419.md	2751	1595-09-18	09:15	9 15	clock	moon		center	distance	70 4	deg		sun		center			* dubia propter nubes	"Diſt. ☾ & ☉", limb not stated; clock was corrected to Sun ~8h
+bookXII_moon_1595_pp374-419.md	2751	1595-09-18	09:15	9 15	clock	moon		upper	decl	26 10	deg					Armill.			stacked pair, upper assumed; clock was corrected to Sun ~8h
+bookXII_moon_1595_pp374-419.md	2751	1595-09-18	09:15	9 15	clock	moon		lower	decl	25 39½	deg					Armill.			stacked pair, lower assumed; clock was corrected to Sun ~8h
+bookXII_moon_1595_pp374-419.md	2751	1595-09-18	09:15	9 15	clock	moon		center	alt	54 45	deg					Volub.			single value, limb not stated; clock was corrected to Sun ~8h
+bookXII_moon_1595_pp374-419.md	2751	1595-09-18	09:15	9 15	clock	sun		center	hour_angle	41 30	deg	E				Armill.			clock was corrected to Sun ~8h
+bookXII_moon_1595_pp374-419.md	2763	1595-09-18				star	lucidior duarum in pede Perſei	center	decl	30 34⅓	deg					Armill.	vno		reading I; "antea mane", untimed; "Idque vnico ſaltem pinnac." (one sight) assumed for all three
+bookXII_moon_1595_pp374-419.md	2764	1595-09-18				star	lucidior duarum in pede Perſei	center	decl	30 34⅔	deg					Armill.	vno		reading II; "antea mane", untimed; "Idque vnico ſaltem pinnac." (one sight) assumed for all three
+bookXII_moon_1595_pp374-419.md	2765	1595-09-18				star	lucidior duarum in pede Perſei	center	decl	30 34⅚	deg					Armill.	vno		reading III; "antea mane", untimed; "Idque vnico ſaltem pinnac." (one sight) assumed for all three
+bookXII_moon_1595_pp374-419.md	2781	1595-09-19	09:57	9 57	clock	moon		east	distance	56 52	deg		sun		center				Diſt. centri ☉ & ☾ or. limbi; Horologium corrected to Sun this day
+bookXII_moon_1595_pp374-419.md	2781	1595-09-19	09:57	9 57	clock	moon		upper	decl	22 43	deg					Armill.			Horologium corrected to Sun this day
+bookXII_moon_1595_pp374-419.md	2781	1595-09-19	09:57	9 57	clock	moon		lower	decl	22 12½	deg					Armill.			Horologium corrected to Sun this day
+bookXII_moon_1595_pp374-419.md	2781	1595-09-19	09:57	9 57	clock	sun		center	alt	27	deg								whole degrees+fraction; Horologium corrected to Sun this day
+bookXII_moon_1595_pp374-419.md	2781	1595-09-19	09:57	9 57	clock	moon		lower	alt	52½	deg								whole degrees+fraction; Horologium corrected to Sun this day
+bookXII_moon_1595_pp374-419.md	2782	1595-09-19	10:05:30	10 5½	clock	moon		east	distance	56 48¼	deg		sun		center				Diſt. centri ☉ & ☾ or. limbi; Horologium corrected to Sun this day
+bookXII_moon_1595_pp374-419.md	2782	1595-09-19	10:05:30	10 5½	clock	moon		upper	decl	22 40	deg					Armill.			Horologium corrected to Sun this day
+bookXII_moon_1595_pp374-419.md	2782	1595-09-19	10:05:30	10 5½	clock	moon		lower	decl	22 11¼	deg					Armill.			Horologium corrected to Sun this day
+bookXII_moon_1595_pp374-419.md	2782	1595-09-19	10:05:30	10 5½	clock	sun		center	alt	27½	deg								whole degrees+fraction; Horologium corrected to Sun this day
+bookXII_moon_1595_pp374-419.md	2782	1595-09-19	10:05:30	10 5½	clock	moon		lower	alt	52	deg								whole degrees+fraction; Horologium corrected to Sun this day
+bookXII_moon_1595_pp374-419.md	2783	1595-09-19	10:09:20	10 9⅓	clock	moon		east	distance	56 46⅙	deg		sun		center				Diſt. centri ☉ & ☾ or. limbi; Horologium corrected to Sun this day
+bookXII_moon_1595_pp374-419.md	2783	1595-09-19	10:09:20	10 9⅓	clock	moon		upper	decl	22 39½	deg					Armill.			Horologium corrected to Sun this day
+bookXII_moon_1595_pp374-419.md	2783	1595-09-19	10:09:20	10 9⅓	clock	moon		lower	decl	22 10	deg					Armill.			Horologium corrected to Sun this day
+bookXII_moon_1595_pp374-419.md	2783	1595-09-19	10:09:20	10 9⅓	clock	sun		center	alt	27⅔	deg								whole degrees+fraction; Horologium corrected to Sun this day
+bookXII_moon_1595_pp374-419.md	2783	1595-09-19	10:09:20	10 9⅓	clock	moon		lower	alt	51½	deg								whole degrees+fraction; Horologium corrected to Sun this day
+bookXII_moon_1595_pp374-419.md	2783	1595-09-19	10:09:20	10 9⅓	clock	sun		center	hour_angle	27 34	deg	E				Armill.			Horologium corrected to Sun this day
+bookXII_moon_1595_pp374-419.md	2784	1595-09-19	10:13	10 13	clock	moon		east	distance	56 44½	deg		sun		center				Diſt. centri ☉ & ☾ or. limbi; Horologium corrected to Sun this day
+bookXII_moon_1595_pp374-419.md	2784	1595-09-19	10:13	10 13	clock	moon		upper	decl	22 38½	deg					Armill.			Horologium corrected to Sun this day
+bookXII_moon_1595_pp374-419.md	2784	1595-09-19	10:13	10 13	clock	moon		lower	decl	22 8½	deg					Armill.			Horologium corrected to Sun this day
+bookXII_moon_1595_pp374-419.md	2784	1595-09-19	10:13	10 13	clock	sun		center	alt	28	deg								whole degrees+fraction; Horologium corrected to Sun this day
+bookXII_moon_1595_pp374-419.md	2784	1595-09-19	10:13	10 13	clock	sun		center	hour_angle	26 41	deg	E				Armill.			Horologium corrected to Sun this day
+bookXII_moon_1595_pp374-419.md	2785	1595-09-19	10:17:20	10 17⅓	clock	moon		east	distance	56 43	deg		sun		center				Diſt. centri ☉ & ☾ or. limbi; Horologium corrected to Sun this day
+bookXII_moon_1595_pp374-419.md	2785	1595-09-19	10:17:20	10 17⅓	clock	moon		upper	decl	22 38⅔	deg					Armill.			Horologium corrected to Sun this day
+bookXII_moon_1595_pp374-419.md	2785	1595-09-19	10:17:20	10 17⅓	clock	moon		lower	decl	22 7⅚	deg					Armill.			Horologium corrected to Sun this day
+bookXII_moon_1595_pp374-419.md	2785	1595-09-19	10:17:20	10 17⅓	clock	sun		center	alt	28¼	deg								whole degrees+fraction; Horologium corrected to Sun this day
+bookXII_moon_1595_pp374-419.md	2785	1595-09-19	10:17:20	10 17⅓	clock	moon		lower	alt	51	deg								whole degrees+fraction; Horologium corrected to Sun this day
+bookXII_moon_1595_pp374-419.md	2785	1595-09-19	10:17:20	10 17⅓	clock	sun		center	hour_angle	25 34	deg	E				Armill.			Horologium corrected to Sun this day
+bookXII_moon_1595_pp374-419.md	2786	1595-09-19	10:21:45	10 21¾	clock	moon		east	distance	56 41	deg		sun		center			bona	Diſt. centri ☉ & ☾ or. limbi; Horologium corrected to Sun this day
+bookXII_moon_1595_pp374-419.md	2786	1595-09-19	10:21:45	10 21¾	clock	moon		upper	decl	22 36¼	deg					Armill.			Horologium corrected to Sun this day
+bookXII_moon_1595_pp374-419.md	2786	1595-09-19	10:21:45	10 21¾	clock	moon		lower	decl	22 7½	deg					Armill.			Horologium corrected to Sun this day
+bookXII_moon_1595_pp374-419.md	2786	1595-09-19	10:21:45	10 21¾	clock	sun		center	alt	28½	deg								whole degrees+fraction; Horologium corrected to Sun this day
+bookXII_moon_1595_pp374-419.md	2786	1595-09-19	10:21:45	10 21¾	clock	sun		center	hour_angle	24 31	deg	E				Armill.			Horologium corrected to Sun this day
+bookXII_moon_1595_pp374-419.md	2787	1595-09-19	10:26:30	10 26½	clock	moon		east	distance	56 39½	deg		sun		center				Diſt. centri ☉ & ☾ or. limbi; Horologium corrected to Sun this day
+bookXII_moon_1595_pp374-419.md	2787	1595-09-19	10:26:30	10 26½	clock	moon		upper	decl	22 35	deg					Armill.			Horologium corrected to Sun this day
+bookXII_moon_1595_pp374-419.md	2787	1595-09-19	10:26:30	10 26½	clock	moon		lower	decl	22 5	deg					Armill.			Horologium corrected to Sun this day
+bookXII_moon_1595_pp374-419.md	2787	1595-09-19	10:26:30	10 26½	clock	sun		center	alt		deg								whole degrees+fraction; Horologium corrected to Sun this day
+bookXII_moon_1595_pp374-419.md	2787	1595-09-19	10:26:30	10 26½	clock	moon		lower	alt	50	deg								whole degrees+fraction; Horologium corrected to Sun this day
+bookXII_moon_1595_pp374-419.md	2787	1595-09-19	10:26:30	10 26½	clock	sun		center	hour_angle	23 11	deg	E				Armill.			Horologium corrected to Sun this day
+bookXII_moon_1595_pp374-419.md	2834	1595-09-20	05:22	5 22	clock	moon		east	distance	26 7½	deg		venus		center				
+bookXII_moon_1595_pp374-419.md	2834	1595-09-20	05:22	5 22	clock	moon		upper	decl	18 49	deg					Armill.			
+bookXII_moon_1595_pp374-419.md	2834	1595-09-20	05:22	5 22	clock	moon		lower	decl	18 18	deg					Armill.			
+bookXII_moon_1595_pp374-419.md	2834	1595-09-20	05:22	5 22	clock	venus		center	decl	6 26½	deg					Armill.			1st/2nd of two Venus decl columns
+bookXII_moon_1595_pp374-419.md	2834	1595-09-20	05:22	5 22	clock	venus		center	decl	6 27	deg					Armill.			2st/2nd of two Venus decl columns
+bookXII_moon_1595_pp374-419.md	2834	1595-09-20	05:22	5 22	clock	venus		center	alt	10⅓	deg								
+bookXII_moon_1595_pp374-419.md	2834	1595-09-20	05:22	5 22	clock	moon		lower	alt	33¼	deg								
+bookXII_moon_1595_pp374-419.md	2834	1595-09-20	05:22	5 22	clock	star	Luc. pes Orion.	center	hour_angle	14 0	deg	W				Armill.			printed "or." but values increase with time, i.e. star is west of meridian; printed "or." but the star was already west (values grow)
+bookXII_moon_1595_pp374-419.md	2835	1595-09-20	05:30	5 30	clock	moon		east	distance	26 6	deg		venus		center				
+bookXII_moon_1595_pp374-419.md	2835	1595-09-20	05:30	5 30	clock	venus		center	decl	6 26	deg					Armill.	vtroque		
+bookXII_moon_1595_pp374-419.md	2835	1595-09-20	05:30	5 30	clock	moon		lower	alt	34¼	deg								
+bookXII_moon_1595_pp374-419.md	2835	1595-09-20	05:30	5 30	clock	star	Luc. pes Orion.	center	hour_angle	15 53	deg	W				Armill.			printed "or." but values increase with time, i.e. star is west of meridian; printed "or." but the star was already west (values grow)
+bookXII_moon_1595_pp374-419.md	2836	1595-09-20	05:36	5 36	clock	moon		east	distance	26 4	deg		venus		center				
+bookXII_moon_1595_pp374-419.md	2836	1595-09-20	05:36	5 36	clock	moon		upper	decl	18 46	deg					Armill.			
+bookXII_moon_1595_pp374-419.md	2836	1595-09-20	05:36	5 36	clock	moon		lower	decl	18 17	deg					Armill.			
+bookXII_moon_1595_pp374-419.md	2836	1595-09-20	05:36	5 36	clock	venus		center	alt	12	deg								
+bookXII_moon_1595_pp374-419.md	2836	1595-09-20	05:36	5 36	clock	moon		lower	alt	35	deg								
+bookXII_moon_1595_pp374-419.md	2836	1595-09-20	05:36	5 36	clock	star	Luc. pes Orion.	center	hour_angle	16 57	deg	W				Armill.			printed "or." but values increase with time, i.e. star is west of meridian; printed "or." but the star was already west (values grow)
+bookXII_moon_1595_pp374-419.md	2837	1595-09-20	05:42:30	5 42½	clock	moon		east	distance	26 2	deg		venus		center				
+bookXII_moon_1595_pp374-419.md	2837	1595-09-20	05:42:30	5 42½	clock	venus		center	decl	6 25	deg					Armill.			1st/2nd of two Venus decl columns
+bookXII_moon_1595_pp374-419.md	2837	1595-09-20	05:42:30	5 42½	clock	venus		center	decl	6 25⅔	deg					Armill.			2st/2nd of two Venus decl columns
+bookXII_moon_1595_pp374-419.md	2837	1595-09-20	05:42:30	5 42½	clock	venus		center	alt	12 41	deg								
+bookXII_moon_1595_pp374-419.md	2837	1595-09-20	05:42:30	5 42½	clock	moon		lower	alt	36 2	deg								
+bookXII_moon_1595_pp374-419.md	2838	1595-09-20	05:47:50	5 47⅚	clock	moon		east	distance	26 0½	deg		venus		center				
+bookXII_moon_1595_pp374-419.md	2838	1595-09-20	05:47:50	5 47⅚	clock	moon		upper	decl	18 44¾	deg					Armill.			
+bookXII_moon_1595_pp374-419.md	2838	1595-09-20	05:47:50	5 47⅚	clock	moon		lower	decl	18 15½	deg					Armill.			
+bookXII_moon_1595_pp374-419.md	2838	1595-09-20	05:47:50	5 47⅚	clock	venus		center	alt	13 51	deg								
+bookXII_moon_1595_pp374-419.md	2842	1595-09-20	06:05	H. 6 M. 5	clock	sun		upper	other	H. 6 M. 5	time							inter nubes; en plati	observed sunrise time (clock); author: should have been ~6⅓h; point = first appearance
+bookXII_moon_1595_pp374-419.md	2854	1595-09-20	11:32	11 32	clock	moon		east	distance	42 50½	deg		sun		center				restated l.2862 with time 11 26 (= time from Sun HA 8 35)
+bookXII_moon_1595_pp374-419.md	2854	1595-09-20	11:32	11 32	clock	sun		center	alt	31 0	deg								
+bookXII_moon_1595_pp374-419.md	2854	1595-09-20	11:32	11 32	clock	sun		center	hour_angle	8 35	deg	E				Armill.			
+bookXII_moon_1595_pp374-419.md	2855	1595-09-20	11:45:20	11 45⅓	clock	moon		center	decl	17 24	deg					Armill.			"centri", 1st of two values
+bookXII_moon_1595_pp374-419.md	2855	1595-09-20	11:45:20	11 45⅓	clock	moon		center	decl	17 23⅙	deg					Armill.			"centri", 2nd value
+bookXII_moon_1595_pp374-419.md	2855	1595-09-20	11:45:20	11 45⅓	clock	moon		center	alt	44 3½	deg								
+bookXII_moon_1595_pp374-419.md	2855	1595-09-20	11:45:20	11 45⅓	clock	sun		center	hour_angle	5 30	deg	E				Armill.			
+bookXII_moon_1595_pp374-419.md	2856	1595-09-20	11:59	11 59	clock	moon		east	distance	42 38½	deg		sun		center			☉ non ſplendebat ſatis	restated l.2863 with time 11 49 (= time from Sun HA 2 47)
+bookXII_moon_1595_pp374-419.md	2856	1595-09-20	11:59	11 59	clock	moon		upper	decl	17 27½	deg					Armill.			
+bookXII_moon_1595_pp374-419.md	2856	1595-09-20	11:59	11 59	clock	moon		lower	decl	16 52½	deg					Armill.		inter nubes	
+bookXII_moon_1595_pp374-419.md	2856	1595-09-20	11:59	11 59	clock	sun		center	hour_angle	2 47	deg	E				Armill.			
+bookXII_moon_1595_pp374-419.md	2865	1595-09-20	11:32		approx	moon		center	alt	45	deg							proxime	"Altitudo vero centri ☾ iuxta primam obſeruationem ... p. 45 proxime"; may be a rough/adopted value
+bookXII_moon_1595_pp374-419.md	2877	1595-09-21	05:50:30	5 50½	clock	moon		east	distance	12 31	deg		venus		center				
+bookXII_moon_1595_pp374-419.md	2877	1595-09-21	05:50:30	5 50½	clock	venus		center	decl	5 56½	deg					Armill.			
+bookXII_moon_1595_pp374-419.md	2877	1595-09-21	05:50:30	5 50½	clock	venus		center	alt	13	deg								whole degrees+fraction
+bookXII_moon_1595_pp374-419.md	2877	1595-09-21	05:50:30	5 50½	clock	star	Syrius	center	hour_angle	2 23	deg	E				Armill.			
+bookXII_moon_1595_pp374-419.md	2878	1595-09-21	05:54	5 54	clock	moon		east	distance	12 29⅔	deg		venus		center				
+bookXII_moon_1595_pp374-419.md	2878	1595-09-21	05:54	5 54	clock	venus		center	decl	5 56	deg					Armill.			
+bookXII_moon_1595_pp374-419.md	2878	1595-09-21	05:54	5 54	clock	moon		upper	decl	12 49⅚	deg					Armill.			two decl columns, upper assumed first
+bookXII_moon_1595_pp374-419.md	2878	1595-09-21	05:54	5 54	clock	moon		lower	decl	12 18½	deg					Armill.			two decl columns, lower assumed second
+bookXII_moon_1595_pp374-419.md	2878	1595-09-21	05:54	5 54	clock	moon		center	alt	25	deg								Altit. ☾, limb not stated; whole degrees+fraction
+bookXII_moon_1595_pp374-419.md	2878	1595-09-21	05:54	5 54	clock	star	Syrius	center	hour_angle	1 24	deg	E				Armill.			
+bookXII_moon_1595_pp374-419.md	2879	1595-09-21	05:59	5 59	clock	moon		east	distance	12 28½	deg		venus		center				
+bookXII_moon_1595_pp374-419.md	2879	1595-09-21	05:59	5 59	clock	venus		center	decl	5 55¼	deg					Armill.			
+bookXII_moon_1595_pp374-419.md	2879	1595-09-21	05:59	5 59	clock	moon		upper	decl	12 50	deg					Armill.			two decl columns, upper assumed first
+bookXII_moon_1595_pp374-419.md	2879	1595-09-21	05:59	5 59	clock	moon		lower	decl	12 19¾	deg					Armill.			two decl columns, lower assumed second
+bookXII_moon_1595_pp374-419.md	2879	1595-09-21	05:59	5 59	clock	venus		center	alt	14⅙	deg								whole degrees+fraction
+bookXII_moon_1595_pp374-419.md	2879	1595-09-21	05:59	5 59	clock	moon		center	alt	25½	deg								Altit. ☾, limb not stated; whole degrees+fraction
+bookXII_moon_1595_pp374-419.md	2885	1595-09-22				moon		center	distance	1⅙	deg		venus		center			quam proxime	naked-eye estimate ("quaſi per duas diametros"), when last star of Orion's belt on meridian; not by Tycho himself
+bookXII_moon_1595_pp374-419.md	2899	1595-09-22				moon		center	other	duæ			venus		center				figure: "DB duæ Lunæ" = 2 lunar diameters, naked-eye; D presumably Moon (not labelled in figure), B = ♀; when Betelgeuse on meridian
+bookXII_moon_1595_pp374-419.md	2901	1595-09-22				moon		center	other	tres & ſemis			mercury		center				figure: "DC tres & semis Lunæ" = 3.5 lunar diameters; D presumably Moon, C = ☿; naked-eye
+bookXII_moon_1595_pp374-419.md	2903	1595-09-22				venus		center	distance	3 . 0	deg		mercury		center				figure: "CB 3 . 0" = ☿-♀ 3°0', naked-eye estimate when Betelgeuse on meridian
+bookXII_moon_1595_pp374-419.md	2911	1595-09-22				moon		center	distance	2	deg		mercury		center			proxime	AC (☾-☿) "quaſi tres Lunæ vel 2 proxime gradus", AC slightly longer than AB; naked-eye, later (1/3 way Betelgeuse->Sirius on meridian)
+bookXII_moon_1595_pp374-419.md	2911	1595-09-22				moon		center	distance	2	deg		venus		center			proxime	AB (☾-♀) "quaſi tres Lunæ vel 2 proxime gradus"; naked-eye estimate
+bookXII_moon_1595_pp374-419.md	2917	1595-09-22	05:32	H. 5 M. 32	clock	venus		center	distance	3 4	deg		mercury		center	Radium			footnote: "Lineis inducta" (struck out in codex)
+bookXII_moon_1595_pp374-419.md	2918	1595-09-22	05:35	5 35	clock	venus		center	distance	3 1½	deg		mercury		center	Radium			footnote: "Lineis inducta" (struck out in codex)
+bookXII_moon_1595_pp374-419.md	2926	1595-09-22	05:45	H. 5 M. 45	clock	moon		upper	decl	6 4	deg					Armill.			
+bookXII_moon_1595_pp374-419.md	2927	1595-09-22	05:45	H. 5 M. 45	clock	moon		lower	decl	5 40	deg					Armill.			
+bookXII_moon_1595_pp374-419.md	2932	1595-09-22	05:45		approx	star	Canis maior	center	hour_angle	2 52	deg	E				Armill.			printed right after the 5 45 Moon declination; time assumed
+bookXII_moon_1595_pp374-419.md	2942	1595-09-22	05:40	H. 5 M. 40	clock	moon		lower	distance	42	min		venus		center	Radium			full 1 42 ("partis vnius M. 42")
+bookXII_moon_1595_pp374-419.md	2942	1595-09-22	05:47	H. 5 M. 47	clock	moon		lower	distance	44	min		venus		center	Radium			full 1 44 ("p. 1 M. 44")

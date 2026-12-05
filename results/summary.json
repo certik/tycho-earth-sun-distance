@@ -1,0 +1,89 @@
+{
+  "method": "Method A: Moon-star sextant distances + all Sun readings (1576-1597)",
+  "subset": "moonstar+nodarkdec+nohorns+nofar+xHA+xALT+xAZ+xDEC+xRADIFF",
+  "inputs": {
+    "notebooks_repo": "https://github.com/certik/tycho-notebooks",
+    "notebooks_commit": "dd9582d393f337645e496ba386d42989e893f4bf",
+    "star_catalogue": "Tycho Brahe 1601.0 (Kepler 1627 / Verbunt & van Gent 2010, pure Tycho columns only; Arcturus K134 from Tycho 1598/1602)",
+    "exported_readings": 16242,
+    "obs_dat_data_sha256": "574b2e6e77eb0ef3161b27836bc8644b4c7e54f63e58d9175d1c52cc7df59946",
+    "fitted_readings": {
+      "total": 10539,
+      "sun": 10046,
+      "moon_distances": 492,
+      "moon_diameters": 1
+    },
+    "clock_star_hour_angles": 1512,
+    "star_clock_sessions": 238
+  },
+  "result": {
+    "a_E_Mkm": 141.006,
+    "a_E_earth_radii": 22107.8,
+    "formal_error_Mkm": 21.57,
+    "outer_passes": 70,
+    "converged": true,
+    "aberration_factor": [0.466, 1.453],
+    "note": "Exact output of this standalone repo (results/fit_nojack.log); agrees to 0.31 M km (0.014 sigma) with the original tycho2 reference run (140.694 +- 21.48 M km, profile 123.30-166.49 M km) after removing SUN_RADIUS from Stage 4 and unifying TSV alphabetical order."
+  },
+  "chi2_profile": {
+    "minimum_Mkm": 141.332,
+    "rises_by_1_Mkm": [123.319, 166.540],
+    "rises_by_4_Mkm": [108.582, 203.800],
+    "delta_F": {
+      "80": 25.282,
+      "90": 13.947,
+      "100": 7.300,
+      "110": 3.455,
+      "120": 1.339,
+      "130": 0.318,
+      "140": 0.003,
+      "150": 0.146,
+      "160": 0.586,
+      "170": 1.219,
+      "200": 3.670,
+      "250": 8.017,
+      "300": 11.843
+    }
+  },
+  "year_jackknife": {
+    "n_years": 22,
+    "se_Mkm": 70.42,
+    "one_se_inverse_a_E_Mkm": [101.6, 228.7],
+    "folds_Mkm": {
+      "1576": 141.323,
+      "1577": 141.124,
+      "1578": 141.295,
+      "1579": 141.26,
+      "1580": 141.35,
+      "1581": 141.33,
+      "1582": 141.159,
+      "1583": 140.803,
+      "1584": 139.951,
+      "1585": 133.244,
+      "1586": 141.601,
+      "1587": 140.639,
+      "1588": 137.794,
+      "1589": 147.674,
+      "1590": 138.583,
+      "1591": 126.0,
+      "1592": 132.731,
+      "1593": 141.231,
+      "1594": 177.69,
+      "1595": 200.774,
+      "1596": 136.316,
+      "1597": 149.149
+    }
+  },
+  "checks": {
+    "self_consistency_control_149_6_Mkm": {
+      "a_E_Mkm": 150.853,
+      "formal_error_Mkm": 3.44,
+      "rises_by_1_Mkm": [149.253, 151.641],
+      "passed": true
+    },
+    "without_parallactic_inequality_delta_F": {
+      "1000_Mkm": 30.102,
+      "10000_Mkm": 43.668
+    }
+  }
+}

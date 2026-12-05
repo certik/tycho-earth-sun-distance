@@ -1,0 +1,822 @@
+file	line	date	time	time_raw	time_kind	body	name	point	quantity	value_raw	unit	dir	ref_body	ref_name	ref_point	instrument	pinnule	remark	note
+bookXI_sun_1586_pp01-18.md	9	1586-01-11				sun		center	alt_merid	14 12 50	deg					Q. Tich.			
+bookXI_sun_1586_pp01-18.md	10	1586-01-11				sun		center	alt_merid	14 12 45	deg					Q. Portat.			
+bookXI_sun_1586_pp01-18.md	11	1586-01-11				sun		center	decl	19 52 0	deg					Arm. ſubt.			
+bookXI_sun_1586_pp01-18.md	12	1586-01-11				sun		center	decl	19 52 40	deg					Arm. ſubt.	altero		"alt. pinn." = altero pinnacidio
+bookXI_sun_1586_pp01-18.md	20	1586-01-14	11:20	H.11 20'	clock	sun		center	decl	18 57¾	deg					Armill.	vtroque		per Arm. rectificatas
+bookXI_sun_1586_pp01-18.md	21	1586-01-14	11:50	11 50	clock	sun		center	decl	18 57	deg					Armill.	vtroque		
+bookXI_sun_1586_pp01-18.md	22	1586-01-14	12:00	12 0	clock	sun		center	decl	18 57½	deg					Armill.			
+bookXI_sun_1586_pp01-18.md	23	1586-01-14	12:00	12 0	approx	sun		center	decl	18 57	deg					Armill.	altero		sub-row of 12 0 row (line 22)
+bookXI_sun_1586_pp01-18.md	31	1586-01-15				sun		center	alt_merid	15 7 45	deg					Q. Volub.			after re-rectifying the quadrant
+bookXI_sun_1586_pp01-18.md	32	1586-01-15				sun		center	alt_merid	15 8 50	deg					Sext. nou.			
+bookXI_sun_1586_pp01-18.md	33	1586-01-15				sun		center	alt_merid	15 8 30	deg					Q. Tich.	vet.		
+bookXI_sun_1586_pp01-18.md	34	1586-01-15				sun		center	alt_merid	15 8 40	deg					Q. Tich.	nouo		
+bookXI_sun_1586_pp01-18.md	36	1586-01-15				sun		center	other	12158						Reg. min.			Regulae minores scale reading (alt_merid responds to 15 8)
+bookXI_sun_1586_pp01-18.md	36	1586-01-15				sun		center	alt_merid	15 8	deg					Reg. min.			printed as "refp." of scale reading 12158 (table conversion)
+bookXI_sun_1586_pp01-18.md	40	1586-01-15				sun		center	decl	18 57 15	deg					Arm. ſubt.	vno		
+bookXI_sun_1586_pp01-18.md	41	1586-01-15				sun		center	decl	18 57 10	deg					Arm. ſubt.	altero		
+bookXI_sun_1586_pp01-18.md	53	1586-01-21	11:38	H.11 38'	clock	sun		center	decl	17 22	deg					Arm. ſubt.	vno		
+bookXI_sun_1586_pp01-18.md	54	1586-01-21	11:38	H.11 38'	clock	sun		center	decl	17 22¼	deg					Arm. ſubt.	altero		time from line 53
+bookXI_sun_1586_pp01-18.md	55	1586-01-21	11:42	11 42	clock	sun		center	decl	17 22	deg					Arm. ſubt.	vno		
+bookXI_sun_1586_pp01-18.md	56	1586-01-21	11:42	11 42	clock	sun		center	decl	17 22⅙	deg					Arm. ſubt.	altero		time from line 55
+bookXI_sun_1586_pp01-18.md	57	1586-01-21	11:42		approx	sun		center	decl	17 21¾	deg					Arm. ſubt.	vno	Reiterata	repeated after 11:42 reading
+bookXI_sun_1586_pp01-18.md	58	1586-01-21	11:42		approx	sun		center	decl	17 21⅚	deg					Arm. ſubt.	altero		repeated after 11:42 reading
+bookXI_sun_1586_pp01-18.md	64	1586-01-21				sun		center	alt_merid	16 43⅓	deg					Q. Tich.			
+bookXI_sun_1586_pp01-18.md	65	1586-01-21				sun		center	alt_merid	16 44½	deg					Sext. vet.			
+bookXI_sun_1586_pp01-18.md	66	1586-01-21				sun		center	alt_merid	16 44	deg					Sext. nou.			
+bookXI_sun_1586_pp01-18.md	67	1586-01-21	12:04	H.0 4'	clock	sun		center	decl	17 21¾	deg					Arm. ſubterr.			
+bookXI_sun_1586_pp01-18.md	68	1586-01-21	12:04	H.0 4'	clock	sun		center	decl	17 22	deg					Arm. ſubterr.	altero		time from line 67
+bookXI_sun_1586_pp01-18.md	76	1586-01-22				sun		center	alt_merid	17 0 10	deg					Q. Tich.	vtroque		
+bookXI_sun_1586_pp01-18.md	82	1586-01-22				sun		center	alt_merid	17 0 40	deg					Sext. nou.		perpendiculum non ſatis bene ſe habuit	remark printed on line 84
+bookXI_sun_1586_pp01-18.md	88	1586-01-22				sun		center	alt_merid	17 1 10	deg					Sext. vet.			
+bookXI_sun_1586_pp01-18.md	89	1586-01-22				sun		center	other	11894						Reg. min.			Regulae minores scale reading (alt_merid responds to 17 1)
+bookXI_sun_1586_pp01-18.md	89	1586-01-22				sun		center	alt_merid	17 1	deg					Reg. min.			printed as "refp." of scale reading 11894
+bookXI_sun_1586_pp01-18.md	93	1586-01-22				sun		center	decl	17 5¼	deg					Arm. ſubt.	vtroq.		
+bookXI_sun_1586_pp01-18.md	94	1586-01-22	12:10	H.12 10'	clock	sun		center	decl	17 5¼	deg					Arm. ſubt.	vno	reiterata	
+bookXI_sun_1586_pp01-18.md	95	1586-01-22	12:10	H.12 10'	clock	sun		center	decl	17 5 0	deg					Arm. ſubt.	altero		time from line 94
+bookXI_sun_1586_pp01-18.md	96	1586-01-22	12:15	H.12 15	clock	sun		center	decl	17 5¼	deg					Arm. ſubt.	vtrobique	repet.	
+bookXI_sun_1586_pp01-18.md	97	1586-01-22				sun		center	other	17 5⅓	deg					Q. Tich.		bene concordat.	"Decl. per Q. Tichon." = 34 5 30 minus Q. Tich. altitude 17 0 10; derived, not an independent reading
+bookXI_sun_1586_pp01-18.md	105	1586-01-23				sun		center	alt_merid	17 17 15	deg					Q. Tich.			
+bookXI_sun_1586_pp01-18.md	106	1586-01-23				sun		center	alt_merid	17 17 50	deg					Sext. nou.			
+bookXI_sun_1586_pp01-18.md	107	1586-01-23				sun		center	alt_merid	17 18 45	deg					Sext. vet.			
+bookXI_sun_1586_pp01-18.md	108	1586-01-23				sun		center	decl	16 48 45	deg					Arm. ſubt.			
+bookXI_sun_1586_pp01-18.md	109	1586-01-23				sun		center	decl	16 48 50	deg					Arm. ſubt.	altero		
+bookXI_sun_1586_pp01-18.md	113	1586-01-23	12:02	H.12 2'	clock	sun		center	decl	16 48¾	deg					Arm. ſubt.		repetita decl.	
+bookXI_sun_1586_pp01-18.md	114	1586-01-23	12:02	H.12 2'	clock	sun		center	decl	16 48¾	deg					Arm. ſubt.	altero		time from line 113
+bookXI_sun_1586_pp01-18.md	115	1586-01-23	12:07	12 7	clock	sun		center	decl	16 48¾	deg					Arm. ſubt.	vtroq.	reiterata	
+bookXI_sun_1586_pp01-18.md	117	1586-01-23				sun		center	decl	16 48½	deg					Arm. ſubt.		Vel ad minimum decl. … reiterata obſeruatione	summary statement of repeated observation; time not given
+bookXI_sun_1586_pp01-18.md	121	1586-01-23				sun		center	other	16 48¼	deg					Q. Tich.			"Decl. per Q. Tich." = 34 5 30 minus alt 17 17 15; derived
+bookXI_sun_1586_pp01-18.md	122	1586-01-23				sun		center	other	16 47⅔	deg					Sext. nou.			"Decl. per Sext. nouum" = 34 5 30 minus alt 17 17 50; derived
+bookXI_sun_1586_pp01-18.md	123	1586-01-23				sun		center	other	16 46¾	deg					Sext. vet.			"Decl. per Sext. veter." = 34 5 30 minus alt 17 18 45; derived
+bookXI_sun_1586_pp01-18.md	125	1586-01-23	14:03:20	H.2 3⅓'	clock	sun		center	hour_angle	30 55	deg	W				Armill.			"☉ a merid." afternoon, so W
+bookXI_sun_1586_pp01-18.md	125	1586-01-23	14:03:20	H.2 3⅓'	clock	sun		center	decl	16 46½	deg					Arm. ſubt.	vtroque		
+bookXI_sun_1586_pp01-18.md	125	1586-01-23	14:03:20	H.2 3⅓'	clock	sun		center	alt	12½	deg								printed "12½°"
+bookXI_sun_1586_pp01-18.md	127	1586-01-23	14:18:50	2 18⅚	clock	sun		center	decl	16 46	deg					Arm. ſubt.	vtroque	repet.	
+bookXI_sun_1586_pp01-18.md	127	1586-01-23	14:18:50	2 18⅚	clock	sun		center	alt	11⅓	deg								
+bookXI_sun_1586_pp01-18.md	131	1586-01-23	15:11	3 11	clock	sun		center	decl	16 42½	deg					Arm. ſubt.			
+bookXI_sun_1586_pp01-18.md	131	1586-01-23	15:11	3 11	clock	sun		center	alt	6½	deg								rough altitude
+bookXI_sun_1586_pp01-18.md	132	1586-01-23	15:31	3 31	clock	sun		center	decl	16 39½	deg					Arm. ſubt.			
+bookXI_sun_1586_pp01-18.md	132	1586-01-23	15:31	3 31	clock	sun		center	alt	5	deg								rough altitude
+bookXI_sun_1586_pp01-18.md	133	1586-01-23	15:36	3 36	clock	sun		center	decl	16 38⅓	deg					Arm. ſubt.			
+bookXI_sun_1586_pp01-18.md	133	1586-01-23	15:36	3 36	clock	sun		center	alt	4½	deg								rough altitude
+bookXI_sun_1586_pp01-18.md	134	1586-01-23	15:38:40	3 38⅔	clock	sun		center	decl	16 37¼	deg					Arm. ſubt.			
+bookXI_sun_1586_pp01-18.md	134	1586-01-23	15:38:40	3 38⅔	clock	sun		center	alt	4⅙	deg								rough altitude
+bookXI_sun_1586_pp01-18.md	135	1586-01-23	15:46	3 46	clock	sun		center	decl	16 36	deg					Arm. ſubt.			
+bookXI_sun_1586_pp01-18.md	135	1586-01-23	15:46	3 46	clock	sun		center	alt	3	deg								rough altitude
+bookXI_sun_1586_pp01-18.md	136	1586-01-23	15:51	3 51	clock	sun		center	decl	16 34½	deg					Arm. ſubt.			
+bookXI_sun_1586_pp01-18.md	136	1586-01-23	15:51	3 51	clock	sun		center	alt	2⅔	deg								rough altitude
+bookXI_sun_1586_pp01-18.md	144	1586-02-03				sun		center	decl	13° 21'	deg	S				Arm. ſubt.	vtroque		meridian, armillae maiores subterraneae, taken 2-3 times (prose)
+bookXI_sun_1586_pp01-18.md	144	1586-02-03				sun		center	alt_merid	20° 44½	deg					Q. Tich.	vtroque		Quadrans Tichonicus ad murum fixatus (prose); restated as 20 44 30 on line 148
+bookXI_sun_1586_pp01-18.md	144	1586-02-03				sun		center	alt_merid	20° 44⅚'	deg					Sext.			both sextants (nou. and vet.) gave exactly this value
+bookXI_sun_1586_pp01-18.md	163	1586-02-03	15:03	3 3	clock	sun		center	alt	10 50	deg								P.M. refraction series; altitude possibly rounded/derived
+bookXI_sun_1586_pp01-18.md	163	1586-02-03	15:03	3 3	clock	sun		center	decl	13 17	deg	S				Arm. ſubt.			Decl. apparens; S from entry (13 21 A.)
+bookXI_sun_1586_pp01-18.md	164	1586-02-03	15:07	3 7	clock	sun		center	alt	10 20	deg								
+bookXI_sun_1586_pp01-18.md	164	1586-02-03	15:07	3 7	clock	sun		center	decl	13 16½	deg	S				Arm. ſubt.			
+bookXI_sun_1586_pp01-18.md	165	1586-02-03	15:12	3 12	clock	sun		center	alt	9 50	deg								
+bookXI_sun_1586_pp01-18.md	165	1586-02-03	15:12	3 12	clock	sun		center	decl	13 16	deg	S				Arm. ſubt.			
+bookXI_sun_1586_pp01-18.md	166	1586-02-03	15:20	3 20	clock	sun		center	alt	9  0	deg								
+bookXI_sun_1586_pp01-18.md	166	1586-02-03	15:20	3 20	clock	sun		center	decl	13 15	deg	S				Arm. ſubt.			
+bookXI_sun_1586_pp01-18.md	167	1586-02-03	15:55	3 55	clock	sun		center	alt	5 20	deg								
+bookXI_sun_1586_pp01-18.md	167	1586-02-03	15:55	3 55	clock	sun		center	decl	13 11	deg	S				Arm. ſubt.			
+bookXI_sun_1586_pp01-18.md	168	1586-02-03	16:00	4 0	clock	sun		center	alt	4 50	deg								
+bookXI_sun_1586_pp01-18.md	168	1586-02-03	16:00	4 0	clock	sun		center	decl	13 10½	deg	S				Arm. ſubt.			
+bookXI_sun_1586_pp01-18.md	169	1586-02-03	16:07	4 7	clock	sun		center	alt	4  0	deg								
+bookXI_sun_1586_pp01-18.md	169	1586-02-03	16:07	4 7	clock	sun		center	decl	13  9½	deg	S				Arm. ſubt.			
+bookXI_sun_1586_pp01-18.md	170	1586-02-03	16:12	4 12	clock	sun		center	alt	3 20	deg								
+bookXI_sun_1586_pp01-18.md	170	1586-02-03	16:12	4 12	clock	sun		center	decl	13  8¼	deg	S				Arm. ſubt.			
+bookXI_sun_1586_pp01-18.md	171	1586-02-03	16:15	4 15	clock	sun		center	alt	3  0	deg								
+bookXI_sun_1586_pp01-18.md	171	1586-02-03	16:15	4 15	clock	sun		center	decl	13  7½	deg	S				Arm. ſubt.			
+bookXI_sun_1586_pp01-18.md	179	1586-02-07				sun		center	alt_merid	22  6 35	deg					Q. Tich.	vtroq.		
+bookXI_sun_1586_pp01-18.md	180	1586-02-07				sun		center	alt_merid	22  8⅔	deg					Sext. nou.		fed dubia eſt	
+bookXI_sun_1586_pp01-18.md	182	1586-02-07				sun		center	alt_merid	22 7½	deg					Sext. nou.		ſtatim accepta eſt … Sole prope meridiem exiſtente	immediate retake of the doubtful 22 8⅔; Sun near (not exactly at) meridian
+bookXI_sun_1586_pp01-18.md	186	1586-02-07				sun		center	alt_merid	22  7¼	deg					Sext. vet.			
+bookXI_sun_1586_pp01-18.md	187	1586-02-07				sun		center	decl	11 58¾	deg					Arm. ſubt.	vtroq.		
+bookXI_sun_1586_pp01-18.md	188	1586-02-07	12:15	H.0¼	clock	sun		center	decl	11 58½	deg					Arm. ſubt.	vtroq.	repetita	
+bookXI_sun_1586_pp01-18.md	194	1586-02-13				sun		center	alt_merid	24 15⅓	deg					Mural.	vet.		printed "veteri ... pinn."
+bookXI_sun_1586_pp01-18.md	194	1586-02-13				sun		center	alt_merid	24 15⅚	deg					Mural.	nouo		printed "novo ... pinn."
+bookXI_sun_1586_pp01-18.md	195	1586-02-13				sun		center	other	10855						Reg. min.			Regulae minores scale reading (alt_merid responds to 24 15½)
+bookXI_sun_1586_pp01-18.md	195	1586-02-13				sun		center	alt_merid	24 15½	deg					Reg. min.			printed as "refp." of scale reading 10855
+bookXI_sun_1586_pp01-18.md	196	1586-02-13				sun		center	alt_merid	24 16¼	deg					Sext. nou.			
+bookXI_sun_1586_pp01-18.md	197	1586-02-13				sun		center	alt_merid	24 16  0	deg					Sext. vet.			
+bookXI_sun_1586_pp01-18.md	201	1586-02-13	12:07	H.12 M.7	clock	sun		center	decl	9 49½	deg					Armill.	vno		
+bookXI_sun_1586_pp01-18.md	203	1586-02-13	12:07:20	12  7⅓	clock	sun		center	decl	9 49⅔	deg					Armill.	altero		
+bookXI_sun_1586_pp01-18.md	204	1586-02-13	12:12	12 12	clock	sun		center	decl	9 49½	deg					Armill.	vno	meliores bonæ	brace over lines 204-207
+bookXI_sun_1586_pp01-18.md	205	1586-02-13	12:13:30	12 13½	clock	sun		center	decl	9 49¼	deg					Armill.	altero	meliores bonæ	brace over lines 204-207
+bookXI_sun_1586_pp01-18.md	206	1586-02-13	12:17:30	12 17½	clock	sun		center	decl	9 49⅓	deg					Armill.		meliores bonæ	brace over lines 204-207
+bookXI_sun_1586_pp01-18.md	207	1586-02-13	12:17:30		approx	sun		center	decl	9 49½	deg					Armill.		meliores bonæ	no time printed; follows 12 17½ row
+bookXI_sun_1586_pp01-18.md	215	1586-02-21				sun		center	alt_merid	27 15¼	deg					Q. Max.			
+bookXI_sun_1586_pp01-18.md	216	1586-02-21				sun		center	alt_merid	27 16	deg					Q. Tich.	vtr.		
+bookXI_sun_1586_pp01-18.md	217	1586-02-21				sun		center	alt_merid	27 16½	deg					Sext. nou.			
+bookXI_sun_1586_pp01-18.md	218	1586-02-21				sun		center	decl	6 50	deg	S				Armill.	vtroque		printed "M." = meridionalis
+bookXI_sun_1586_pp01-18.md	224	1586-03-05				sun		center	alt_merid	31 56 20	deg					Q. Tich.	vtroq.		"merid." not printed; assumed meridian
+bookXI_sun_1586_pp01-18.md	225	1586-03-05				sun		center	alt_merid	31 55⅔	deg					Q. Max.			"merid." not printed; assumed meridian
+bookXI_sun_1586_pp01-18.md	232	1586-03-09				sun		center	alt_merid	33 30	deg					Q. Tich.			
+bookXI_sun_1586_pp01-18.md	233	1586-03-09				sun		center	alt_merid	33 30¼	deg					Q. Volub.			
+bookXI_sun_1586_pp01-18.md	234	1586-03-09				sun		center	alt_merid	33 30½	deg					Sext. vet.			
+bookXI_sun_1586_pp01-18.md	235	1586-03-09				sun		center	alt_merid	33 30⅔	deg					Q. Max.			
+bookXI_sun_1586_pp01-18.md	243	1586-03-09	12:13	H.12 13'	clock	sun		center	decl	0 34	deg	S				Arm. ſubt.	vno		printed "A."
+bookXI_sun_1586_pp01-18.md	244	1586-03-09	12:13	H.12 13'	clock	sun		center	decl	0 34¼	deg	S				Arm. ſubt.	altero		time from line 243
+bookXI_sun_1586_pp01-18.md	245	1586-03-09	12:16	12 16	clock	sun		center	decl	0 34½	deg	S				Arm. ſubt.	vno	Tunc erat ſerenius	brace over lines 245-248
+bookXI_sun_1586_pp01-18.md	246	1586-03-09	12:16	12 16	clock	sun		center	decl	0 34⅔	deg	S				Arm. ſubt.	altero	Tunc erat ſerenius	time from line 245
+bookXI_sun_1586_pp01-18.md	247	1586-03-09	12:20	12 20	clock	sun		center	decl	0 34½	deg	S				Arm. ſubt.	vno	Tunc erat ſerenius	
+bookXI_sun_1586_pp01-18.md	248	1586-03-09	12:20	12 20	clock	sun		center	decl	0 34½	deg	S				Arm. ſubt.	altero	Tunc erat ſerenius	time from line 247
+bookXI_sun_1586_pp01-18.md	255	1586-03-10				sun		center	alt_merid	33 54 0	deg					Q. Tich.			
+bookXI_sun_1586_pp01-18.md	256	1586-03-10				sun		center	alt_merid	33 54½	deg					Q. Tich.	altero		
+bookXI_sun_1586_pp01-18.md	257	1586-03-10				sun		center	alt_merid	33 54¼	deg					Q. Max.			
+bookXI_sun_1586_pp01-18.md	258	1586-03-10				sun		center	alt_merid	33 54 0	deg					Q. Volub.			
+bookXI_sun_1586_pp01-18.md	259	1586-03-10				sun		center	alt_merid	33 54 0	deg					Q. min.			
+bookXI_sun_1586_pp01-18.md	260	1586-03-10				sun		center	alt_merid	33 55	deg					Sext. nou.			
+bookXI_sun_1586_pp01-18.md	261	1586-03-10				sun		center	alt_merid	33 53⅚	deg					Sext. vet.			
+bookXI_sun_1586_pp01-18.md	262	1586-03-10				sun		center	other	9404½						Reg. min.			Regulae minores scale reading (alt_merid responds to 33 54)
+bookXI_sun_1586_pp01-18.md	262	1586-03-10				sun		center	alt_merid	33 54	deg					Reg. min.			printed as "refp." of scale reading 9404½
+bookXI_sun_1586_pp01-18.md	263	1586-03-10				sun		center	decl	0° 11' 30"	deg	S				Arm. ſubt.			printed "Mer."
+bookXI_sun_1586_pp01-18.md	272	1586-03-11				sun		center	alt_merid	34 18⅛	deg					Q. Tich.	nouo		
+bookXI_sun_1586_pp01-18.md	273	1586-03-11				sun		center	alt_merid	34 18⅓	deg					Q. Tich.	vet.		
+bookXI_sun_1586_pp01-18.md	274	1586-03-11				sun		center	alt_merid	34 18¼	deg					Q. Max.			
+bookXI_sun_1586_pp01-18.md	275	1586-03-11				sun		center	alt_merid	34 18⅓	deg					Q. Volub.			
+bookXI_sun_1586_pp01-18.md	276	1586-03-11				sun		center	alt_merid	34 18⅔	deg					Q. min.			
+bookXI_sun_1586_pp01-18.md	277	1586-03-11				sun		center	alt_merid	34 18⅓	deg					Sext. vet.			
+bookXI_sun_1586_pp01-18.md	279	1586-03-11				sun		center	decl	0 12½	deg	N				Arm. ſubt.			
+bookXI_sun_1586_pp01-18.md	287	1586-03-12				sun		center	alt_merid	34 41⅔	deg					Q. Max.			
+bookXI_sun_1586_pp01-18.md	293	1586-03-12				sun		center	alt_merid	34 41⅓	deg					Q. Volub.			
+bookXI_sun_1586_pp01-18.md	294	1586-03-12				sun		center	alt_merid	34 41	deg					Q. min.			
+bookXI_sun_1586_pp01-18.md	295	1586-03-12				sun		center	alt_merid	34 41½	deg					Sext. nou.			
+bookXI_sun_1586_pp01-18.md	296	1586-03-12				sun		center	alt_merid	34 41⅔	deg					Sext. vet.			
+bookXI_sun_1586_pp01-18.md	297	1586-03-12				sun		center	alt_merid	34 42	deg					Reg. min.			
+bookXI_sun_1586_pp01-18.md	298	1586-03-12				sun		center	decl	0 36	deg	N				Armill.			
+bookXI_sun_1586_pp01-18.md	307	1586-03-17				sun		center	alt_merid	36 39⅔	deg					Q. Tich.	vet.		printed "per Tich."
+bookXI_sun_1586_pp01-18.md	308	1586-03-17				sun		center	alt_merid	36 39⅓	deg					Q. Tich.	nouo		
+bookXI_sun_1586_pp01-18.md	309	1586-03-17				sun		center	alt_merid	36 40⅓	deg					Q. Max.			
+bookXI_sun_1586_pp01-18.md	310	1586-03-17				sun		center	other	8977½						Reg. min.			Regulae scale reading (alt_merid responds to 36 39⅓)
+bookXI_sun_1586_pp01-18.md	310	1586-03-17				sun		center	alt_merid	36 39⅓	deg					Reg. min.			printed as "refp." of scale reading 8977½
+bookXI_sun_1586_pp01-18.md	311	1586-03-17				sun		center	alt_merid	36 39½	deg					Q. Volub.			
+bookXI_sun_1586_pp01-18.md	312	1586-03-17				sun		center	alt_merid	36 40¼	deg					Sext. nou.			
+bookXI_sun_1586_pp01-18.md	313	1586-03-17				sun		center	decl	2 33	deg	N				Armill.			
+bookXI_sun_1586_pp01-18.md	314	1586-03-17	12:24	H.12 M.24	clock	sun		center	decl	2 33¾	deg	N				Armill.		repetita	
+bookXI_sun_1586_pp01-18.md	320	1586-03-19				sun		center	alt_merid	37 26	deg					Q. Tich.	vno		"merid." not printed; assumed meridian
+bookXI_sun_1586_pp01-18.md	321	1586-03-19				sun		center	alt_merid	37 26⅙	deg					Q. Tich.	altero		
+bookXI_sun_1586_pp01-18.md	322	1586-03-19				sun		center	alt_merid	37 27	deg					Q. Max.			
+bookXI_sun_1586_pp01-18.md	323	1586-03-19				sun		center	alt_merid	37 25½	deg					Q. Volub.			
+bookXI_sun_1586_pp01-18.md	324	1586-03-19				sun		center	alt_merid	37 25½	deg					Q. min.			
+bookXI_sun_1586_pp01-18.md	325	1586-03-19				sun		center	alt_merid	37 26	deg					Reg. min.			
+bookXI_sun_1586_pp01-18.md	326	1586-03-19				sun		center	alt_merid	37 26⅙	deg					Sext. vet.			
+bookXI_sun_1586_pp01-18.md	327	1586-03-19				sun		center	alt_merid	37 25 40	deg					Sext. nou.			
+bookXI_sun_1586_pp01-18.md	328	1586-03-19				sun		center	decl	3 19½	deg					Armill.			
+bookXI_sun_1586_pp01-18.md	329	1586-03-19				sun		center	decl	3 19¾	deg					Armill.			second reading
+bookXI_sun_1586_pp01-18.md	335	1586-03-28				sun		center	alt_merid	40 52¼	deg					Q. Tich.	vno		
+bookXI_sun_1586_pp01-18.md	336	1586-03-28				sun		center	alt_merid	40 52½	deg					Q. Tich.	altero		
+bookXI_sun_1586_pp01-18.md	337	1586-03-28				sun		center	alt_merid	40 53	deg					Q. Max.			
+bookXI_sun_1586_pp01-18.md	338	1586-03-28				sun		center	alt_merid	40 52½	deg					Q. Volub.			
+bookXI_sun_1586_pp01-18.md	339	1586-03-28				sun		center	alt_merid	40 52⅓	deg					Q. min.			
+bookXI_sun_1586_pp01-18.md	340	1586-03-28				sun		center	alt_merid	40 52½	deg					Sext. vet.			
+bookXI_sun_1586_pp01-18.md	341	1586-03-28				sun		center	alt_merid	40 52¼	deg					Sext. nou.			
+bookXI_sun_1586_pp01-18.md	342	1586-03-28				sun		center	decl	6 46⅓	deg					Arm. ſubterr.	vno		
+bookXI_sun_1586_pp01-18.md	343	1586-03-28				sun		center	decl	6 46¾	deg					Arm. ſubterr.	altero		
+bookXI_sun_1586_pp01-18.md	349	1586-03-30				sun		center	alt_merid	41 37	deg					Q. Tich.	vtroque		
+bookXI_sun_1586_pp01-18.md	351	1586-03-30				sun		center	alt_merid	41 37½	deg					Q. Max.			
+bookXI_sun_1586_pp01-18.md	352	1586-03-30				sun		center	alt_merid	41 37¼	deg					Q. Volub.			
+bookXI_sun_1586_pp01-18.md	353	1586-03-30				sun		center	alt_merid	41 38	deg					Q. min.			
+bookXI_sun_1586_pp01-18.md	354	1586-03-30				sun		center	alt_merid	41 37½	deg					Sext. vet.			
+bookXI_sun_1586_pp01-18.md	355	1586-03-30				sun		center	alt_merid	41 37¼	deg					Sext. nou.			
+bookXI_sun_1586_pp01-18.md	356	1586-03-30				sun		center	decl	7 32	deg					Armill.		Inter nubes discurrentes obſeruata ſatis exquiſite	remark printed on line 360
+bookXI_sun_1586_pp01-18.md	367	1586-04-01				sun		center	alt_merid	42 21⅚	deg					Q. Tich.	vno		
+bookXI_sun_1586_pp01-18.md	368	1586-04-01				sun		center	alt_merid	42 22⅓	deg					Q. Tich.	altero		
+bookXI_sun_1586_pp01-18.md	369	1586-04-01				sun		center	alt_merid	42 22⅓	deg					Q. Max.			
+bookXI_sun_1586_pp01-18.md	370	1586-04-01				sun		center	alt_merid	42 21¼	deg					Q. Volub.			
+bookXI_sun_1586_pp01-18.md	371	1586-04-01				sun		center	alt_merid	42 21	deg					Q. min.			
+bookXI_sun_1586_pp01-18.md	372	1586-04-01				sun		center	alt_merid	42 22⅓	deg					Sext. vet.			
+bookXI_sun_1586_pp01-18.md	373	1586-04-01				sun		center	alt_merid	42 21½	deg					Sext. nou.			
+bookXI_sun_1586_pp01-18.md	374	1586-04-01				sun		center	alt_merid	42 22	deg					Reg. min.			
+bookXI_sun_1586_pp01-18.md	375	1586-04-01				sun		center	decl	8 16⅙	deg					Arm. ſubt.			
+bookXI_sun_1586_pp01-18.md	376	1586-04-01				sun		center	decl	8 16½	deg					Arm. ſubt.		Repetita	
+bookXI_sun_1586_pp01-18.md	382	1586-04-12				sun		center	alt_merid	46 14⅝	deg					Q. Tich.	vtroq.		
+bookXI_sun_1586_pp01-18.md	383	1586-04-12				sun		center	alt_merid	46 14	deg					Q. Volub.			
+bookXI_sun_1586_pp01-18.md	384	1586-04-12				sun		center	alt_merid	46 16	deg					Q. Max.			
+bookXI_sun_1586_pp01-18.md	385	1586-04-12				sun		center	alt_merid	46 15¼	deg					Sext. vet.			
+bookXI_sun_1586_pp01-18.md	386	1586-04-12				sun		center	alt_merid	46 15	deg					Sext. nou.			
+bookXI_sun_1586_pp01-18.md	387	1586-04-12				sun		center	alt_merid	46 15	deg					Reg. min.			
+bookXI_sun_1586_pp01-18.md	388	1586-04-12				sun		center	decl	12 8¼	deg					Arm. ſubt.	vno		
+bookXI_sun_1586_pp01-18.md	389	1586-04-12				sun		center	decl	12 8½	deg					Arm. ſubt.	altero		
+bookXI_sun_1586_pp01-18.md	395	1586-04-13				sun		center	alt_merid	46 34⅚	deg					Q. Tich.			
+bookXI_sun_1586_pp01-18.md	396	1586-04-13				sun		center	alt_merid	46 34⅚	deg					Q. Max.			
+bookXI_sun_1586_pp01-18.md	397	1586-04-13				sun		center	alt_merid	46 34½	deg					Q. Volub.			
+bookXI_sun_1586_pp01-18.md	398	1586-04-13				sun		center	alt_merid	46 35	deg					Sext. vet.			
+bookXI_sun_1586_pp01-18.md	399	1586-04-13				sun		center	alt_merid	46 34½	deg					Sext. nou.			
+bookXI_sun_1586_pp01-18.md	400	1586-04-13				sun		center	alt_merid	46 34½	deg					Reg. min.			
+bookXI_sun_1586_pp01-18.md	401	1586-04-13				sun		center	decl	12 29	deg					Arm. ſubt.	vtroque		
+bookXI_sun_1586_pp01-18.md	407	1586-04-16				sun		center	alt_merid	47 34	deg					Q. Tich.			
+bookXI_sun_1586_pp01-18.md	408	1586-04-16				sun		center	alt_merid	47 33¾	deg					Q. Volub.			
+bookXI_sun_1586_pp01-18.md	409	1586-04-16				sun		center	alt_merid	47 33	deg					Sext. vet.			
+bookXI_sun_1586_pp01-18.md	410	1586-04-16				sun		center	alt_merid	47 33½	deg					Sext. nou.			
+bookXI_sun_1586_pp01-18.md	411	1586-04-16				sun		center	alt_merid	47 33⅓	deg					Reg. min.			printed "per Regulas"
+bookXI_sun_1586_pp01-18.md	412	1586-04-16				sun		center	decl	13 28	deg					Arm. ſubt.	vno		
+bookXI_sun_1586_pp01-18.md	413	1586-04-16				sun		center	decl	13 28⅓	deg					Arm. ſubt.	altero		
+bookXI_sun_1586_pp01-18.md	420	1586-04-18				sun		center	alt_merid	48 12⅓	deg					Q. Tich.	vno		
+bookXI_sun_1586_pp01-18.md	421	1586-04-18				sun		center	alt_merid	48 12¼	deg					Q. Tich.	altero		
+bookXI_sun_1586_pp01-18.md	422	1586-04-18				sun		center	alt_merid	48 11½	deg					Q. Volub.			
+bookXI_sun_1586_pp01-18.md	423	1586-04-18				sun		center	alt_merid	48 11⅓	deg					Sext. nou.			
+bookXI_sun_1586_pp01-18.md	424	1586-04-18				sun		center	alt_merid	48 11¾	deg					Sext. vet.			
+bookXI_sun_1586_pp01-18.md	425	1586-04-18				sun		center	decl	14 6¼	deg					Armill.	vno		
+bookXI_sun_1586_pp01-18.md	426	1586-04-18				sun		center	decl	14 6½	deg					Armill.	altero		
+bookXI_sun_1586_pp01-18.md	435	1586-04-19				sun		center	alt_merid	48 31	deg					Q. Tich.	vno		
+bookXI_sun_1586_pp01-18.md	436	1586-04-19				sun		center	alt_merid	48 30¾	deg					Q. Tich.	altero		
+bookXI_sun_1586_pp01-18.md	437	1586-04-19				sun		center	alt_merid	48 30¾	deg					Q. Volub.			
+bookXI_sun_1586_pp01-18.md	438	1586-04-19				sun		center	alt_merid	48 31⅙	deg					Sext. vet.			
+bookXI_sun_1586_pp01-18.md	439	1586-04-19				sun		center	alt_merid	48 30½	deg					Sext. nou.			
+bookXI_sun_1586_pp01-18.md	440	1586-04-19				sun		center	decl	14 26	deg					Arm. ſubt.	vtroq.		
+bookXI_sun_1586_pp01-18.md	447	1586-04-23				sun		center	alt_merid	49 44	deg					Q. Tich.	nouo		
+bookXI_sun_1586_pp01-18.md	448	1586-04-23				sun		center	alt_merid	49 44½	deg					Q. Tich.	vet.		printed "veteri"
+bookXI_sun_1586_pp01-18.md	449	1586-04-23				sun		center	alt_merid	49 43½	deg					Q. Volub.			
+bookXI_sun_1586_pp01-18.md	450	1586-04-23				sun		center	alt_merid	49 43¼	deg					Sext. nou.			
+bookXI_sun_1586_pp01-18.md	451	1586-04-23				sun		center	decl	15 38½	deg					Arm. ſubt.	vno		
+bookXI_sun_1586_pp01-18.md	452	1586-04-23				sun		center	decl	15 38¼	deg					Arm. ſubt.	altero		
+bookXI_sun_1586_pp01-18.md	459	1586-04-27				sun		center	alt_merid	50 52⅔	deg					Q. Tich.	nouo		
+bookXI_sun_1586_pp01-18.md	460	1586-04-27				sun		center	alt_merid	50 52½	deg					Q. Tich.	vet.		
+bookXI_sun_1586_pp01-18.md	461	1586-04-27				sun		center	alt_merid	50 51¾	deg					Q. Volub.			
+bookXI_sun_1586_pp01-18.md	462	1586-04-27				sun		center	alt_merid	50 52	deg					Sext. nou.			
+bookXI_sun_1586_pp01-18.md	463	1586-04-27				sun		center	other	6701						Reg. min.			Regulae minores scale reading (altitude 50 51 on same line)
+bookXI_sun_1586_pp01-18.md	463	1586-04-27				sun		center	alt_merid	50 51	deg					Reg. min.			converted from scale reading 6701
+bookXI_sun_1586_pp01-18.md	464	1586-04-27				sun		center	decl	16 47⅙	deg					Arm. ſubt.	vno		
+bookXI_sun_1586_pp01-18.md	465	1586-04-27				sun		center	decl	16 47	deg					Arm. ſubt.	altero		
+bookXI_sun_1586_pp01-18.md	471	1586-05-05				sun		center	alt_merid	52 56⅙	deg					Q. Tich.	nouo		"mer." not printed; assumed meridian
+bookXI_sun_1586_pp01-18.md	472	1586-05-05				sun		center	alt_merid	52 56⅓	deg					Q. Tich.	vet.		"mer." not printed; assumed meridian
+bookXI_sun_1586_pp01-18.md	473	1586-05-05				sun		center	alt_merid	52 56½	deg					Q. Volub.			"mer." not printed; assumed meridian
+bookXI_sun_1586_pp01-18.md	474	1586-05-05				sun		center	decl	18 50½	deg					Arm. ſubt.	vno		
+bookXI_sun_1586_pp01-18.md	475	1586-05-05				sun		center	decl	18 50⅓	deg					Arm. ſubt.	altero		
+bookXI_sun_1586_pp01-18.md	481	1586-05-06				sun		center	alt_merid	53 10¼	deg					Q. Tich.	vtroq.		
+bookXI_sun_1586_pp01-18.md	482	1586-05-06				sun		center	alt_merid	53 9	deg					Q. Max.			
+bookXI_sun_1586_pp01-18.md	483	1586-05-06				sun		center	alt_merid	53 9¼	deg					Q. Volub.			
+bookXI_sun_1586_pp01-18.md	484	1586-05-06				sun		center	alt_merid	53 9	deg					Reg. min.			
+bookXI_sun_1586_pp01-18.md	485	1586-05-06				sun		center	decl	19 9	deg					Arm. ſubt.			
+bookXI_sun_1586_pp01-18.md	492	1586-05-07				sun		center	alt_merid	53 24	deg					Q. Tich.	nouo		
+bookXI_sun_1586_pp01-18.md	493	1586-05-07				sun		center	alt_merid	53 24⅓	deg					Q. Tich.	vet.		
+bookXI_sun_1586_pp01-18.md	494	1586-05-07				sun		center	alt_merid	53 23½	deg					Q. Max.			
+bookXI_sun_1586_pp01-18.md	495	1586-05-07				sun		center	alt_merid	53 22¾	deg					Q. Volub.			
+bookXI_sun_1586_pp01-18.md	496	1586-05-07				sun		center	other	6289						Reg. min.			Regulae minores scale reading (altitude 53 21 on same line)
+bookXI_sun_1586_pp01-18.md	496	1586-05-07				sun		center	alt_merid	53 21	deg					Reg. min.			converted from scale reading 6289
+bookXI_sun_1586_pp01-18.md	497	1586-05-07				sun		center	decl	19 18	deg					Armill.			"Decl. ☉ merid." (meridian declination, not "meridionalis")
+bookXI_sun_1586_pp01-18.md	498	1586-05-07				sun		center	decl	19 18¼	deg					Armill.	altero		
+bookXI_sun_1586_pp01-18.md	508	1586-05-07	14:00	2 0	clock	sun		center	alt	46 53	deg								P.M. refraction series (E codice V.)
+bookXI_sun_1586_pp01-18.md	508	1586-05-07	14:00	2 0	clock	sun		center	decl	19°20'	deg					Armill.			Declinatio viſa
+bookXI_sun_1586_pp01-18.md	509	1586-05-07	14:19	2 19	clock	sun		center	alt	45 4½	deg								
+bookXI_sun_1586_pp01-18.md	509	1586-05-07	14:19	2 19	clock	sun		center	decl	20¼	min					Armill.			full 19 20¼
+bookXI_sun_1586_pp01-18.md	510	1586-05-07	14:43	2 43	clock	sun		center	alt	42 15	deg								
+bookXI_sun_1586_pp01-18.md	510	1586-05-07	14:43	2 43	clock	sun		center	decl	20½	min					Armill.			full 19 20½
+bookXI_sun_1586_pp01-18.md	511	1586-05-07	15:08	3 8	clock	sun		center	alt	39 16⅓	deg								
+bookXI_sun_1586_pp01-18.md	511	1586-05-07	15:08	3 8	clock	sun		center	decl	21	min					Armill.			full 19 21
+bookXI_sun_1586_pp01-18.md	512	1586-05-07	15:34	3 34	clock	sun		center	alt	35 50½	deg								
+bookXI_sun_1586_pp01-18.md	512	1586-05-07	15:34	3 34	clock	sun		center	decl	21¼	min					Armill.			full 19 21¼
+bookXI_sun_1586_pp01-18.md	513	1586-05-07	16:04	4 4	clock	sun		center	alt	32 0	deg								
+bookXI_sun_1586_pp01-18.md	513	1586-05-07	16:04	4 4	clock	sun		center	decl	21⅓	min					Armill.			full 19 21⅓
+bookXI_sun_1586_pp01-18.md	514	1586-05-07	16:16	4 16	clock	sun		center	alt	30 8⅔	deg								
+bookXI_sun_1586_pp01-18.md	514	1586-05-07	16:16	4 16	clock	sun		center	decl	21½	min					Armill.			full 19 21½
+bookXI_sun_1586_pp01-18.md	515	1586-05-07	16:35:30	4 35½	clock	sun		center	alt	27 40	deg								
+bookXI_sun_1586_pp01-18.md	515	1586-05-07	16:35:30	4 35½	clock	sun		center	decl	22¼	min					Armill.			full 19 22¼
+bookXI_sun_1586_pp01-18.md	516	1586-05-07	17:57	5 57	clock	sun		center	alt	16 20	deg								
+bookXI_sun_1586_pp01-18.md	516	1586-05-07	17:57	5 57	clock	sun		center	decl	23½	min					Armill.			full 19 23½
+bookXI_sun_1586_pp01-18.md	517	1586-05-07	18:14	6 14	clock	sun		center	alt	13 50	deg								
+bookXI_sun_1586_pp01-18.md	517	1586-05-07	18:14	6 14	clock	sun		center	decl	23¾	min					Armill.			full 19 23¾
+bookXI_sun_1586_pp01-18.md	518	1586-05-07	18:33	6 33	clock	sun		center	alt	12 22½	deg								
+bookXI_sun_1586_pp01-18.md	518	1586-05-07	18:33	6 33	clock	sun		center	decl	24¾	min					Armill.			full 19 24¾
+bookXI_sun_1586_pp01-18.md	519	1586-05-07	18:45:30	6 45½	clock	sun		center	alt	9 45	deg								
+bookXI_sun_1586_pp01-18.md	519	1586-05-07	18:45:30	6 45½	clock	sun		center	decl	25⅓	min					Armill.			full 19 25⅓
+bookXI_sun_1586_pp01-18.md	520	1586-05-07	18:52	6 52	clock	sun		center	alt	8 50	deg								
+bookXI_sun_1586_pp01-18.md	520	1586-05-07	18:52	6 52	clock	sun		center	decl	26⅓	min					Armill.			full 19 26⅓
+bookXI_sun_1586_pp01-18.md	521	1586-05-07	18:56	6 56	clock	sun		center	alt	8 10	deg								
+bookXI_sun_1586_pp01-18.md	521	1586-05-07	18:56	6 56	clock	sun		center	decl	26½	min					Armill.			full 19 26½
+bookXI_sun_1586_pp01-18.md	522	1586-05-07	19:04	7 4	clock	sun		center	alt	7 25	deg								
+bookXI_sun_1586_pp01-18.md	522	1586-05-07	19:04	7 4	clock	sun		center	decl	27	min					Armill.			full 19 27
+bookXI_sun_1586_pp01-18.md	523	1586-05-07	19:09	7 9	clock	sun		center	alt	6 40	deg								
+bookXI_sun_1586_pp01-18.md	523	1586-05-07	19:09	7 9	clock	sun		center	decl	27½	min					Armill.			full 19 27½
+bookXI_sun_1586_pp01-18.md	524	1586-05-07	19:16	7 16	clock	sun		center	alt	6 0	deg								
+bookXI_sun_1586_pp01-18.md	524	1586-05-07	19:16	7 16	clock	sun		center	decl	28½	min					Armill.			full 19 28½
+bookXI_sun_1586_pp01-18.md	525	1586-05-07	19:19:40	7 19⅔	clock	sun		center	alt	5 30	deg								
+bookXI_sun_1586_pp01-18.md	525	1586-05-07	19:19:40	7 19⅔	clock	sun		center	decl	29	min					Armill.			full 19 29
+bookXI_sun_1586_pp01-18.md	526	1586-05-07	19:22:45	7 22¾	clock	sun		center	alt	5 0	deg								
+bookXI_sun_1586_pp01-18.md	526	1586-05-07	19:22:45	7 22¾	clock	sun		center	decl	29½	min					Armill.			full 19 29½
+bookXI_sun_1586_pp01-18.md	527	1586-05-07	19:26:30	7 26½	clock	sun		center	alt	4 30	deg								
+bookXI_sun_1586_pp01-18.md	527	1586-05-07	19:26:30	7 26½	clock	sun		center	decl	30⅙	min					Armill.			full 19 30⅙
+bookXI_sun_1586_pp01-18.md	528	1586-05-07	19:31	7 31	clock	sun		center	alt	4 0	deg								
+bookXI_sun_1586_pp01-18.md	528	1586-05-07	19:31	7 31	clock	sun		center	decl	31	min					Armill.			full 19 31
+bookXI_sun_1586_pp01-18.md	529	1586-05-07	19:35:30	7 35½	clock	sun		center	alt	3 30	deg								
+bookXI_sun_1586_pp01-18.md	529	1586-05-07	19:35:30	7 35½	clock	sun		center	decl	32½	min					Armill.			full 19 32½
+bookXI_sun_1586_pp01-18.md	530	1586-05-07	19:40	7 40	clock	sun		center	alt	3 0	deg								
+bookXI_sun_1586_pp01-18.md	530	1586-05-07	19:40	7 40	clock	sun		center	decl	33¾	min					Armill.			full 19 33¾
+bookXI_sun_1586_pp01-18.md	531	1586-05-07	19:44:20	7 44⅓	clock	sun		center	alt	2 30	deg								
+bookXI_sun_1586_pp01-18.md	531	1586-05-07	19:44:20	7 44⅓	clock	sun		center	decl	35½	min					Armill.			full 19 35½
+bookXI_sun_1586_pp01-18.md	532	1586-05-07	19:48:40	7 48⅔	clock	sun		center	alt	2 0	deg								
+bookXI_sun_1586_pp01-18.md	532	1586-05-07	19:48:40	7 48⅔	clock	sun		center	decl	37⅓	min					Armill.			full 19 37⅓
+bookXI_sun_1586_pp01-18.md	533	1586-05-07	19:53:50	7 53⅚	clock	sun		center	alt	1 30	deg								
+bookXI_sun_1586_pp01-18.md	533	1586-05-07	19:53:50	7 53⅚	clock	sun		center	decl	40	min					Armill.			full 19 40
+bookXI_sun_1586_pp01-18.md	534	1586-05-07	19:58:20	7 58⅓	clock	sun		center	alt	1 0	deg								
+bookXI_sun_1586_pp01-18.md	534	1586-05-07	19:58:20	7 58⅓	clock	sun		center	decl	42½	min					Armill.			full 19 42½
+bookXI_sun_1586_pp01-18.md	535	1586-05-07	20:03:30	8 3½	clock	sun		center	alt	0 30	deg								
+bookXI_sun_1586_pp01-18.md	535	1586-05-07	20:03:30	8 3½	clock	sun		center	decl	45½	min					Armill.			full 19 45½
+bookXI_sun_1586_pp01-18.md	541	1586-05-07	20:06	8 6	clock	sun		lower	other	8 6	time							cum inferiori limbo	clock time of visible sunset of lower limb
+bookXI_sun_1586_pp01-18.md	542	1586-05-07	20:07:40	8 7⅔	clock	sun		center	other	8 7⅔	time							quo ad centrum	clock time of visible sunset of centre
+bookXI_sun_1586_pp01-18.md	543	1586-05-07	20:10:10	8 10⅙	clock	sun		upper	other	8 10⅙	time							cum ſuperiori limbo	clock time of visible sunset of upper limb
+bookXI_sun_1586_pp01-18.md	549	1586-05-08				sun		center	alt_merid	53 37½	deg					Q. Tich.	vtroq.		
+bookXI_sun_1586_pp01-18.md	550	1586-05-08				sun		center	alt_merid	53 37⅔	deg					Q. Max.			
+bookXI_sun_1586_pp01-18.md	551	1586-05-08				sun		center	other	6245						Reg. min.			Regulae minores scale reading (altitude 53 36⅔ on same line)
+bookXI_sun_1586_pp01-18.md	551	1586-05-08				sun		center	alt_merid	53 36⅔	deg					Reg. min.			converted from scale reading 6245
+bookXI_sun_1586_pp01-18.md	558	1586-05-11				sun		center	alt_merid	54 15⅓	deg					Q. Tich.	nouo		
+bookXI_sun_1586_pp01-18.md	559	1586-05-11				sun		center	alt_merid	54 15⅔	deg					Q. Tich.	vet.		
+bookXI_sun_1586_pp01-18.md	560	1586-05-11				sun		center	alt_merid	54 15⅚	deg					Q. Max.			
+bookXI_sun_1586_pp01-18.md	561	1586-05-11				sun		center	alt_merid	54 16¼	deg					Q. Volub.			
+bookXI_sun_1586_pp01-18.md	562	1586-05-11				sun		center	alt_merid	54 13⅓	deg					Reg. min.			
+bookXI_sun_1586_pp01-18.md	563	1586-05-11				sun		center	decl	20 10	deg					Armill.	vtroq.		
+bookXI_sun_1586_pp01-18.md	574	1586-05-12				sun		center	alt_merid	54 27¾	deg					Q. Tich.	nouo		
+bookXI_sun_1586_pp01-18.md	575	1586-05-12				sun		center	alt_merid	54 28	deg					Q. Tich.	vet.		
+bookXI_sun_1586_pp01-18.md	576	1586-05-12				sun		center	alt_merid	54 28	deg					Q. Max.			
+bookXI_sun_1586_pp01-18.md	577	1586-05-12				sun		center	alt_merid	54 28	deg					Q. Volub.			
+bookXI_sun_1586_pp01-18.md	578	1586-05-12				sun		center	decl	20 22	deg					Armill.			
+bookXI_sun_1586_pp01-18.md	579	1586-05-12				sun		center	decl	20 22¼	deg					Armill.	altero		
+bookXI_sun_1586_pp01-18.md	585	1586-05-13				sun		center	alt_merid	54 39⅚	deg					Q. Tich.	vtroq.		
+bookXI_sun_1586_pp01-18.md	586	1586-05-13				sun		center	alt_merid	54 39	deg					Q. Max.			
+bookXI_sun_1586_pp01-18.md	587	1586-05-13				sun		center	alt_merid	54 40	deg					Q. Volub.			
+bookXI_sun_1586_pp01-18.md	588	1586-05-13				sun		center	decl	20 34	deg					Armill.	vtroq.		
+bookXI_sun_1586_pp01-18.md	594	1586-05-18				sun		center	alt_merid	55 33	deg					Q. Tich.	vtroq.		
+bookXI_sun_1586_pp01-18.md	595	1586-05-18				sun		center	alt_merid	55 33	deg					Q. Volub.			
+bookXI_sun_1586_pp01-18.md	596	1586-05-18				sun		center	alt_merid	55 32	deg					Q. Max.			
+bookXI_sun_1586_pp01-18.md	597	1586-05-18				sun		center	decl	21 28	deg					Arm. ſubt.			
+bookXI_sun_1586_pp01-18.md	598	1586-05-18				sun		center	decl	21 27¾	deg					Arm. ſubt.	altero		
+bookXI_sun_1586_pp01-18.md	605	1586-05-20				sun		center	alt_merid	55 52	deg					Q. Tich.	nouo		
+bookXI_sun_1586_pp01-18.md	606	1586-05-20				sun		center	alt_merid	55 52⅓	deg					Q. Tich.	vet.		
+bookXI_sun_1586_pp01-18.md	607	1586-05-20				sun		center	alt_merid	55 51⅙	deg					Q. Max.			
+bookXI_sun_1586_pp01-18.md	608	1586-05-20				sun		center	other	5874						Reg. min.			Regulae minores scale reading (altitude 55 50 on same line)
+bookXI_sun_1586_pp01-18.md	608	1586-05-20				sun		center	alt_merid	55 50	deg					Reg. min.			converted from scale reading 5874
+bookXI_sun_1586_pp01-18.md	615	1586-05-24				sun		center	alt_merid	56 24⅚	deg					Q. Tich.	nouo		
+bookXI_sun_1586_pp01-18.md	616	1586-05-24				sun		center	alt_merid	56 25⅙	deg					Q. Tich.	vet.		
+bookXI_sun_1586_pp01-18.md	617	1586-05-24				sun		center	alt_merid	56 25	deg					Q. Max.			
+bookXI_sun_1586_pp01-18.md	618	1586-05-24				sun		center	other	5780						Reg. min.			Regulae minores scale reading (altitude 56 24 on same line)
+bookXI_sun_1586_pp01-18.md	618	1586-05-24				sun		center	alt_merid	56 24	deg					Reg. min.			converted from scale reading 5780
+bookXI_sun_1586_pp01-18.md	619	1586-05-24				sun		center	alt_merid	56 25½	deg					Q. Volub.			
+bookXI_sun_1586_pp01-18.md	620	1586-05-24				sun		center	decl	22 20	deg					Arm. ſubt.			
+bookXI_sun_1586_pp01-18.md	627	1586-05-25				sun		center	alt_merid	56 32	deg					Q. Tich.	nouo		
+bookXI_sun_1586_pp01-18.md	628	1586-05-25				sun		center	alt_merid	56 32⅕	deg					Q. Tich.	vet.		
+bookXI_sun_1586_pp01-18.md	629	1586-05-25				sun		center	alt_merid	56 32⅓	deg					Q. Volub.			
+bookXI_sun_1586_pp01-18.md	630	1586-05-25				sun		center	alt_merid	56 32½	deg					Q. Max.			
+bookXI_sun_1586_pp01-18.md	631	1586-05-25				sun		center	alt_merid	56 32	deg					Reg. min.			
+bookXI_sun_1586_pp01-18.md	632	1586-05-25				sun		center	decl	22 26½	deg					Arm. ſubt.			
+bookXI_sun_1586_pp01-18.md	633	1586-05-25				sun		center	decl	22 26¾	deg					Arm. ſubt.	altero		
+bookXI_sun_1586_pp01-18.md	644	1586-05-26				sun		center	alt_merid	56 39½	deg					Q. Tich.	nouo		
+bookXI_sun_1586_pp01-18.md	645	1586-05-26				sun		center	alt_merid	56 39⅙	deg					Q. Tich.			second pinnule (presumably vet.), not printed
+bookXI_sun_1586_pp01-18.md	646	1586-05-26				sun		center	alt_merid	56 39⅔	deg					Q. Max.			
+bookXI_sun_1586_pp01-18.md	647	1586-05-26				sun		center	other	5740						Reg. min.			Regulae minores scale reading (altitude 56 38 on same line)
+bookXI_sun_1586_pp01-18.md	647	1586-05-26				sun		center	alt_merid	56 38	deg					Reg. min.			converted from scale reading 5740
+bookXI_sun_1586_pp01-18.md	648	1586-05-26				sun		center	alt_merid	56 39½	deg					Q. Volub.			
+bookXI_sun_1586_pp01-18.md	649	1586-05-26				sun		center	decl	22 33³⁄₅	deg					Armill.	vtroq.		
+bookXI_sun_1586_pp01-18.md	658	1586-05-27				sun		center	alt_merid	56 45⅔	deg					Q. Tich.	nouo		
+bookXI_sun_1586_pp01-18.md	659	1586-05-27				sun		center	alt_merid	56 45⅚	deg					Q. Tich.	vet.		
+bookXI_sun_1586_pp01-18.md	660	1586-05-27				sun		center	alt_merid	56 45½	deg					Q. Volub.			
+bookXI_sun_1586_pp01-18.md	661	1586-05-27				sun		center	alt_merid	56 45⅔	deg					Q. Max.			
+bookXI_sun_1586_pp01-18.md	662	1586-05-27				sun		center	decl	22 40	deg					Arm. ſubt.			
+bookXI_sun_1586_pp01-18.md	668	1586-05-28				sun		center	alt_merid	56 52	deg					Q. Tich.	vtroq.		
+bookXI_sun_1586_pp01-18.md	669	1586-05-28				sun		center	alt_merid	56 51¾	deg					Q. Volub.			
+bookXI_sun_1586_pp01-18.md	670	1586-05-28				sun		center	alt_merid	56 51	deg					Q. Max.			
+bookXI_sun_1586_pp01-18.md	671	1586-05-28				sun		center	other	5702						Reg. min.			Regulae minores scale reading (altitude 56 51⅔ on same line)
+bookXI_sun_1586_pp01-18.md	671	1586-05-28				sun		center	alt_merid	56 51⅔	deg					Reg. min.			converted from scale reading 5702
+bookXI_sun_1586_pp01-18.md	672	1586-05-28				sun		center	decl	22 40½	deg					Arm. ſubt.			
+bookXI_sun_1586_pp01-18.md	673	1586-05-28				sun		center	decl	22 40⅓	deg					Arm. ſubt.	altero		
+bookXI_sun_1586_pp01-18.md	679	1586-05-29				sun		center	alt_merid	56 57⅚	deg					Q. Tich.	vtroq.		
+bookXI_sun_1586_pp01-18.md	680	1586-05-29				sun		center	alt_merid	56 57¼	deg					Q. Max.			
+bookXI_sun_1586_pp01-18.md	681	1586-05-29				sun		center	alt_merid	56 58	deg					Q. Volub.			
+bookXI_sun_1586_pp01-18.md	682	1586-05-29				sun		center	alt_merid	56 58	deg					Reg. min.			
+bookXI_sun_1586_pp01-18.md	683	1586-05-29				sun		center	decl	22 53	deg					Arm. ſubt.			
+bookXI_sun_1586_pp01-18.md	684	1586-05-29				sun		center	decl	22 52½	deg					Arm. ſubt.	altero		
+bookXI_sun_1586_pp01-18.md	691	1586-06-01				sun		center	alt_merid	57 12½	deg					Q. Tich.	vet.		
+bookXI_sun_1586_pp01-18.md	692	1586-06-01				sun		center	alt_merid	57 12⅓	deg					Q. Tich.	nouo		
+bookXI_sun_1586_pp01-18.md	693	1586-06-01				sun		center	alt_merid	57 12½	deg					Q. Max.			
+bookXI_sun_1586_pp01-18.md	694	1586-06-01				sun		center	alt_merid	57 12½	deg					Q. Volub.			
+bookXI_sun_1586_pp01-18.md	695	1586-06-01				sun		center	decl	23 7⅙	deg					Arm. ſubt.			
+bookXI_sun_1586_pp01-18.md	696	1586-06-01				sun		center	decl	23 7	deg					Arm. ſubt.	altero		
+bookXI_sun_1586_pp01-18.md	703	1586-06-05				sun		center	alt_merid	57 26 50	deg					Q. Tich.	nouo		
+bookXI_sun_1586_pp01-18.md	704	1586-06-05				sun		center	alt_merid	57 27 0	deg					Q. Tich.	vet.		
+bookXI_sun_1586_pp01-18.md	705	1586-06-05				sun		center	alt_merid	57 26 40	deg					Q. Max.			
+bookXI_sun_1586_pp01-18.md	706	1586-06-05				sun		center	other	5599½						Reg. min.			Regulae minores scale reading (altitude 57 28 on same line)
+bookXI_sun_1586_pp01-18.md	706	1586-06-05				sun		center	alt_merid	57 28	deg					Reg. min.			converted from scale reading 5599½
+bookXI_sun_1586_pp01-18.md	707	1586-06-05				sun		center	alt_merid	57 27⅙	deg					Q. Volub.			
+bookXI_sun_1586_pp01-18.md	708	1586-06-05				sun		center	decl	23 20¾	deg					Arm. ſubt.			
+bookXI_sun_1586_pp01-18.md	709	1586-06-05				sun		center	decl	23 20¼	deg					Arm. ſubt.	altero		
+bookXI_sun_1586_pp01-18.md	710	1586-06-05				sun		center	decl	23 20½	deg					Arm. ſubt.		Repetita	
+bookXI_sun_1586_pp01-18.md	711	1586-06-05				sun		center	decl	23 20¾	deg					Arm. ſubt.	altero		
+bookXI_sun_1586_pp01-18.md	712	1586-06-05				sun		center	decl	23 21	deg					Arm. ſubt.		Repetita	
+bookXI_sun_1586_pp01-18.md	713	1586-06-05				sun		center	decl	23 20½	deg					Arm. ſubt.	altero		
+bookXI_sun_1586_pp01-18.md	723	1586-06-05	13:41	1 41	clock	sun		center	alt	53 0	deg					Q. Volub.			Per maius Horologium
+bookXI_sun_1586_pp01-18.md	723	1586-06-05	13:41	1 41	clock	sun		center	decl	23 21⅔	deg					Arm. ſubt.	vno		Per maius Horologium
+bookXI_sun_1586_pp01-18.md	724	1586-06-05	13:48	1 48	clock	sun		center	alt	52 0	deg					Q. Volub.			Per maius Horologium
+bookXI_sun_1586_pp01-18.md	724	1586-06-05	13:48	1 48	clock	sun		center	decl	21⅔	min					Arm. ſubt.	vno		Per maius Horologium; full 23 21⅔
+bookXI_sun_1586_pp01-18.md	725	1586-06-05	14:15	2 15	clock	sun		center	alt	49 10	deg					Q. Volub.			Per maius Horologium
+bookXI_sun_1586_pp01-18.md	725	1586-06-05	14:15	2 15	clock	sun		center	decl	22	min					Arm. ſubt.	vno		Per maius Horologium; full 23 22
+bookXI_sun_1586_pp01-18.md	725	1586-06-05	14:15	2 15	clock	sun		center	decl	23 21⅚	deg					Arm. ſubt.	altero		Per maius Horologium
+bookXI_sun_1586_pp01-18.md	726	1586-06-05	14:24:10	2 24⅙	clock	sun		center	alt	48 0	deg					Q. Volub.			Per maius Horologium
+bookXI_sun_1586_pp01-18.md	726	1586-06-05	14:24:10	2 24⅙	clock	sun		center	decl	22	min					Arm. ſubt.	vno		Per maius Horologium; full 23 22
+bookXI_sun_1586_pp01-18.md	727	1586-06-05	14:34	2 34	clock	sun		center	alt	47 0	deg					Q. Volub.			Per maius Horologium
+bookXI_sun_1586_pp01-18.md	727	1586-06-05	14:34	2 34	clock	sun		center	decl	22¼	min					Arm. ſubt.	vno		Per maius Horologium; full 23 22¼
+bookXI_sun_1586_pp01-18.md	728	1586-06-05	14:42:10	2 42⅙	clock	sun		center	alt	46 0	deg					Q. Volub.			Per maius Horologium
+bookXI_sun_1586_pp01-18.md	728	1586-06-05	14:42:10	2 42⅙	clock	sun		center	decl	22⅓	min					Arm. ſubt.	vno		Per maius Horologium; full 23 22⅓
+bookXI_sun_1586_pp01-18.md	729	1586-06-05	14:59	2 59	clock	sun		center	alt	44 0	deg					Q. Volub.			Per maius Horologium
+bookXI_sun_1586_pp01-18.md	729	1586-06-05	14:59	2 59	clock	sun		center	decl	22½	min					Arm. ſubt.	vno		Per maius Horologium; full 23 22½
+bookXI_sun_1586_pp01-18.md	729	1586-06-05	14:59	2 59	clock	sun		center	decl	22	min					Arm. ſubt.	altero		Per maius Horologium; full 23 22
+bookXI_sun_1586_pp01-18.md	730	1586-06-05	15:14:30	3 14½	clock	sun		center	alt	42 0	deg					Q. Volub.			Per maius Horologium
+bookXI_sun_1586_pp01-18.md	730	1586-06-05	15:14:30	3 14½	clock	sun		center	decl	22½	min					Arm. ſubt.	vno		Per maius Horologium; full 23 22½
+bookXI_sun_1586_pp01-18.md	731	1586-06-05	15:29:30	3 29½	clock	sun		center	alt	40 0	deg					Q. Volub.			Per maius Horologium
+bookXI_sun_1586_pp01-18.md	731	1586-06-05	15:29:30	3 29½	clock	sun		center	decl	22⅔	min					Arm. ſubt.	vno		Per maius Horologium; full 23 22⅔
+bookXI_sun_1586_pp01-18.md	731	1586-06-05	15:29:30	3 29½	clock	sun		center	decl	22⅙	min					Arm. ſubt.	altero		Per maius Horologium; full 23 22⅙
+bookXI_sun_1586_pp01-18.md	732	1586-06-05	15:37	3 37	clock	sun		center	alt	39 0	deg					Q. Volub.			Per maius Horologium
+bookXI_sun_1586_pp01-18.md	732	1586-06-05	15:37	3 37	clock	sun		center	decl	22⅔	min					Arm. ſubt.	vno		Per maius Horologium; full 23 22⅔
+bookXI_sun_1586_pp01-18.md	733	1586-06-05	15:44	3 44	clock	sun		center	alt	38 0	deg					Q. Volub.			Per maius Horologium
+bookXI_sun_1586_pp01-18.md	733	1586-06-05	15:44	3 44	clock	sun		center	decl	22¾	min					Arm. ſubt.	vno		Per maius Horologium; full 23 22¾
+bookXI_sun_1586_pp01-18.md	734	1586-06-05	15:51:40	3 51⅔	clock	sun		center	alt	37 0	deg					Q. Volub.			Per maius Horologium
+bookXI_sun_1586_pp01-18.md	734	1586-06-05	15:51:40	3 51⅔	clock	sun		center	decl	22⅔	min					Arm. ſubt.	vno		Per maius Horologium; full 23 22⅔
+bookXI_sun_1586_pp01-18.md	734	1586-06-05	15:51:40	3 51⅔	clock	sun		center	decl	22⅙	min					Arm. ſubt.	altero		Per maius Horologium; full 23 22⅙
+bookXI_sun_1586_pp01-18.md	735	1586-06-05	15:59:40	3 59⅔	clock	sun		center	alt	36 0	deg					Q. Volub.			Per maius Horologium
+bookXI_sun_1586_pp01-18.md	735	1586-06-05	15:59:40	3 59⅔	clock	sun		center	decl	22¾	min					Arm. ſubt.	vno		Per maius Horologium; full 23 22¾
+bookXI_sun_1586_pp01-18.md	736	1586-06-05	16:04	4 4	clock	sun		center	alt	35½	deg					Q. Volub.			Per maius Horologium
+bookXI_sun_1586_pp01-18.md	736	1586-06-05	16:04	4 4	clock	sun		center	decl	22¾	min					Arm. ſubt.	vno		Per maius Horologium; full 23 22¾
+bookXI_sun_1586_pp01-18.md	737	1586-06-05	16:06:30	4 6½	clock	sun		center	alt	35 0	deg					Q. Volub.			Per maius Horologium
+bookXI_sun_1586_pp01-18.md	737	1586-06-05	16:06:30	4 6½	clock	sun		center	decl	22¾	min					Arm. ſubt.	vno		Per maius Horologium; full 23 22¾
+bookXI_sun_1586_pp01-18.md	737	1586-06-05	16:06:30	4 6½	clock	sun		center	decl	22¼	min					Arm. ſubt.	altero		Per maius Horologium; full 23 22¼
+bookXI_sun_1586_pp01-18.md	738	1586-06-05	16:27:50	4 27⅚	clock	sun		center	alt	32 0	deg					Q. Volub.			Per maius Horologium
+bookXI_sun_1586_pp01-18.md	738	1586-06-05	16:27:50	4 27⅚	clock	sun		center	decl	22¾	min					Arm. ſubt.	vno		Per maius Horologium; full 23 22¾
+bookXI_sun_1586_pp01-18.md	739	1586-06-05	16:49:20	4 49⅓	clock	sun		center	alt	29 0	deg					Q. Volub.			Per maius Horologium
+bookXI_sun_1586_pp01-18.md	739	1586-06-05	16:49:20	4 49⅓	clock	sun		center	decl	22¾	min					Arm. ſubt.	vno		Per maius Horologium; full 23 22¾
+bookXI_sun_1586_pp01-18.md	739	1586-06-05	16:49:20	4 49⅓	clock	sun		center	decl	22¼	min					Arm. ſubt.	altero		Per maius Horologium; full 23 22¼
+bookXI_sun_1586_pp01-18.md	740	1586-06-05	17:04:30	5 4½	clock	sun		center	alt	27 0	deg					Q. Volub.			Per maius Horologium
+bookXI_sun_1586_pp01-18.md	740	1586-06-05	17:04:30	5 4½	clock	sun		center	decl	22⅝	min					Arm. ſubt.	vno		Per maius Horologium; full 23 22⅝
+bookXI_sun_1586_pp01-18.md	741	1586-06-05	17:17:50	5 17⅚	clock	sun		center	alt	25 0	deg					Q. Volub.			Per maius Horologium
+bookXI_sun_1586_pp01-18.md	741	1586-06-05	17:17:50	5 17⅚	clock	sun		center	decl	22⅚	min					Arm. ſubt.	vno		Per maius Horologium; full 23 22⅚
+bookXI_sun_1586_pp01-18.md	742	1586-06-05	17:32:30	5 32½	clock	sun		center	alt	23 0	deg					Q. Volub.			Per maius Horologium
+bookXI_sun_1586_pp01-18.md	742	1586-06-05	17:32:30	5 32½	clock	sun		center	decl	23¼	min					Arm. ſubt.	vno		Per maius Horologium; full 23 23¼
+bookXI_sun_1586_pp01-18.md	742	1586-06-05	17:32:30	5 32½	clock	sun		center	decl	22½	min					Arm. ſubt.	altero		Per maius Horologium; full 23 22½
+bookXI_sun_1586_pp01-18.md	743	1586-06-05	17:46:40	5 46⅔	clock	sun		center	alt	21 0	deg					Q. Volub.			Per maius Horologium
+bookXI_sun_1586_pp01-18.md	743	1586-06-05	17:46:40	5 46⅔	clock	sun		center	decl	23¼	min					Arm. ſubt.	vno		Per maius Horologium; full 23 23¼
+bookXI_sun_1586_pp01-18.md	744	1586-06-05	17:54	5 54	clock	sun		center	alt	20 0	deg					Q. Volub.			Per maius Horologium
+bookXI_sun_1586_pp01-18.md	744	1586-06-05	17:54	5 54	clock	sun		center	decl	23¼	min					Arm. ſubt.	vno		Per maius Horologium; full 23 23¼
+bookXI_sun_1586_pp01-18.md	745	1586-06-05	18:09	6 9	clock	sun		center	alt	18 0	deg					Q. Volub.			Per maius Horologium
+bookXI_sun_1586_pp01-18.md	745	1586-06-05	18:09	6 9	clock	sun		center	decl	23¾	min					Arm. ſubt.	vno		Per maius Horologium; full 23 23¾
+bookXI_sun_1586_pp01-18.md	745	1586-06-05	18:09	6 9	clock	sun		center	decl	23⅙	min					Arm. ſubt.	altero		Per maius Horologium; full 23 23⅙
+bookXI_sun_1586_pp01-18.md	746	1586-06-05	18:16:10	6 16⅙	clock	sun		center	alt	17 0	deg					Q. Volub.			Per maius Horologium
+bookXI_sun_1586_pp01-18.md	746	1586-06-05	18:16:10	6 16⅙	clock	sun		center	decl	23¾	min					Arm. ſubt.	vno		Per maius Horologium; full 23 23¾
+bookXI_sun_1586_pp01-18.md	747	1586-06-05	18:26	6 26	clock	sun		center	alt	16 0	deg					Q. Volub.			Per maius Horologium
+bookXI_sun_1586_pp01-18.md	747	1586-06-05	18:26	6 26	clock	sun		center	decl	24	min					Arm. ſubt.	vno		Per maius Horologium; full 23 24
+bookXI_sun_1586_pp01-18.md	748	1586-06-05	18:31:20	6 31⅓	clock	sun		center	alt	15 0	deg					Q. Volub.			Per maius Horologium
+bookXI_sun_1586_pp01-18.md	748	1586-06-05	18:31:20	6 31⅓	clock	sun		center	decl	24	min					Arm. ſubt.	vno		Per maius Horologium; full 23 24
+bookXI_sun_1586_pp01-18.md	748	1586-06-05	18:31:20	6 31⅓	clock	sun		center	decl	23⅔	min					Arm. ſubt.	altero		Per maius Horologium; full 23 23⅔
+bookXI_sun_1586_pp01-18.md	749	1586-06-05	18:35:40	6 35⅔	clock	sun		center	alt	14 30	deg					Q. Volub.			Per maius Horologium
+bookXI_sun_1586_pp01-18.md	749	1586-06-05	18:35:40	6 35⅔	clock	sun		center	decl	24⅙	min					Arm. ſubt.	vno		Per maius Horologium; full 23 24⅙
+bookXI_sun_1586_pp01-18.md	750	1586-06-05	18:39	6 39	clock	sun		center	alt	14 0	deg					Q. Volub.			Per maius Horologium
+bookXI_sun_1586_pp01-18.md	750	1586-06-05	18:39	6 39	clock	sun		center	decl	24⅙	min					Arm. ſubt.	vno		Per maius Horologium; full 23 24⅙
+bookXI_sun_1586_pp01-18.md	751	1586-06-05	18:46:40	6 46⅔	clock	sun		center	alt	13 0	deg					Q. Volub.			Per maius Horologium
+bookXI_sun_1586_pp01-18.md	751	1586-06-05	18:46:40	6 46⅔	clock	sun		center	decl	24¼	min					Arm. ſubt.	vno		Per maius Horologium; full 23 24¼
+bookXI_sun_1586_pp01-18.md	751	1586-06-05	18:46:40	6 46⅔	clock	sun		center	decl	24	min					Arm. ſubt.	altero		Per maius Horologium; full 23 24
+bookXI_sun_1586_pp01-18.md	752	1586-06-05	18:54:30	6 54½	clock	sun		center	alt	12 0	deg					Q. Volub.			Per maius Horologium
+bookXI_sun_1586_pp01-18.md	752	1586-06-05	18:54:30	6 54½	clock	sun		center	decl	24¾	min					Arm. ſubt.	vno		Per maius Horologium; full 23 24¾
+bookXI_sun_1586_pp01-18.md	753	1586-06-05	19:02:30	7 2½	clock	sun		center	alt	11 0	deg					Q. Volub.			Per maius Horologium
+bookXI_sun_1586_pp01-18.md	753	1586-06-05	19:02:30	7 2½	clock	sun		center	decl	25	min					Arm. ſubt.	vno		Per maius Horologium; full 23 25
+bookXI_sun_1586_pp01-18.md	753	1586-06-05	19:02:30	7 2½	clock	sun		center	decl	24½	min					Arm. ſubt.	altero		Per maius Horologium; full 23 24½
+bookXI_sun_1586_pp01-18.md	754	1586-06-05	19:10:40	7 10⅔	clock	sun		center	alt	10 0	deg					Q. Volub.			Per maius Horologium
+bookXI_sun_1586_pp01-18.md	754	1586-06-05	19:10:40	7 10⅔	clock	sun		center	decl	25⅔	min					Arm. ſubt.	vno		Per maius Horologium; full 23 25⅔
+bookXI_sun_1586_pp01-18.md	754	1586-06-05	19:10:40	7 10⅔	clock	sun		center	decl	25	min					Arm. ſubt.	altero		Per maius Horologium; full 23 25
+bookXI_sun_1586_pp01-18.md	755	1586-06-05	19:18:40	7 18⅔	clock	sun		center	alt	9 0	deg					Q. Volub.			Per maius Horologium
+bookXI_sun_1586_pp01-18.md	755	1586-06-05	19:18:40	7 18⅔	clock	sun		center	decl	26¼	min					Arm. ſubt.	vno		Per maius Horologium; full 23 26¼
+bookXI_sun_1586_pp01-18.md	755	1586-06-05	19:18:40	7 18⅔	clock	sun		center	decl	25½	min					Arm. ſubt.	altero		Per maius Horologium; full 23 25½
+bookXI_sun_1586_pp01-18.md	756	1586-06-05	19:26:50	7 26⅚	clock	sun		center	alt	8 0	deg					Q. Volub.			Per maius Horologium
+bookXI_sun_1586_pp01-18.md	756	1586-06-05	19:26:50	7 26⅚	clock	sun		center	decl	26⅚	min					Arm. ſubt.	vno		Per maius Horologium; full 23 26⅚
+bookXI_sun_1586_pp01-18.md	756	1586-06-05	19:26:50	7 26⅚	clock	sun		center	decl	26¼	min					Arm. ſubt.	altero		Per maius Horologium; full 23 26¼
+bookXI_sun_1586_pp01-18.md	757	1586-06-05	19:35:20	7 35⅓	clock	sun		center	alt	7 0	deg					Q. Volub.			Per maius Horologium
+bookXI_sun_1586_pp01-18.md	757	1586-06-05	19:35:20	7 35⅓	clock	sun		center	decl	27¾	min					Arm. ſubt.	vno		Per maius Horologium; full 23 27¾
+bookXI_sun_1586_pp01-18.md	757	1586-06-05	19:35:20	7 35⅓	clock	sun		center	decl	27¼	min					Arm. ſubt.	altero		Per maius Horologium; full 23 27¼
+bookXI_sun_1586_pp01-18.md	758	1586-06-05	19:44:10	7 44⅙	clock	sun		center	alt	6 0	deg					Q. Volub.			Per maius Horologium
+bookXI_sun_1586_pp01-18.md	758	1586-06-05	19:44:10	7 44⅙	clock	sun		center	decl	28⅔	min					Arm. ſubt.	vno		Per maius Horologium; full 23 28⅔
+bookXI_sun_1586_pp01-18.md	758	1586-06-05	19:44:10	7 44⅙	clock	sun		center	decl	28	min					Arm. ſubt.	altero		Per maius Horologium; full 23 28
+bookXI_sun_1586_pp01-18.md	759	1586-06-05	19:53	7 53	clock	sun		center	alt	5 0	deg					Q. Volub.			Per maius Horologium
+bookXI_sun_1586_pp01-18.md	759	1586-06-05	19:53	7 53	clock	sun		center	decl	29¾	min					Arm. ſubt.	vno		Per maius Horologium; full 23 29¾
+bookXI_sun_1586_pp01-18.md	760	1586-06-05	20:02:15	8 2¼	clock	sun		center	alt	4 0	deg					Q. Volub.			Per maius Horologium; footnote 1: »Impedimenti quippiam fuit«; no declination
+bookXI_sun_1586_pp01-18.md	761	1586-06-05	20:11:50	8 11⅚	clock	sun		center	alt	3 0	deg					Q. Volub.			Per maius Horologium
+bookXI_sun_1586_pp01-18.md	761	1586-06-05	20:11:50	8 11⅚	clock	sun		center	decl	34	min					Arm. ſubt.	vno		Per maius Horologium; full 23 34
+bookXI_sun_1586_pp01-18.md	762	1586-06-05	20:21:40	8 21⅔	clock	sun		center	alt	2 0	deg					Q. Volub.			Per maius Horologium
+bookXI_sun_1586_pp01-18.md	762	1586-06-05	20:21:40	8 21⅔	clock	sun		center	decl	37	min					Arm. ſubt.	vno		Per maius Horologium; full 23 37
+bookXI_sun_1586_pp01-18.md	763	1586-06-05	20:32	8 32	clock	sun		center	alt	1 0	deg					Q. Volub.			Per maius Horologium
+bookXI_sun_1586_pp01-18.md	778	1586-06-06	03:27	3 27	clock	sun		center	alt	1 0	deg								
+bookXI_sun_1586_pp01-18.md	778	1586-06-06	03:27	3 27	clock	sun		center	decl	23 42¼	deg					Armill.	vno		
+bookXI_sun_1586_pp01-18.md	779	1586-06-06	03:37:20	3 37⅓	clock	sun		center	alt	2 0	deg								
+bookXI_sun_1586_pp01-18.md	779	1586-06-06	03:37:20	3 37⅓	clock	sun		center	decl	37	min					Armill.	vno		full 23 37
+bookXI_sun_1586_pp01-18.md	779	1586-06-06	03:37:20	3 37⅓	clock	sun		center	decl	23 37½	deg					Armill.	altero		
+bookXI_sun_1586_pp01-18.md	780	1586-06-06	03:47:30	3 47½	clock	sun		center	alt	3 0	deg								
+bookXI_sun_1586_pp01-18.md	780	1586-06-06	03:47:30	3 47½	clock	sun		center	decl	33	min					Armill.	vno		full 23 33
+bookXI_sun_1586_pp01-18.md	781	1586-06-06	03:57	3 57	clock	sun		center	alt	4 0	deg								
+bookXI_sun_1586_pp01-18.md	781	1586-06-06	03:57	3 57	clock	sun		center	decl	30	min					Armill.	vno		full 23 30
+bookXI_sun_1586_pp01-18.md	782	1586-06-06	04:06:20	4 6⅓	clock	sun		center	alt	5 0	deg								footnote 1: »Fum.....vmbræ viſum abſtulit«; no declination
+bookXI_sun_1586_pp01-18.md	783	1586-06-06	04:15	4 15	clock	sun		center	alt	6 0	deg								
+bookXI_sun_1586_pp01-18.md	783	1586-06-06	04:15	4 15	clock	sun		center	decl	27⅔	min					Armill.	vno		full 23 27⅔
+bookXI_sun_1586_pp01-18.md	784	1586-06-06	04:23:50	4 23⅚	clock	sun		center	alt	7 0	deg								
+bookXI_sun_1586_pp01-18.md	784	1586-06-06	04:23:50	4 23⅚	clock	sun		center	decl	26⅚	min					Armill.	vno		full 23 26⅚
+bookXI_sun_1586_pp01-18.md	784	1586-06-06	04:23:50	4 23⅚	clock	sun		center	decl	27	min					Armill.	altero		full 23 27
+bookXI_sun_1586_pp01-18.md	785	1586-06-06	04:32	4 32	clock	sun		center	alt	8 0	deg								
+bookXI_sun_1586_pp01-18.md	785	1586-06-06	04:32	4 32	clock	sun		center	decl	25½	min					Armill.	vno		full 23 25½
+bookXI_sun_1586_pp01-18.md	785	1586-06-06	04:32	4 32	clock	sun		center	decl	26	min					Armill.	altero		full 23 26
+bookXI_sun_1586_pp01-18.md	786	1586-06-06	04:40:40	4 40⅔	clock	sun		center	alt	9 0	deg								
+bookXI_sun_1586_pp01-18.md	786	1586-06-06	04:40:40	4 40⅔	clock	sun		center	decl	25⅙	min					Armill.	vno		full 23 25⅙
+bookXI_sun_1586_pp01-18.md	786	1586-06-06	04:40:40	4 40⅔	clock	sun		center	decl	25½	min					Armill.	altero		full 23 25½
+bookXI_sun_1586_pp01-18.md	787	1586-06-06	04:48:30	4 48½	clock	sun		center	alt	10 0	deg								
+bookXI_sun_1586_pp01-18.md	787	1586-06-06	04:48:30	4 48½	clock	sun		center	decl	25	min					Armill.	vno		full 23 25
+bookXI_sun_1586_pp01-18.md	787	1586-06-06	04:48:30	4 48½	clock	sun		center	decl	25⅓	min					Armill.	altero		full 23 25⅓
+bookXI_sun_1586_pp01-18.md	788	1586-06-06	04:56:30	4 56½	clock	sun		center	alt	11 0	deg								
+bookXI_sun_1586_pp01-18.md	788	1586-06-06	04:56:30	4 56½	clock	sun		center	decl	24½	min					Armill.	vno		full 23 24½
+bookXI_sun_1586_pp01-18.md	789	1586-06-06	05:04:40	5 4⅔	clock	sun		center	alt	12 0	deg								
+bookXI_sun_1586_pp01-18.md	789	1586-06-06	05:04:40	5 4⅔	clock	sun		center	decl	24	min					Armill.	vno		full 23 24
+bookXI_sun_1586_pp01-18.md	789	1586-06-06	05:04:40	5 4⅔	clock	sun		center	decl	24½	min					Armill.	altero		full 23 24½
+bookXI_sun_1586_pp01-18.md	790	1586-06-06	05:12:40	5 12⅔	clock	sun		center	alt	13 0	deg								
+bookXI_sun_1586_pp01-18.md	790	1586-06-06	05:12:40	5 12⅔	clock	sun		center	decl	23½	min					Armill.	vno		full 23 23½
+bookXI_sun_1586_pp01-18.md	790	1586-06-06	05:12:40	5 12⅔	clock	sun		center	decl	24	min					Armill.	altero		full 23 24
+bookXI_sun_1586_pp01-18.md	791	1586-06-06	05:20:20	5 20⅓	clock	sun		center	alt	14 0	deg								
+bookXI_sun_1586_pp01-18.md	791	1586-06-06	05:20:20	5 20⅓	clock	sun		center	decl	23⅙	min					Armill.	vno		full 23 23⅙
+bookXI_sun_1586_pp01-18.md	792	1586-06-06	05:24	5 24	clock	sun		center	alt	14 30	deg								
+bookXI_sun_1586_pp01-18.md	792	1586-06-06	05:24	5 24	clock	sun		center	decl	23	min					Armill.	vno		full 23 23
+bookXI_sun_1586_pp01-18.md	793	1586-06-06	05:27:50	5 27⅚	clock	sun		center	alt	15 0	deg								
+bookXI_sun_1586_pp01-18.md	793	1586-06-06	05:27:50	5 27⅚	clock	sun		center	decl	23	min					Armill.	vno		full 23 23
+bookXI_sun_1586_pp01-18.md	793	1586-06-06	05:27:50	5 27⅚	clock	sun		center	decl	23⅔	min					Armill.	altero		full 23 23⅔
+bookXI_sun_1586_pp01-18.md	794	1586-06-06	05:49	5 49	clock	sun		center	alt	18 0	deg								
+bookXI_sun_1586_pp01-18.md	794	1586-06-06	05:49	5 49	clock	sun		center	decl	22½	min					Armill.	vno		full 23 22½
+bookXI_sun_1586_pp01-18.md	794	1586-06-06	05:49	5 49	clock	sun		center	decl	23	min					Armill.	altero		full 23 23
+bookXI_sun_1586_pp01-18.md	795	1586-06-06	06:05:10	6 5⅙	clock	sun		center	alt	20 0	deg								
+bookXI_sun_1586_pp01-18.md	795	1586-06-06	06:05:10	6 5⅙	clock	sun		center	decl	22⅓	min					Armill.	vno		full 23 22⅓
+bookXI_sun_1586_pp01-18.md	796	1586-06-06	06:41:15	6 41¼	clock	sun		center	alt	25 0	deg								
+bookXI_sun_1586_pp01-18.md	796	1586-06-06	06:41:15	6 41¼	clock	sun		center	decl	22	min					Armill.	vno		full 23 22
+bookXI_sun_1586_pp01-18.md	796	1586-06-06	06:41:15	6 41¼	clock	sun		center	decl	22⅔	min					Armill.	altero		full 23 22⅔
+bookXI_sun_1586_pp01-18.md	797	1586-06-06	06:55:40	6 55⅔	clock	sun		center	alt	27 0	deg								
+bookXI_sun_1586_pp01-18.md	797	1586-06-06	06:55:40	6 55⅔	clock	sun		center	decl	22	min					Armill.	vno		full 23 22
+bookXI_sun_1586_pp01-18.md	797	1586-06-06	06:55:40	6 55⅔	clock	sun		center	decl	22½	min					Armill.	altero		full 23 22½
+bookXI_sun_1586_pp01-18.md	798	1586-06-06	07:10	7 10	clock	sun		center	alt	29 0	deg								
+bookXI_sun_1586_pp01-18.md	798	1586-06-06	07:10	7 10	clock	sun		center	decl	22	min					Armill.	vno		full 23 22
+bookXI_sun_1586_pp01-18.md	799	1586-06-06	07:31:30	7 31½	clock	sun		center	alt	32 0	deg								
+bookXI_sun_1586_pp01-18.md	799	1586-06-06	07:31:30	7 31½	clock	sun		center	decl	21⅚	min					Armill.	vno		full 23 21⅚
+bookXI_sun_1586_pp01-18.md	799	1586-06-06	07:31:30	7 31½	clock	sun		center	decl	22½	min					Armill.	altero		full 23 22½
+bookXI_sun_1586_pp01-18.md	800	1586-06-06	07:53	7 53	clock	sun		center	alt	35 0	deg								
+bookXI_sun_1586_pp01-18.md	800	1586-06-06	07:53	7 53	clock	sun		center	decl	22	min					Armill.	vno		full 23 22
+bookXI_sun_1586_pp01-18.md	800	1586-06-06	07:53	7 53	clock	sun		center	decl	22½	min					Armill.	altero		full 23 22½
+bookXI_sun_1586_pp01-18.md	801	1586-06-06	08:07:30	8 7½	clock	sun		center	alt	37 0	deg								
+bookXI_sun_1586_pp01-18.md	801	1586-06-06	08:07:30	8 7½	clock	sun		center	decl	22	min					Armill.	vno		full 23 22
+bookXI_sun_1586_pp01-18.md	802	1586-06-06	08:15:50	8 15⅚	clock	sun		center	alt	38 0	deg								
+bookXI_sun_1586_pp01-18.md	802	1586-06-06	08:15:50	8 15⅚	clock	sun		center	decl	22	min					Armill.	vno		full 23 22
+bookXI_sun_1586_pp01-18.md	802	1586-06-06	08:15:50	8 15⅚	clock	sun		center	decl	22½	min					Armill.	altero		full 23 22½
+bookXI_sun_1586_pp01-18.md	803	1586-06-06	08:29:50	8 29⅚	clock	sun		center	alt	40 0	deg								
+bookXI_sun_1586_pp01-18.md	803	1586-06-06	08:29:50	8 29⅚	clock	sun		center	decl	21⅚	min					Armill.	vno		full 23 21⅚
+bookXI_sun_1586_pp01-18.md	804	1586-06-06	09:01	9 1	clock	sun		center	alt	44 0	deg								
+bookXI_sun_1586_pp01-18.md	804	1586-06-06	09:01	9 1	clock	sun		center	decl	22	min					Armill.	vno		full 23 22
+bookXI_sun_1586_pp01-18.md	804	1586-06-06	09:01	9 1	clock	sun		center	decl	22⅔	min					Armill.	altero		full 23 22⅔
+bookXI_sun_1586_pp01-18.md	805	1586-06-06	09:17	9 17	clock	sun		center	alt	46 0	deg								
+bookXI_sun_1586_pp01-18.md	805	1586-06-06	09:17	9 17	clock	sun		center	decl	22	min					Armill.	vno		full 23 22
+bookXI_sun_1586_pp01-18.md	811	1586-06-06				sun		center	alt_merid	57 29 0	deg					Q. Tich.			pinnule not printed (other one is vet.)
+bookXI_sun_1586_pp01-18.md	812	1586-06-06				sun		center	alt_merid	57 29 5	deg					Q. Tich.	vet.		
+bookXI_sun_1586_pp01-18.md	813	1586-06-06				sun		center	alt_merid	57 29 30	deg					Q. Volub.			
+bookXI_sun_1586_pp01-18.md	814	1586-06-06				sun		center	alt_merid	57 28 40	deg					Q. Max.			
+bookXI_sun_1586_pp01-18.md	815	1586-06-06				sun		center	other	5598						Reg. min.			Regulae minores scale reading (altitude 57 29 0 on line 816)
+bookXI_sun_1586_pp01-18.md	816	1586-06-06				sun		center	alt_merid	57 29 0	deg					Reg. min.			converted from scale reading 5598 (line 815)
+bookXI_sun_1586_pp01-18.md	818	1586-06-06	11:10	H. 11 M. 10	clock	sun		center	decl	23 22⅚	deg					Armill.			time printed on line 817
+bookXI_sun_1586_pp01-18.md	819	1586-06-06	11:10	H. 11 M. 10	clock	sun		center	decl	23 23½	deg					Armill.	altero		time printed on line 817
+bookXI_sun_1586_pp01-18.md	821	1586-06-06	11:25	H. 11 M. 25²	clock	sun		center	decl	23 23	deg					Armill.		Repetita	time on line 820; footnote 2: codex C has H. 10 M. 25
+bookXI_sun_1586_pp01-18.md	822	1586-06-06	11:25	H. 11 M. 25²	clock	sun		center	decl	23 23⅔	deg					Armill.	altero		time on line 820; footnote 2: codex C has H. 10 M. 25
+bookXI_sun_1586_pp01-18.md	823	1586-06-06				sun		center	decl	23 23	deg					Armill.		Decl. obſeruata in meridie	
+bookXI_sun_1586_pp01-18.md	824	1586-06-06				sun		center	decl	23 23½	deg					Armill.	altero	Decl. obſeruata in meridie	
+bookXI_sun_1586_pp01-18.md	837	1586-06-06	17:11:10	5 11⅙	clock	sun		center	alt	26 0	deg								
+bookXI_sun_1586_pp01-18.md	837	1586-06-06	17:11:10	5 11⅙	clock	sun		center	decl	23 25½	deg					Armill.	vno		
+bookXI_sun_1586_pp01-18.md	837	1586-06-06	17:11:10	5 11⅙	clock	sun		center	decl	23 25	deg					Armill.	altero		
+bookXI_sun_1586_pp01-18.md	838	1586-06-06	17:18:30	5 18½	clock	sun		center	alt	25 0	deg								
+bookXI_sun_1586_pp01-18.md	838	1586-06-06	17:18:30	5 18½	clock	sun		center	decl	25½	min					Armill.	vno		full 23 25½
+bookXI_sun_1586_pp01-18.md	838	1586-06-06	17:18:30	5 18½	clock	sun		center	decl	25	min					Armill.	altero		full 23 25
+bookXI_sun_1586_pp01-18.md	839	1586-06-06	17:32:15	5 32¼	clock	sun		center	alt	23 0	deg								
+bookXI_sun_1586_pp01-18.md	839	1586-06-06	17:32:15	5 32¼	clock	sun		center	decl	25½	min					Armill.	vno		full 23 25½
+bookXI_sun_1586_pp01-18.md	839	1586-06-06	17:32:15	5 32¼	clock	sun		center	decl	25⅙	min					Armill.	altero		full 23 25⅙
+bookXI_sun_1586_pp01-18.md	840	1586-06-06	17:47	5 47	clock	sun		center	alt	22 0	deg								
+bookXI_sun_1586_pp01-18.md	840	1586-06-06	17:47	5 47	clock	sun		center	decl	25⅚	min					Armill.	vno		full 23 25⅚
+bookXI_sun_1586_pp01-18.md	840	1586-06-06	17:47	5 47	clock	sun		center	decl	25½	min					Armill.	altero		full 23 25½
+bookXI_sun_1586_pp01-18.md	841	1586-06-06	18:02	6 2	clock	sun		center	alt	19 0	deg								
+bookXI_sun_1586_pp01-18.md	841	1586-06-06	18:02	6 2	clock	sun		center	decl	26	min					Armill.	vno		full 23 26
+bookXI_sun_1586_pp01-18.md	841	1586-06-06	18:02	6 2	clock	sun		center	decl	25½	min					Armill.	altero		full 23 25½
+bookXI_sun_1586_pp01-18.md	842	1586-06-06	18:16:30	6 16½	clock	sun		center	alt	17 0	deg								
+bookXI_sun_1586_pp01-18.md	842	1586-06-06	18:16:30	6 16½	clock	sun		center	decl	26½	min					Armill.	vno		full 23 26½
+bookXI_sun_1586_pp01-18.md	842	1586-06-06	18:16:30	6 16½	clock	sun		center	decl	26¼	min					Armill.	altero		full 23 26¼
+bookXI_sun_1586_pp01-18.md	843	1586-06-06	18:41:45	6 41¾	clock	sun		center	alt	15 0	deg								
+bookXI_sun_1586_pp01-18.md	843	1586-06-06	18:41:45	6 41¾	clock	sun		center	decl	26¾	min					Armill.	vno		full 23 26¾
+bookXI_sun_1586_pp01-18.md	843	1586-06-06	18:41:45	6 41¾	clock	sun		center	decl	26½	min					Armill.	altero		full 23 26½
+bookXI_sun_1586_pp01-18.md	844	1586-06-06	18:47	6 47	clock	sun		center	alt	13 0	deg								
+bookXI_sun_1586_pp01-18.md	844	1586-06-06	18:47	6 47	clock	sun		center	decl	27	min					Armill.	vno		full 23 27
+bookXI_sun_1586_pp01-18.md	844	1586-06-06	18:47	6 47	clock	sun		center	decl	26⅔	min					Armill.	altero		full 23 26⅔
+bookXI_sun_1586_pp01-18.md	845	1586-06-06	18:54:50	6 54⅚	clock	sun		center	alt	12 0	deg								
+bookXI_sun_1586_pp01-18.md	845	1586-06-06	18:54:50	6 54⅚	clock	sun		center	decl	27	min					Armill.	vno		full 23 27
+bookXI_sun_1586_pp01-18.md	845	1586-06-06	18:54:50	6 54⅚	clock	sun		center	decl	26⅚	min					Armill.	altero		full 23 26⅚
+bookXI_sun_1586_pp01-18.md	846	1586-06-06	19:02:40	7 2⅔	clock	sun		center	alt	11 0	deg								
+bookXI_sun_1586_pp01-18.md	846	1586-06-06	19:02:40	7 2⅔	clock	sun		center	decl	27⅔	min					Armill.	vno		full 23 27⅔
+bookXI_sun_1586_pp01-18.md	846	1586-06-06	19:02:40	7 2⅔	clock	sun		center	decl	27½	min					Armill.	altero		full 23 27½
+bookXI_sun_1586_pp01-18.md	847	1586-06-06	19:10:50	7 10⅚	clock	sun		center	alt	10 0	deg								
+bookXI_sun_1586_pp01-18.md	847	1586-06-06	19:10:50	7 10⅚	clock	sun		center	decl	28½	min					Armill.	vno		full 23 28½
+bookXI_sun_1586_pp01-18.md	847	1586-06-06	19:10:50	7 10⅚	clock	sun		center	decl	28	min					Armill.	altero		full 23 28
+bookXI_sun_1586_pp01-18.md	848	1586-06-06	19:18:50	7 18⅚	clock	sun		center	alt	9 0	deg								
+bookXI_sun_1586_pp01-18.md	848	1586-06-06	19:18:50	7 18⅚	clock	sun		center	decl	28⅚	min					Armill.	vno		full 23 28⅚
+bookXI_sun_1586_pp01-18.md	848	1586-06-06	19:18:50	7 18⅚	clock	sun		center	decl	28¼	min					Armill.	altero		full 23 28¼
+bookXI_sun_1586_pp01-18.md	849	1586-06-06	19:27:10	7 27⅙	clock	sun		center	alt	8 0	deg								
+bookXI_sun_1586_pp01-18.md	849	1586-06-06	19:27:10	7 27⅙	clock	sun		center	decl	29	min					Armill.	vno		full 23 29
+bookXI_sun_1586_pp01-18.md	849	1586-06-06	19:27:10	7 27⅙	clock	sun		center	decl	28⅚	min					Armill.	altero		full 23 28⅚
+bookXI_sun_1586_pp01-18.md	850	1586-06-06	19:35:30	7 35½	clock	sun		center	alt	7 0	deg								
+bookXI_sun_1586_pp01-18.md	850	1586-06-06	19:35:30	7 35½	clock	sun		center	decl	29⅚	min					Armill.	vno		full 23 29⅚
+bookXI_sun_1586_pp01-18.md	850	1586-06-06	19:35:30	7 35½	clock	sun		center	decl	29¾	min					Armill.	altero		full 23 29¾
+bookXI_sun_1586_pp01-18.md	851	1586-06-06	19:44:10	7 44⅙	clock	sun		center	alt	6 0	deg								
+bookXI_sun_1586_pp01-18.md	851	1586-06-06	19:44:10	7 44⅙	clock	sun		center	decl	31	min					Armill.	vno		full 23 31
+bookXI_sun_1586_pp01-18.md	851	1586-06-06	19:44:10	7 44⅙	clock	sun		center	decl	30⅔	min					Armill.	altero		full 23 30⅔
+bookXI_sun_1586_pp01-18.md	852	1586-06-06	19:53:10	7 53⅙	clock	sun		center	alt	5 0	deg								
+bookXI_sun_1586_pp01-18.md	852	1586-06-06	19:53:10	7 53⅙	clock	sun		center	decl	32	min					Armill.	vno		full 23 32
+bookXI_sun_1586_pp01-18.md	852	1586-06-06	19:53:10	7 53⅙	clock	sun		center	decl	31½	min					Armill.	altero		full 23 31½
+bookXI_sun_1586_pp01-18.md	853	1586-06-06	20:02:40	8 2⅔	clock	sun		center	alt	4 0	deg								
+bookXI_sun_1586_pp01-18.md	854	1586-06-06	20:12:50	8 12⅚	clock	sun		center	alt	3 0	deg								
+bookXI_sun_1586_pp01-18.md	854	1586-06-06	20:12:50	8 12⅚	clock	sun		center	decl	35¼	min					Armill.	vno		full 23 35¼
+bookXI_sun_1586_pp01-18.md	855	1586-06-06	20:22	8 22	clock	sun		center	alt	2 0	deg								
+bookXI_sun_1586_pp01-18.md	855	1586-06-06	20:22	8 22	clock	sun		center	decl	39	min					Armill.	vno		full 23 39
+bookXI_sun_1586_pp01-18.md	856	1586-06-06	20:32:20	8 32⅓	clock	sun		center	alt	1 0	deg								
+bookXI_sun_1586_pp01-18.md	863	1586-06-07	04:52	4 52	clock	sun		center	alt	11 0	deg								
+bookXI_sun_1586_pp01-18.md	864	1586-06-07	05:57:20	5 57⅓	clock	sun		center	alt	19 0	deg								
+bookXI_sun_1586_pp01-18.md	864	1586-06-07	05:57:20	5 57⅓	clock	sun		center	decl	23 27	deg					Armill.	vno		
+bookXI_sun_1586_pp01-18.md	865	1586-06-07	06:12	6 12	clock	sun		center	alt	21 0	deg								
+bookXI_sun_1586_pp01-18.md	865	1586-06-07	06:12	6 12	clock	sun		center	decl	26¾	min					Armill.	vtroque		full 23 26¾
+bookXI_sun_1586_pp01-18.md	866	1586-06-07	06:26:20	6 26⅓	clock	sun		center	alt	23 0	deg								
+bookXI_sun_1586_pp01-18.md	866	1586-06-07	06:26:20	6 26⅓	clock	sun		center	decl	26⅔	min					Armill.	vno		full 23 26⅔
+bookXI_sun_1586_pp01-18.md	867	1586-06-07	06:40:50	6 40⅚	clock	sun		center	alt	25 0	deg								
+bookXI_sun_1586_pp01-18.md	867	1586-06-07	06:40:50	6 40⅚	clock	sun		center	decl	26½	min					Armill.	vno		full 23 26½
+bookXI_sun_1586_pp01-18.md	867	1586-06-07	06:40:50	6 40⅚	clock	sun		center	decl	23 26⅔	deg					Armill.	altero		
+bookXI_sun_1586_pp01-18.md	868	1586-06-07	06:47:50	6 47⅚	clock	sun		center	alt	26 0	deg								
+bookXI_sun_1586_pp01-18.md	868	1586-06-07	06:47:50	6 47⅚	clock	sun		center	decl	26⅙	min					Armill.	vno		full 23 26⅙
+bookXI_sun_1586_pp01-18.md	869	1586-06-07	07:02:30	7 2½	clock	sun		center	alt	28 0	deg								
+bookXI_sun_1586_pp01-18.md	869	1586-06-07	07:02:30	7 2½	clock	sun		center	decl	26⅓	min					Armill.	vno		full 23 26⅓
+bookXI_sun_1586_pp01-18.md	869	1586-06-07	07:02:30	7 2½	clock	sun		center	decl	26¾	min					Armill.	altero		full 23 26¾
+bookXI_sun_1586_pp01-18.md	870	1586-06-07	07:09:30	7 9½	clock	sun		center	alt	29 0	deg								
+bookXI_sun_1586_pp01-18.md	870	1586-06-07	07:09:30	7 9½	clock	sun		center	decl	27¼	min					Armill.	vno		full 23 27¼
+bookXI_sun_1586_pp01-18.md	870	1586-06-07	07:09:30	7 9½	clock	sun		center	decl	27¾	min					Armill.	altero		full 23 27¾
+bookXI_sun_1586_pp01-18.md	877	1586-06-09	07:52:30	7 52½	clock	sun		center	alt	35 0	deg								
+bookXI_sun_1586_pp01-18.md	877	1586-06-09	07:52:30	7 52½	clock	sun		center	decl	23 29	deg					Armill.	vno		
+bookXI_sun_1586_pp01-18.md	877	1586-06-09	07:52:30	7 52½	clock	sun		center	decl	23 29¼	deg					Armill.	altero		
+bookXI_sun_1586_pp01-18.md	878	1586-06-09	07:55:50	7 55⅚	clock	sun		center	alt	35 30	deg								
+bookXI_sun_1586_pp01-18.md	878	1586-06-09	07:55:50	7 55⅚	clock	sun		center	decl	29	min					Armill.	vno		full 23 29
+bookXI_sun_1586_pp01-18.md	879	1586-06-09	08:03	8 3	clock	sun		center	alt	36 0	deg								
+bookXI_sun_1586_pp01-18.md	879	1586-06-09	08:03	8 3	clock	sun		center	decl	29	min					Armill.	vno		full 23 29
+bookXI_sun_1586_pp01-18.md	880	1586-06-09	08:07	8 7	clock	sun		center	alt	36 30	deg								
+bookXI_sun_1586_pp01-18.md	880	1586-06-09	08:07	8 7	clock	sun		center	decl	29½	min					Armill.	vno		full 23 29½
+bookXI_sun_1586_pp01-18.md	888	1586-06-09				sun		center	alt_merid	57 34¼	deg					Q. Volub.		inter nubes	
+bookXI_sun_1586_pp01-18.md	889	1586-06-09				sun		center	decl	23 29	deg					Arm. ſubterr.		inter nubes	
+bookXI_sun_1586_pp01-18.md	898	1586-06-12	08:04	8 4	clock	sun		center	alt	37 0	deg							Inter nubes	
+bookXI_sun_1586_pp01-18.md	898	1586-06-12	08:04	8 4	clock	sun		center	decl	23 30⅓	deg					Armill.		Inter nubes	
+bookXI_sun_1586_pp01-18.md	899	1586-06-12	08:08	8 8	clock	sun		center	alt	37 30	deg							Inter nubes	
+bookXI_sun_1586_pp01-18.md	899	1586-06-12	08:08	8 8	clock	sun		center	decl	30⅙	min					Armill.		Inter nubes	full 23 30⅙
+bookXI_sun_1586_pp01-18.md	899	1586-06-12	08:08	8 8	clock	sun		center	decl	23 31	deg					Armill.	altero	Inter nubes	
+bookXI_sun_1586_pp01-18.md	900	1586-06-12	08:22	8 22	clock	sun		center	alt	39 30	deg							Inter nubes	
+bookXI_sun_1586_pp01-18.md	900	1586-06-12	08:22	8 22	clock	sun		center	decl	30½	min					Armill.		Inter nubes	full 23 30½
+bookXI_sun_1586_pp01-18.md	900	1586-06-12	08:22	8 22	clock	sun		center	decl	31¼	min					Armill.	altero	Inter nubes	full 23 31¼
+bookXI_sun_1586_pp01-18.md	901	1586-06-12	08:29	8 29	clock	sun		center	alt	40 30	deg							Inter nubes	
+bookXI_sun_1586_pp01-18.md	901	1586-06-12	08:29	8 29	clock	sun		center	decl	30½	min					Armill.		Inter nubes	full 23 30½
+bookXI_sun_1586_pp01-18.md	901	1586-06-12	08:29	8 29	clock	sun		center	decl	31	min					Armill.	altero	Inter nubes	full 23 31
+bookXI_sun_1586_pp01-18.md	907	1586-06-12	11:45	11 45	clock	sun		center	decl	23 30 30	deg					Armill.		Inter nubes	same values as lines 916-917 (possibly the same readings)
+bookXI_sun_1586_pp01-18.md	908	1586-06-12	11:45	11 45	clock	sun		center	decl	23 30 0	deg					Armill.			printed on same line as 23 30 30 (second pinnule); same values as lines 916-917
+bookXI_sun_1586_pp01-18.md	909	1586-06-12				sun		center	alt_merid	57 35 40	deg					Q. Tich.	nouo	vel 45" ad ſummum, nouo tantum pinnacidio	remark on line 911: or at most 57 35 45; new pinnule only
+bookXI_sun_1586_pp01-18.md	915	1586-06-12				sun		center	alt_merid	57 35 30	deg					Q. Volub.			
+bookXI_sun_1586_pp01-18.md	916	1586-06-12				sun		center	decl	23 30 30	deg					Arm. ſubt.			
+bookXI_sun_1586_pp01-18.md	917	1586-06-12				sun		center	decl	23 30 0	deg					Arm. ſubt.	altero		
+bookXI_sun_1586_pp01-18.md	918	1586-06-12				sun		center	decl	23 30 20	deg					Arm. ſubt.		Repetita	
+bookXI_sun_1586_pp01-18.md	919	1586-06-12				sun		center	decl	23 30 0	deg					Arm. ſubt.	altero		
+bookXI_sun_1586_pp01-18.md	928	1586-06-12	18:19:30	6 19½	clock	sun		center	alt	16 30	deg								
+bookXI_sun_1586_pp01-18.md	928	1586-06-12	18:19:30	6 19½	clock	sun		center	decl	23 30	deg					Armill.	vno		
+bookXI_sun_1586_pp01-18.md	928	1586-06-12	18:19:30	6 19½	clock	sun		center	decl	23 29⅓	deg					Armill.	altero		
+bookXI_sun_1586_pp01-18.md	929	1586-06-12	18:22:50	6 22⅚	clock	sun		center	alt	16 0	deg								
+bookXI_sun_1586_pp01-18.md	929	1586-06-12	18:22:50	6 22⅚	clock	sun		center	decl	30	min					Armill.	vno		full 23 30
+bookXI_sun_1586_pp01-18.md	930	1586-06-12	18:30:30	6 30½	clock	sun		center	alt	15 0	deg								
+bookXI_sun_1586_pp01-18.md	930	1586-06-12	18:30:30	6 30½	clock	sun		center	decl	30	min					Armill.	vno		full 23 30
+bookXI_sun_1586_pp01-18.md	930	1586-06-12	18:30:30	6 30½	clock	sun		center	decl	29½	min					Armill.	altero		full 23 29½
+bookXI_sun_1586_pp01-18.md	931	1586-06-12	18:37:50	6 37⅚	clock	sun		center	alt	14 0	deg								
+bookXI_sun_1586_pp01-18.md	931	1586-06-12	18:37:50	6 37⅚	clock	sun		center	decl	30⅙	min					Armill.	vno		full 23 30⅙
+bookXI_sun_1586_pp01-18.md	932	1586-06-12	18:45:50	6 45⅚	clock	sun		center	alt	13 0	deg								
+bookXI_sun_1586_pp01-18.md	932	1586-06-12	18:45:50	6 45⅚	clock	sun		center	decl	30¼	min					Armill.	vno		full 23 30¼
+bookXI_sun_1586_pp01-18.md	933	1586-06-12	18:50:30	6 50½	clock	sun		center	alt	12½	deg								
+bookXI_sun_1586_pp01-18.md	933	1586-06-12	18:50:30	6 50½	clock	sun		center	decl	30½	min					Armill.	vno		full 23 30½
+bookXI_sun_1586_pp01-18.md	933	1586-06-12	18:50:30	6 50½	clock	sun		center	decl	30	min					Armill.	altero		full 23 30
+bookXI_sun_1586_pp01-18.md	934	1586-06-12	18:53:40	6 53⅔	clock	sun		center	alt	12 0	deg								
+bookXI_sun_1586_pp01-18.md	934	1586-06-12	18:53:40	6 53⅔	clock	sun		center	decl	30¾	min					Armill.	vno		full 23 30¾
+bookXI_sun_1586_pp01-18.md	935	1586-06-12	18:57:30	6 57½	clock	sun		center	alt	11½	deg								
+bookXI_sun_1586_pp01-18.md	935	1586-06-12	18:57:30	6 57½	clock	sun		center	decl	31	min					Armill.	vno		full 23 31
+bookXI_sun_1586_pp01-18.md	936	1586-06-12	19:01:40	7 1⅔	clock	sun		center	alt	11 0	deg								
+bookXI_sun_1586_pp01-18.md	936	1586-06-12	19:01:40	7 1⅔	clock	sun		center	decl	31⅓	min					Armill.	vno		full 23 31⅓
+bookXI_sun_1586_pp01-18.md	936	1586-06-12	19:01:40	7 1⅔	clock	sun		center	decl	30¾	min					Armill.	altero		full 23 30¾
+bookXI_sun_1586_pp01-18.md	937	1586-06-12	19:05:30	7 5½	clock	sun		center	alt	10½	deg								
+bookXI_sun_1586_pp01-18.md	937	1586-06-12	19:05:30	7 5½	clock	sun		center	decl	31⅔	min					Armill.	vno		full 23 31⅔
+bookXI_sun_1586_pp01-18.md	937	1586-06-12	19:05:30	7 5½	clock	sun		center	decl	31	min					Armill.	altero		full 23 31
+bookXI_sun_1586_pp01-18.md	938	1586-06-12	19:09:30	7 9½	clock	sun		center	alt	10 0	deg								
+bookXI_sun_1586_pp01-18.md	938	1586-06-12	19:09:30	7 9½	clock	sun		center	decl	32	min					Armill.	vno		full 23 32
+bookXI_sun_1586_pp01-18.md	939	1586-06-12	19:17:40	7 17⅔	clock	sun		center	alt	9 0	deg								
+bookXI_sun_1586_pp01-18.md	939	1586-06-12	19:17:40	7 17⅔	clock	sun		center	decl	32⅔	min					Armill.	vno		full 23 32⅔
+bookXI_sun_1586_pp01-18.md	939	1586-06-12	19:17:40	7 17⅔	clock	sun		center	decl	32	min					Armill.	altero		full 23 32
+bookXI_sun_1586_pp01-18.md	940	1586-06-12	19:25:50	7 25⅚	clock	sun		center	alt	8 0	deg								
+bookXI_sun_1586_pp01-18.md	940	1586-06-12	19:25:50	7 25⅚	clock	sun		center	decl	33¼	min					Armill.	vno		full 23 33¼
+bookXI_sun_1586_pp01-18.md	941	1586-06-12	19:34:30	7 34½	clock	sun		center	alt	7 0	deg								
+bookXI_sun_1586_pp01-18.md	941	1586-06-12	19:34:30	7 34½	clock	sun		center	decl	33⅚	min					Armill.	vno		full 23 33⅚
+bookXI_sun_1586_pp01-18.md	942	1586-06-12	19:42:10	7 42⅙	clock	sun		center	alt	6 0	deg								
+bookXI_sun_1586_pp01-18.md	942	1586-06-12	19:42:10	7 42⅙	clock	sun		center	decl	34⅚	min					Armill.	vno		full 23 34⅚
+bookXI_sun_1586_pp01-18.md	942	1586-06-12	19:42:10	7 42⅙	clock	sun		center	decl	34⅓	min					Armill.	altero		full 23 34⅓
+bookXI_sun_1586_pp01-18.md	943	1586-06-12	19:48	7 48	clock	sun		center	alt	5½	deg								
+bookXI_sun_1586_pp01-18.md	943	1586-06-12	19:48	7 48	clock	sun		center	decl	35	min					Armill.	vno		full 23 35
+bookXI_sun_1586_pp01-18.md	944	1586-06-12	19:51:50	7 51⅚	clock	sun		center	alt	5 0	deg								
+bookXI_sun_1586_pp01-18.md	944	1586-06-12	19:51:50	7 51⅚	clock	sun		center	decl	35½	min					Armill.	vno		full 23 35½
+bookXI_sun_1586_pp01-18.md	944	1586-06-12	19:51:50	7 51⅚	clock	sun		center	decl	35	min					Armill.	altero		full 23 35
+bookXI_sun_1586_pp01-18.md	945	1586-06-12	19:56:30	7 56½	clock	sun		center	alt	4 30	deg								
+bookXI_sun_1586_pp01-18.md	945	1586-06-12	19:56:30	7 56½	clock	sun		center	decl	36	min					Armill.	vno		full 23 36
+bookXI_sun_1586_pp01-18.md	946	1586-06-12	20:10:40	8 10⅔	clock	sun		center	alt	3 0	deg								
+bookXI_sun_1586_pp01-18.md	946	1586-06-12	20:10:40	8 10⅔	clock	sun		center	decl	38	min					Armill.	vno		full 23 38
+bookXI_sun_1586_pp01-18.md	955	1586-06-15	04:04	4 4	clock	sun		center	alt	5 0	deg								
+bookXI_sun_1586_pp01-18.md	956	1586-06-15	04:22	4 22	clock	sun		center	alt	7 0	deg								
+bookXI_sun_1586_pp01-18.md	956	1586-06-15	04:22	4 22	clock	sun		center	decl	23 35	deg					Armill.			
+bookXI_sun_1586_pp01-18.md	956	1586-06-15	04:22	4 22	clock	sun		center	decl	23 35¼	deg					Armill.	altero		
+bookXI_sun_1586_pp01-18.md	957	1586-06-15	04:38	4 38	clock	sun		center	alt	9 0	deg								
+bookXI_sun_1586_pp01-18.md	957	1586-06-15	04:38	4 38	clock	sun		center	decl	32	min					Armill.			full 23 32
+bookXI_sun_1586_pp01-18.md	958	1586-06-15	04:55	4 55	clock	sun		center	alt	11 0	deg								
+bookXI_sun_1586_pp01-18.md	958	1586-06-15	04:55	4 55	clock	sun		center	decl	31½	min					Armill.			full 23 31½
+bookXI_sun_1586_pp01-18.md	959	1586-06-15	05:10	5 10	clock	sun		center	alt	13 0	deg								
+bookXI_sun_1586_pp01-18.md	959	1586-06-15	05:10	5 10	clock	sun		center	decl	30½	min					Armill.			full 23 30½
+bookXI_sun_1586_pp01-18.md	959	1586-06-15	05:10	5 10	clock	sun		center	decl	31	min					Armill.	altero		full 23 31
+bookXI_sun_1586_pp01-18.md	965	1586-06-15	05:26	5 26	clock	sun		center	alt	15 0	deg								
+bookXI_sun_1586_pp01-18.md	965	1586-06-15	05:26	5 26	clock	sun		center	decl	23 30	deg					Armill.			
+bookXI_sun_1586_pp01-18.md	966	1586-06-15	05:41	5 41	clock	sun		center	alt	17 0	deg								
+bookXI_sun_1586_pp01-18.md	967	1586-06-15	06:25	6 25	clock	sun		center	alt	23 0	deg								
+bookXI_sun_1586_pp01-18.md	967	1586-06-15	06:25	6 25	clock	sun		center	decl	29¾	min					Armill.			full 23 29¾
+bookXI_sun_1586_pp01-18.md	967	1586-06-15	06:25	6 25	clock	sun		center	decl	23 30	deg					Armill.	altero		
+bookXI_sun_1586_pp01-18.md	968	1586-06-15	06:46	6 46	clock	sun		center	alt	26 0	deg								
+bookXI_sun_1586_pp01-18.md	968	1586-06-15	06:46	6 46	clock	sun		center	decl	29½	min					Armill.			full 23 29½
+bookXI_sun_1586_pp01-18.md	969	1586-06-15	07:01	7 1	clock	sun		center	alt	28 0	deg								
+bookXI_sun_1586_pp01-18.md	969	1586-06-15	07:01	7 1	clock	sun		center	decl	29	min					Armill.			full 23 29
+bookXI_sun_1586_pp01-18.md	969	1586-06-15	07:01	7 1	clock	sun		center	decl	29½	min					Armill.	altero		full 23 29½
+bookXI_sun_1586_pp01-18.md	970	1586-06-15	07:15	7 15	clock	sun		center	alt	30 0	deg								
+bookXI_sun_1586_pp01-18.md	970	1586-06-15	07:15	7 15	clock	sun		center	decl	28¾	min					Armill.			full 23 28¾
+bookXI_sun_1586_pp01-18.md	971	1586-06-15	07:51	7 51	clock	sun		center	alt	35 0	deg								
+bookXI_sun_1586_pp01-18.md	971	1586-06-15	07:51	7 51	clock	sun		center	decl	28½	min					Armill.			full 23 28½
+bookXI_sun_1586_pp01-18.md	971	1586-06-15	07:51	7 51	clock	sun		center	decl	29	min					Armill.	altero		full 23 29
+bookXI_sun_1586_pp01-18.md	972	1586-06-15	07:58	7 58	clock	sun		center	alt	36 0	deg								
+bookXI_sun_1586_pp01-18.md	972	1586-06-15	07:58	7 58	clock	sun		center	decl	28⅔	min					Armill.			full 23 28⅔
+bookXI_sun_1586_pp01-18.md	973	1586-06-15	08:05:30	8 5½	clock	sun		center	alt	37 0	deg								
+bookXI_sun_1586_pp01-18.md	973	1586-06-15	08:05:30	8 5½	clock	sun		center	decl	28½	min					Armill.			full 23 28½
+bookXI_sun_1586_pp01-18.md	973	1586-06-15	08:05:30	8 5½	clock	sun		center	decl	29	min					Armill.	altero		full 23 29
+bookXI_sun_1586_pp01-18.md	979	1586-06-15				sun		center	alt_merid	57 33	deg					Q. Tich.			
+bookXI_sun_1586_pp01-18.md	980	1586-06-15				sun		center	alt_merid	57 33½	deg					Q. Volub.			
+bookXI_sun_1586_pp01-18.md	981	1586-06-15				sun		center	decl	23 28½	deg					Armill.			printed "per Armill. mai."
+bookXI_sun_1586_pp01-18.md	990	1586-06-15	13:20	1 20	clock	sun		center	alt	54 10	deg								
+bookXI_sun_1586_pp01-18.md	990	1586-06-15	13:20	1 20	clock	sun		center	decl	23 27	deg					Armill.			
+bookXI_sun_1586_pp01-18.md	990	1586-06-15	13:20	1 20	clock	sun		center	decl	23 26½	deg					Armill.	altero		
+bookXI_sun_1586_pp01-18.md	991	1586-06-15	16:07:40	4 7⅔	clock	sun		center	alt	35 0	deg								
+bookXI_sun_1586_pp01-18.md	991	1586-06-15	16:07:40	4 7⅔	clock	sun		center	decl	26¼	min					Armill.			full 23 26¼
+bookXI_sun_1586_pp01-18.md	992	1586-06-15	17:33:50	5 33⅚	clock	sun		center	alt	23 0	deg								
+bookXI_sun_1586_pp01-18.md	992	1586-06-15	17:33:50	5 33⅚	clock	sun		center	decl	26½	min					Armill.			full 23 26½
+bookXI_sun_1586_pp01-18.md	993	1586-06-15	18:17:50	6 17⅚	clock	sun		center	alt	17 0	deg								
+bookXI_sun_1586_pp01-18.md	993	1586-06-15	18:17:50	6 17⅚	clock	sun		center	decl	27	min					Armill.			full 23 27
+bookXI_sun_1586_pp01-18.md	993	1586-06-15	18:17:50	6 17⅚	clock	sun		center	decl	26¼	min					Armill.	altero		full 23 26¼
+bookXI_sun_1586_pp01-18.md	994	1586-06-15	18:33	6 33	clock	sun		center	alt	15 0	deg								
+bookXI_sun_1586_pp01-18.md	994	1586-06-15	18:33	6 33	clock	sun		center	decl	26⅚	min					Armill.			full 23 26⅚
+bookXI_sun_1586_pp01-18.md	994	1586-06-15	18:33	6 33	clock	sun		center	decl	26⅙	min					Armill.	altero		full 23 26⅙
+bookXI_sun_1586_pp01-18.md	995	1586-06-15	18:48:20	6 48⅓	clock	sun		center	alt	13 0	deg								
+bookXI_sun_1586_pp01-18.md	995	1586-06-15	18:48:20	6 48⅓	clock	sun		center	decl	27¼	min					Armill.			full 23 27¼
+bookXI_sun_1586_pp01-18.md	995	1586-06-15	18:48:20	6 48⅓	clock	sun		center	decl	26½	min					Armill.	altero		full 23 26½
+bookXI_sun_1586_pp01-18.md	996	1586-06-15	19:04	7 4	clock	sun		center	alt	11 0	deg								
+bookXI_sun_1586_pp01-18.md	996	1586-06-15	19:04	7 4	clock	sun		center	decl	28	min					Armill.			full 23 28
+bookXI_sun_1586_pp01-18.md	996	1586-06-15	19:04	7 4	clock	sun		center	decl	27½	min					Armill.	altero		full 23 27½
+bookXI_sun_1586_pp01-18.md	997	1586-06-15	19:20	7 20	clock	sun		center	alt	9 0	deg								
+bookXI_sun_1586_pp01-18.md	997	1586-06-15	19:20	7 20	clock	sun		center	decl	29½	min					Armill.			full 23 29½
+bookXI_sun_1586_pp01-18.md	997	1586-06-15	19:20	7 20	clock	sun		center	decl	29	min					Armill.	altero		full 23 29
+bookXI_sun_1586_pp01-18.md	998	1586-06-15	19:37:20	7 37⅓	clock	sun		center	alt	7 0	deg								
+bookXI_sun_1586_pp01-18.md	998	1586-06-15	19:37:20	7 37⅓	clock	sun		center	decl	30½	min					Armill.			full 23 30½
+bookXI_sun_1586_pp01-18.md	998	1586-06-15	19:37:20	7 37⅓	clock	sun		center	decl	29⅝	min					Armill.	altero		full 23 29⅝
+bookXI_sun_1586_pp01-18.md	999	1586-06-15	19:54:30	7 54½	clock	sun		center	alt	5 0	deg								
+bookXI_sun_1586_pp01-18.md	999	1586-06-15	19:54:30	7 54½	clock	sun		center	decl	33⅓	min					Armill.			full 23 33⅓
+bookXI_sun_1586_pp01-18.md	1000	1586-06-15	20:13:30	8 13½	clock	sun		center	alt	3 0	deg								
+bookXI_sun_1586_pp01-18.md	1000	1586-06-15	20:13:30	8 13½	clock	sun		center	decl	37	min					Armill.			full 23 37
+bookXI_sun_1586_pp01-18.md	1001	1586-06-15	20:30:30	8 30½	clock	sun		center	alt	2 0	deg								
+bookXI_sun_1586_pp01-18.md	1001	1586-06-15	20:30:30	8 30½	clock	sun		center	decl	39⅝	min					Armill.			full 23 39⅝
+bookXI_sun_1586_pp01-18.md	1007	1586-06-20				sun		center	alt_merid	57 21 10	deg					Q. Tich.	vet.		
+bookXI_sun_1586_pp01-18.md	1008	1586-06-20				sun		center	alt_merid	57 20 50	deg					Q. Tich.	nouo		
+bookXI_sun_1586_pp01-18.md	1009	1586-06-20				sun		center	alt_merid	57 21	deg					Q. Volub.			
+bookXI_sun_1586_pp01-18.md	1010	1586-06-20				sun		center	alt_merid	57 20 35	deg					Q. Max.			
+bookXI_sun_1586_pp01-18.md	1011	1586-06-20				sun		center	decl	23 15	deg					Arm. ſubt.			printed "Armill. ſubterr. ma."
+bookXI_sun_1586_pp01-18.md	1012	1586-06-20				sun		center	decl	23 15⅙	deg					Arm. ſubt.	altero		
+bookXI_sun_1586_pp01-18.md	1021	1586-06-20	19:12:40	7 12⅔	clock	sun		center	azimuth	118 0	deg	W							Azim. a mer. ad occ.
+bookXI_sun_1586_pp01-18.md	1021	1586-06-20	19:12:40	7 12⅔	clock	sun		center	alt	9 25¼	deg								
+bookXI_sun_1586_pp01-18.md	1021	1586-06-20	19:12:40	7 12⅔	clock	sun		center	decl	23 15½	deg					Armill.			
+bookXI_sun_1586_pp01-18.md	1022	1586-06-20	19:17:50	7 17 50	clock	sun		center	azimuth	119 0	deg	W							Azim. a mer. ad occ.
+bookXI_sun_1586_pp01-18.md	1022	1586-06-20	19:17:50	7 17 50	clock	sun		center	alt	8 48	deg								
+bookXI_sun_1586_pp01-18.md	1023	1586-06-20	19:22:50	7 22 50	clock	sun		center	azimuth	120 0	deg	W							Azim. a mer. ad occ.
+bookXI_sun_1586_pp01-18.md	1023	1586-06-20	19:22:50	7 22 50	clock	sun		center	alt	8 12	deg								
+bookXI_sun_1586_pp01-18.md	1023	1586-06-20	19:22:50	7 22 50	clock	sun		center	decl	23 16½	deg					Armill.			
+bookXI_sun_1586_pp01-18.md	1024	1586-06-20	19:27:40	7 27 40	clock	sun		center	azimuth	121 0	deg	W							Azim. a mer. ad occ.
+bookXI_sun_1586_pp01-18.md	1024	1586-06-20	19:27:40	7 27 40	clock	sun		center	alt	7 35½	deg							non fatis certa	
+bookXI_sun_1586_pp01-18.md	1025	1586-06-20	19:32:30	7 32 30	clock	sun		center	azimuth	122 0	deg	W							Azim. a mer. ad occ.
+bookXI_sun_1586_pp01-18.md	1025	1586-06-20	19:32:30	7 32 30	clock	sun		center	alt	7 1¼	deg								
+bookXI_sun_1586_pp01-18.md	1025	1586-06-20	19:32:30	7 32 30	clock	sun		center	decl	23 17³⁄₅	deg					Armill.			
+bookXI_sun_1586_pp01-18.md	1026	1586-06-20	19:37:20	7 37 20	clock	sun		center	azimuth	123 0	deg	W							Azim. a mer. ad occ.
+bookXI_sun_1586_pp01-18.md	1026	1586-06-20	19:37:20	7 37 20	clock	sun		center	alt	6 26	deg								
+bookXI_sun_1586_pp01-18.md	1027	1586-06-20	19:42:40	7 42 40	clock	sun		center	azimuth	124 0	deg	W							Azim. a mer. ad occ.
+bookXI_sun_1586_pp01-18.md	1027	1586-06-20	19:42:40	7 42 40	clock	sun		center	alt	5 52	deg								
+bookXI_sun_1586_pp01-18.md	1027	1586-06-20	19:42:40	7 42 40	clock	sun		center	decl	23 19	deg					Armill.			
+bookXI_sun_1586_pp01-18.md	1028	1586-06-20	19:47:45	7 47 45	clock	sun		center	azimuth	125 0	deg	W							Azim. a mer. ad occ.
+bookXI_sun_1586_pp01-18.md	1028	1586-06-20	19:47:45	7 47 45	clock	sun		center	alt	5 17⅔	deg								

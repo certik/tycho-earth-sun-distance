@@ -1,0 +1,590 @@
+file	line	date	time	time_raw	time_kind	body	name	point	quantity	value_raw	unit	dir	ref_body	ref_name	ref_point	instrument	pinnule	remark	note
+bookXI_sun_1587_pp129-140.md	10	1587-01-06				sun		center	alt_merid	13 8½	deg					Q. Tich.	vet.		
+bookXI_sun_1587_pp129-140.md	11	1587-01-06				sun		center	alt_merid	13 8	deg					Q. Tich.	nouo		
+bookXI_sun_1587_pp129-140.md	12	1587-01-06				sun		center	alt_merid	13 8⅓	deg					Sext. nou.			
+bookXI_sun_1587_pp129-140.md	13	1587-01-06				sun		center	alt_merid	13 6¼	deg					Q. Volub.		Hæc non ſatis exacta	remark continues on line 15: roof of the armillae partly blocked the shadow
+bookXI_sun_1587_pp129-140.md	19	1587-01-06				sun		center	decl	20 58½	deg					Arm. ſubterr.			
+bookXI_sun_1587_pp129-140.md	20	1587-01-06				sun		center	decl	20 58	deg					Arm. ſubterr.			
+bookXI_sun_1587_pp129-140.md	27	1587-01-08				sun		center	alt_merid	13 29¾	deg					Q. Volub.		dubia	
+bookXI_sun_1587_pp129-140.md	28	1587-01-08				sun		center	alt_merid	13 31⅙	deg					Q. Tich.		vmbra non fuit exquiſita	remark braced over lines 28-30
+bookXI_sun_1587_pp129-140.md	29	1587-01-08				sun		center	alt_merid	13 31⅚	deg					Q. Tich.		vmbra non fuit exquiſita	remark braced over lines 28-30
+bookXI_sun_1587_pp129-140.md	31	1587-01-08				sun		center	alt_merid	13 31½	deg					Sext. nou.			
+bookXI_sun_1587_pp129-140.md	32	1587-01-08				sun		center	other	12383						Reg. min.			Regulae minores scale reading (alt_merid responds to 13 30)
+bookXI_sun_1587_pp129-140.md	33	1587-01-08				sun		center	alt_merid	13 30	deg					Reg. min.			printed as "reſp." of scale reading 12383 (line 32) (table conversion)
+bookXI_sun_1587_pp129-140.md	34	1587-01-08				sun		center	decl	20 34¾	deg					Armill. mai.			
+bookXI_sun_1587_pp129-140.md	35	1587-01-08				sun		center	decl	20 35⅚	deg					Armill. mai.			
+bookXI_sun_1587_pp129-140.md	41	1587-01-11	08:06:10	H. 8 M. 6⅙	clock	sun		lower	other	8 M. 6⅙	time								sunrise: "☉ totus ortus videbatur" (lower limb at horizon)
+bookXI_sun_1587_pp129-140.md	51	1587-01-14				sun		center	decl	19 15½	deg					Armill. mai. ſubterr.	vno		paulo ante meridiem (line 47); untimed
+bookXI_sun_1587_pp129-140.md	52	1587-01-14				sun		center	decl	19 15⅓	deg					Armill. mai. ſubterr.	altero		paulo ante meridiem (line 47); untimed
+bookXI_sun_1587_pp129-140.md	53	1587-01-14				sun		center	alt_merid	14 52⅓	deg					Q. Volub.			
+bookXI_sun_1587_pp129-140.md	54	1587-01-14				sun		center	alt_merid	14 50⅔	deg					Q. Tich.			
+bookXI_sun_1587_pp129-140.md	55	1587-01-14				sun		center	alt_merid	14 50⅚	deg					Q. Tich.	altero		"alt. pinn."
+bookXI_sun_1587_pp129-140.md	56	1587-01-14	12:05	M.5 P. M.	clock	sun		center	decl	19 15¼	deg					Armill. mai. ſubterr.	vno	repetita	
+bookXI_sun_1587_pp129-140.md	57	1587-01-14	12:05	M.5 P. M.	clock	sun		center	decl	19 15¼	deg					Armill. mai. ſubterr.	altero	repetita	time from line 56
+bookXI_sun_1587_pp129-140.md	63	1587-01-14	12:08:35	H. 12 8' 35"	clock	sun		center	azimuth	20 0	deg								printed "☉ in Azim. 20 0"; side not printed (P.M.); 20 0 is large for 8½ min after noon, may be 0°20' - as printed (checked scan)
+bookXI_sun_1587_pp129-140.md	64	1587-01-14	12:08:35	H. 12 8' 35"	clock	sun		center	alt	14 51	deg								time on line 63; instrument not printed
+bookXI_sun_1587_pp129-140.md	70	1587-01-15				sun		center	alt_merid	15 6⅓	deg					Q. Volub.			
+bookXI_sun_1587_pp129-140.md	71	1587-01-15				sun		center	decl	19 0⅔	deg					Armill. mai.			at meridian, untimed; pinnule not printed (next line alt. pin.)
+bookXI_sun_1587_pp129-140.md	72	1587-01-15				sun		center	decl	19 0¾	deg					Armill. mai.	altero		
+bookXI_sun_1587_pp129-140.md	73	1587-01-15				sun		center	decl	19 0½	deg					Armill. mai.	vno	repetita	
+bookXI_sun_1587_pp129-140.md	74	1587-01-15				sun		center	decl	19 0⅔	deg					Armill. mai.	altero	repetita	
+bookXI_sun_1587_pp129-140.md	75	1587-01-15				sun		center	alt_merid	15 5	deg					Q. Tich.	vet.		"Alt. ☉ per Q. Tych." (Merid. not printed; untimed)
+bookXI_sun_1587_pp129-140.md	76	1587-01-15				sun		center	alt_merid	15 5¼	deg					Q. Tich.	nouo		"Alt. ☉ per Q. Tych." (Merid. not printed; untimed)
+bookXI_sun_1587_pp129-140.md	82	1587-01-15	14:13	H. 2 M. 13	clock	sun		center	decl	18 58¼	deg					Armill.			"Declin. Solis viſa"; pinnule not printed (next line altero)
+bookXI_sun_1587_pp129-140.md	83	1587-01-15	14:13	H. 2 M. 13	clock	sun		center	decl	18 57	deg					Armill.	altero		time from line 82
+bookXI_sun_1587_pp129-140.md	90	1587-01-15	14:30:30	H. 2 30½	clock	sun		center	decl	18 56	deg					Armill.	vno		"Decl. Solis apparens"; time on line 89
+bookXI_sun_1587_pp129-140.md	91	1587-01-15	14:30:30	H. 2 30½	clock	sun		center	decl	18 56⅙	deg					Armill.	altero		time on line 89
+bookXI_sun_1587_pp129-140.md	92	1587-01-15	14:45	2 45	clock	sun		center	decl	18 55¼	deg					Armill.	vno		
+bookXI_sun_1587_pp129-140.md	93	1587-01-15	14:45	2 45	clock	sun		center	alt	7 45	deg								"Fuit tunc Alt. Solis"; time on line 92; instrument not printed
+bookXI_sun_1587_pp129-140.md	95	1587-01-15	14:49	2 49	clock	sun		center	decl	18 55⅙	deg					Armill.		Repetita	time on line 94
+bookXI_sun_1587_pp129-140.md	102	1587-01-15	15:35	H. 3 35	clock	sun		center	decl	18 48¼	deg					Armill.			for refraction
+bookXI_sun_1587_pp129-140.md	102	1587-01-15	15:35	H. 3 35	clock	sun		center	alt	2 45	deg								column "Alt. ☉" (line 101); instrument not printed
+bookXI_sun_1587_pp129-140.md	103	1587-01-15	15:38	3 38	clock	sun		center	decl	18 47½	deg					Armill.			for refraction
+bookXI_sun_1587_pp129-140.md	103	1587-01-15	15:38	3 38	clock	sun		center	alt	2 30	deg								column "Alt. ☉" (line 101); instrument not printed
+bookXI_sun_1587_pp129-140.md	110	1587-01-16				sun		center	decl	18 46	deg					Armill.	vno		paulo ante meridiem (line 109); untimed
+bookXI_sun_1587_pp129-140.md	111	1587-01-16				sun		center	decl	18 46½	deg					Armill.	altero		paulo ante meridiem (line 109); untimed
+bookXI_sun_1587_pp129-140.md	112	1587-01-16				sun		center	alt_merid	15 21½	deg					Q. Volub.			
+bookXI_sun_1587_pp129-140.md	113	1587-01-16				sun		center	alt_merid	15 20	deg					Q. Tich.	vet.		
+bookXI_sun_1587_pp129-140.md	114	1587-01-16				sun		center	alt_merid	15 19⅚	deg					Q. Tich.	nouo		
+bookXI_sun_1587_pp129-140.md	124	1587-01-16				sun		center	decl	18 46	deg					Armill.	vno	Repetita	"paulo P. M." (lines 124-125), shortly after noon; untimed
+bookXI_sun_1587_pp129-140.md	126	1587-01-16				sun		center	decl	18 46⅓	deg					Armill.	altero	Repetita	"paulo P. M." (lines 124-125), shortly after noon; untimed; footnote ¹ (l.257)
+bookXI_sun_1587_pp129-140.md	132	1587-01-21				sun		center	alt_merid	16 40¹⁄₁₂	deg					Q. Volub.			
+bookXI_sun_1587_pp129-140.md	133	1587-01-21				sun		center	alt_merid	16 40	deg					Q. Tich.			
+bookXI_sun_1587_pp129-140.md	134	1587-01-21				sun		center	alt_merid	16 39½	deg					Q. Max.			
+bookXI_sun_1587_pp129-140.md	135	1587-01-21				sun		center	other	11943						Reg. min.			Regulae minores scale reading (alt_merid responds to 16 40)
+bookXI_sun_1587_pp129-140.md	135	1587-01-21				sun		center	alt_merid	16 40	deg					Reg. min.			printed as "reſp." of scale reading 11943 (table conversion)
+bookXI_sun_1587_pp129-140.md	136	1587-01-21				sun		center	decl	17 26	deg					Armill. mai.	vno		
+bookXI_sun_1587_pp129-140.md	137	1587-01-21				sun		center	decl	17 25½	deg					Armill. mai.	altero		
+bookXI_sun_1587_pp129-140.md	147	1587-01-24				sun		center	alt_merid	17 30⅔	deg					Q. Volub.			header line 143: per Q. Volub. rectificatum cum rotundo pinnacidio
+bookXI_sun_1587_pp129-140.md	148	1587-01-24				sun		center	alt_merid	17 30 55	deg					Q. Tich.	vno		
+bookXI_sun_1587_pp129-140.md	149	1587-01-24				sun		center	alt_merid	17 30 45	deg					Sext. nou.			
+bookXI_sun_1587_pp129-140.md	150	1587-01-24				sun		center	alt_merid	17 31	deg					Q. Max.			
+bookXI_sun_1587_pp129-140.md	151	1587-01-24				sun		center	other	11827						Reg. min.			Regulae minores scale reading (alt_merid responds to 17 30)
+bookXI_sun_1587_pp129-140.md	152	1587-01-24				sun		center	alt_merid	17 30	deg					Reg. min.			printed as "reſp." of scale reading 11827 (line 151) (table conversion)
+bookXI_sun_1587_pp129-140.md	156	1587-01-24				sun		center	decl	16 35	deg					Armill.	vno		"in meridie"
+bookXI_sun_1587_pp129-140.md	157	1587-01-24				sun		center	decl	16 34⅚	deg					Armill.	altero		"in meridie"
+bookXI_sun_1587_pp129-140.md	163	1587-01-26	10:16	10ᴴ 16ᴹ A. M.	clock	sun		center	decl	16 0	deg					Armill.	vno		
+bookXI_sun_1587_pp129-140.md	164	1587-01-26	10:16	10ᴴ 16ᴹ A. M.	clock	sun		center	decl	16 0¼	deg					Armill.	altero		time from line 163
+bookXI_sun_1587_pp129-140.md	170	1587-01-26				sun		center	alt_merid	18 7	deg					Q. Volub.			
+bookXI_sun_1587_pp129-140.md	171	1587-01-26				sun		center	alt_merid	18 6½	deg					Q. Tich.	vet.		
+bookXI_sun_1587_pp129-140.md	172	1587-01-26				sun		center	decl	15 59½	deg					Armill.	vno		"Armill. Mer." (l.173) read as at meridian; dir not printed
+bookXI_sun_1587_pp129-140.md	173	1587-01-26				sun		center	decl	15 59⅔	deg					Armill.	altero		"Armill. Mer." read as at meridian; dir not printed; footnote ¹ (l.257)
+bookXI_sun_1587_pp129-140.md	181	1587-01-28				sun		center	alt_merid	18 43 20	deg					Q. Volub.			
+bookXI_sun_1587_pp129-140.md	182	1587-01-28				sun		center	alt_merid	18 43 10	deg					Mural.	vno		
+bookXI_sun_1587_pp129-140.md	183	1587-01-28				sun		center	alt_merid	18 43 15	deg					Mural.	altero		
+bookXI_sun_1587_pp129-140.md	191	1587-01-28	12:02	12ᴴ 2ᴹ	clock	sun		center	decl	15 22¾	deg					Armill.	vno		
+bookXI_sun_1587_pp129-140.md	192	1587-01-28	12:02	12ᴴ 2ᴹ	clock	sun		center	decl	15 22½	deg					Armill.	altero		time from line 191
+bookXI_sun_1587_pp129-140.md	199	1587-01-30	11:40	H. 11 M. 40	clock	sun		center	decl	14 45⅙	deg					Armill.	vno		time on line 198
+bookXI_sun_1587_pp129-140.md	200	1587-01-30	11:41	11 41	clock	sun		center	decl	14 45¼	deg					Armill.	altero		
+bookXI_sun_1587_pp129-140.md	206	1587-01-30				sun		center	alt_merid	19 21 20	deg					Q. Volub.			"Alt. ☉ per Volub." (Merid. not printed; untimed)
+bookXI_sun_1587_pp129-140.md	207	1587-01-30				sun		center	alt_merid	19 21⅕	deg					Q. Tich.	vno		Merid. not printed; untimed
+bookXI_sun_1587_pp129-140.md	208	1587-01-30				sun		center	alt_merid	19 21⅚	deg					Sext. nou.			Merid. not printed; untimed
+bookXI_sun_1587_pp129-140.md	209	1587-01-30				sun		center	decl	14 45	deg					Armill.	vno		untimed, presumably at meridian
+bookXI_sun_1587_pp129-140.md	210	1587-01-30				sun		center	decl	14 45	deg					Armill.	altero		untimed, presumably at meridian
+bookXI_sun_1587_pp129-140.md	216	1587-02-06				sun		center	alt_merid	21 40½	deg					Q. Volub.			
+bookXI_sun_1587_pp129-140.md	217	1587-02-06				sun		center	alt_merid	21 39¾	deg					Q. Tich.			
+bookXI_sun_1587_pp129-140.md	218	1587-02-06				sun		center	decl	12 24¼	deg					Armill. ſubt.			pinnule not printed (next line alt.)
+bookXI_sun_1587_pp129-140.md	219	1587-02-06				sun		center	decl	12 24⅓	deg					Armill. ſubt.	altero		
+bookXI_sun_1587_pp129-140.md	227	1587-02-17				sun		center	alt_merid	25 38½	deg					Q. Tich.	nouo		
+bookXI_sun_1587_pp129-140.md	228	1587-02-17				sun		center	alt_merid	25 39⅙	deg					Q. Tich.	vet.		
+bookXI_sun_1587_pp129-140.md	229	1587-02-17				sun		center	alt_merid	25 39¼	deg					Q. Volub.			
+bookXI_sun_1587_pp129-140.md	235	1587-02-18				sun		center	alt_merid	26 1½	deg					Q. Volub.			
+bookXI_sun_1587_pp129-140.md	236	1587-02-18				sun		center	alt_merid	26 1⅙	deg					Q. Tich.	vet.		
+bookXI_sun_1587_pp129-140.md	237	1587-02-18				sun		center	alt_merid	26 2	deg					Q. Tich.	nouo		
+bookXI_sun_1587_pp129-140.md	246	1587-02-21				sun		center	alt_merid	27 10	deg					Q. Tich.	nouo		
+bookXI_sun_1587_pp129-140.md	247	1587-02-21				sun		center	alt_merid	27 10	deg					Q. Volub.			
+bookXI_sun_1587_pp129-140.md	248	1587-02-21				sun		center	alt_merid	27 9⅓	deg					Q. Max.			
+bookXI_sun_1587_pp129-140.md	249	1587-02-21				sun		center	other	10424						Reg. min.			Regulae minores scale reading (alt_merid responds to 27 10)
+bookXI_sun_1587_pp129-140.md	249	1587-02-21				sun		center	alt_merid	27 10	deg					Reg. min.			printed as "reſp." of scale reading 10424 (table conversion)
+bookXI_sun_1587_pp129-140.md	250	1587-02-21				sun		center	decl	6 55⅚	deg					Armill.			pinnule not printed (next line alt.)
+bookXI_sun_1587_pp129-140.md	251	1587-02-21				sun		center	decl	6 55¾	deg					Armill.	altero		
+bookXI_sun_1587_pp129-140.md	263	1587-02-22				sun		center	alt_merid	27 33	deg					Q. Volub.			
+bookXI_sun_1587_pp129-140.md	264	1587-02-22				sun		center	alt_merid	27 33¼	deg					Q. Tich.	vet.		
+bookXI_sun_1587_pp129-140.md	265	1587-02-22				sun		center	alt_merid	27 33⅓	deg					Q. Tich.	nouo		
+bookXI_sun_1587_pp129-140.md	266	1587-02-22				sun		center	decl	6 32¼	deg	S				Armill.			printed "per Arm. Au."; "Au." read as Auſtr. (S)
+bookXI_sun_1587_pp129-140.md	267	1587-02-22				sun		center	decl	6 32⅓	deg	S				Armill.			second reading (pinnule not printed); "Arm. Au." (l.266) read as Auſtr.
+bookXI_sun_1587_pp129-140.md	275	1587-02-24				sun		center	alt_merid	28 19½	deg					Q. Volub.			
+bookXI_sun_1587_pp129-140.md	276	1587-02-24				sun		center	alt_merid	28 19½	deg					Q. Tich.	vet.		
+bookXI_sun_1587_pp129-140.md	277	1587-02-24				sun		center	alt_merid	28 19²⁄₅	deg					Q. Tich.	nouo		
+bookXI_sun_1587_pp129-140.md	278	1587-02-24				sun		center	decl	5 46½	deg					Armill. minores	vno		
+bookXI_sun_1587_pp129-140.md	279	1587-02-24				sun		center	decl	5 46⅓	deg					Armill. minores	altero		
+bookXI_sun_1587_pp129-140.md	285	1587-02-25				sun		center	alt_merid	28 42½	deg					Q. Volub.			
+bookXI_sun_1587_pp129-140.md	286	1587-02-25				sun		center	alt_merid	28 42¾	deg					Q. Tich.	nouo		
+bookXI_sun_1587_pp129-140.md	287	1587-02-25				sun		center	alt_merid	28 43	deg					Q. Tich.	vet.		
+bookXI_sun_1587_pp129-140.md	288	1587-02-25				sun		center	decl	5 23¼	deg					Armill.			
+bookXI_sun_1587_pp129-140.md	294	1587-02-26	06:37:30	H. 6 M. 37½	clock	sun		center	other	6 M. 37½	time								sunrise: "☉ ortus videbatur" (Mane); limb not printed
+bookXI_sun_1587_pp129-140.md	300	1587-02-26				sun		center	alt_merid	29 5¾	deg					Q. Volub.			
+bookXI_sun_1587_pp129-140.md	301	1587-02-26				sun		center	alt_merid	29 5⅚	deg					Q. Tich.	nouo		
+bookXI_sun_1587_pp129-140.md	302	1587-02-26				sun		center	alt_merid	29 6	deg					Q. Tich.	vet.		
+bookXI_sun_1587_pp129-140.md	303	1587-02-26				sun		center	other	10132						Reg. min.			Regulae minores scale reading (alt_merid responds to 29 7)
+bookXI_sun_1587_pp129-140.md	303	1587-02-26				sun		center	alt_merid	29 7	deg					Reg. min.			printed as "reſp." of scale reading 10132 (table conversion)
+bookXI_sun_1587_pp129-140.md	304	1587-02-26				sun		center	decl	4 59¼	deg					Armill. M.	vno		"Armill. M." (maiores or Merid.?); dir not set
+bookXI_sun_1587_pp129-140.md	305	1587-02-26				sun		center	decl	4 59⅙	deg					Armill. M.	altero		"Armill. M." (maiores or Merid.?); dir not set
+bookXI_sun_1587_pp129-140.md	311	1587-02-28				sun		center	alt_merid	29 52⅓	deg					Q. Volub.		vel ²⁄₅	"vel ²⁄₅" on line 312 (or 29 52²⁄₅)
+bookXI_sun_1587_pp129-140.md	313	1587-02-28				sun		center	alt_merid	29 52 35	deg					Q. Tich.	nouo		
+bookXI_sun_1587_pp129-140.md	314	1587-02-28				sun		center	alt_merid	29 53	deg					Q. Tich.	vet.		
+bookXI_sun_1587_pp129-140.md	315	1587-02-28				sun		center	alt_merid	29 53½	deg					Q. Max.			
+bookXI_sun_1587_pp129-140.md	316	1587-02-28				sun		center	decl	4 13⅓	deg					Arm. ſubterr.	vno		
+bookXI_sun_1587_pp129-140.md	317	1587-02-28				sun		center	decl	4 13½	deg					Arm. ſubterr.	altero		
+bookXI_sun_1587_pp129-140.md	323	1587-03-03	06:11:15	6ᴴ 11¼ᴹ	clock	sun		upper	other	6ᴴ 11¼ᴹ	time								sunrise: "Sol incepit oriri" (upper limb at horizon)
+bookXI_sun_1587_pp129-140.md	324	1587-03-03	06:14:20	6 14⅓	clock	sun		center	other	6 14⅓	time								sunrise: "Sol medius oriebatur"
+bookXI_sun_1587_pp129-140.md	325	1587-03-03	06:16:50	6 16⅚	clock	sun		lower	other	6 16⅚	time								sunrise: "Sol totus ortus"
+bookXI_sun_1587_pp129-140.md	337	1587-03-03	06:18	6ᴴ 18ᴹ	clock	sun		center	decl	2 39½	deg	S				Armill.			column "Declin. ☉ Merid."
+bookXI_sun_1587_pp129-140.md	337	1587-03-03	06:18	6ᴴ 18ᴹ	clock	sun		center	alt	0 15	deg								instrument not printed
+bookXI_sun_1587_pp129-140.md	338	1587-03-03	06:20	6 20	clock	sun		center	decl	2 42	deg	S				Armill.			column "Declin. ☉ Merid."
+bookXI_sun_1587_pp129-140.md	338	1587-03-03	06:20	6 20	clock	sun		center	alt	0 40	deg								instrument not printed
+bookXI_sun_1587_pp129-140.md	339	1587-03-03	06:22:20	6 22 20	clock	sun		center	decl	2 46	deg	S				Armill.	vno		column "Declin. ☉ Merid."
+bookXI_sun_1587_pp129-140.md	339	1587-03-03	06:22:20	6 22 20	clock	sun		center	alt	0 48	deg								instrument not printed
+bookXI_sun_1587_pp129-140.md	339	1587-03-03	06:22:20	6 22 20	clock	sun		center	azimuth	83 30	deg	E							from south toward east (l.331)
+bookXI_sun_1587_pp129-140.md	340	1587-03-03	06:25:15	6 25 15	clock	sun		center	decl	2 48½	deg	S				Armill.			column "Declin. ☉ Merid."
+bookXI_sun_1587_pp129-140.md	340	1587-03-03	06:25:15	6 25 15	clock	sun		center	alt	1 14	deg								instrument not printed
+bookXI_sun_1587_pp129-140.md	340	1587-03-03	06:25:15	6 25 15	clock	sun		center	azimuth	82 51	deg	E							from south toward east (l.331)
+bookXI_sun_1587_pp129-140.md	341	1587-03-03	06:27:35	6 27 35	clock	sun		center	decl	2 50	deg	S				Armill.			column "Declin. ☉ Merid."
+bookXI_sun_1587_pp129-140.md	341	1587-03-03	06:27:35	6 27 35	clock	sun		center	alt	1 30½	deg								instrument not printed
+bookXI_sun_1587_pp129-140.md	341	1587-03-03	06:27:35	6 27 35	clock	sun		center	azimuth	82 23	deg	E							from south toward east (l.331)
+bookXI_sun_1587_pp129-140.md	342	1587-03-03	06:30:00	6 30 0	clock	sun		center	decl	2 52¼	deg	S				Armill.			column "Declin. ☉ Merid."
+bookXI_sun_1587_pp129-140.md	342	1587-03-03	06:30:00	6 30 0	clock	sun		center	alt	1 49	deg								instrument not printed
+bookXI_sun_1587_pp129-140.md	342	1587-03-03	06:30:00	6 30 0	clock	sun		center	azimuth	81 56	deg	E							from south toward east (l.331)
+bookXI_sun_1587_pp129-140.md	348	1587-03-03	06:47:45	6 47 45	clock	sun		center	decl	2 59	deg	S				Armill.			column "Declin. ☉ Merid."
+bookXI_sun_1587_pp129-140.md	348	1587-03-03	06:47:45	6 47 45	clock	sun		center	alt	4 3	deg								instrument not printed
+bookXI_sun_1587_pp129-140.md	348	1587-03-03	06:47:45	6 47 45	clock	sun		center	azimuth	78 15	deg	E							from south toward east (l.331)
+bookXI_sun_1587_pp129-140.md	349	1587-03-03	06:49:03	6 49 3	clock	sun		center	decl	2 59½	deg	S				Armill.	vno		column "Declin. ☉ Merid."
+bookXI_sun_1587_pp129-140.md	349	1587-03-03	06:49:03	6 49 3	clock	sun		center	alt	4 17	deg								instrument not printed
+bookXI_sun_1587_pp129-140.md	349	1587-03-03	06:49:03	6 49 3	clock	sun		center	azimuth	77 59	deg	E							from south toward east (l.331)
+bookXI_sun_1587_pp129-140.md	350	1587-03-03	06:50:12	6 50 12	clock	sun		center	decl	2 59⅔	deg	S				Armill.	vno		column "Declin. ☉ Merid."
+bookXI_sun_1587_pp129-140.md	350	1587-03-03	06:50:12	6 50 12	clock	sun		center	alt	4 27	deg								instrument not printed
+bookXI_sun_1587_pp129-140.md	350	1587-03-03	06:50:12	6 50 12	clock	sun		center	azimuth	77 44	deg	E							from south toward east (l.331)
+bookXI_sun_1587_pp129-140.md	351	1587-03-03	06:51:10	6 51 10	clock	sun		center	decl	2 59¾	deg	S				Armill.	vno		column "Declin. ☉ Merid."
+bookXI_sun_1587_pp129-140.md	351	1587-03-03	06:51:10	6 51 10	clock	sun		center	alt	4 36	deg								instrument not printed
+bookXI_sun_1587_pp129-140.md	351	1587-03-03	06:51:10	6 51 10	clock	sun		center	azimuth	77 31½	deg	E							from south toward east (l.331)
+bookXI_sun_1587_pp129-140.md	352	1587-03-03	06:52:30	6 52 30	clock	sun		center	decl	2 59¾	deg	S				Armill.	vno		column "Declin. ☉ Merid."
+bookXI_sun_1587_pp129-140.md	352	1587-03-03	06:52:30	6 52 30	clock	sun		center	alt	4 45	deg								instrument not printed
+bookXI_sun_1587_pp129-140.md	352	1587-03-03	06:52:30	6 52 30	clock	sun		center	azimuth	77 17	deg	E							from south toward east (l.331)
+bookXI_sun_1587_pp129-140.md	353	1587-03-03	06:54:35	6 54 35	clock	sun		center	decl	3 0	deg	S				Armill.	vno		column "Declin. ☉ Merid."
+bookXI_sun_1587_pp129-140.md	353	1587-03-03	06:54:35	6 54 35	clock	sun		center	alt	5 2	deg								instrument not printed
+bookXI_sun_1587_pp129-140.md	353	1587-03-03	06:54:35	6 54 35	clock	sun		center	azimuth	76 49	deg	E							from south toward east (l.331)
+bookXI_sun_1587_pp129-140.md	354	1587-03-03	06:58:20	6 58 20	clock	sun		center	decl	3 0½	deg	S				Armill.	vno		column "Declin. ☉ Merid."
+bookXI_sun_1587_pp129-140.md	354	1587-03-03	06:58:20	6 58 20	clock	sun		center	alt	5 31½	deg								instrument not printed
+bookXI_sun_1587_pp129-140.md	354	1587-03-03	06:58:20	6 58 20	clock	sun		center	azimuth	76 2	deg	E							from south toward east (l.331)
+bookXI_sun_1587_pp129-140.md	355	1587-03-03	06:59:26	6 59 26	clock	sun		center	decl	3 0²⁄₅	deg	S				Armill.	vno		column "Declin. ☉ Merid."
+bookXI_sun_1587_pp129-140.md	355	1587-03-03	06:59:26	6 59 26	clock	sun		center	alt	5 39	deg								instrument not printed
+bookXI_sun_1587_pp129-140.md	355	1587-03-03	06:59:26	6 59 26	clock	sun		center	azimuth	75 51	deg	E							from south toward east (l.331)
+bookXI_sun_1587_pp129-140.md	356	1587-03-03	07:02:20	7 2 20	clock	sun		center	decl	3 0⅙	deg	S				Armill.	altero	*	column "Declin. ☉ Merid."; * = altero pinnacidio, armilla inverted (l.380)
+bookXI_sun_1587_pp129-140.md	357	1587-03-03	07:03:45	7 3 45	clock	sun		center	decl	3 0⅙	deg	S				Armill.	altero	*	column "Declin. ☉ Merid."; * = altero pinnacidio, armilla inverted (l.380)
+bookXI_sun_1587_pp129-140.md	358	1587-03-03	07:05:42	7 5 42	clock	sun		center	decl	3 1	deg	S				Armill.	vno		column "Declin. ☉ Merid."
+bookXI_sun_1587_pp129-140.md	358	1587-03-03	07:05:42	7 5 42	clock	sun		center	alt	6 29⅔	deg								instrument not printed
+bookXI_sun_1587_pp129-140.md	358	1587-03-03	07:05:42	7 5 42	clock	sun		center	azimuth	74 30	deg	E							from south toward east (l.331)
+bookXI_sun_1587_pp129-140.md	359	1587-03-03	07:07:18	7 7 18	clock	sun		center	decl	3 1½	deg	S				Armill.	vno		column "Declin. ☉ Merid."
+bookXI_sun_1587_pp129-140.md	359	1587-03-03	07:07:18	7 7 18	clock	sun		center	alt	6 42	deg								instrument not printed
+bookXI_sun_1587_pp129-140.md	359	1587-03-03	07:07:18	7 7 18	clock	sun		center	azimuth	74 10½	deg	E							from south toward east (l.331)
+bookXI_sun_1587_pp129-140.md	360	1587-03-03	07:08:26	7 8 26	clock	sun		center	decl	3 1½	deg	S				Armill.	vno		column "Declin. ☉ Merid."
+bookXI_sun_1587_pp129-140.md	360	1587-03-03	07:08:26	7 8 26	clock	sun		center	alt	6 50½	deg								instrument not printed
+bookXI_sun_1587_pp129-140.md	360	1587-03-03	07:08:26	7 8 26	clock	sun		center	azimuth	73 57	deg	E							from south toward east (l.331)
+bookXI_sun_1587_pp129-140.md	361	1587-03-03	07:09:27	7 9 27	clock	sun		center	decl	3 1¾	deg	S				Armill.	vno		column "Declin. ☉ Merid."
+bookXI_sun_1587_pp129-140.md	361	1587-03-03	07:09:27	7 9 27	clock	sun		center	alt	7 0	deg								instrument not printed
+bookXI_sun_1587_pp129-140.md	361	1587-03-03	07:09:27	7 9 27	clock	sun		center	azimuth	73 47	deg	E							from south toward east (l.331)
+bookXI_sun_1587_pp129-140.md	362	1587-03-03	07:11:20	7 11 20	clock	sun		center	decl	3 1¼	deg	S				Armill.	altero	*	column "Declin. ☉ Merid."; * = altero pinnacidio, armilla inverted (l.380)
+bookXI_sun_1587_pp129-140.md	363	1587-03-03	07:12:50	7 12 50	clock	sun		center	decl	3 1¾	deg	S				Armill.	altero	*	column "Declin. ☉ Merid."; * = altero pinnacidio, armilla inverted (l.380)
+bookXI_sun_1587_pp129-140.md	364	1587-03-03	07:14:00	7 14 0	clock	sun		center	decl	3 1¾	deg	S				Armill.	altero	*	column "Declin. ☉ Merid."; * = altero pinnacidio, armilla inverted (l.380)
+bookXI_sun_1587_pp129-140.md	368	1587-03-03	07:15:35	7 15 35	clock	sun		center	decl	3 2½	deg	S				Armill.	vno	rurſus	column "Declin. ☉ Merid."; time from line 367
+bookXI_sun_1587_pp129-140.md	368	1587-03-03	07:15:35	7 15 35	clock	sun		center	alt	7 46	deg								instrument not printed; time from line 367
+bookXI_sun_1587_pp129-140.md	368	1587-03-03	07:15:35	7 15 35	clock	sun		center	azimuth	72 28	deg	E							from south toward east (l.331); time from line 367
+bookXI_sun_1587_pp129-140.md	370	1587-03-03	07:16:40	7 16 40	clock	sun		center	decl	3 2½	deg	S				Armill.	vno	rurſus	column "Declin. ☉ Merid."; time from line 369
+bookXI_sun_1587_pp129-140.md	370	1587-03-03	07:16:40	7 16 40	clock	sun		center	alt	7 54	deg								instrument not printed; time from line 369
+bookXI_sun_1587_pp129-140.md	370	1587-03-03	07:16:40	7 16 40	clock	sun		center	azimuth	72 17	deg	E							from south toward east (l.331); time from line 369
+bookXI_sun_1587_pp129-140.md	372	1587-03-03	07:17:20	7 17 20	clock	sun		center	decl	3 3	deg	S				Armill.	vno	rurſus	column "Declin. ☉ Merid."; time from line 371
+bookXI_sun_1587_pp129-140.md	372	1587-03-03	07:17:20	7 17 20	clock	sun		center	alt	8 0	deg								instrument not printed; time from line 371
+bookXI_sun_1587_pp129-140.md	372	1587-03-03	07:17:20	7 17 20	clock	sun		center	azimuth	72 7	deg	E							from south toward east (l.331); time from line 371
+bookXI_sun_1587_pp129-140.md	373	1587-03-03	07:19:30	7 19 30	clock	sun		center	decl	3 2¼	deg	S				Armill.	altero	*	column "Declin. ☉ Merid."; * = altero pinnacidio, armilla inverted (l.380)
+bookXI_sun_1587_pp129-140.md	374	1587-03-03	07:20:00	7 20 0	clock	sun		center	decl	3 2½	deg	S				Armill.	altero	*	column "Declin. ☉ Merid."; * = altero pinnacidio, armilla inverted (l.380)
+bookXI_sun_1587_pp129-140.md	375	1587-03-03	07:20:30	7 20 30	clock	sun		center	decl	3 2½	deg	S				Armill.	altero	*	column "Declin. ☉ Merid."; * = altero pinnacidio, armilla inverted (l.380)
+bookXI_sun_1587_pp129-140.md	375	1587-03-03	07:20:30	7 20 30	clock	sun		center	alt	8 32	deg								instrument not printed
+bookXI_sun_1587_pp129-140.md	388	1587-03-03				sun		center	alt_merid	31 3½	deg					Q. Volub.		vel cum ²⁄₅	"vel cum ²⁄₅" on line 389 (or 31 3²⁄₅)
+bookXI_sun_1587_pp129-140.md	390	1587-03-03				sun		center	alt_merid	31 3⅔	deg					Q. Tich.			
+bookXI_sun_1587_pp129-140.md	393	1587-03-03				sun		center	decl	3 3	deg					Armill. Maior	vno		
+bookXI_sun_1587_pp129-140.md	394	1587-03-03				sun		center	decl	3 2⅔	deg					Armill. Maior	altero		
+bookXI_sun_1587_pp129-140.md	402	1587-03-03	16:31:30	4 31½	clock	sun		center	decl	2 55¼	deg	S				Armill.	vno		column "Decl. ☉ auſt."
+bookXI_sun_1587_pp129-140.md	402	1587-03-03	16:31:30	4 31½	clock	sun		center	azimuth	69 13	deg	W							from south toward west (l.396)
+bookXI_sun_1587_pp129-140.md	402	1587-03-03	16:31:30	4 31½	clock	sun		center	alt	10 13½	deg								instrument not printed
+bookXI_sun_1587_pp129-140.md	403	1587-03-03	16:41:55	4 41 55	clock	sun		center	decl	2 55	deg	S				Armill.	vno		column "Decl. ☉ auſt."
+bookXI_sun_1587_pp129-140.md	403	1587-03-03	16:41:55	4 41 55	clock	sun		center	azimuth	71 27	deg	W							from south toward west (l.396)
+bookXI_sun_1587_pp129-140.md	403	1587-03-03	16:41:55	4 41 55	clock	sun		center	alt	8 52½	deg								instrument not printed
+bookXI_sun_1587_pp129-140.md	404	1587-03-03	16:45:30	4 45 30	clock	sun		center	decl	2 54¾	deg	S				Armill.	vno		column "Decl. ☉ auſt."
+bookXI_sun_1587_pp129-140.md	404	1587-03-03	16:45:30	4 45 30	clock	sun		center	azimuth	72 12	deg	W							from south toward west (l.396)
+bookXI_sun_1587_pp129-140.md	404	1587-03-03	16:45:30	4 45 30	clock	sun		center	alt	8 24⅓	deg								instrument not printed
+bookXI_sun_1587_pp129-140.md	405	1587-03-03	16:49:00	4 49 0	clock	sun		center	decl	2 55	deg	S				Armill.	altero	*	column "Decl. ☉ auſt."; * = altero pinnacidio, armilla inverted (l.380)
+bookXI_sun_1587_pp129-140.md	406	1587-03-03	16:51:30	4 51½	clock	sun		center	decl	2 54½	deg	S				Armill.	vno		column "Decl. ☉ auſt."
+bookXI_sun_1587_pp129-140.md	406	1587-03-03	16:51:30	4 51½	clock	sun		center	azimuth	73 28	deg	W							from south toward west (l.396)
+bookXI_sun_1587_pp129-140.md	406	1587-03-03	16:51:30	4 51½	clock	sun		center	alt	7 37¼	deg								instrument not printed
+bookXI_sun_1587_pp129-140.md	407	1587-03-03	16:56:00	4 56 0	clock	sun		center	decl	2 54	deg	S				Armill.	vno		column "Decl. ☉ auſt."
+bookXI_sun_1587_pp129-140.md	407	1587-03-03	16:56:00	4 56 0	clock	sun		center	azimuth	74 13	deg	W							from south toward west (l.396)
+bookXI_sun_1587_pp129-140.md	407	1587-03-03	16:56:00	4 56 0	clock	sun		center	alt	7 2¾	deg								instrument not printed
+bookXI_sun_1587_pp129-140.md	408	1587-03-03	16:59:30	4 59½	clock	sun		center	decl	2 53½	deg	S				Armill.			column "Decl. ☉ auſt."
+bookXI_sun_1587_pp129-140.md	408	1587-03-03	16:59:30	4 59½	clock	sun		center	azimuth	75 12	deg	W							from south toward west (l.396)
+bookXI_sun_1587_pp129-140.md	408	1587-03-03	16:59:30	4 59½	clock	sun		center	alt	6 33	deg								instrument not printed
+bookXI_sun_1587_pp129-140.md	409	1587-03-03	17:07:30	5 7½	clock	sun		center	decl	2 52¼	deg	S				Armill.			column "Decl. ☉ auſt."
+bookXI_sun_1587_pp129-140.md	409	1587-03-03	17:07:30	5 7½	clock	sun		center	azimuth	76 50	deg	W							from south toward west (l.396)
+bookXI_sun_1587_pp129-140.md	409	1587-03-03	17:07:30	5 7½	clock	sun		center	alt	5 30½	deg								instrument not printed
+bookXI_sun_1587_pp129-140.md	411	1587-03-03	17:07:30		approx	sun		center	decl	2 52⅙	deg	S				Armill.	altero	*	column "Decl. ☉ auſt."; "Statim poſt" (l.410) after 5 7½; not for clock; * = altero pinnacidio, armilla inverted (l.380)
+bookXI_sun_1587_pp129-140.md	412	1587-03-03	17:13:10	5 13⅙	clock	sun		center	decl	2 51½	deg	S				Armill.	vno		column "Decl. ☉ auſt."
+bookXI_sun_1587_pp129-140.md	412	1587-03-03	17:13:10	5 13⅙	clock	sun		center	azimuth	77 57	deg	W							from south toward west (l.396)
+bookXI_sun_1587_pp129-140.md	412	1587-03-03	17:13:10	5 13⅙	clock	sun		center	alt	4 47	deg								instrument not printed
+bookXI_sun_1587_pp129-140.md	413	1587-03-03	17:16	5 16	clock	sun		center	decl	2 50¼	deg	S				Armill.	vno		column "Decl. ☉ auſt."
+bookXI_sun_1587_pp129-140.md	413	1587-03-03	17:16	5 16	clock	sun		center	azimuth	78 32	deg	W							from south toward west (l.396)
+bookXI_sun_1587_pp129-140.md	413	1587-03-03	17:16	5 16	clock	sun		center	alt	4 26	deg								instrument not printed
+bookXI_sun_1587_pp129-140.md	414	1587-03-03	17:20:30	5 20½	clock	sun		center	decl	2 49¼	deg	S				Armill.	vno		column "Decl. ☉ auſt."
+bookXI_sun_1587_pp129-140.md	414	1587-03-03	17:20:30	5 20½	clock	sun		center	azimuth	79 33	deg	W							from south toward west (l.396)
+bookXI_sun_1587_pp129-140.md	414	1587-03-03	17:20:30	5 20½	clock	sun		center	alt	3 48	deg								instrument not printed
+bookXI_sun_1587_pp129-140.md	415	1587-03-03	17:22:40	5 22⅔	clock	sun		center	decl	2 48½	deg	S				Armill.	vno		column "Decl. ☉ auſt."
+bookXI_sun_1587_pp129-140.md	415	1587-03-03	17:22:40	5 22⅔	clock	sun		center	azimuth	79 57	deg	W							from south toward west (l.396)
+bookXI_sun_1587_pp129-140.md	415	1587-03-03	17:22:40	5 22⅔	clock	sun		center	alt	3 31⅔	deg								instrument not printed
+bookXI_sun_1587_pp129-140.md	416	1587-03-03	17:27	5 27	clock	sun		center	decl	2 47	deg	S				Armill.	vno		column "Decl. ☉ auſt."
+bookXI_sun_1587_pp129-140.md	416	1587-03-03	17:27	5 27	clock	sun		center	azimuth	80 50	deg	W							from south toward west (l.396)
+bookXI_sun_1587_pp129-140.md	416	1587-03-03	17:27	5 27	clock	sun		center	alt	2 59	deg								instrument not printed
+bookXI_sun_1587_pp129-140.md	417	1587-03-03	17:28:30	5 28½	clock	sun		center	decl	2 46½	deg	S				Armill.	vno		column "Decl. ☉ auſt."
+bookXI_sun_1587_pp129-140.md	417	1587-03-03	17:28:30	5 28½	clock	sun		center	azimuth	81 12	deg	W							from south toward west (l.396)
+bookXI_sun_1587_pp129-140.md	417	1587-03-03	17:28:30	5 28½	clock	sun		center	alt	2 45	deg								instrument not printed
+bookXI_sun_1587_pp129-140.md	418	1587-03-03	17:30:40	5 30⅔	clock	sun		center	decl	2 45¼	deg	S				Armill.	vno		column "Decl. ☉ auſt."
+bookXI_sun_1587_pp129-140.md	418	1587-03-03	17:30:40	5 30⅔	clock	sun		center	azimuth	81 37	deg	W							from south toward west (l.396)
+bookXI_sun_1587_pp129-140.md	418	1587-03-03	17:30:40	5 30⅔	clock	sun		center	alt	2 30	deg								instrument not printed
+bookXI_sun_1587_pp129-140.md	419	1587-03-03	17:32:40	5 32⅔	clock	sun		center	decl	2 44¼	deg	S				Armill.	vno		column "Decl. ☉ auſt."
+bookXI_sun_1587_pp129-140.md	419	1587-03-03	17:32:40	5 32⅔	clock	sun		center	azimuth	82 2	deg	W							from south toward west (l.396)
+bookXI_sun_1587_pp129-140.md	419	1587-03-03	17:32:40	5 32⅔	clock	sun		center	alt	2 15	deg								instrument not printed
+bookXI_sun_1587_pp129-140.md	420	1587-03-03	17:34:30	5 34½	clock	sun		center	decl	2 43½	deg	S				Armill.	vno		column "Decl. ☉ auſt."
+bookXI_sun_1587_pp129-140.md	420	1587-03-03	17:34:30	5 34½	clock	sun		center	azimuth	82 26	deg	W							from south toward west (l.396)
+bookXI_sun_1587_pp129-140.md	420	1587-03-03	17:34:30	5 34½	clock	sun		center	alt	2 0	deg								instrument not printed
+bookXI_sun_1587_pp129-140.md	421	1587-03-03	17:40:40	5 40⅔	clock	sun		center	decl	2 39	deg	S				Armill.	vno		column "Decl. ☉ auſt."
+bookXI_sun_1587_pp129-140.md	421	1587-03-03	17:40:40	5 40⅔	clock	sun		center	azimuth	83 45	deg	W							from south toward west (l.396)
+bookXI_sun_1587_pp129-140.md	421	1587-03-03	17:40:40	5 40⅔	clock	sun		center	alt	1 15	deg								instrument not printed
+bookXI_sun_1587_pp129-140.md	422	1587-03-03	17:42:37	5 42 37	clock	sun		center	decl	2 37	deg	S				Armill.	vno		column "Decl. ☉ auſt."
+bookXI_sun_1587_pp129-140.md	422	1587-03-03	17:42:37	5 42 37	clock	sun		center	azimuth	84 5	deg	W							from south toward west (l.396)
+bookXI_sun_1587_pp129-140.md	422	1587-03-03	17:42:37	5 42 37	clock	sun		center	alt	1 0	deg								instrument not printed
+bookXI_sun_1587_pp129-140.md	423	1587-03-03	17:44:42	5 44 42	clock	sun		center	decl	2 34½	deg	S				Armill.			column "Decl. ☉ auſt."
+bookXI_sun_1587_pp129-140.md	423	1587-03-03	17:44:42	5 44 42	clock	sun		center	azimuth	84 32	deg	W							from south toward west (l.396)
+bookXI_sun_1587_pp129-140.md	423	1587-03-03	17:44:42	5 44 42	clock	sun		center	alt	0 45	deg								instrument not printed
+bookXI_sun_1587_pp129-140.md	424	1587-03-03	17:46:47	5 46 47	clock	sun		center	decl	2 33	deg	S				Armill.			column "Decl. ☉ auſt."
+bookXI_sun_1587_pp129-140.md	424	1587-03-03	17:46:47	5 46 47	clock	sun		center	azimuth	84 57	deg	W							from south toward west (l.396)
+bookXI_sun_1587_pp129-140.md	424	1587-03-03	17:46:47	5 46 47	clock	sun		center	alt	0 30	deg								instrument not printed
+bookXI_sun_1587_pp129-140.md	425	1587-03-03	17:48:34	5 48 34	clock	sun		center	decl	2 32	deg	S				Armill.			column "Decl. ☉ auſt."
+bookXI_sun_1587_pp129-140.md	425	1587-03-03	17:48:34	5 48 34	clock	sun		center	azimuth	85 20	deg	W							from south toward west (l.396)
+bookXI_sun_1587_pp129-140.md	425	1587-03-03	17:48:34	5 48 34	clock	sun		center	alt	0 20	deg								instrument not printed
+bookXI_sun_1587_pp129-140.md	426	1587-03-03	17:49:20	5 49 20	clock	sun		center	decl	2 30½	deg	S				Armill.			column "Decl. ☉ auſt."
+bookXI_sun_1587_pp129-140.md	426	1587-03-03	17:49:20	5 49 20	clock	sun		center	azimuth	85 31	deg	W							from south toward west (l.396)
+bookXI_sun_1587_pp129-140.md	426	1587-03-03	17:49:20	5 49 20	clock	sun		center	alt	0 15	deg								instrument not printed
+bookXI_sun_1587_pp129-140.md	427	1587-03-03	17:50:25	5 50 25	clock	sun		center	azimuth	85 44	deg	W							from south toward west (l.396)
+bookXI_sun_1587_pp129-140.md	427	1587-03-03	17:50:25	5 50 25	clock	sun		center	alt	0 10	deg								instrument not printed
+bookXI_sun_1587_pp129-140.md	428	1587-03-03	17:49:00	5 49 0	clock	sun		lower	other	5 49 0	time								sunset: "Occidere ☉ limbus incepit" (lower limb at horizon)
+bookXI_sun_1587_pp129-140.md	429	1587-03-03	17:51:25	5 51 25	clock	sun		center	other	5 51 25	time								sunset: "Medium ☉ occidere incepit"
+bookXI_sun_1587_pp129-140.md	430	1587-03-03	17:53:15	5 53 15	clock	sun		upper	other	5 53 15	time								sunset: "Totus limbus ☉ occidit"
+bookXI_sun_1587_pp129-140.md	441	1587-03-04				sun		center	alt_merid	31 26½	deg					Q. Volub.			
+bookXI_sun_1587_pp129-140.md	442	1587-03-04				sun		center	alt_merid	31 26⅚	deg					Q. Tich.	nouo		
+bookXI_sun_1587_pp129-140.md	443	1587-03-04				sun		center	alt_merid	31 27	deg					Q. Tich.	vet.		
+bookXI_sun_1587_pp129-140.md	444	1587-03-04				sun		center	alt_merid	31 26¼	deg					Q. Max.			
+bookXI_sun_1587_pp129-140.md	445	1587-03-04				sun		center	decl	2 38½	deg					Armill.	vno		
+bookXI_sun_1587_pp129-140.md	446	1587-03-04				sun		center	decl	2 38⅔	deg					Armill.	altero		
+bookXI_sun_1587_pp129-140.md	459	1587-03-09				sun		center	alt_merid	33 25½	deg					Q. Volub.			
+bookXI_sun_1587_pp129-140.md	460	1587-03-09				sun		center	alt_merid	33 25	deg					Q. Tich.	vet.		
+bookXI_sun_1587_pp129-140.md	461	1587-03-09				sun		center	alt_merid	33 24⅚	deg					Q. Tich.	nouo		
+bookXI_sun_1587_pp129-140.md	462	1587-03-09				sun		center	decl	0 40⅙	deg					Armill.			
+bookXI_sun_1587_pp129-140.md	463	1587-03-09				sun		center	decl	0 40½	deg					Armill.			second reading (pinnule not printed)
+bookXI_sun_1587_pp129-140.md	472	1587-03-10				sun		center	alt_merid	33 48 50	deg					Q. Tich.	nouo		
+bookXI_sun_1587_pp129-140.md	473	1587-03-10				sun		center	alt_merid	33 48 55	deg					Q. Tich.	vet.		
+bookXI_sun_1587_pp129-140.md	474	1587-03-10				sun		center	alt_merid	33 48½	deg					Q. Volub.		vel ²⁄₅	printed "33 48½ vel ²⁄₅" (or 33 48²⁄₅)
+bookXI_sun_1587_pp129-140.md	475	1587-03-10				sun		center	alt_merid	33 48 20	deg					Sext. nou.			
+bookXI_sun_1587_pp129-140.md	476	1587-03-10				sun		center	alt_merid	33 48¼	deg					Q. Max.			
+bookXI_sun_1587_pp129-140.md	478	1587-03-10				sun		center	other	9423½						Reg. min.			Regulae minores scale reading (alt_merid responds to 33 47)
+bookXI_sun_1587_pp129-140.md	478	1587-03-10				sun		center	alt_merid	33 47	deg					Reg. min.			printed as "reſp." of scale reading 9423½ (table conversion)
+bookXI_sun_1587_pp129-140.md	482	1587-03-10	11:59	H. 11 59'	clock	sun		center	decl	0 16¾	deg	S				Arm. ſubter.	vno		S from Tycho's N.B. l.607 ("0 17 Merid.")
+bookXI_sun_1587_pp129-140.md	483	1587-03-10	12:01	12 1	clock	sun		center	decl	0 17	deg	S				Arm. ſubter.	altero		S from Tycho's N.B. l.607 ("0 17 Merid.")
+bookXI_sun_1587_pp129-140.md	485	1587-03-10	12:02	12 2	clock	sun		center	alt	33 48⅔	deg					Q. Volub.			"Fuit alt. per Volub."; time on line 484
+bookXI_sun_1587_pp129-140.md	486	1587-03-10	12:03	12 3	clock	sun		center	decl	0 17	deg	S				Arm. ſubter.	vno	Repetita	S from Tycho's N.B. l.607 ("0 17 Merid.")
+bookXI_sun_1587_pp129-140.md	487	1587-03-10	12:03	12 3	clock	sun		center	decl	0 16⅚	deg	S				Arm. ſubter.	altero	Repetita	time from line 486; S from Tycho's N.B. l.607 ("0 17 Merid.")
+bookXI_sun_1587_pp129-140.md	491	1587-03-10	12:06:40	12 6 40	clock	sun		center	azimuth	1 59	deg	W							column "Azim. ☉ occ."
+bookXI_sun_1587_pp129-140.md	491	1587-03-10	12:06:40	12 6 40	clock	sun		center	alt	33 48	deg					Q. Volub.			
+bookXI_sun_1587_pp129-140.md	492	1587-03-10	12:08:10	12 8 10	clock	sun		center	azimuth	2 24½	deg	W							column "Azim. ☉ occ."
+bookXI_sun_1587_pp129-140.md	492	1587-03-10	12:08:10	12 8 10	clock	sun		center	alt	33 47½	deg					Q. Volub.			
+bookXI_sun_1587_pp129-140.md	493	1587-03-10	12:09:25	12 9 25	clock	sun		center	azimuth	2 48	deg	W							column "Azim. ☉ occ."
+bookXI_sun_1587_pp129-140.md	493	1587-03-10	12:09:25	12 9 25	clock	sun		center	alt	33 47	deg					Q. Volub.			
+bookXI_sun_1587_pp129-140.md	494	1587-03-10	12:10:20	12 10 20	clock	sun		center	azimuth	3 6½	deg	W							column "Azim. ☉ occ."
+bookXI_sun_1587_pp129-140.md	494	1587-03-10	12:10:20	12 10 20	clock	sun		center	alt	33 46½	deg					Q. Volub.			
+bookXI_sun_1587_pp129-140.md	498	1587-03-10	12:12	12 12	clock	sun		center	decl	0 17	deg	S				Arm. ſubter.	vno	Repetita	S from Tycho's N.B. l.607 ("0 17 Merid.")
+bookXI_sun_1587_pp129-140.md	499	1587-03-10	12:12	12 12	clock	sun		center	decl	0 17	deg	S				Arm. ſubter.	altero	Repetita	time from line 498; S from Tycho's N.B. l.607 ("0 17 Merid.")
+bookXI_sun_1587_pp129-140.md	505	1587-03-10	15:07:30	3 7½	clock	sun		center	decl	0 13⅓	deg	S				Armill.			"Decl. M." (Merid.)
+bookXI_sun_1587_pp129-140.md	505	1587-03-10	15:07:30	3 7½	clock	sun		center	alt	22 20	deg								instrument not printed
+bookXI_sun_1587_pp129-140.md	506	1587-03-10	15:09	3 9	clock	sun		center	decl	0 13⅙	deg	S				Armill.			"Decl. M." (Merid.)
+bookXI_sun_1587_pp129-140.md	506	1587-03-10	15:09	3 9	clock	sun		center	alt	22 15	deg								instrument not printed
+bookXI_sun_1587_pp129-140.md	507	1587-03-10	15:26:30	3 26½	clock	sun		center	decl	0 12	deg	S				Armill.			"Decl. M." (Merid.)
+bookXI_sun_1587_pp129-140.md	507	1587-03-10	15:26:30	3 26½	clock	sun		center	alt	20 20	deg								instrument not printed
+bookXI_sun_1587_pp129-140.md	508	1587-03-10	15:45	3 45	clock	sun		center	decl	0 11½	deg	S				Armill.			"Decl. M." (Merid.)
+bookXI_sun_1587_pp129-140.md	508	1587-03-10	15:45	3 45	clock	sun		center	alt	18 0	deg								instrument not printed
+bookXI_sun_1587_pp129-140.md	516	1587-03-10	16:10:10	4 10 10	clock	sun		center	decl	0 10¾	deg	S				Armill.	vno		column "priori pin."; header "Auſt."
+bookXI_sun_1587_pp129-140.md	516	1587-03-10	16:10:10	4 10 10	clock	sun		center	azimuth	66 39	deg	W							column "Azim. ☉ occ."
+bookXI_sun_1587_pp129-140.md	516	1587-03-10	16:10:10	4 10 10	clock	sun		center	alt	14 53½	deg								instrument not printed
+bookXI_sun_1587_pp129-140.md	517	1587-03-10	16:13:28	4 13 28	clock	sun		center	decl	0 10½	deg	S				Armill.	vno		column "priori pin."; header "Auſt."
+bookXI_sun_1587_pp129-140.md	517	1587-03-10	16:13:28	4 13 28	clock	sun		center	azimuth	67 40	deg	W							column "Azim. ☉ occ."
+bookXI_sun_1587_pp129-140.md	517	1587-03-10	16:13:28	4 13 28	clock	sun		center	alt	14 29	deg								instrument not printed
+bookXI_sun_1587_pp129-140.md	518	1587-03-10	16:15:50	4 15 50	clock	sun		center	decl	0 10⅓	deg	S				Armill.	vno		column "priori pin."; header "Auſt."
+bookXI_sun_1587_pp129-140.md	518	1587-03-10	16:15:50	4 15 50	clock	sun		center	azimuth	68 10	deg	W							column "Azim. ☉ occ."
+bookXI_sun_1587_pp129-140.md	518	1587-03-10	16:15:50	4 15 50	clock	sun		center	alt	14 10¼	deg								instrument not printed
+bookXI_sun_1587_pp129-140.md	519	1587-03-10	16:17:29	4 17 29	clock	sun		center	decl	0 10¾	deg	S				Armill.	altero		column "alt. pin."; header "Auſt."
+bookXI_sun_1587_pp129-140.md	519	1587-03-10	16:17:29	4 17 29	clock	sun		center	azimuth	68 49	deg	W							column "Azim. ☉ occ."
+bookXI_sun_1587_pp129-140.md	519	1587-03-10	16:17:29	4 17 29	clock	sun		center	alt	13 56	deg								instrument not printed
+bookXI_sun_1587_pp129-140.md	520	1587-03-10	16:20:05	4 20 5	clock	sun		center	decl	0 10¼	deg	S				Armill.	vno		column "priori pin."; header "Auſt."
+bookXI_sun_1587_pp129-140.md	520	1587-03-10	16:20:05	4 20 5	clock	sun		center	azimuth	69 10	deg	W							column "Azim. ☉ occ."
+bookXI_sun_1587_pp129-140.md	520	1587-03-10	16:20:05	4 20 5	clock	sun		center	alt	13 36	deg								instrument not printed
+bookXI_sun_1587_pp129-140.md	521	1587-03-10	16:26:00	4 26 0	clock	sun		center	decl	0 10	deg	S				Armill.	vno		column "priori pin."; header "Auſt."
+bookXI_sun_1587_pp129-140.md	521	1587-03-10	16:26:00	4 26 0	clock	sun		center	azimuth	70 6	deg	W							column "Azim. ☉ occ."
+bookXI_sun_1587_pp129-140.md	521	1587-03-10	16:26:00	4 26 0	clock	sun		center	alt	12 51	deg								instrument not printed
+bookXI_sun_1587_pp129-140.md	522	1587-03-10	16:28:15	4 28 15	clock	sun		center	decl	0 10	deg	S				Armill.	vno		column "priori pin."; header "Auſt."
+bookXI_sun_1587_pp129-140.md	522	1587-03-10	16:28:15	4 28 15	clock	sun		center	azimuth	70 39	deg	W							column "Azim. ☉ occ."
+bookXI_sun_1587_pp129-140.md	522	1587-03-10	16:28:15	4 28 15	clock	sun		center	alt	12 31	deg								instrument not printed
+bookXI_sun_1587_pp129-140.md	523	1587-03-10	16:36:10	4 36 10	clock	sun		center	decl	0 9¾	deg	S				Armill.	vno		column "priori pin."; header "Auſt."
+bookXI_sun_1587_pp129-140.md	523	1587-03-10	16:36:10	4 36 10	clock	sun		center	azimuth	72 20	deg	W							column "Azim. ☉ occ."
+bookXI_sun_1587_pp129-140.md	523	1587-03-10	16:36:10	4 36 10	clock	sun		center	alt	11 29½	deg								instrument not printed
+bookXI_sun_1587_pp129-140.md	524	1587-03-10	16:38:00	4 38 0	clock	sun		center	decl	0 9¾	deg	S				Armill.	vno		column "priori pin."; header "Auſt."
+bookXI_sun_1587_pp129-140.md	524	1587-03-10	16:38:00	4 38 0	clock	sun		center	azimuth	72 41	deg	W							column "Azim. ☉ occ."
+bookXI_sun_1587_pp129-140.md	524	1587-03-10	16:38:00	4 38 0	clock	sun		center	alt	11 14	deg								instrument not printed
+bookXI_sun_1587_pp129-140.md	525	1587-03-10	16:39:30	4 39 30	clock	sun		center	decl	0 10	deg	S				Armill.	altero		column "alt. pin."; header "Auſt."
+bookXI_sun_1587_pp129-140.md	525	1587-03-10	16:39:30	4 39 30	clock	sun		center	azimuth	73 5	deg	W							column "Azim. ☉ occ."
+bookXI_sun_1587_pp129-140.md	525	1587-03-10	16:39:30	4 39 30	clock	sun		center	alt	11 0	deg								instrument not printed
+bookXI_sun_1587_pp129-140.md	526	1587-03-10	16:41:20	4 41 20	clock	sun		center	decl	0 10	deg	S				Armill.	altero		column "alt. pin."; header "Auſt."
+bookXI_sun_1587_pp129-140.md	526	1587-03-10	16:41:20	4 41 20	clock	sun		center	azimuth	73 28	deg	W							column "Azim. ☉ occ."
+bookXI_sun_1587_pp129-140.md	526	1587-03-10	16:41:20	4 41 20	clock	sun		center	alt	10 47	deg								instrument not printed
+bookXI_sun_1587_pp129-140.md	527	1587-03-10	16:42:50	4 42 50	clock	sun		center	decl	0 9½	deg	S				Armill.	vno		column "priori pin."; header "Auſt."
+bookXI_sun_1587_pp129-140.md	527	1587-03-10	16:42:50	4 42 50	clock	sun		center	azimuth	73 48	deg	W							column "Azim. ☉ occ."
+bookXI_sun_1587_pp129-140.md	527	1587-03-10	16:42:50	4 42 50	clock	sun		center	alt	10 35	deg								instrument not printed
+bookXI_sun_1587_pp129-140.md	528	1587-03-10	16:44:03	4 44 3	clock	sun		center	decl	0 9⅓	deg	S				Armill.	vno		column "priori pin."; header "Auſt."
+bookXI_sun_1587_pp129-140.md	528	1587-03-10	16:44:03	4 44 3	clock	sun		center	azimuth	74 1	deg	W							column "Azim. ☉ occ."
+bookXI_sun_1587_pp129-140.md	528	1587-03-10	16:44:03	4 44 3	clock	sun		center	alt	10 26	deg								instrument not printed
+bookXI_sun_1587_pp129-140.md	529	1587-03-10	16:55:00	4 55 0	clock	sun		center	decl	0 8½	deg	S				Armill.	vno		column "priori pin."; header "Auſt."
+bookXI_sun_1587_pp129-140.md	529	1587-03-10	16:55:00	4 55 0	clock	sun		center	azimuth	76 24	deg	W							column "Azim. ☉ occ."
+bookXI_sun_1587_pp129-140.md	529	1587-03-10	16:55:00	4 55 0	clock	sun		center	alt	8 56	deg								instrument not printed
+bookXI_sun_1587_pp129-140.md	530	1587-03-10	16:56:45	4 56 45	clock	sun		center	decl	0 9	deg	S				Armill.	altero		column "alt. pin."; header "Auſt."
+bookXI_sun_1587_pp129-140.md	530	1587-03-10	16:56:45	4 56 45	clock	sun		center	azimuth	76 45	deg	W							column "Azim. ☉ occ."
+bookXI_sun_1587_pp129-140.md	530	1587-03-10	16:56:45	4 56 45	clock	sun		center	alt	8 44	deg								instrument not printed
+bookXI_sun_1587_pp129-140.md	531	1587-03-10	16:58:00	4 58 0	clock	sun		center	decl	0 8½	deg	S				Armill.	vno		column "priori pin."; header "Auſt."
+bookXI_sun_1587_pp129-140.md	531	1587-03-10	16:58:00	4 58 0	clock	sun		center	azimuth	77 1	deg	W							column "Azim. ☉ occ."
+bookXI_sun_1587_pp129-140.md	531	1587-03-10	16:58:00	4 58 0	clock	sun		center	alt	8 33½	deg								instrument not printed
+bookXI_sun_1587_pp129-140.md	532	1587-03-10	16:59:00	4 59 0	clock	sun		center	decl	0 8⅓	deg	S				Armill.	vno		column "priori pin."; header "Auſt."
+bookXI_sun_1587_pp129-140.md	532	1587-03-10	16:59:00	4 59 0	clock	sun		center	azimuth	77 20	deg	W							column "Azim. ☉ occ."
+bookXI_sun_1587_pp129-140.md	532	1587-03-10	16:59:00	4 59 0	clock	sun		center	alt	8 24½	deg								instrument not printed
+bookXI_sun_1587_pp129-140.md	533	1587-03-10	17:00:30	5 0 30	clock	sun		center	decl	0 8	deg	S				Armill.	vno		column "priori pin."; header "Auſt."
+bookXI_sun_1587_pp129-140.md	533	1587-03-10	17:00:30	5 0 30	clock	sun		center	azimuth	77 30	deg	W							column "Azim. ☉ occ."
+bookXI_sun_1587_pp129-140.md	533	1587-03-10	17:00:30	5 0 30	clock	sun		center	alt	8 14	deg								instrument not printed
+bookXI_sun_1587_pp129-140.md	534	1587-03-10	17:01:55	5 1 55	clock	sun		center	decl	0 8⅓	deg	S				Armill.	altero		column "alt. pin."; header "Auſt."
+bookXI_sun_1587_pp129-140.md	534	1587-03-10	17:01:55	5 1 55	clock	sun		center	azimuth	77 51	deg	W							column "Azim. ☉ occ."
+bookXI_sun_1587_pp129-140.md	534	1587-03-10	17:01:55	5 1 55	clock	sun		center	alt	8 1	deg								instrument not printed
+bookXI_sun_1587_pp129-140.md	535	1587-03-10	17:04:30	5 4 30	clock	sun		center	decl	0 7⅔	deg	S				Armill.	vno		column "priori pin."; header "Auſt."
+bookXI_sun_1587_pp129-140.md	535	1587-03-10	17:04:30	5 4 30	clock	sun		center	azimuth	78 22	deg	W							column "Azim. ☉ occ."
+bookXI_sun_1587_pp129-140.md	535	1587-03-10	17:04:30	5 4 30	clock	sun		center	alt	7 41	deg								instrument not printed
+bookXI_sun_1587_pp129-140.md	536	1587-03-10	17:05:40	5 5 40	clock	sun		center	decl	0 7½	deg	S				Armill.	vno		column "priori pin."; header "Auſt."
+bookXI_sun_1587_pp129-140.md	536	1587-03-10	17:05:40	5 5 40	clock	sun		center	azimuth	78 37	deg	W							column "Azim. ☉ occ."
+bookXI_sun_1587_pp129-140.md	536	1587-03-10	17:05:40	5 5 40	clock	sun		center	alt	7 32	deg								instrument not printed
+bookXI_sun_1587_pp129-140.md	537	1587-03-10	17:11:00	5 11 0	clock	sun		center	decl	0 7	deg	S				Armill.	vno		column "priori pin."; header "Auſt."
+bookXI_sun_1587_pp129-140.md	537	1587-03-10	17:11:00	5 11 0	clock	sun		center	azimuth	79 49	deg	W							column "Azim. ☉ occ."
+bookXI_sun_1587_pp129-140.md	537	1587-03-10	17:11:00	5 11 0	clock	sun		center	alt	6 47½	deg								instrument not printed
+bookXI_sun_1587_pp129-140.md	538	1587-03-10	17:12:30	5 12 30	clock	sun		center	decl	0 6½	deg	S				Armill.	vno		column "priori pin."; header "Auſt."
+bookXI_sun_1587_pp129-140.md	538	1587-03-10	17:12:30	5 12 30	clock	sun		center	azimuth	80 5	deg	W							column "Azim. ☉ occ."
+bookXI_sun_1587_pp129-140.md	538	1587-03-10	17:12:30	5 12 30	clock	sun		center	alt	6 36	deg								instrument not printed
+bookXI_sun_1587_pp129-140.md	539	1587-03-10	17:13:50	5 13 50	clock	sun		center	decl	0 6⅔	deg	S				Armill.	altero		column "alt. pin."; header "Auſt."
+bookXI_sun_1587_pp129-140.md	539	1587-03-10	17:13:50	5 13 50	clock	sun		center	azimuth	80 21	deg	W							column "Azim. ☉ occ."
+bookXI_sun_1587_pp129-140.md	539	1587-03-10	17:13:50	5 13 50	clock	sun		center	alt	6 25	deg								instrument not printed
+bookXI_sun_1587_pp129-140.md	540	1587-03-10	17:14:55	5 14 55	clock	sun		center	decl	0 6⅔	deg	S				Armill.	altero		column "alt. pin."; header "Auſt."
+bookXI_sun_1587_pp129-140.md	540	1587-03-10	17:14:55	5 14 55	clock	sun		center	azimuth	80 36	deg	W							column "Azim. ☉ occ."
+bookXI_sun_1587_pp129-140.md	540	1587-03-10	17:14:55	5 14 55	clock	sun		center	alt	6 17	deg								instrument not printed
+bookXI_sun_1587_pp129-140.md	541	1587-03-10	17:21:55	5 21 55	clock	sun		center	decl	0 5	deg	S				Armill.	vno		column "priori pin."; header "Auſt."
+bookXI_sun_1587_pp129-140.md	541	1587-03-10	17:21:55	5 21 55	clock	sun		center	azimuth	82 4	deg	W							column "Azim. ☉ occ."
+bookXI_sun_1587_pp129-140.md	541	1587-03-10	17:21:55	5 21 55	clock	sun		center	alt	5 19	deg								instrument not printed
+bookXI_sun_1587_pp129-140.md	542	1587-03-10	17:23:54	5 23 54	clock	sun		center	decl	0 4½	deg	S				Armill.	vno		column "priori pin."; header "Auſt."
+bookXI_sun_1587_pp129-140.md	542	1587-03-10	17:23:54	5 23 54	clock	sun		center	azimuth	82 30	deg	W							column "Azim. ☉ occ."
+bookXI_sun_1587_pp129-140.md	542	1587-03-10	17:23:54	5 23 54	clock	sun		center	alt	5 3	deg								instrument not printed
+bookXI_sun_1587_pp129-140.md	543	1587-03-10	17:25:21	5 25 21	clock	sun		center	decl	0 4	deg	S				Armill.	vno		column "priori pin."; header "Auſt."
+bookXI_sun_1587_pp129-140.md	543	1587-03-10	17:25:21	5 25 21	clock	sun		center	azimuth	82 47	deg	W							column "Azim. ☉ occ."
+bookXI_sun_1587_pp129-140.md	543	1587-03-10	17:25:21	5 25 21	clock	sun		center	alt	4 52	deg								instrument not printed
+bookXI_sun_1587_pp129-140.md	544	1587-03-10	17:26:30	5 26 30	clock	sun		center	decl	0 4½	deg	S				Armill.	altero		column "alt. pin."; header "Auſt."
+bookXI_sun_1587_pp129-140.md	544	1587-03-10	17:26:30	5 26 30	clock	sun		center	azimuth	83 1	deg	W							column "Azim. ☉ occ."
+bookXI_sun_1587_pp129-140.md	544	1587-03-10	17:26:30	5 26 30	clock	sun		center	alt	4 42	deg								instrument not printed
+bookXI_sun_1587_pp129-140.md	545	1587-03-10	17:27:40	5 27 40	clock	sun		center	decl	0 3½	deg	S				Armill.	vno		column "priori pin."; header "Auſt."
+bookXI_sun_1587_pp129-140.md	545	1587-03-10	17:27:40	5 27 40	clock	sun		center	azimuth	83 15	deg	W							column "Azim. ☉ occ."
+bookXI_sun_1587_pp129-140.md	545	1587-03-10	17:27:40	5 27 40	clock	sun		center	alt	4 32	deg								instrument not printed
+bookXI_sun_1587_pp129-140.md	546	1587-03-10	17:28:36	5 28 36	clock	sun		center	decl	0 3¼	deg	S				Armill.	vno		column "priori pin."; header "Auſt."
+bookXI_sun_1587_pp129-140.md	546	1587-03-10	17:28:36	5 28 36	clock	sun		center	azimuth	83 28	deg	W							column "Azim. ☉ occ."
+bookXI_sun_1587_pp129-140.md	546	1587-03-10	17:28:36	5 28 36	clock	sun		center	alt	4 26½	deg								instrument not printed
+bookXI_sun_1587_pp129-140.md	547	1587-03-10	17:32:42	5 32 42	clock	sun		center	decl	0 2½	deg	S				Armill.	vno		column "priori pin."; header "Auſt."
+bookXI_sun_1587_pp129-140.md	547	1587-03-10	17:32:42	5 32 42	clock	sun		center	azimuth	84 20	deg	W							column "Azim. ☉ occ."
+bookXI_sun_1587_pp129-140.md	547	1587-03-10	17:32:42	5 32 42	clock	sun		center	alt	3 50½	deg								instrument not printed
+bookXI_sun_1587_pp129-140.md	548	1587-03-10	17:34:00	5 34 0	clock	sun		center	decl	0 2	deg	S				Armill.	vno		column "priori pin."; header "Auſt."
+bookXI_sun_1587_pp129-140.md	548	1587-03-10	17:34:00	5 34 0	clock	sun		center	azimuth	84 36	deg	W							column "Azim. ☉ occ."
+bookXI_sun_1587_pp129-140.md	548	1587-03-10	17:34:00	5 34 0	clock	sun		center	alt	3 40¼	deg								instrument not printed
+bookXI_sun_1587_pp129-140.md	549	1587-03-10	17:34:55	5 34 55	clock	sun		center	decl	0 1½	deg	S				Armill.	vno		column "priori pin."; header "Auſt."
+bookXI_sun_1587_pp129-140.md	549	1587-03-10	17:34:55	5 34 55	clock	sun		center	azimuth	84 46	deg	W							column "Azim. ☉ occ."
+bookXI_sun_1587_pp129-140.md	549	1587-03-10	17:34:55	5 34 55	clock	sun		center	alt	3 33	deg								instrument not printed
+bookXI_sun_1587_pp129-140.md	550	1587-03-10	17:35:55	5 35 55	clock	sun		center	decl	0 1½	deg	S				Armill.	vno		column "priori pin."; header "Auſt."
+bookXI_sun_1587_pp129-140.md	550	1587-03-10	17:35:55	5 35 55	clock	sun		center	azimuth	85 0	deg	W							column "Azim. ☉ occ."
+bookXI_sun_1587_pp129-140.md	550	1587-03-10	17:35:55	5 35 55	clock	sun		center	alt	3 25	deg								instrument not printed
+bookXI_sun_1587_pp129-140.md	551	1587-03-10	17:36:54	5 36 54	clock	sun		center	decl	0 1	deg	S				Armill.	vno		column "priori pin."; header "Auſt."
+bookXI_sun_1587_pp129-140.md	551	1587-03-10	17:36:54	5 36 54	clock	sun		center	azimuth	85 16	deg	W							column "Azim. ☉ occ."
+bookXI_sun_1587_pp129-140.md	551	1587-03-10	17:36:54	5 36 54	clock	sun		center	alt	3 17	deg								instrument not printed
+bookXI_sun_1587_pp129-140.md	552	1587-03-10	17:38:01	5 38 1	clock	sun		center	decl	0 0½	deg	S				Armill.	vno		column "priori pin."; header "Auſt."
+bookXI_sun_1587_pp129-140.md	552	1587-03-10	17:38:01	5 38 1	clock	sun		center	azimuth	85 27	deg	W							column "Azim. ☉ occ."
+bookXI_sun_1587_pp129-140.md	552	1587-03-10	17:38:01	5 38 1	clock	sun		center	alt	3 8	deg								instrument not printed
+bookXI_sun_1587_pp129-140.md	553	1587-03-10	17:38:51	5 38 51	clock	sun		center	decl	0 0⅓	deg	S				Armill.	vno		column "priori pin."; header "Auſt."
+bookXI_sun_1587_pp129-140.md	553	1587-03-10	17:38:51	5 38 51	clock	sun		center	azimuth	85 40	deg	W							column "Azim. ☉ occ."
+bookXI_sun_1587_pp129-140.md	553	1587-03-10	17:38:51	5 38 51	clock	sun		center	alt	3 0	deg								instrument not printed
+bookXI_sun_1587_pp129-140.md	554	1587-03-10	17:39:35	5 39 35	clock	sun		center	decl	0 0	deg	S				Armill.	vno		column "priori pin."; header "Auſt."
+bookXI_sun_1587_pp129-140.md	554	1587-03-10	17:39:35	5 39 35	clock	sun		center	azimuth	85 48	deg	W							column "Azim. ☉ occ."
+bookXI_sun_1587_pp129-140.md	554	1587-03-10	17:39:35	5 39 35	clock	sun		center	alt	2 54	deg								instrument not printed
+bookXI_sun_1587_pp129-140.md	556	1587-03-10	17:40:40	5 40 40	clock	sun		center	decl	0 0½	deg	N				Armill.	vno		column "priori pin."; after "Borea" (l.555)
+bookXI_sun_1587_pp129-140.md	556	1587-03-10	17:40:40	5 40 40	clock	sun		center	azimuth	86 4	deg	W							column "Azim. ☉ occ."
+bookXI_sun_1587_pp129-140.md	556	1587-03-10	17:40:40	5 40 40	clock	sun		center	alt	2 47	deg								instrument not printed
+bookXI_sun_1587_pp129-140.md	557	1587-03-10	17:41:46	5 41 46	clock	sun		center	decl	0 1	deg	N				Armill.	vno		column "priori pin."; after "Borea" (l.555)
+bookXI_sun_1587_pp129-140.md	557	1587-03-10	17:41:46	5 41 46	clock	sun		center	azimuth	86 17	deg	W							column "Azim. ☉ occ."
+bookXI_sun_1587_pp129-140.md	557	1587-03-10	17:41:46	5 41 46	clock	sun		center	alt	2 37	deg								instrument not printed
+bookXI_sun_1587_pp129-140.md	567	1587-03-10	17:42:50	5 42 50	clock	sun		center	decl	0 1½	deg	N				Armill.	vno		column "priori pin."; after "Borea" (l.555)
+bookXI_sun_1587_pp129-140.md	567	1587-03-10	17:42:50	5 42 50	clock	sun		center	azimuth	86 28	deg	W							column "Azim. ☉ occ."
+bookXI_sun_1587_pp129-140.md	567	1587-03-10	17:42:50	5 42 50	clock	sun		center	alt	2 29	deg								instrument not printed
+bookXI_sun_1587_pp129-140.md	568	1587-03-10	17:46:06	5 46 6	clock	sun		center	decl	0 2	deg	N				Armill.	vno		column "priori pin."; after "Borea" (l.555)
+bookXI_sun_1587_pp129-140.md	568	1587-03-10	17:46:06	5 46 6	clock	sun		center	azimuth	87 8	deg	W							column "Azim. ☉ occ."
+bookXI_sun_1587_pp129-140.md	568	1587-03-10	17:46:06	5 46 6	clock	sun		center	alt	2 6¼	deg								instrument not printed
+bookXI_sun_1587_pp129-140.md	569	1587-03-10	17:47:10	5 47 10	clock	sun		center	decl	0 3	deg	N				Armill.	vno		column "priori pin."; after "Borea" (l.555)
+bookXI_sun_1587_pp129-140.md	569	1587-03-10	17:47:10	5 47 10	clock	sun		center	azimuth	87 20	deg	W							column "Azim. ☉ occ."
+bookXI_sun_1587_pp129-140.md	569	1587-03-10	17:47:10	5 47 10	clock	sun		center	alt	1 56	deg								instrument not printed
+bookXI_sun_1587_pp129-140.md	570	1587-03-10	17:48:00	5 48 0	clock	sun		center	decl	0 3½	deg	N				Armill.	vno		column "priori pin."; after "Borea" (l.555)
+bookXI_sun_1587_pp129-140.md	570	1587-03-10	17:48:00	5 48 0	clock	sun		center	azimuth	87 43	deg	W							column "Azim. ☉ occ."
+bookXI_sun_1587_pp129-140.md	570	1587-03-10	17:48:00	5 48 0	clock	sun		center	alt	1 49	deg								instrument not printed
+bookXI_sun_1587_pp129-140.md	571	1587-03-10	17:48:59	5 48 59	clock	sun		center	decl	0 4	deg	N				Armill.	vno		column "priori pin."; after "Borea" (l.555)
+bookXI_sun_1587_pp129-140.md	571	1587-03-10	17:48:59	5 48 59	clock	sun		center	azimuth	87 48	deg	W							column "Azim. ☉ occ."
+bookXI_sun_1587_pp129-140.md	571	1587-03-10	17:48:59	5 48 59	clock	sun		center	alt	1 43	deg								instrument not printed
+bookXI_sun_1587_pp129-140.md	572	1587-03-10	17:55:40	5 55 40	clock	sun		center	azimuth	89 10	deg	W							column "Azim. ☉ occ."
+bookXI_sun_1587_pp129-140.md	572	1587-03-10	17:55:40	5 55 40	clock	sun		center	alt	0 57	deg								instrument not printed
+bookXI_sun_1587_pp129-140.md	573	1587-03-10	17:57:30	5 57 30	clock	sun		center	azimuth	89 20	deg	W							column "Azim. ☉ occ."
+bookXI_sun_1587_pp129-140.md	573	1587-03-10	17:57:30	5 57 30	clock	sun		center	alt	0 36½	deg								instrument not printed
+bookXI_sun_1587_pp129-140.md	574	1587-03-10	17:59	5 59	clock	sun		center	azimuth	89 51	deg	W							column "Azim. ☉ occ."
+bookXI_sun_1587_pp129-140.md	574	1587-03-10	17:59	5 59	clock	sun		center	alt	0 27	deg								instrument not printed
+bookXI_sun_1587_pp129-140.md	576	1587-03-10	18:01:20	6 1 20	clock	sun		upper	alt	0 19	deg								"ſuper. limb." printed above (l.575); instrument not printed
+bookXI_sun_1587_pp129-140.md	577	1587-03-10	18:02:00	6 2 0	clock	sun		center	azimuth	90 22	deg	W							column "Azim. ☉ occ."
+bookXI_sun_1587_pp129-140.md	576	1587-03-10	18:01:20	6 1 20	clock	sun		center	other	6 1 20	time								sunset: "medius occidit"
+bookXI_sun_1587_pp129-140.md	587	1587-03-11	06:18	6 18	clock	sun		center	decl	0 11	deg	N				Armill.			"Matutina"; column "Decl. borealis"; "Limitatio antecedentium" (ll.597-601) adjusted values not extracted
+bookXI_sun_1587_pp129-140.md	587	1587-03-11	06:18	6 18	clock	sun		center	alt	3 19	deg								instrument not printed
+bookXI_sun_1587_pp129-140.md	588	1587-03-11	06:20	6 20	clock	sun		center	decl	0 10	deg	N				Armill.			"Matutina"; column "Decl. borealis"; "Limitatio antecedentium" (ll.597-601) adjusted values not extracted
+bookXI_sun_1587_pp129-140.md	588	1587-03-11	06:20	6 20	clock	sun		center	alt	3 40	deg								instrument not printed
+bookXI_sun_1587_pp129-140.md	589	1587-03-11	06:22	6 22	clock	sun		center	decl	0 10	deg	N				Armill.			"Matutina"; column "Decl. borealis"; "Limitatio antecedentium" (ll.597-601) adjusted values not extracted
+bookXI_sun_1587_pp129-140.md	589	1587-03-11	06:22	6 22	clock	sun		center	alt	3 48	deg								instrument not printed
+bookXI_sun_1587_pp129-140.md	590	1587-03-11	06:25	6 25	clock	sun		center	decl	0 9¼	deg	N				Armill.			"Matutina"; column "Decl. borealis"; "Limitatio antecedentium" (ll.597-601) adjusted values not extracted
+bookXI_sun_1587_pp129-140.md	590	1587-03-11	06:25	6 25	clock	sun		center	alt	4 16	deg								instrument not printed
+bookXI_sun_1587_pp129-140.md	591	1587-03-11	06:26	6 26	clock	sun		center	decl	0 8½	deg	N				Armill.			"Matutina"; column "Decl. borealis"; "Limitatio antecedentium" (ll.597-601) adjusted values not extracted
+bookXI_sun_1587_pp129-140.md	591	1587-03-11	06:26	6 26	clock	sun		center	alt	4 26	deg								instrument not printed
+bookXI_sun_1587_pp129-140.md	619	1587-03-12	11:45	H. 11 M. 45	clock	sun		center	decl	0 30¼	deg	N				Armill.	vno		"Decl. Bor."
+bookXI_sun_1587_pp129-140.md	620	1587-03-12	11:45	H. 11 M. 45	clock	sun		center	decl	0 30½	deg	N				Armill.	altero		"Decl. Bor."; time from line 619
+bookXI_sun_1587_pp129-140.md	626	1587-03-12				sun		center	azimuth	2 0	deg	E				Q. Volub.			Antemeridianum; untimed
+bookXI_sun_1587_pp129-140.md	626	1587-03-12				sun		center	alt	34 35 10	deg					Q. Volub.			Antemeridianum, at azimuth 2 0 E; untimed
+bookXI_sun_1587_pp129-140.md	627	1587-03-12				sun		center	azimuth	1 30	deg	E				Q. Volub.			Antemeridianum; untimed
+bookXI_sun_1587_pp129-140.md	627	1587-03-12				sun		center	alt	34 35 15	deg					Q. Volub.			Antemeridianum, at azimuth 1 30 E; untimed
+bookXI_sun_1587_pp129-140.md	628	1587-03-12				sun		center	azimuth	1 0	deg	E				Q. Volub.			Antemeridianum; untimed
+bookXI_sun_1587_pp129-140.md	628	1587-03-12				sun		center	alt	34 35 30	deg					Q. Volub.			Antemeridianum, at azimuth 1 0 E; untimed
+bookXI_sun_1587_pp129-140.md	629	1587-03-12				sun		center	azimuth	0 30	deg	E				Q. Volub.			Antemeridianum; untimed
+bookXI_sun_1587_pp129-140.md	629	1587-03-12				sun		center	alt	34 36 0	deg					Q. Volub.			Antemeridianum, at azimuth 0 30 E; untimed
+bookXI_sun_1587_pp129-140.md	630	1587-03-12				sun		center	azimuth	0 0	deg					Q. Volub.			"In ipſo Meridie"
+bookXI_sun_1587_pp129-140.md	630	1587-03-12				sun		center	alt_merid	34 36 0	deg					Q. Volub.			"In ipſo Meridie" (azimuth 0 0)
+bookXI_sun_1587_pp129-140.md	631	1587-03-12				sun		center	azimuth	0 30	deg	W				Q. Volub.			Pomeridianum; untimed
+bookXI_sun_1587_pp129-140.md	631	1587-03-12				sun		center	alt	34 36 0	deg					Q. Volub.			Pomeridianum, at azimuth 0 30 W; untimed
+bookXI_sun_1587_pp129-140.md	632	1587-03-12				sun		center	azimuth	1 0	deg	W				Q. Volub.			Pomeridianum; untimed
+bookXI_sun_1587_pp129-140.md	632	1587-03-12				sun		center	alt	34 35 40	deg					Q. Volub.			Pomeridianum, at azimuth 1 0 W; untimed
+bookXI_sun_1587_pp129-140.md	633	1587-03-12				sun		center	azimuth	1 30	deg	W				Q. Volub.			Pomeridianum; untimed
+bookXI_sun_1587_pp129-140.md	633	1587-03-12				sun		center	alt	34 35 20	deg					Q. Volub.			Pomeridianum, at azimuth 1 30 W; untimed
+bookXI_sun_1587_pp129-140.md	634	1587-03-12				sun		center	azimuth	2 0	deg	W				Q. Volub.			Pomeridianum; untimed
+bookXI_sun_1587_pp129-140.md	634	1587-03-12				sun		center	alt	34 35 10	deg					Q. Volub.			Pomeridianum, at azimuth 2 0 W; untimed
+bookXI_sun_1587_pp129-140.md	640	1587-03-12	12:08	12ᴴ 8'	clock	sun		center	decl	0 30 45	deg	N				Armill.	vno		N: "Decl. Bor." same day (l.619)
+bookXI_sun_1587_pp129-140.md	641	1587-03-12	12:08	12ᴴ 8'	clock	sun		center	decl	0 30 30	deg	N				Armill.	altero		time from line 640; N: "Decl. Bor." same day (l.619)
+bookXI_sun_1587_pp129-140.md	642	1587-03-12	12:10	12 10	clock	sun		center	decl	0 30 30	deg	N				Armill.	vno	repetita	N: "Decl. Bor." same day (l.619)
+bookXI_sun_1587_pp129-140.md	643	1587-03-12	12:10	12 10	clock	sun		center	decl	0 30 50	deg	N				Armill.	altero	repetita	time from line 642; N: "Decl. Bor." same day (l.619)
+bookXI_sun_1587_pp129-140.md	654	1587-03-12				sun		center	alt_merid	34 36⅛	deg					Q. Tich.	nouo		
+bookXI_sun_1587_pp129-140.md	655	1587-03-12				sun		center	alt_merid	34 36⅓	deg					Q. Tich.	vet.		
+bookXI_sun_1587_pp129-140.md	656	1587-03-12				sun		center	alt_merid	34 36	deg					Sext. nou.			
+bookXI_sun_1587_pp129-140.md	657	1587-03-12				sun		center	alt_merid	34 35⅚	deg					Q. Max.			
+bookXI_sun_1587_pp129-140.md	658	1587-03-12				sun		center	alt_merid	34 36	deg					Q. Volub.			
+bookXI_sun_1587_pp129-140.md	665	1587-03-17				sun		center	alt_merid	36 34	deg					Q. Tich.	vet.		
+bookXI_sun_1587_pp129-140.md	666	1587-03-17				sun		center	alt_merid	36 33¾	deg					Q. Tich.	nouo		
+bookXI_sun_1587_pp129-140.md	672	1587-03-17				sun		center	alt_merid	36 33½	deg					Q. Volub.			
+bookXI_sun_1587_pp129-140.md	673	1587-03-17				sun		center	alt_merid	36 34	deg					Sext. nou.			
+bookXI_sun_1587_pp129-140.md	674	1587-03-17				sun		center	decl	2 27½	deg					Armill. ſubterr.	vno		
+bookXI_sun_1587_pp129-140.md	675	1587-03-17				sun		center	decl	2 27¾	deg					Armill. ſubterr.	altero		
+bookXI_sun_1587_pp129-140.md	681	1587-03-18				sun		center	alt_merid	36 57	deg					Q. Tich.			
+bookXI_sun_1587_pp129-140.md	682	1587-03-18				sun		center	alt_merid	36 57¼	deg					Q. Volub.			
+bookXI_sun_1587_pp129-140.md	683	1587-03-18				sun		center	alt_merid	36 57⅚	deg					Sext. nou.			
+bookXI_sun_1587_pp129-140.md	684	1587-03-18				sun		center	decl	2 51	deg					Armill.	vno		
+bookXI_sun_1587_pp129-140.md	685	1587-03-18				sun		center	decl	2 51½	deg					Armill.	altero		
+bookXI_sun_1587_pp129-140.md	694	1587-03-22				sun		center	alt_merid	38 31	deg					Sext. nou.			
+bookXI_sun_1587_pp129-140.md	695	1587-03-22				sun		center	other	8689						Reg. min.			Regulae minores scale reading (alt_merid responds to 38 30)
+bookXI_sun_1587_pp129-140.md	695	1587-03-22				sun		center	alt_merid	38 30	deg					Reg. min.			printed as "reſp." of scale reading 8689 (table conversion)
+bookXI_sun_1587_pp129-140.md	696	1587-03-22				sun		center	alt_merid	38 30½	deg					Q. Volub.			
+bookXI_sun_1587_pp129-140.md	697	1587-03-22				sun		center	decl	4 24½	deg	N				Armill.			"B." printed
+bookXI_sun_1587_pp129-140.md	698	1587-03-22				sun		center	decl	4 23	deg	N				Armill.			second reading; B. from line 697
+bookXI_sun_1587_pp129-140.md	707	1587-03-24				sun		center	alt_merid	38 52⅚	deg					Q. Tich.	nouo		
+bookXI_sun_1587_pp129-140.md	708	1587-03-24				sun		center	alt_merid	38 53⅙	deg					Q. Tich.	vet.		
+bookXI_sun_1587_pp129-140.md	709	1587-03-24				sun		center	alt_merid	38 53¼	deg					Sext. nou.			
+bookXI_sun_1587_pp129-140.md	710	1587-03-24				sun		center	alt_merid	38 53½	deg					Q. Max.			
+bookXI_sun_1587_pp129-140.md	711	1587-03-24				sun		center	alt_merid	38 53⅓	deg					Q. Volub.			
+bookXI_sun_1587_pp129-140.md	712	1587-03-24				sun		center	decl	4 46½	deg	N				Armill.	vno		"B." printed
+bookXI_sun_1587_pp129-140.md	713	1587-03-24				sun		center	decl	4 46¾	deg	N				Armill.	altero		B. from line 712
+bookXI_sun_1587_pp129-140.md	720	1587-03-25				sun		center	alt_merid	39 39¼	deg					Q. Tich.	vet.		
+bookXI_sun_1587_pp129-140.md	721	1587-03-25				sun		center	alt_merid	39 39	deg					Q. Tich.	nouo		
+bookXI_sun_1587_pp129-140.md	722	1587-03-25				sun		center	alt_merid	39 39¼	deg					Q. Volub.			
+bookXI_sun_1587_pp129-140.md	723	1587-03-25				sun		center	alt_merid	39 38¾	deg					Q. Max.			
+bookXI_sun_1587_pp129-140.md	724	1587-03-25				sun		center	decl	5 32½	deg					Armill. ſubterr.			
+bookXI_sun_1587_pp129-140.md	725	1587-03-25				sun		center	decl	5 32⅔	deg					Armill. ſubterr.			second reading (pinnule not printed)
+bookXI_sun_1587_pp129-140.md	734	1587-03-30				sun		center	alt_merid	41 32	deg					Q. Tich.	nouo		
+bookXI_sun_1587_pp129-140.md	735	1587-03-30				sun		center	alt_merid	41 32⅔	deg					Q. Tich.	vet.		
+bookXI_sun_1587_pp129-140.md	736	1587-03-30				sun		center	alt_merid	41 32⅓	deg					Q. Max.			
+bookXI_sun_1587_pp129-140.md	737	1587-03-30				sun		center	alt_merid	41 31½	deg					Q. Volub.			
+bookXI_sun_1587_pp129-140.md	738	1587-03-30				sun		center	decl	7 25¾	deg	N				Armill. ſubt.			"B." printed
+bookXI_sun_1587_pp129-140.md	739	1587-03-30				sun		center	decl	7 25½	deg	N				Armill. ſubt.			second reading; B. from line 738
+bookXI_sun_1587_pp129-140.md	752	1587-04-01				sun		center	alt_merid	42 16⅔	deg					Q. Tich.	nouo		
+bookXI_sun_1587_pp129-140.md	753	1587-04-01				sun		center	alt_merid	42 16⅚	deg					Q. Tich.	vet.		
+bookXI_sun_1587_pp129-140.md	754	1587-04-01				sun		center	alt_merid	42 16 35	deg					Q. Volub.			
+bookXI_sun_1587_pp129-140.md	755	1587-04-01				sun		center	alt_merid	42 16⅓	deg					Q. Max.			
+bookXI_sun_1587_pp129-140.md	756	1587-04-01				sun		center	decl	8 10	deg	N				Armill.	vno		"B." printed; Tycho: "Hic non ſatis conuenit declinatio cum altitudine" (l.759)
+bookXI_sun_1587_pp129-140.md	757	1587-04-01				sun		center	decl	8 10⅓	deg	N				Armill.	altero		B. from line 756
+bookXI_sun_1587_pp129-140.md	765	1587-04-02	04:59	4ᴴ 59'	clock	sun		upper	other	4ᴴ 59'	time								sunrise: "Oriebatur ſuperior limbus ☉" (Mane)
+bookXI_sun_1587_pp129-140.md	766	1587-04-02	05:01:50	5 1⅚	clock	sun		center	other	5 1⅚	time								sunrise: "Oriebatur medium ☉"
+bookXI_sun_1587_pp129-140.md	767	1587-04-02	05:03:40	5 3⅔	clock	sun		lower	other	5 3⅔	time								sunrise: "Totus ortus videbatur"
+bookXI_sun_1587_pp129-140.md	771	1587-04-02	05:10:30	5 10½	clock	sun		center	alt	1 15	deg								Mane; instrument not printed
+bookXI_sun_1587_pp129-140.md	771	1587-04-02	05:10:30	5 10½	clock	sun		center	decl	8 47	deg	N				Armill.			column "Decl. ☉ Sept."
+bookXI_sun_1587_pp129-140.md	772	1587-04-02	05:11:50	5 11⅚	clock	sun		center	alt	1 25	deg								Mane; instrument not printed
+bookXI_sun_1587_pp129-140.md	772	1587-04-02	05:11:50	5 11⅚	clock	sun		center	decl	8 45½	deg	N				Armill.			column "Decl. ☉ Sept."
+bookXI_sun_1587_pp129-140.md	778	1587-04-05	04:50:30	4ᴴ 50½ᴹ	clock	sun		upper	other	4ᴴ 50½ᴹ	time								sunrise: "Superior limbus ☉ ſupra horizontem eleuabatur"
+bookXI_sun_1587_pp129-140.md	779	1587-04-05	04:53	4 53	clock	sun		center	other	4 53	time								sunrise: "☉ medius ortus"
+bookXI_sun_1587_pp129-140.md	780	1587-04-05	04:54:40	4 54⅔	clock	sun		lower	other	4 54⅔	time								sunrise: "☉ totus ortus"
+bookXI_sun_1587_pp129-140.md	784	1587-04-05	05:24	5 24	clock	sun		center	decl	9 42	deg					Armill.			morning; dir not printed
+bookXI_sun_1587_pp129-140.md	784	1587-04-05	05:24	5 24	clock	sun		center	alt	4 5	deg								instrument not printed
+bookXI_sun_1587_pp129-140.md	785	1587-04-05	05:26:50	5 26 50	clock	sun		center	decl	9 41	deg					Armill.			morning; dir not printed
+bookXI_sun_1587_pp129-140.md	785	1587-04-05	05:26:50	5 26 50	clock	sun		center	alt	4 19	deg								instrument not printed
+bookXI_sun_1587_pp129-140.md	787	1587-04-05	05:26:50	5 26 50	clock	sun		center	azimuth	96° 17'	deg	E							"fuit tunc ☉ a Meridiano ad ortum" (l.785-787), azimuth from south toward east; time on line 785
+bookXI_sun_1587_pp129-140.md	795	1587-04-05				sun		center	alt_merid	43 43½	deg					Q. Tich.	nouo		
+bookXI_sun_1587_pp129-140.md	796	1587-04-05				sun		center	alt_merid	43 43¾	deg					Q. Tich.	vet.		
+bookXI_sun_1587_pp129-140.md	797	1587-04-05				sun		center	alt_merid	43 44⅔	deg					Q. Volub.			
+bookXI_sun_1587_pp129-140.md	798	1587-04-05				sun		center	alt_merid	43 43¾	deg					Q. Max.			
+bookXI_sun_1587_pp129-140.md	799	1587-04-05				sun		center	decl	9 37¾	deg					Arm. ſubt.	vno		
+bookXI_sun_1587_pp129-140.md	800	1587-04-05				sun		center	decl	9 37½	deg					Arm. ſubt.	altero		
+bookXI_sun_1587_pp129-140.md	804	1587-04-05	18:57:30	6ᴴ 57' 30"	clock	sun		lower	other	6ᴴ 57' 30"	time								sunset: "Inferior limbus ☉ occidere videbatur"
+bookXI_sun_1587_pp129-140.md	805	1587-04-05	18:59:10	6 59 10	clock	sun		center	other	6 59 10	time								sunset: "Medium ☉ⁱˢ occidebat"
+bookXI_sun_1587_pp129-140.md	806	1587-04-05	19:01:40	7 1 40	clock	sun		upper	other	7 1 40	time								sunset: "Totus ☉ occidit"
+bookXI_sun_1587_pp129-140.md	817	1587-04-07				sun		center	alt_merid	44 26⅔	deg					Q. Tich.			
+bookXI_sun_1587_pp129-140.md	818	1587-04-07				sun		center	alt_merid	44 26⅚	deg					Q. Tich.			second reading (pinnule not printed)
+bookXI_sun_1587_pp129-140.md	819	1587-04-07				sun		center	alt_merid	44 26⅚	deg					Q. Volub.			
+bookXI_sun_1587_pp129-140.md	820	1587-04-07				sun		center	alt_merid	44 25⅓	deg					Q. Max.			
+bookXI_sun_1587_pp129-140.md	821	1587-04-07				sun		center	decl	10 20⅓	deg	N				Armill.	vno		"B." printed
+bookXI_sun_1587_pp129-140.md	822	1587-04-07				sun		center	decl	10 20	deg	N				Armill.	altero		B. from line 821
+bookXI_sun_1587_pp129-140.md	829	1587-04-15				sun		center	alt_merid	47 9⅔	deg					Q. Tich.	nouo		
+bookXI_sun_1587_pp129-140.md	830	1587-04-15				sun		center	alt_merid	47 9 55	deg					Q. Tich.	vet.		
+bookXI_sun_1587_pp129-140.md	831	1587-04-15				sun		center	alt_merid	47 9⅚	deg					Q. Volub.			
+bookXI_sun_1587_pp129-140.md	832	1587-04-15				sun		center	decl	13 3	deg	N				Armill. ſubt.			"B." printed
+bookXI_sun_1587_pp129-140.md	833	1587-04-15				sun		center	decl	13 2¾	deg	N				Armill. ſubt.			second reading; B. from line 832
+bookXI_sun_1587_pp129-140.md	840	1587-04-18				sun		center	alt_merid	48 7⅙	deg					Q. Tich.			
+bookXI_sun_1587_pp129-140.md	841	1587-04-18				sun		center	alt_merid	48 7½	deg					Q. Tich.			second reading (pinnule not printed)
+bookXI_sun_1587_pp129-140.md	842	1587-04-18				sun		center	alt_merid	48 7	deg					Q. Volub.			
+bookXI_sun_1587_pp129-140.md	843	1587-04-18				sun		center	decl	14 1	deg					Armill.	vtroque		
+bookXI_sun_1587_pp129-140.md	850	1587-04-22				sun		center	alt_merid	49 21⅙	deg					Q. Tich.	nouo		
+bookXI_sun_1587_pp129-140.md	851	1587-04-22				sun		center	alt_merid	49 21¼	deg					Q. Volub.			
+bookXI_sun_1587_pp129-140.md	852	1587-04-22				sun		center	decl	15 15	deg					Armill.			
+bookXI_sun_1587_pp129-140.md	859	1587-04-23				sun		center	alt_merid	49 39½	deg					Mural.			

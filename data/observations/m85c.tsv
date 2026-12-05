@@ -1,0 +1,7 @@
+file	line	date	time	time_raw	time_kind	body	name	point	quantity	value_raw	unit	dir	ref_body	ref_name	ref_point	instrument	pinnule	remark	note
+bookXIII_moon_1585_comet_supplement.md	17	1585-11-06	00:05	H. 12 M. 5	clock	star	Cap. ♈	center	hour_angle	26 25	deg	W							night of 5/6 Nov (heading 'DIE 5 NOUEMBRIS', l.7; 'post cœnam', l.13): 12 5 after midnight
+bookXIII_moon_1585_comet_supplement.md	21	1585-11-06	01:13	H. 1 M. 13	clock	moon		center	other		deg								[unsupported: moonrise ('Luna incepit oriri'), no limb named; not in the model]
+bookXIII_moon_1585_comet_supplement.md	31	1585-11-06	02:54	2 54	clock	star	Aldebo.	center	hour_angle	31 1½	deg	W				Armillæ subt.			'Aldebo. occid.' (clock context of the comet readings)
+bookXIII_moon_1585_comet_supplement.md	32	1585-11-06	02:56:30	2 56½	clock	star	Aldebo.	center	hour_angle	32 12½	deg	W				Armillæ subt.			'Aldebo. occid.' (clock context of the comet readings)
+bookXIII_moon_1585_comet_supplement.md	33	1585-11-06	03:00	3 0	clock	star	Aldebo.	center	hour_angle	32 58	deg	W				Armillæ subt.			'Aldebo. occid.' (clock context of the comet readings)
+bookXIII_moon_1585_comet_supplement.md	41	1585-11-06	03:05	Circa Horam 3 M. 5	approx	moon		center	alt	35	deg								printed 'Altit. ☾ 35.' beside the comet's second declination (literal label kept; limb not printed); time 'Circa Horam 3 M. 5' (l.37)

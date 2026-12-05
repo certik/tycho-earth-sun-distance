@@ -1,0 +1,383 @@
+file	line	date	time	time_raw	time_kind	body	name	point	quantity	value_raw	unit	dir	ref_body	ref_name	ref_point	instrument	pinnule	remark	note
+bookXII_sun_1595_pp363-373.md	10	1595-01-01				sun		center	alt_merid	12 17¼	deg					Chalyb.			
+bookXII_sun_1595_pp363-373.md	11	1595-01-01				sun		center	alt_merid	12 17	deg					Volub.			
+bookXII_sun_1595_pp363-373.md	12	1595-01-01				sun		center	alt_merid	12 17⅙	deg					Mural.			
+bookXII_sun_1595_pp363-373.md	13	1595-01-01				sun		center	decl	21 50⅔	deg					Armill.			
+bookXII_sun_1595_pp363-373.md	14	1595-01-01				sun		center	decl	21 50½	deg					Armill.			
+bookXII_sun_1595_pp363-373.md	23	1595-01-02				sun		center	alt_merid	12 26½	deg					Chalyb.			
+bookXII_sun_1595_pp363-373.md	24	1595-01-02				sun		center	alt_merid	12 26⅔	deg					Volub.			
+bookXII_sun_1595_pp363-373.md	25	1595-01-02				sun		center	alt_merid	12 26¼	deg					Mural.			
+bookXII_sun_1595_pp363-373.md	26	1595-01-02				sun		center	decl	21 38⅔	deg					Armill.			
+bookXII_sun_1595_pp363-373.md	27	1595-01-02				sun		center	decl	21 39	deg					Armill.			
+bookXII_sun_1595_pp363-373.md	36	1595-01-24				sun		center	alt_merid	17 32½	deg					Chalyb.			
+bookXII_sun_1595_pp363-373.md	37	1595-01-24				sun		center	alt_merid	17 32⅔	deg					Volub.			
+bookXII_sun_1595_pp363-373.md	38	1595-01-24				sun		center	decl	16 34¾	deg					Armill.			
+bookXII_sun_1595_pp363-373.md	39	1595-01-24				sun		center	decl	16 35	deg					Armill.			
+bookXII_sun_1595_pp363-373.md	48	1595-01-25				sun		center	alt_merid	17 50⅔	deg					Chalyb.			
+bookXII_sun_1595_pp363-373.md	49	1595-01-25				sun		center	alt_merid	17 50	deg					Volub.			
+bookXII_sun_1595_pp363-373.md	50	1595-01-25				sun		center	decl	16 15⅔	deg					Armill.			
+bookXII_sun_1595_pp363-373.md	51	1595-01-25				sun		center	decl	16 15½	deg					Armill.			
+bookXII_sun_1595_pp363-373.md	60	1595-02-06				sun		center	alt_merid	21 42⅔	deg					Chalyb.			
+bookXII_sun_1595_pp363-373.md	61	1595-02-06				sun		center	alt_merid	21 42⅓	deg					Volub.			
+bookXII_sun_1595_pp363-373.md	62	1595-02-06				sun		center	decl	12 23½	deg					Armill.			
+bookXII_sun_1595_pp363-373.md	63	1595-02-06				sun		center	decl	12 24	deg					Armill.			
+bookXII_sun_1595_pp363-373.md	74	1595-02-08				sun		center	alt_merid	22 25⅙	deg					Chalyb.			
+bookXII_sun_1595_pp363-373.md	75	1595-02-08				sun		center	alt_merid	22 24½	deg					Volub.			
+bookXII_sun_1595_pp363-373.md	76	1595-02-08				sun		center	decl	11 41	deg					Armill.			
+bookXII_sun_1595_pp363-373.md	77	1595-02-08				sun		center	decl	11 40½	deg					Armill.			
+bookXII_sun_1595_pp363-373.md	88	1595-02-13				sun		center	alt_merid	24 12⅚	deg					Chalyb.			
+bookXII_sun_1595_pp363-373.md	89	1595-02-13				sun		center	alt_merid	24 11	deg					Volub.			
+bookXII_sun_1595_pp363-373.md	90	1595-02-13				sun		center	decl	9 51⅔	deg					Armill.			
+bookXII_sun_1595_pp363-373.md	91	1595-02-13				sun		center	decl	9 52¼	deg					Armill.			
+bookXII_sun_1595_pp363-373.md	100	1595-02-14				sun		center	alt_merid	24 32½	deg					Chalyb.			
+bookXII_sun_1595_pp363-373.md	101	1595-02-14				sun		center	alt_merid	24 33	deg					Volub.			
+bookXII_sun_1595_pp363-373.md	102	1595-02-14				sun		center	decl	9 31	deg					Armill.			
+bookXII_sun_1595_pp363-373.md	103	1595-02-14				sun		center	decl	9 30	deg					Armill.			
+bookXII_sun_1595_pp363-373.md	112	1595-02-15				sun		center	alt_merid	24 57	deg					Chalyb.			
+bookXII_sun_1595_pp363-373.md	113	1595-02-15				sun		center	alt_merid	24 55⅚	deg					Volub.			
+bookXII_sun_1595_pp363-373.md	114	1595-02-15				sun		center	decl	9 8½	deg					Armill.			
+bookXII_sun_1595_pp363-373.md	115	1595-02-15				sun		center	decl	9 9	deg					Armill.			
+bookXII_sun_1595_pp363-373.md	130	1595-02-16				sun		center	alt_merid	25 19⅔	deg					Chalyb.			
+bookXII_sun_1595_pp363-373.md	131	1595-02-16				sun		center	alt_merid	25 19½	deg					Volub.			
+bookXII_sun_1595_pp363-373.md	132	1595-02-16				sun		center	decl	8 45¼	deg					Armill.			
+bookXII_sun_1595_pp363-373.md	133	1595-02-16				sun		center	decl	8 45	deg					Armill.			
+bookXII_sun_1595_pp363-373.md	144	1595-02-19				sun		center	alt_merid	26 25½	deg					Chalyb.			
+bookXII_sun_1595_pp363-373.md	145	1595-02-19				sun		center	alt_merid	26 25⅔	deg					Volub.			
+bookXII_sun_1595_pp363-373.md	146	1595-02-19				sun		center	decl	7 38	deg					Armill.			
+bookXII_sun_1595_pp363-373.md	147	1595-02-19				sun		center	decl	7 38⅙	deg					Armill.			
+bookXII_sun_1595_pp363-373.md	159	1595-02-22	07:12	7 12	clock	sun		center	alt	4 22	deg								
+bookXII_sun_1595_pp363-373.md	159	1595-02-22	07:12	7 12	clock	sun		center	azimuth	71½	deg	E							
+bookXII_sun_1595_pp363-373.md	160	1595-02-22	07:14:40	7 14⅔	clock	sun		center	alt	4 43	deg								
+bookXII_sun_1595_pp363-373.md	160	1595-02-22	07:14:40	7 14⅔	clock	sun		center	azimuth	71 0	deg	E							
+bookXII_sun_1595_pp363-373.md	161	1595-02-22	07:26:40	7 26⅔	clock	sun		center	alt	6 14¼	deg								
+bookXII_sun_1595_pp363-373.md	161	1595-02-22	07:26:40	7 26⅔	clock	sun		center	azimuth	68½	deg	E							
+bookXII_sun_1595_pp363-373.md	161	1595-02-22	07:26:40	7 26⅔	clock	sun		center	decl	6 29½	deg					Armill.			
+bookXII_sun_1595_pp363-373.md	161	1595-02-22	07:26:40	7 26⅔	clock	sun		center	hour_angle	68 34	deg	E				Armill.			dir E inferred (morning; column "Dist. aequat.")
+bookXII_sun_1595_pp363-373.md	163	1595-02-22	07:31:20	7 31⅓	clock	sun		center	alt	6 48½	deg								
+bookXII_sun_1595_pp363-373.md	163	1595-02-22	07:31:20	7 31⅓	clock	sun		center	azimuth	67½	deg	E							
+bookXII_sun_1595_pp363-373.md	163	1595-02-22	07:31:20	7 31⅓	clock	sun		center	decl	6 27½	deg					Armill.			
+bookXII_sun_1595_pp363-373.md	163	1595-02-22	07:31:20	7 31⅓	clock	sun		center	hour_angle	67 26	deg	E				Armill.			dir E inferred (morning; column "Dist. aequat.")
+bookXII_sun_1595_pp363-373.md	165	1595-02-22	07:33:45	7 33 45	clock	sun		center	alt	7 7⅔	deg								
+bookXII_sun_1595_pp363-373.md	165	1595-02-22	07:33:45	7 33 45	clock	sun		center	azimuth	67 0	deg	E							
+bookXII_sun_1595_pp363-373.md	166	1595-02-22	08:01:30	8 1 30	clock	sun		center	alt	10 32	deg								
+bookXII_sun_1595_pp363-373.md	166	1595-02-22	08:01:30	8 1 30	clock	sun		center	azimuth	61 10	deg	E							
+bookXII_sun_1595_pp363-373.md	166	1595-02-22	08:01:30	8 1 30	clock	sun		center	hour_angle	60 0	deg	E				Armill.			dir E inferred (morning; column "Dist. aequat."); clocks set to exactly 8h at this reading
+bookXII_sun_1595_pp363-373.md	162	1595-02-22	07:26:40	7 26⅔	clock	sun		center	decl	6 30	deg					Armill.			second decl reading of 7 26⅔ row
+bookXII_sun_1595_pp363-373.md	164	1595-02-22	07:31:20	7 31⅓	clock	sun		center	decl	6 27⅔	deg					Armill.			second decl reading of 7 31⅓ row
+bookXII_sun_1595_pp363-373.md	176	1595-02-22				sun		center	alt_merid	27 33²⁄₅	deg					Chalyb.			Die eodem in meridie
+bookXII_sun_1595_pp363-373.md	177	1595-02-22				sun		center	alt_merid	27 33½	deg					Volub.			Die eodem in meridie
+bookXII_sun_1595_pp363-373.md	178	1595-02-22				sun		center	decl	6 28¾	deg					Armill.			noon
+bookXII_sun_1595_pp363-373.md	179	1595-02-22				sun		center	decl	6 29⅙	deg					Armill.			noon
+bookXII_sun_1595_pp363-373.md	190	1595-02-24				sun		center	alt_merid	28 21	deg					Chalyb.			
+bookXII_sun_1595_pp363-373.md	191	1595-02-24				sun		center	alt_merid	28 21¼	deg					Volub.			
+bookXII_sun_1595_pp363-373.md	192	1595-02-24				sun		center	decl	5 41	deg					Armill.			
+bookXII_sun_1595_pp363-373.md	193	1595-02-24				sun		center	decl	5 41⅔	deg					Armill.			
+bookXII_sun_1595_pp363-373.md	202	1595-03-16				sun		center	alt_merid	36 12	deg					Volub.			
+bookXII_sun_1595_pp363-373.md	203	1595-03-16				sun		center	alt_merid	36 11⅚	deg					Mural.			
+bookXII_sun_1595_pp363-373.md	204	1595-03-16				sun		center	alt_merid	36 12	deg					Chalyb.			
+bookXII_sun_1595_pp363-373.md	205	1595-03-16				sun		center	decl	2 10½	deg					Armill.			
+bookXII_sun_1595_pp363-373.md	206	1595-03-16				sun		center	decl	2 10	deg					Armill.			
+bookXII_sun_1595_pp363-373.md	214	1595-03-17	05:41	H. 5 41'	clock	sun		upper	other	5 41'	time								time upper limb began to rise
+bookXII_sun_1595_pp363-373.md	218	1595-03-17	05:42:50	5 42⅚	clock	sun		center	other	5 42⅚	time								time Sun centre (medius) rising
+bookXII_sun_1595_pp363-373.md	219	1595-03-17	05:45:15	5 45¼	clock	sun		lower	other	5 45¼	time								time whole Sun risen (lower limb on horizon)
+bookXII_sun_1595_pp363-373.md	221	1595-03-17				sun		center	alt_merid	36 36	deg					Chalyb.			
+bookXII_sun_1595_pp363-373.md	222	1595-03-17				sun		center	alt_merid	36 36⅓	deg					Volub.			
+bookXII_sun_1595_pp363-373.md	223	1595-03-17				sun		center	decl	2 31½	deg					Armill.			
+bookXII_sun_1595_pp363-373.md	224	1595-03-17				sun		center	decl	2 31	deg					Armill.			
+bookXII_sun_1595_pp363-373.md	226	1595-03-17				sun		center	decl	2 30	deg					Armill.	vno		armillae newly rectified
+bookXII_sun_1595_pp363-373.md	227	1595-03-17				sun		center	decl	2 30½	deg					Armill.	altero		armillae newly rectified
+bookXII_sun_1595_pp363-373.md	234	1595-03-18				sun		center	alt_merid	36 58⅚	deg					Chalyb.			
+bookXII_sun_1595_pp363-373.md	235	1595-03-18				sun		center	alt_merid	36 59	deg					Volub.			
+bookXII_sun_1595_pp363-373.md	236	1595-03-18				sun		center	alt_merid	36 59¹⁄₁₂	deg					Mural.			
+bookXII_sun_1595_pp363-373.md	237	1595-03-18				sun		center	decl	2 52⅚	deg					Armill.			
+bookXII_sun_1595_pp363-373.md	238	1595-03-18				sun		center	decl	2 52¾	deg					Armill.			
+bookXII_sun_1595_pp363-373.md	264	1595-03-20	05:02:30	H. 5 M. 2½	clock	sun		center	other	5 M. 2½	time								time Sun centre seen rising
+bookXII_sun_1595_pp363-373.md	266	1595-03-20	05:04	5 4	clock	sun		lower	other	5 4	time								time whole Sun risen
+bookXII_sun_1595_pp363-373.md	271	1595-03-20				sun		center	alt_merid	37 45⅓	deg					Chalyb.			
+bookXII_sun_1595_pp363-373.md	272	1595-03-20				sun		center	alt_merid	37 46	deg					Volub.			
+bookXII_sun_1595_pp363-373.md	273	1595-03-20				sun		center	alt_merid	37 46	deg					Mural.			
+bookXII_sun_1595_pp363-373.md	274	1595-03-20				sun		center	decl	3 39⅚	deg					Armill.			
+bookXII_sun_1595_pp363-373.md	275	1595-03-20				sun		center	decl	3 39⅔	deg					Armill.			
+bookXII_sun_1595_pp363-373.md	286	1595-03-23				sun		center	alt_merid	38 54¾	deg					Chalyb.			
+bookXII_sun_1595_pp363-373.md	287	1595-03-23				sun		center	alt_merid	38 54⅚	deg					Volub.			
+bookXII_sun_1595_pp363-373.md	288	1595-03-23				sun		center	alt_merid	38 55⅙	deg					Mural.			
+bookXII_sun_1595_pp363-373.md	289	1595-03-23				sun		center	decl	4 38¾	deg					Armill.			
+bookXII_sun_1595_pp363-373.md	290	1595-03-23				sun		center	decl	4 38¼	deg					Armill.			
+bookXII_sun_1595_pp363-373.md	291	1595-03-23				sun		center	decl	4 38½	deg					Armill.			repeated soon after
+bookXII_sun_1595_pp363-373.md	292	1595-03-23				sun		center	decl	4 38⅓	deg					Armill.			repeated soon after
+bookXII_sun_1595_pp363-373.md	301	1595-03-24				sun		center	alt_merid	39 18	deg					Chalyb.			
+bookXII_sun_1595_pp363-373.md	302	1595-03-24				sun		center	alt_merid	39 19	deg					Volub.			
+bookXII_sun_1595_pp363-373.md	303	1595-03-24				sun		center	alt_merid	39 18½	deg					Mural.			
+bookXII_sun_1595_pp363-373.md	304	1595-03-24				sun		center	decl	5 11½	deg					Armill.			
+bookXII_sun_1595_pp363-373.md	305	1595-03-24				sun		center	decl	5 11	deg					Armill.			
+bookXII_sun_1595_pp363-373.md	314	1595-03-25				sun		center	alt_merid	39 40½	deg					Chalyb.			
+bookXII_sun_1595_pp363-373.md	315	1595-03-25				sun		center	alt_merid	39 40¼	deg					Volub.			
+bookXII_sun_1595_pp363-373.md	316	1595-03-25				sun		center	alt_merid	39 41⅓	deg					Mural.			
+bookXII_sun_1595_pp363-373.md	322	1595-03-25				sun		center	decl	5 34	deg					Armill.			
+bookXII_sun_1595_pp363-373.md	323	1595-03-25				sun		center	decl	5 33½	deg					Armill.			
+bookXII_sun_1595_pp363-373.md	332	1595-03-28				sun		center	alt_merid	40 47¾	deg					Chalyb.			
+bookXII_sun_1595_pp363-373.md	333	1595-03-28				sun		center	alt_merid	40 48	deg					Volub.			
+bookXII_sun_1595_pp363-373.md	334	1595-03-28				sun		center	alt_merid	40 49½	deg					Mural.			
+bookXII_sun_1595_pp363-373.md	335	1595-03-28				sun		center	decl	6 42	deg					Armill.			
+bookXII_sun_1595_pp363-373.md	336	1595-03-28				sun		center	decl	6 41⅔	deg					Armill.			
+bookXII_sun_1595_pp363-373.md	345	1595-03-29				sun		center	alt_merid	41 10⅔	deg					Chalyb.			
+bookXII_sun_1595_pp363-373.md	346	1595-03-29				sun		center	alt_merid	41 10⅚	deg					Volub.			
+bookXII_sun_1595_pp363-373.md	347	1595-03-29				sun		center	alt_merid	41 11½	deg					Mural.			
+bookXII_sun_1595_pp363-373.md	348	1595-03-29				sun		center	decl	7 4⅓	deg					Armill.			
+bookXII_sun_1595_pp363-373.md	349	1595-03-29				sun		center	decl	7 4⅔	deg					Armill.			
+bookXII_sun_1595_pp363-373.md	358	1595-03-30				sun		center	alt_merid	41 34	deg					Chalyb.			
+bookXII_sun_1595_pp363-373.md	359	1595-03-30				sun		center	alt_merid	41 33½	deg					Volub.			
+bookXII_sun_1595_pp363-373.md	360	1595-03-30				sun		center	alt_merid	41 34⅙	deg					Mural.			
+bookXII_sun_1595_pp363-373.md	361	1595-03-30				sun		center	decl	7 27⅓	deg					Armill.			
+bookXII_sun_1595_pp363-373.md	362	1595-03-30				sun		center	decl	7 27½	deg					Armill.			
+bookXII_sun_1595_pp363-373.md	371	1595-04-01				sun		center	alt_merid	42 17¾	deg					Chalyb.			
+bookXII_sun_1595_pp363-373.md	372	1595-04-01				sun		center	alt_merid	42 18⅙	deg					Volub.			
+bookXII_sun_1595_pp363-373.md	373	1595-04-01				sun		center	alt_merid	42 18⅚	deg					Mural.			
+bookXII_sun_1595_pp363-373.md	374	1595-04-01				sun		center	decl	8 11	deg					Armill.			
+bookXII_sun_1595_pp363-373.md	375	1595-04-01				sun		center	decl	8 11½	deg					Armill.			
+bookXII_sun_1595_pp363-373.md	384	1595-04-17				sun		center	alt_merid	47 48½	deg					Chalyb.			
+bookXII_sun_1595_pp363-373.md	385	1595-04-17				sun		center	alt_merid	47 48⅚	deg					Volub.			
+bookXII_sun_1595_pp363-373.md	386	1595-04-17				sun		center	alt_merid	47 50⅙	deg					Mural.			
+bookXII_sun_1595_pp363-373.md	387	1595-04-17				sun		center	decl	16 41⅓	deg					Armill.			printed 16 (checked scan) but alt gives ~13 45; likely error in 16 (13?)
+bookXII_sun_1595_pp363-373.md	388	1595-04-17				sun		center	decl	16 41⅔	deg					Armill.			printed 16 (checked scan) but alt gives ~13 45; likely error in 16 (13?)
+bookXII_sun_1595_pp363-373.md	414	1595-04-18				sun		center	azimuth	3 M. 7	deg	W							circa meridiem; azimuth at which the altitudes below were taken
+bookXII_sun_1595_pp363-373.md	419	1595-04-18				sun		center	alt	48 7 0	deg					Chalyb.			circa meridiem at azimuth W 3 7 (line 414)
+bookXII_sun_1595_pp363-373.md	420	1595-04-18				sun		center	alt	48 7 0	deg					Volub.			circa meridiem at azimuth W 3 7 (line 414)
+bookXII_sun_1595_pp363-373.md	421	1595-04-18				sun		center	decl	14 1¼	deg					Armill.			circa meridiem
+bookXII_sun_1595_pp363-373.md	422	1595-04-18				sun		center	decl	14 1¾	deg					Armill.			circa meridiem
+bookXII_sun_1595_pp363-373.md	431	1595-05-23				sun		center	alt_merid	56 15½	deg					Chalyb.			
+bookXII_sun_1595_pp363-373.md	432	1595-05-23				sun		center	alt_merid	56 14⅚	deg					Volub.			
+bookXII_sun_1595_pp363-373.md	433	1595-05-23				sun		center	decl	22 8½	deg					Armill.			
+bookXII_sun_1595_pp363-373.md	434	1595-05-23				sun		center	decl	22 9	deg					Armill.			
+bookXII_sun_1595_pp363-373.md	443	1595-05-25				sun		center	alt_merid	56 30⅓	deg					Chalyb.			
+bookXII_sun_1595_pp363-373.md	444	1595-05-25				sun		center	alt_merid	56 30⅔	deg					Volub.			
+bookXII_sun_1595_pp363-373.md	445	1595-05-25				sun		center	decl	22 23¾	deg					Armill.			
+bookXII_sun_1595_pp363-373.md	446	1595-05-25				sun		center	decl	22 24⅓	deg					Armill.			
+bookXII_sun_1595_pp363-373.md	455	1595-07-12				sun		center	alt_merid	54 31⅙	deg					Chalyb.			
+bookXII_sun_1595_pp363-373.md	456	1595-07-12				sun		center	alt_merid	54 31³⁄₅	deg					Volub.			
+bookXII_sun_1595_pp363-373.md	457	1595-07-12				sun		center	alt_merid	54 32	deg					Mural.			
+bookXII_sun_1595_pp363-373.md	463	1595-07-12				sun		center	decl	20 26	deg					Armill.			
+bookXII_sun_1595_pp363-373.md	464	1595-07-12				sun		center	decl	20 25½	deg					Armill.			
+bookXII_sun_1595_pp363-373.md	473	1595-07-22				sun		center	alt_merid	52 17 45	deg					Volub.			
+bookXII_sun_1595_pp363-373.md	474	1595-07-22				sun		center	alt_merid	52 17 20	deg					Chalyb.		melior	
+bookXII_sun_1595_pp363-373.md	475	1595-07-22				sun		center	decl	18 9	deg					Armill.	vno		
+bookXII_sun_1595_pp363-373.md	476	1595-07-22				sun		center	decl	18 9⅓	deg					Armill.	altero		
+bookXII_sun_1595_pp363-373.md	483	1595-07-23				sun		center	alt_merid	52 2 50	deg					Volub.			Volub. found faulty, prefer Chalyb. (line 488)
+bookXII_sun_1595_pp363-373.md	484	1595-07-23				sun		center	alt_merid	52 1 45	deg					Chalyb.			
+bookXII_sun_1595_pp363-373.md	485	1595-07-23				sun		center	decl	17 54	deg					Armill.	vno		
+bookXII_sun_1595_pp363-373.md	486	1595-07-23				sun		center	decl	17 54½	deg					Armill.	altero		
+bookXII_sun_1595_pp363-373.md	495	1595-08-02				sun		center	alt_merid	49 16	deg					Chalyb.			
+bookXII_sun_1595_pp363-373.md	496	1595-08-02				sun		center	alt_merid	49 14⅔	deg					Volub.			
+bookXII_sun_1595_pp363-373.md	500	1595-08-02				sun		center	decl	15 9	deg					Armill.		bis	bis printed beside value: read twice
+bookXII_sun_1595_pp363-373.md	501	1595-08-02				sun		center	decl	15 9½	deg					Armill.			
+bookXII_sun_1595_pp363-373.md	510	1595-08-11				sun		center	alt_merid	46 25⅙	deg					Chalyb.			
+bookXII_sun_1595_pp363-373.md	511	1595-08-11				sun		center	alt_merid	46 24½	deg					Volub.			
+bookXII_sun_1595_pp363-373.md	512	1595-08-11				sun		center	decl	12 16⅚	deg					Armill.			
+bookXII_sun_1595_pp363-373.md	513	1595-08-11				sun		center	decl	12 17	deg					Armill.			
+bookXII_sun_1595_pp363-373.md	522	1595-08-26				sun		center	alt_merid	41 5½	deg					Chalyb.			
+bookXII_sun_1595_pp363-373.md	523	1595-08-26				sun		center	alt_merid	41 5⅙	deg					Volub.			
+bookXII_sun_1595_pp363-373.md	524	1595-08-26				sun		center	decl	6 59½	deg					Armill.			
+bookXII_sun_1595_pp363-373.md	525	1595-08-26				sun		center	decl	6 59¼	deg					Armill.			
+bookXII_sun_1595_pp363-373.md	534	1595-08-30				sun		center	alt_merid	39 36	deg					Chalyb.			
+bookXII_sun_1595_pp363-373.md	535	1595-08-30				sun		center	alt_merid	39 35	deg					Volub.			
+bookXII_sun_1595_pp363-373.md	536	1595-08-30				sun		center	decl	5 28¼	deg					Armill.			
+bookXII_sun_1595_pp363-373.md	537	1595-08-30				sun		center	decl	5 28½	deg					Armill.			
+bookXII_sun_1595_pp363-373.md	548	1595-09-05				sun		center	alt_merid	37 17⅔	deg					Chalyb.			
+bookXII_sun_1595_pp363-373.md	549	1595-09-05				sun		center	alt_merid	37 17⅙	deg					Volub.			
+bookXII_sun_1595_pp363-373.md	550	1595-09-05				sun		center	decl	3 9⅚	deg					Armill.			
+bookXII_sun_1595_pp363-373.md	551	1595-09-05				sun		center	decl	3 10	deg					Armill.			
+bookXII_sun_1595_pp363-373.md	560	1595-09-09				sun		center	alt_merid	35 44½	deg					Chalyb.			
+bookXII_sun_1595_pp363-373.md	561	1595-09-09				sun		center	alt_merid	35 44¼	deg					Volub.			
+bookXII_sun_1595_pp363-373.md	562	1595-09-09				sun		center	decl	1 36	deg					Armill.			
+bookXII_sun_1595_pp363-373.md	563	1595-09-09				sun		center	decl	1 36⅓	deg					Armill.			
+bookXII_sun_1595_pp363-373.md	571	1595-09-14	11:32:10	11 32⅙	clock	sun		center	decl	0 18½	deg	S				Armill.	vno		M. printed beside first value (line 571), taken as Meridionalis for whole series
+bookXII_sun_1595_pp363-373.md	572	1595-09-14	11:32:10	11 32⅙	clock	sun		center	decl	0 19	deg	S				Armill.	altero		M. printed beside first value (line 571), taken as Meridionalis for whole series
+bookXII_sun_1595_pp363-373.md	573	1595-09-14	11:34	11 34	clock	sun		center	decl	0 19	deg	S				Armill.	vno		M. printed beside first value (line 571), taken as Meridionalis for whole series
+bookXII_sun_1595_pp363-373.md	574	1595-09-14	11:34	11 34	clock	sun		center	decl	0 19⅓	deg	S				Armill.	altero		M. printed beside first value (line 571), taken as Meridionalis for whole series
+bookXII_sun_1595_pp363-373.md	575	1595-09-14	11:47	11 47	clock	sun		center	decl	0 20⅓	deg	S				Armill.	vno		M. printed beside first value (line 571), taken as Meridionalis for whole series
+bookXII_sun_1595_pp363-373.md	576	1595-09-14	11:47	11 47	clock	sun		center	decl	0 20⅓	deg	S				Armill.	altero		M. printed beside first value (line 571), taken as Meridionalis for whole series
+bookXII_sun_1595_pp363-373.md	577	1595-09-14	11:49	11 49	clock	sun		center	decl	0 20¼	deg	S				Armill.			M. printed beside first value (line 571), taken as Meridionalis for whole series
+bookXII_sun_1595_pp363-373.md	578	1595-09-14	11:49	11 49	clock	sun		center	decl	0 20½	deg	S				Armill.			M. printed beside first value (line 571), taken as Meridionalis for whole series
+bookXII_sun_1595_pp363-373.md	579	1595-09-14	11:53:30	11 53½	clock	sun		center	decl	0 21	deg	S				Armill.			M. printed beside first value (line 571), taken as Meridionalis for whole series
+bookXII_sun_1595_pp363-373.md	580	1595-09-14	11:53:30	11 53½	clock	sun		center	decl	0 21	deg	S				Armill.			M. printed beside first value (line 571), taken as Meridionalis for whole series
+bookXII_sun_1595_pp363-373.md	581	1595-09-14	11:55:30	11 55½	clock	sun		center	decl	0 20⅚	deg	S				Armill.			M. printed beside first value (line 571), taken as Meridionalis for whole series
+bookXII_sun_1595_pp363-373.md	582	1595-09-14	11:55:30	11 55½	clock	sun		center	decl	0 21	deg	S				Armill.			M. printed beside first value (line 571), taken as Meridionalis for whole series
+bookXII_sun_1595_pp363-373.md	583	1595-09-14	11:57:30	11 57½	clock	sun		center	decl	0 21	deg	S				Armill.			M. printed beside first value (line 571), taken as Meridionalis for whole series
+bookXII_sun_1595_pp363-373.md	584	1595-09-14	11:57:30	11 57½	clock	sun		center	decl	0 21⅙	deg	S				Armill.			M. printed beside first value (line 571), taken as Meridionalis for whole series
+bookXII_sun_1595_pp363-373.md	586	1595-09-14	12:00	12 0	clock	sun		center	alt_merid	33 47 50	deg					Q. Chalyb.			
+bookXII_sun_1595_pp363-373.md	587	1595-09-14	12:00	12 0	clock	sun		center	alt_merid	33 48	deg					Volub.			
+bookXII_sun_1595_pp363-373.md	588	1595-09-14	12:00	12 0	clock	sun		center	alt_merid	33 49	deg					Mural.			
+bookXII_sun_1595_pp363-373.md	590	1595-09-14	12:00	12 0	clock	sun		center	other	0 21	deg	S				Armill.			decl at noon "ex armill." listed beside decl from altitude (0 17½, computed, excluded); likely summary of armillary readings, not a new reading
+bookXII_sun_1595_pp363-373.md	592	1595-09-14	12:06	12 6	clock	sun		center	decl	0 21¼	deg	S				Armill.			M. printed beside first value (line 571), taken as Meridionalis for whole series
+bookXII_sun_1595_pp363-373.md	593	1595-09-14	12:06	12 6	clock	sun		center	decl	0 21¹⁄₁₂	deg	S				Armill.			M. printed beside first value (line 571), taken as Meridionalis for whole series
+bookXII_sun_1595_pp363-373.md	594	1595-09-14	12:07:30	12 7½	clock	sun		center	decl	0 21½	deg	S				Armill.			M. printed beside first value (line 571), taken as Meridionalis for whole series
+bookXII_sun_1595_pp363-373.md	595	1595-09-14	12:07:30	12 7½	clock	sun		center	decl	0 21¼	deg	S				Armill.			M. printed beside first value (line 571), taken as Meridionalis for whole series
+bookXII_sun_1595_pp363-373.md	597	1595-09-14	12:10	12 10	clock	sun		center	decl	0 21½	deg	S				Armill.	vtroque		M. printed beside first value (line 571), taken as Meridionalis for whole series
+bookXII_sun_1595_pp363-373.md	598	1595-09-14	12:12	12 12	clock	sun		center	decl	0 21½	deg	S				Armill.			M. printed beside first value (line 571), taken as Meridionalis for whole series
+bookXII_sun_1595_pp363-373.md	599	1595-09-14	12:12	12 12	clock	sun		center	decl	0 21³⁄₅	deg	S				Armill.			M. printed beside first value (line 571), taken as Meridionalis for whole series
+bookXII_sun_1595_pp363-373.md	609	1595-09-15	11:37	11 37	clock	sun		center	decl	0 44½	deg					Armill.	vno		
+bookXII_sun_1595_pp363-373.md	610	1595-09-15	11:37	11 37	clock	sun		center	decl	0 44⅔	deg					Armill.			
+bookXII_sun_1595_pp363-373.md	611	1595-09-15	11:47	11 47	clock	sun		center	decl	0 44²⁄₅	deg					Armill.			
+bookXII_sun_1595_pp363-373.md	612	1595-09-15	11:47	11 47	clock	sun		center	decl	0 44	deg					Armill.			
+bookXII_sun_1595_pp363-373.md	613	1595-09-15	11:50	11 50	clock	sun		center	decl	0 44¼	deg					Armill.		bona	
+bookXII_sun_1595_pp363-373.md	614	1595-09-15	11:50	11 50	clock	sun		center	decl	0 44⅙	deg					Armill.		bona	
+bookXII_sun_1595_pp363-373.md	615	1595-09-15	11:56	11 56	clock	sun		center	decl	0 44½	deg					Armill.			
+bookXII_sun_1595_pp363-373.md	616	1595-09-15	11:56	11 56	clock	sun		center	decl	0 44	deg					Armill.			
+bookXII_sun_1595_pp363-373.md	618	1595-09-15				sun		center	alt_merid	33 23³⁄₅	deg					Chalyb.			
+bookXII_sun_1595_pp363-373.md	619	1595-09-15				sun		center	alt_merid	33 23⅓	deg					Volub.			
+bookXII_sun_1595_pp363-373.md	620	1595-09-15				sun		center	alt_merid	33 25	deg					Mural.			
+bookXII_sun_1595_pp363-373.md	621	1595-09-15	12:01	12 1	clock	sun		center	decl	0 45	deg					Armill.	vno		
+bookXII_sun_1595_pp363-373.md	622	1595-09-15	12:01	12 1	clock	sun		center	decl	0 45	deg					Armill.	altero	fere	
+bookXII_sun_1595_pp363-373.md	623	1595-09-15	12:03	12 3	clock	sun		center	decl	0 45	deg					Armill.			
+bookXII_sun_1595_pp363-373.md	624	1595-09-15	12:03	12 3	clock	sun		center	decl	0 44⅚	deg					Armill.			
+bookXII_sun_1595_pp363-373.md	625	1595-09-15	12:05:30	12 5½	clock	sun		center	decl	0 45	deg					Armill.	vtroque		
+bookXII_sun_1595_pp363-373.md	634	1595-09-16	11:47	11 47	clock	sun		center	decl	1 9	deg					Armill.	vno	melior	
+bookXII_sun_1595_pp363-373.md	635	1595-09-16	11:47	11 47	clock	sun		center	decl	1 8	deg					Armill.	altero		
+bookXII_sun_1595_pp363-373.md	636	1595-09-16	11:51	11 51	clock	sun		center	decl	1 9⅙	deg					Armill.			
+bookXII_sun_1595_pp363-373.md	637	1595-09-16	11:51	11 51	clock	sun		center	decl	1 8	deg					Armill.			
+bookXII_sun_1595_pp363-373.md	638	1595-09-16	11:53	11 53	clock	sun		center	decl	1 9⅙	deg					Armill.			
+bookXII_sun_1595_pp363-373.md	639	1595-09-16	11:53	11 53	clock	sun		center	decl	1 8	deg					Armill.			
+bookXII_sun_1595_pp363-373.md	640	1595-09-16	11:56	11 56	clock	sun		center	decl	1 9⅓	deg					Armill.			
+bookXII_sun_1595_pp363-373.md	641	1595-09-16	11:56	11 56	clock	sun		center	decl	1 8⅙	deg					Armill.			
+bookXII_sun_1595_pp363-373.md	648	1595-09-16	12:00	12ᴴ 0ᴹ	clock	sun		center	alt_merid	33 1¹⁄₁₂	deg					Chalyb.			
+bookXII_sun_1595_pp363-373.md	649	1595-09-16	12:00	12ᴴ 0ᴹ	clock	sun		center	alt_merid	33 1 0	deg					Volub.			
+bookXII_sun_1595_pp363-373.md	650	1595-09-16	12:00	12ᴴ 0ᴹ	clock	sun		center	alt_merid	33 1 30	deg					Mural.			
+bookXII_sun_1595_pp363-373.md	651	1595-09-16	12:08:10	12 8 10	clock	sun		center	decl	1 9½	deg					Armill.	vno		
+bookXII_sun_1595_pp363-373.md	652	1595-09-16	12:08:10	12 8 10	clock	sun		center	decl	1 8⅓	deg					Armill.	altero		
+bookXII_sun_1595_pp363-373.md	653	1595-09-16	12:11:10	12 11 10	clock	sun		center	decl	1 9½	deg					Armill.			
+bookXII_sun_1595_pp363-373.md	654	1595-09-16	12:11:10	12 11 10	clock	sun		center	decl	1 8½	deg					Armill.			
+bookXII_sun_1595_pp363-373.md	655	1595-09-16	12:13:50	12 13 50	clock	sun		center	decl	1 9⅚	deg					Armill.			
+bookXII_sun_1595_pp363-373.md	656	1595-09-16	12:13:50	12 13 50	clock	sun		center	decl	1 8½	deg					Armill.			
+bookXII_sun_1595_pp363-373.md	657	1595-09-16	12:18:30	12 18 30	clock	sun		center	decl	1 9⅔	deg					Armill.			
+bookXII_sun_1595_pp363-373.md	658	1595-09-16	12:18:30	12 18 30	clock	sun		center	decl	1 8½	deg					Armill.			
+bookXII_sun_1595_pp363-373.md	667	1595-09-20				sun		center	alt_merid	31 22¼	deg					Chalyb.			
+bookXII_sun_1595_pp363-373.md	668	1595-09-20				sun		center	alt_merid	31 22⅔	deg					Volub.			
+bookXII_sun_1595_pp363-373.md	669	1595-09-20				sun		center	decl	2 42½	deg					Armill.			
+bookXII_sun_1595_pp363-373.md	670	1595-09-20				sun		center	decl	2 43	deg					Armill.			
+bookXII_sun_1595_pp363-373.md	678	1595-09-21	11:54:40	11 54⅔	clock	sun		center	decl	3 3½	deg					Armill.	vno		
+bookXII_sun_1595_pp363-373.md	679	1595-09-21	11:54:40	11 54⅔	clock	sun		center	decl	3 4	deg					Armill.	altero		
+bookXII_sun_1595_pp363-373.md	685	1595-09-21	11:56:40	11 56⅔	clock	sun		center	decl	3 4⅔	deg					Armill.			
+bookXII_sun_1595_pp363-373.md	687	1595-09-21	11:56:40	11 56⅔	clock	sun		center	decl	3 5	deg					Armill.		melior	melior printed (line 686) between 3 4⅔ and 3 5, nearer 3 5; may refer to either
+bookXII_sun_1595_pp363-373.md	688	1595-09-21	11:58	11 58	clock	sun		center	decl	3 5¼	deg					Armill.			
+bookXII_sun_1595_pp363-373.md	689	1595-09-21	11:58	11 58	clock	sun		center	decl	3 5½	deg					Armill.			
+bookXII_sun_1595_pp363-373.md	691	1595-09-21				sun		center	alt_merid	31 3⅓	deg					Chalyb.			
+bookXII_sun_1595_pp363-373.md	692	1595-09-21				sun		center	alt_merid	31 3³⁄₅	deg					Volub.			
+bookXII_sun_1595_pp363-373.md	693	1595-09-21	12:00	12 0	clock	sun		center	decl	3 5½	deg					Armill.			Fuit tunc in ipso Meridie Declin.; time from 12 0 row (line 690)
+bookXII_sun_1595_pp363-373.md	694	1595-09-21	12:00	12 0	clock	sun		center	decl	3 6	deg					Armill.			Fuit tunc in ipso Meridie Declin.; time from 12 0 row (line 690)
+bookXII_sun_1595_pp363-373.md	696	1595-09-21	12:04:30	12 4½	clock	sun		center	decl	3 6	deg					Armill.	vtroque		
+bookXII_sun_1595_pp363-373.md	697	1595-09-21	12:10:30	12 10½	clock	sun		center	decl	3 6	deg					Armill.			
+bookXII_sun_1595_pp363-373.md	698	1595-09-21	12:10:30	12 10½	clock	sun		center	decl	3 6¼	deg					Armill.			
+bookXII_sun_1595_pp363-373.md	708	1595-09-23	12:57	Minuto 57 vltra 12ᴴ	clock	sun		center	hour_angle	14 M. 15	deg	W				Armill.			clock set to 12h57m at this hour angle
+bookXII_sun_1595_pp363-373.md	710	1595-09-23	13:03	horam 1 M. 3	approx	sun		center	other	1 M. 3	time								estimated middle of maximum eclipse (circa, by eye)
+bookXII_sun_1595_pp363-373.md	712	1595-09-23	13:49	H. 1 M. 49	clock	sun		center	other	1 M. 49	time								end of eclipse; or at most 1 M. 50
+bookXII_sun_1595_pp363-373.md	718	1595-09-23	12:59	H. 12 M. 59	clock	sun		center	other	H. 12 M. 59	time								time of eclipse phase drawing (figure)
+bookXII_sun_1595_pp363-373.md	720	1595-09-23	13:02:30	H. 1 M. 2½	clock	sun		center	other	H. 1 M. 2½	time								time of eclipse phase drawing (figure)
+bookXII_sun_1595_pp363-373.md	724	1595-09-23	13:05	H. 1 M. 5	clock	sun		center	other	H. 1 M. 5	time								time of eclipse phase drawing (figure)
+bookXII_sun_1595_pp363-373.md	726	1595-09-23	13:09	H. 1 M. 9	clock	sun		center	other	H. 1 M. 9	time								time of eclipse phase drawing (figure)
+bookXII_sun_1595_pp363-373.md	732	1595-09-23	13:12:10	H.1M.12⅙	clock	sun		center	hour_angle	18.22½	deg	W				Armill.			with eclipse phase drawing; 18.22½ = 18 deg 22½ min
+bookXII_sun_1595_pp363-373.md	733	1595-09-23	13:16:20	H. 1 M. 16⅓	clock	sun		center	hour_angle	19°17'	deg	W				Armill.			with eclipse phase drawing
+bookXII_sun_1595_pp363-373.md	734	1595-09-23	13:21:20	H. 1 M. 21⅓	clock	sun		center	hour_angle	20°32'	deg	W				Armill.			with eclipse phase drawing
+bookXII_sun_1595_pp363-373.md	735	1595-09-23	13:26	H. 1 M. 26	clock	sun		center	hour_angle	21°38'	deg	W				Armill.			with eclipse phase drawing
+bookXII_sun_1595_pp363-373.md	741	1595-09-23	13:29:50	H. 1 M. 29⅚	clock	sun		center	hour_angle	22°36'	deg	W				Armill.			with eclipse phase drawing
+bookXII_sun_1595_pp363-373.md	742	1595-09-23	13:33:10	H. 1 M. 33⅙	clock	sun		center	hour_angle	23°44'	deg	W				Armill.			with eclipse phase drawing
+bookXII_sun_1595_pp363-373.md	743	1595-09-23	13:39:50	H. 1 M. 39⅚	clock	sun		center	hour_angle	25° 2'	deg	W				Armill.			with eclipse phase drawing
+bookXII_sun_1595_pp363-373.md	748	1595-09-23	13:49:20	H. 1 M. 49⅓	clock	sun		center	other	H. 1 M. 49⅓	time								Sun seen wholly round through clouds (end of eclipse)
+bookXII_sun_1595_pp363-373.md	750	1595-09-23	13:49:40	H. 1 M. 49⅔	clock	sun		center	other	H. 1 M. 49⅔	time								Sun fully recovered roundness (end of eclipse)
+bookXII_sun_1595_pp363-373.md	752	1595-09-23	13:58:20	H. 1 M. 58⅓	clock	sun		center	hour_angle	29 35	deg	W				Armill.			
+bookXII_sun_1595_pp363-373.md	758	1595-09-23	14:20	H. 2 M. 20	clock	sun		center	hour_angle	35 0	deg	W				Armill.			for correcting the clock
+bookXII_sun_1595_pp363-373.md	768	1595-09-23	12:08	H. 12 M. 8	corr	sun		upper	other	3	min								Viborg; clock(compass) 12:00 exacte; Moon had entered upper limb ~3 (or 2½) minutes (eclipse magnitude)
+bookXII_sun_1595_pp363-373.md	770	1595-09-23	12:37	H. 12 M. 37	corr	sun		center	other	H. 12 M. 37	time								Viborg; clock(compass) 12:30 (H. 12½); a little more than 1/5 of Sun covered
+bookXII_sun_1595_pp363-373.md	772	1595-09-23	12:46	H. 12 M. 46	corr	sun		center	other	H. 12 M. 46	time								Viborg; clock(compass) 12:40; somewhat more than 1/4 of Sun eclipsed
+bookXII_sun_1595_pp363-373.md	774	1595-09-23	12:51	H. 12 M. 51	corr	sun		center	other	H. 12 M. 51	time								Viborg; clock(compass) 12:45; about 1/3 of Sun eclipsed, barely
+bookXII_sun_1595_pp363-373.md	776	1595-09-23				sun		center	other	4	digit								Viborg; maximum eclipse (between 12:46 and 12:51 corr.) could hardly exceed 4 digits
+bookXII_sun_1595_pp363-373.md	778	1595-09-23	13:15	H. 1¼	corr	sun		center	other	H. 1¼	time								Viborg; clock(compass) 13:10 (H. 1⅙); about 1/6 (1/6-1/7) still obscured, Moon egressing
+bookXII_sun_1595_pp363-373.md	786	1595-09-23	13:25	H. 1 M. 25	corr	sun		center	other	H. 1 M. 25	time								Viborg; clock(compass) 13:20 (H. 1⅓); very small portion (~1 minute) still obscured
+bookXII_sun_1595_pp363-373.md	788	1595-09-23	13:30	H. 1 M. 30	corr	sun		center	other	H. 1 M. 30	time								Viborg; clock(compass) 13:25; no trace of eclipse left (end put at 13:28 corr., adopted, not tabulated)
+bookXII_sun_1595_pp363-373.md	794	1595-09-23				sun		center	alt_merid	38¹⁄₁₂	deg					Quadrans			Strasbourg; per Quadrantem; 38 1/12 deg
+bookXII_sun_1595_pp363-373.md	794	1595-09-23				sun		center	other	48½	deg								Strasbourg; pole elevation (latitude) circiter 48½ from solstices, small quadrant
+bookXII_sun_1595_pp363-373.md	800	1595-09-23				sun		center	hour_angle	0° 30'	deg	W							Strasbourg; with eclipse phase drawing; no time given
+bookXII_sun_1595_pp363-373.md	801	1595-09-23				sun		center	hour_angle	2° 0'	deg	W							Strasbourg; with eclipse phase drawing; no time given
+bookXII_sun_1595_pp363-373.md	802	1595-09-23				sun		center	hour_angle	3½	deg	W							Strasbourg; with eclipse phase drawing; no time given
+bookXII_sun_1595_pp363-373.md	803	1595-09-23				sun		center	hour_angle	6½	deg	W							Strasbourg; with eclipse phase drawing; no time given
+bookXII_sun_1595_pp363-373.md	809	1595-09-23				sun		center	hour_angle	9° 0'	deg	W							Strasbourg; with eclipse phase drawing; no time given
+bookXII_sun_1595_pp363-373.md	810	1595-09-23				sun		center	hour_angle	10⅓°	deg	W							Strasbourg; with eclipse phase drawing; no time given
+bookXII_sun_1595_pp363-373.md	811	1595-09-23				sun		center	hour_angle	12° 0'	deg	W							Strasbourg; with eclipse phase drawing; no time given
+bookXII_sun_1595_pp363-373.md	812	1595-09-23				sun		center	hour_angle	14° 0'	deg	W							Strasbourg; with eclipse phase drawing; no time given
+bookXII_sun_1595_pp363-373.md	802	1595-09-23				sun		center	alt	37⅔	deg								Strasbourg; at hour angle W 3½
+bookXII_sun_1595_pp363-373.md	809	1595-09-23				sun		center	alt	37	deg								Strasbourg; at hour angle W 9 0
+bookXII_sun_1595_pp363-373.md	814	1595-09-23	13:00	ipſa hora prima	clock	sun		center	other	hora prima	time								Strasbourg; Sun free of shadow (end of eclipse)
+bookXII_sun_1595_pp363-373.md	864	1595-09-30				sun		center	alt_merid	27 34¾	deg					Chalyb.			
+bookXII_sun_1595_pp363-373.md	865	1595-09-30				sun		center	alt_merid	27 34¾	deg					Volub.			
+bookXII_sun_1595_pp363-373.md	866	1595-09-30				sun		center	decl	6 32⅓	deg					Armill.			
+bookXII_sun_1595_pp363-373.md	867	1595-09-30				sun		center	decl	6 32⅙	deg					Armill.			
+bookXII_sun_1595_pp363-373.md	876	1595-10-03				sun		center	alt_merid	26 26⅓	deg					Chalyb.			
+bookXII_sun_1595_pp363-373.md	877	1595-10-03				sun		center	alt_merid	26 26⅔	deg					Volub.			
+bookXII_sun_1595_pp363-373.md	878	1595-10-03				sun		center	decl	7 40½	deg					Armill.	vtroque		vtroque printed in a separate table row below (line 882)
+bookXII_sun_1595_pp363-373.md	891	1595-10-04				sun		center	alt_merid	26 4⅙	deg					Chalyb.			
+bookXII_sun_1595_pp363-373.md	892	1595-10-04				sun		center	alt_merid	26 3¾	deg					Volub.			
+bookXII_sun_1595_pp363-373.md	898	1595-10-04				sun		center	decl	8 3¼	deg					Armill.			
+bookXII_sun_1595_pp363-373.md	899	1595-10-04				sun		center	decl	8 3⅔	deg					Armill.			
+bookXII_sun_1595_pp363-373.md	908	1595-10-13				sun		center	alt_merid	22 47½	deg					Chalyb.			
+bookXII_sun_1595_pp363-373.md	909	1595-10-13				sun		center	alt_merid	22 48	deg					Volub.			
+bookXII_sun_1595_pp363-373.md	916	1595-10-16				sun		center	alt_merid	21 44	deg					Chalyb.			
+bookXII_sun_1595_pp363-373.md	917	1595-10-16				sun		center	alt_merid	21 45	deg					Volub.		melior	
+bookXII_sun_1595_pp363-373.md	918	1595-10-16				sun		center	decl	12 19¾	deg					Armill.			
+bookXII_sun_1595_pp363-373.md	919	1595-10-16				sun		center	decl	12 19¼	deg					Armill.			
+bookXII_sun_1595_pp363-373.md	934	1595-10-20				sun		center	alt_merid	20 23⅔	deg					Chalyb.			
+bookXII_sun_1595_pp363-373.md	935	1595-10-20				sun		center	alt_merid	20 23⅚	deg					Volub.			
+bookXII_sun_1595_pp363-373.md	936	1595-10-20				sun		center	decl	13 41⅚	deg					Armill.			
+bookXII_sun_1595_pp363-373.md	937	1595-10-20				sun		center	decl	13 42	deg					Armill.			
+bookXII_sun_1595_pp363-373.md	946	1595-10-21				sun		center	alt_merid	20 4	deg					Chalyb.			
+bookXII_sun_1595_pp363-373.md	947	1595-10-21				sun		center	alt_merid	20 3⅚	deg					Volub.			
+bookXII_sun_1595_pp363-373.md	948	1595-10-21				sun		center	decl	14 1	deg					Armill.			
+bookXII_sun_1595_pp363-373.md	949	1595-10-21				sun		center	decl	14 1½	deg					Armill.			
+bookXII_sun_1595_pp363-373.md	958	1595-10-24				sun		center	alt_merid	19 5¾	deg					Chalyb.			
+bookXII_sun_1595_pp363-373.md	959	1595-10-24				sun		center	alt_merid	19 6	deg					Volub.		fere	
+bookXII_sun_1595_pp363-373.md	960	1595-10-24				sun		center	decl	14 59	deg					Armill.			
+bookXII_sun_1595_pp363-373.md	961	1595-10-24				sun		center	decl	14 59⅓	deg					Armill.			
+bookXII_sun_1595_pp363-373.md	978	1595-10-27				sun		center	alt_merid	18 11⅔	deg					Chalyb.			
+bookXII_sun_1595_pp363-373.md	979	1595-10-27				sun		center	alt_merid	18 10⅚	deg					Volub.			
+bookXII_sun_1595_pp363-373.md	980	1595-10-27				sun		center	decl	15 54	deg					Armill.			
+bookXII_sun_1595_pp363-373.md	981	1595-10-27				sun		center	decl	15 54⅚	deg					Armill.			
+bookXII_sun_1595_pp363-373.md	990	1595-10-29				sun		center	alt_merid	17 31⅙	deg					Chalyb.			
+bookXII_sun_1595_pp363-373.md	991	1595-10-29				sun		center	alt_merid	17 35	deg					Volub.			
+bookXII_sun_1595_pp363-373.md	992	1595-10-29				sun		center	decl	16 30½	deg					Armill.			
+bookXII_sun_1595_pp363-373.md	993	1595-10-29				sun		center	decl	16 31	deg					Armill.			
+bookXII_sun_1595_pp363-373.md	1000	1595-10-30				sun		center	alt_merid	17 18¼	deg					Chalyb.			
+bookXII_sun_1595_pp363-373.md	1001	1595-10-30				sun		center	alt_merid	17 20	deg					Volub.		dubia	dubia printed in separate row below (line 1005)
+bookXII_sun_1595_pp363-373.md	1009	1595-10-30				sun		center	decl	16 48⅓	deg					Armill.			
+bookXII_sun_1595_pp363-373.md	1010	1595-10-30				sun		center	decl	16 48	deg					Armill.			
+bookXII_sun_1595_pp363-373.md	1019	1595-11-03				sun		center	alt_merid	16 11 25	deg					Chalyb.			
+bookXII_sun_1595_pp363-373.md	1020	1595-11-03				sun		center	alt_merid	16 11½	deg					Volub.			
+bookXII_sun_1595_pp363-373.md	1021	1595-11-03				sun		center	decl	17 55	deg	S				Armill.			
+bookXII_sun_1595_pp363-373.md	1022	1595-11-03				sun		center	decl	17 54⅚	deg	S				Armill.			
+bookXII_sun_1595_pp363-373.md	1031	1595-11-08				sun		center	alt_merid	14 55	deg					Chalyb.			
+bookXII_sun_1595_pp363-373.md	1032	1595-11-08				sun		center	alt_merid	14 54⅚	deg					Volub.			
+bookXII_sun_1595_pp363-373.md	1033	1595-11-08				sun		center	decl	19 11	deg					Armill.			
+bookXII_sun_1595_pp363-373.md	1034	1595-11-08				sun		center	decl	19 10⅚	deg					Armill.			
+bookXII_sun_1595_pp363-373.md	1043	1595-11-10				sun		center	alt_merid	14 26¾	deg					Chalyb.			
+bookXII_sun_1595_pp363-373.md	1044	1595-11-10				sun		center	alt_merid	14 27¼	deg					Volub.			
+bookXII_sun_1595_pp363-373.md	1045	1595-11-10				sun		center	decl	19 38	deg					Armill.			
+bookXII_sun_1595_pp363-373.md	1046	1595-11-10				sun		center	decl	19 38½	deg					Armill.			
+bookXII_sun_1595_pp363-373.md	1055	1595-11-13				sun		center	alt_merid	13 47¾	deg					Chalyb.			
+bookXII_sun_1595_pp363-373.md	1056	1595-11-13				sun		center	alt_merid	13 47⅙	deg					Volub.			
+bookXII_sun_1595_pp363-373.md	1062	1595-11-13				sun		center	decl	20 18½	deg					Armill.			
+bookXII_sun_1595_pp363-373.md	1063	1595-11-13				sun		center	decl	20 18⅚	deg					Armill.			
+bookXII_sun_1595_pp363-373.md	1072	1595-11-16				sun		center	alt_merid	13 12⅙	deg					Chalyb.			
+bookXII_sun_1595_pp363-373.md	1073	1595-11-16				sun		center	alt_merid	13 12⅙	deg					Volub.			
+bookXII_sun_1595_pp363-373.md	1074	1595-11-16				sun		center	decl	20 53¼	deg					Armill.			
+bookXII_sun_1595_pp363-373.md	1075	1595-11-16				sun		center	decl	20 53⅔	deg					Armill.			
+bookXII_sun_1595_pp363-373.md	1084	1595-11-21				sun		center	alt_merid	12 20 5	deg					Chalyb.			
+bookXII_sun_1595_pp363-373.md	1085	1595-11-21				sun		center	alt_merid	12 20 15	deg					Volub.			
+bookXII_sun_1595_pp363-373.md	1094	1595-11-22				sun		center	alt_merid	12 11⅓	deg					Chalyb.			
+bookXII_sun_1595_pp363-373.md	1095	1595-11-22				sun		center	alt_merid	12 11⅔	deg					Volub.			
+bookXII_sun_1595_pp363-373.md	1096	1595-11-22				sun		center	decl	21 55½	deg					Armill.			
+bookXII_sun_1595_pp363-373.md	1097	1595-11-22				sun		center	decl	21 55¼	deg					Armill.			
+bookXII_sun_1595_pp363-373.md	1106	1595-11-26				sun		center	alt_merid	11 38⅔	deg					Chalyb.			
+bookXII_sun_1595_pp363-373.md	1107	1595-11-26				sun		center	alt_merid	11 39	deg					Volub.			
+bookXII_sun_1595_pp363-373.md	1108	1595-11-26				sun		center	decl	22 27¾	deg					Armill.			
+bookXII_sun_1595_pp363-373.md	1109	1595-11-26				sun		center	decl	22 27½	deg					Armill.			
+bookXII_sun_1595_pp363-373.md	1118	1595-12-04				sun		center	alt_merid	10 54¾	deg					Chalyb.			
+bookXII_sun_1595_pp363-373.md	1119	1595-12-04				sun		center	alt_merid	10 54⅚	deg					Volub.			
+bookXII_sun_1595_pp363-373.md	1120	1595-12-04				sun		center	decl	23 11	deg					Armill.			
+bookXII_sun_1595_pp363-373.md	1121	1595-12-04				sun		center	decl	23 11¼	deg					Armill.			

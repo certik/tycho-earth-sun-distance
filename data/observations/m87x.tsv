@@ -1,0 +1,957 @@
+file	line	date	time	time_raw	time_kind	body	name	point	quantity	value_raw	unit	dir	ref_body	ref_name	ref_point	instrument	pinnule	remark	note
+bookXI_sun_moon_1587_supplement.md	15	1587-01-10	12:03:30	minuta 3½ a meridie elapſa	clock	sun		center	azimuth	Azimuto vno	deg	W							[unsupported: value printed as a Latin word ('in Azimuto vno' = one degree), not a number; an adapter would be needed]; 'cum Solis medium per pinnacidia quadrantis videretur in Azimuto vno verſus occaſum, monſtrauit horologium minuta 3½ a meridie elapſa' (l.15): centre ('Solis medium'), W ('verſus occaſum'); noon not clear ('non fuerit in ipſo meridie ſerenum')
+bookXI_sun_moon_1587_supplement.md	25	1587-01-11	07:22:45	7 22 45	clock	mars		center	hour_angle	49 2½	deg	W							column '♂ occid.'; 'propter tempus ad Solem in Meridie applicandum' (l.21)
+bookXI_sun_moon_1587_supplement.md	25	1587-01-11	07:22:45	7 22 45	clock	star	Arctur.	center	hour_angle	24 4¾	deg	W							column 'Arctur. occ.'; 'propter tempus ad Solem in Meridie applicandum' (l.21)
+bookXI_sun_moon_1587_supplement.md	25	1587-01-11	07:22:45	7 22 45	clock	mars		center	alt	23⅓	deg								'propter tempus ad Solem in Meridie applicandum' (l.21)
+bookXI_sun_moon_1587_supplement.md	26	1587-01-11	07:24:22	7 24 22	clock	mars		center	hour_angle	49 27	deg	W							column '♂ occid.'; 'propter tempus ad Solem in Meridie applicandum' (l.21)
+bookXI_sun_moon_1587_supplement.md	26	1587-01-11	07:24:22	7 24 22	clock	star	Arctur.	center	hour_angle	24 30	deg	W							column 'Arctur. occ.'; 'propter tempus ad Solem in Meridie applicandum' (l.21)
+bookXI_sun_moon_1587_supplement.md	26	1587-01-11	07:24:22	7 24 22	clock	mars		center	alt	23	deg								'propter tempus ad Solem in Meridie applicandum' (l.21)
+bookXI_sun_moon_1587_supplement.md	27	1587-01-11	07:28:34	7 28 34	clock	mars		center	hour_angle	50 29⅚	deg	W							column '♂ occid.'; 'propter tempus ad Solem in Meridie applicandum' (l.21)
+bookXI_sun_moon_1587_supplement.md	27	1587-01-11	07:28:34	7 28 34	clock	star	Arctur.	center	hour_angle	25 33½	deg	W							column 'Arctur. occ.'; 'propter tempus ad Solem in Meridie applicandum' (l.21)
+bookXI_sun_moon_1587_supplement.md	27	1587-01-11	07:28:34	7 28 34	clock	mars		center	alt	22½	deg								'propter tempus ad Solem in Meridie applicandum' (l.21)
+bookXI_sun_moon_1587_supplement.md	28	1587-01-11	07:30:52	7 30 52	clock	mars		center	hour_angle	51 3⅙	deg	W							column '♂ occid.'; 'propter tempus ad Solem in Meridie applicandum' (l.21)
+bookXI_sun_moon_1587_supplement.md	28	1587-01-11	07:30:52	7 30 52	clock	star	Arctur.	center	hour_angle	26 8	deg	W							column 'Arctur. occ.'; 'propter tempus ad Solem in Meridie applicandum' (l.21)
+bookXI_sun_moon_1587_supplement.md	28	1587-01-11	07:30:52	7 30 52	clock	mars		center	alt	22	deg								'propter tempus ad Solem in Meridie applicandum' (l.21)
+bookXI_sun_moon_1587_supplement.md	29	1587-01-11	07:32:46	7 32 46	clock	mars		center	hour_angle	51 30	deg	W							column '♂ occid.'; 'propter tempus ad Solem in Meridie applicandum' (l.21)
+bookXI_sun_moon_1587_supplement.md	29	1587-01-11	07:32:46	7 32 46	clock	star	Arctur.	center	hour_angle	26 34	deg	W							column 'Arctur. occ.'; 'propter tempus ad Solem in Meridie applicandum' (l.21)
+bookXI_sun_moon_1587_supplement.md	29	1587-01-11	07:32:46	7 32 46	clock	mars		center	alt	21⅔	deg								'propter tempus ad Solem in Meridie applicandum' (l.21)
+bookXI_sun_moon_1587_supplement.md	30	1587-01-11	07:34:10	7 34 10	clock	mars		center	hour_angle	51 51	deg	W							column '♂ occid.'; 'propter tempus ad Solem in Meridie applicandum' (l.21)
+bookXI_sun_moon_1587_supplement.md	30	1587-01-11	07:34:10	7 34 10	clock	star	Arctur.	center	hour_angle	26 55½	deg	W							column 'Arctur. occ.'; 'propter tempus ad Solem in Meridie applicandum' (l.21)
+bookXI_sun_moon_1587_supplement.md	30	1587-01-11	07:34:10	7 34 10	clock	mars		center	alt	21½	deg								'propter tempus ad Solem in Meridie applicandum' (l.21)
+bookXI_sun_moon_1587_supplement.md	36	1587-01-11	07:35:50	7 35 50	clock	star	Arcturus	center	hour_angle	27 19	deg	W							column 'Arcturus occ.'; 'propter tempus ad Solem in Meridie applicandum' (l.21)
+bookXI_sun_moon_1587_supplement.md	37	1587-01-11	07:36:50	7 36 50	clock	star	Arcturus	center	hour_angle	27 34¼	deg	W							column 'Arcturus occ.'; 'propter tempus ad Solem in Meridie applicandum' (l.21)
+bookXI_sun_moon_1587_supplement.md	38	1587-01-11	07:37:42	7 37 42	clock	star	Arcturus	center	hour_angle	27 46½	deg	W							column 'Arcturus occ.'; 'propter tempus ad Solem in Meridie applicandum' (l.21)
+bookXI_sun_moon_1587_supplement.md	39	1587-01-11	07:38:31	7 38 31	clock	star	Arcturus	center	hour_angle	27 59	deg	W							column 'Arcturus occ.'; 'propter tempus ad Solem in Meridie applicandum' (l.21)
+bookXI_sun_moon_1587_supplement.md	45	1587-01-11	07:39:55	7 39 55	clock	star	Arcturus	center	hour_angle	28 18¼	deg	W							column 'Arcturus occ.'; 'propter tempus ad Solem in Meridie applicandum' (l.21)
+bookXI_sun_moon_1587_supplement.md	46	1587-01-11	07:40:58	7 40 58	clock	star	Arcturus	center	hour_angle	28 33⅙	deg	W							column 'Arcturus occ.'; 'propter tempus ad Solem in Meridie applicandum' (l.21)
+bookXI_sun_moon_1587_supplement.md	47	1587-01-11	07:41:49	7 41 49	clock	star	Arcturus	center	hour_angle	28 45⅓	deg	W							column 'Arcturus occ.'; 'propter tempus ad Solem in Meridie applicandum' (l.21)
+bookXI_sun_moon_1587_supplement.md	48	1587-01-11	07:42:41	7 42 41	clock	star	Arcturus	center	hour_angle	28 59	deg	W							column 'Arcturus occ.'; 'propter tempus ad Solem in Meridie applicandum' (l.21)
+bookXI_sun_moon_1587_supplement.md	49	1587-01-11	07:43:45	7 43 45	clock	star	Arcturus	center	hour_angle	29 15	deg	W							column 'Arcturus occ.'; 'propter tempus ad Solem in Meridie applicandum' (l.21)
+bookXI_sun_moon_1587_supplement.md	50	1587-01-11	07:45:03	7 45 3	clock	star	Arcturus	center	hour_angle	29 34½	deg	W							column 'Arcturus occ.'; 'propter tempus ad Solem in Meridie applicandum' (l.21)
+bookXI_sun_moon_1587_supplement.md	51	1587-01-11	07:46:21	7 46 21	clock	star	Arcturus	center	hour_angle	29 54¾	deg	W							column 'Arcturus occ.'; 'propter tempus ad Solem in Meridie applicandum' (l.21)
+bookXI_sun_moon_1587_supplement.md	65	1587-01-06	14:55	2ᴴ 55'	clock	venus		center	transit_time	2ᴴ 55'	time								'Tranſiuit ♀ per Merid.'
+bookXI_sun_moon_1587_supplement.md	65	1587-01-06	14:55	2ᴴ 55'	clock	venus		center	alt_merid	27 35	deg					Quad. Volubil.		fere	
+bookXI_sun_moon_1587_supplement.md	69	1587-01-06	14:58:50	2 58⅚	clock	venus		center	azimuth	1 37	deg	W							'Azimut ♀ occ.'
+bookXI_sun_moon_1587_supplement.md	70	1587-01-06	14:58:50	2 58⅚	approx	venus		center	alt	27 33	deg								time of l.69 (row above)
+bookXI_sun_moon_1587_supplement.md	76	1587-01-06	15:02:30	3 2½	clock	sun		center	distance	44 36⅓	deg		venus		center	Sextant.			[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; 'Obſeruabatur ♀ a centro ☉' (l.72)
+bookXI_sun_moon_1587_supplement.md	76	1587-01-06	15:02:30	3 2½	clock	sun		center	alt	4 0	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	77	1587-01-06	15:05:30	3 5½	clock	sun		center	distance	44 37	deg		venus		center	Sextant.			[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; 'Obſeruabatur ♀ a centro ☉' (l.72)
+bookXI_sun_moon_1587_supplement.md	77	1587-01-06	15:05:30	3 5½	clock	sun		center	alt	3 45	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	78	1587-01-06	15:08	3 8	clock	sun		center	distance	44 37¼	deg		venus		center	Sextant.			[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; 'Obſeruabatur ♀ a centro ☉' (l.72)
+bookXI_sun_moon_1587_supplement.md	78	1587-01-06	15:08	3 8	clock	sun		center	alt	3 30	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	79	1587-01-06	15:10	3 10	clock	sun		center	distance	44 36	deg		venus		center	Sextant.			[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; 'Obſeruabatur ♀ a centro ☉' (l.72)
+bookXI_sun_moon_1587_supplement.md	79	1587-01-06	15:10	3 10	clock	sun		center	alt	3 15	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	80	1587-01-06	15:12	3 12	clock	sun		center	distance	44 37	deg		venus		center	Sextant.			[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; 'Obſeruabatur ♀ a centro ☉' (l.72); 'In duabus vltimis obſeruationibus accipiebatur per æſtimationem & viſum centrum ☉' (l.83)
+bookXI_sun_moon_1587_supplement.md	80	1587-01-06	15:12	3 12	clock	sun		center	alt	3 0	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	81	1587-01-06	15:15	3 15	clock	sun		center	distance	44 37½	deg		venus		center	Sextant.			[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; 'Obſeruabatur ♀ a centro ☉' (l.72); 'In duabus vltimis obſeruationibus accipiebatur per æſtimationem & viſum centrum ☉' (l.83)
+bookXI_sun_moon_1587_supplement.md	81	1587-01-06	15:15	3 15	clock	sun		center	alt	2 50	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	87	1587-01-06	15:16:30	3 16½	clock	sun		west	distance	44 51¼	deg		venus		center				[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; '♀ ab occid. limbo ☉'
+bookXI_sun_moon_1587_supplement.md	87	1587-01-06	15:16:30	3 16½	clock	sun		center	alt	2 40	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	88	1587-01-06	15:18	3 18	clock	sun		east	distance	44 18¾	deg		venus		center				[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; '♀ ab orient. limbo ☉'
+bookXI_sun_moon_1587_supplement.md	88	1587-01-06	15:18	3 18	clock	sun		center	alt	2 30	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	89	1587-01-06	15:20:30	3 20½	clock	sun		west	distance	44 50	deg		venus		center				[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; '♀ ab occ. limb. ☉'
+bookXI_sun_moon_1587_supplement.md	89	1587-01-06	15:20:30	3 20½	clock	sun		center	alt	2 15	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	90	1587-01-06	15:22:20	3 22⅓	clock	sun		east	distance	44 17¼	deg		venus		center				[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; '♀ ab orient. limb. ☉'
+bookXI_sun_moon_1587_supplement.md	90	1587-01-06	15:22:20	3 22⅓	clock	sun		center	alt	2 5	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	98	1587-01-06	15:41:24	3 41 24	clock	venus		center	azimuth	13 42	deg	W							'♀ Azim. occ.'
+bookXI_sun_moon_1587_supplement.md	98	1587-01-06	15:41:24	3 41 24	clock	venus		center	alt	26 49	deg								
+bookXI_sun_moon_1587_supplement.md	99	1587-01-06	16:34	4 34	clock	venus		center	distance	45 22	deg		saturn		center	Sext.			'♀ a ♄' (l.99), 'per Sext.' (l.100)
+bookXI_sun_moon_1587_supplement.md	99	1587-01-06	16:34	4 34	clock	venus		center	alt	24 10	deg								
+bookXI_sun_moon_1587_supplement.md	100	1587-01-06	16:37	4 37	clock	venus		center	distance	45 21⅔	deg		saturn		center	Sext.			'♀ a ♄' (l.99), 'per Sext.' (l.100)
+bookXI_sun_moon_1587_supplement.md	100	1587-01-06	16:37	4 37	clock	venus		center	alt	24 0	deg								
+bookXI_sun_moon_1587_supplement.md	101	1587-01-06	16:38:30	4 38½	clock	venus		center	distance	45 21½	deg		saturn		center	Sext.			'♀ a ♄' (l.99), 'per Sext.' (l.100)
+bookXI_sun_moon_1587_supplement.md	101	1587-01-06	16:38:30	4 38½	clock	venus		center	alt	23 50	deg								
+bookXI_sun_moon_1587_supplement.md	102	1587-01-06	16:41	4 41	clock	venus		center	distance	45 21¼	deg		saturn		center	Sext.			'♀ a ♄' (l.99), 'per Sext.' (l.100)
+bookXI_sun_moon_1587_supplement.md	102	1587-01-06	16:41	4 41	clock	venus		center	alt	23 40	deg								
+bookXI_sun_moon_1587_supplement.md	103	1587-01-06	17:28:30	5 28½	clock	venus		center	decl	6 24	deg	S					vno		'Declin. ♀ M. vno'
+bookXI_sun_moon_1587_supplement.md	103	1587-01-06	17:28:30	5 28½	clock	venus		center	alt	19 45	deg								
+bookXI_sun_moon_1587_supplement.md	104	1587-01-06	17:28:30	5 28½	approx	venus		center	decl	6 24½	deg	S					altero		time of l.103 (row above); S as 'M.' l.103
+bookXI_sun_moon_1587_supplement.md	110	1587-01-06	17:33:20	5 33 20	clock	venus		center	hour_angle	40 28½	deg	W				Arm. maiores			column '♀ occid.'; 'per Arm. maiores' (l.106)
+bookXI_sun_moon_1587_supplement.md	110	1587-01-06	17:33:20	5 33 20	clock	star	Luc. ♈	center	hour_angle	3 41	deg	E				Arm. maiores			column 'Luc. ♈ or.'; 'per Arm. maiores' (l.106)
+bookXI_sun_moon_1587_supplement.md	118	1587-01-06	17:47:55	5 47 55	clock	star	Luc. ♈	center	transit_time	5 47 55	time								'Tranſiuit Luc. ♈ Meridianum'
+bookXI_sun_moon_1587_supplement.md	118	1587-01-06	17:47:55	5 47 55	clock	star	Luc. ♈	center	alt_merid	55 34¼	deg					volubilem			
+bookXI_sun_moon_1587_supplement.md	126	1587-01-06	17:53:30	5 53½	clock	venus		center	decl	6 25	deg	S					vno		
+bookXI_sun_moon_1587_supplement.md	126	1587-01-06	17:53:30	5 53½	clock	venus		center	alt	17 0	deg								
+bookXI_sun_moon_1587_supplement.md	127	1587-01-06	17:53:30	5 53½	approx	venus		center	decl	6 24⅚	deg	S					altero		time of l.126 (row above); S as 'auſt.' l.126
+bookXI_sun_moon_1587_supplement.md	128	1587-01-06	18:00	6 0	clock	venus		center	distance	51 29	deg		star	luc. ♈		Sext.			'♀ a luc. ♈, per Sext.'
+bookXI_sun_moon_1587_supplement.md	128	1587-01-06	18:00	6 0	clock	venus		center	decl	6 25	deg	S							
+bookXI_sun_moon_1587_supplement.md	128	1587-01-06	18:00	6 0	clock	venus		center	alt	16 30	deg								
+bookXI_sun_moon_1587_supplement.md	129	1587-01-06	18:04:30	6 4½	clock	venus		center	distance	51 29¼	deg		star	luc. ♈		Sext.			'♀ a luc. ♈, per Sext.'
+bookXI_sun_moon_1587_supplement.md	129	1587-01-06	18:04:30	6 4½	clock	venus		center	decl	6 24⅚	deg	S							S as 'M.'/'auſt.' of the column
+bookXI_sun_moon_1587_supplement.md	129	1587-01-06	18:04:30	6 4½	clock	venus		center	alt	16	deg								
+bookXI_sun_moon_1587_supplement.md	131	1587-01-06	18:10	6 10	clock	venus		center	distance	51 28¾	deg		star	luc. ♈		Sext.			'♀ a luc. ♈, per Sext.'
+bookXI_sun_moon_1587_supplement.md	131	1587-01-06	18:10	6 10	clock	venus		center	decl	6 25	deg	S							S as 'M.'/'auſt.' of the column
+bookXI_sun_moon_1587_supplement.md	131	1587-01-06	18:10	6 10	clock	venus		center	alt	15 10	deg								
+bookXI_sun_moon_1587_supplement.md	132	1587-01-06	18:12:30	6 12½	clock	venus		center	distance	51 28¾	deg		star	luc. ♈		Sext.			'♀ a luc. ♈, per Sext.'
+bookXI_sun_moon_1587_supplement.md	132	1587-01-06	18:12:30	6 12½	clock	venus		center	decl	6 25	deg	S							
+bookXI_sun_moon_1587_supplement.md	132	1587-01-06	18:12:30	6 12½	clock	venus		center	alt	15 0	deg								
+bookXI_sun_moon_1587_supplement.md	130	1587-01-06				venus		center	distance	51 28⅚	deg		star	luc. ♈		Sext.		Repet.	'Repet.' printed in the time column: no time printed
+bookXI_sun_moon_1587_supplement.md	140	1587-01-09	14:21	2 21	clock	sun		center	distance	43 51½	deg		venus		center	Sext.			[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed
+bookXI_sun_moon_1587_supplement.md	140	1587-01-09	14:21	2 21	clock	sun		center	alt	8	deg							quaſi	'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	141	1587-01-09	14:24	2 24	clock	sun		center	distance	43 51	deg		venus		center	Sext.			[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed
+bookXI_sun_moon_1587_supplement.md	141	1587-01-09	14:24	2 24	clock	sun		center	alt	7 50	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	142	1587-01-09	14:26:30	2 26½	clock	sun		center	distance	43 52	deg		venus		center	Sext.			[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed
+bookXI_sun_moon_1587_supplement.md	142	1587-01-09	14:26:30	2 26½	clock	sun		center	alt	7 45	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	143	1587-01-09	14:29:30	2 29½	clock	sun		center	distance	43 51⅓	deg		venus		center	Sext.			[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed
+bookXI_sun_moon_1587_supplement.md	143	1587-01-09	14:29:30	2 29½	clock	sun		center	alt	7 30	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	144	1587-01-09	14:36	2 36	clock	sun		center	distance	43 51⅓	deg		venus		center	Sext.			[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed
+bookXI_sun_moon_1587_supplement.md	144	1587-01-09	14:36	2 36	clock	sun		center	alt	7 10	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	145	1587-01-09	14:42:30	2 42½	clock	sun		center	distance	43 51⅓	deg		venus		center	Sext.			[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed
+bookXI_sun_moon_1587_supplement.md	145	1587-01-09	14:42:30	2 42½	clock	sun		center	alt	6 30	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	146	1587-01-09	14:48	2 48	clock	sun		center	distance	43 50	deg		venus		center	Sext.			[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed
+bookXI_sun_moon_1587_supplement.md	146	1587-01-09	14:48	2 48	clock	sun		center	alt	6 0	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	148	1587-01-09	14:49:55	2 49 55"	clock	venus		center	transit_time	2 49 55"	time								'tranſiuit ♀ Merid.'
+bookXI_sun_moon_1587_supplement.md	148	1587-01-09	14:49:55	2 49 55"	clock	venus		center	alt_merid	28 52	deg					volub.			
+bookXI_sun_moon_1587_supplement.md	152	1587-01-09	14:53	2 53	clock	venus		center	decl	5 12¾	deg					Armillas	vno		side not printed
+bookXI_sun_moon_1587_supplement.md	153	1587-01-09	14:53	2 53	approx	venus		center	decl	5 12½	deg					Armillas	alt.		time of l.152 (row above); side not printed
+bookXI_sun_moon_1587_supplement.md	159	1587-01-09	14:58	2 58	clock	sun		center	distance	43 49½	deg		venus		center				[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed
+bookXI_sun_moon_1587_supplement.md	159	1587-01-09	14:58	2 58	clock	sun		center	decl	20 15⅙	deg								side not printed
+bookXI_sun_moon_1587_supplement.md	159	1587-01-09	14:58	2 58	clock	sun		center	alt	5 10	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	160	1587-01-09	15:01:30	3 1½	clock	sun		center	distance	43 49	deg		venus		center				[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed
+bookXI_sun_moon_1587_supplement.md	160	1587-01-09	15:01:30	3 1½	clock	sun		center	decl	20 14⅚	deg								side not printed
+bookXI_sun_moon_1587_supplement.md	160	1587-01-09	15:01:30	3 1½	clock	sun		center	alt	5 0	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	161	1587-01-09	15:04:30	3 4½	clock	sun		center	distance	43 48	deg		venus		center				[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed
+bookXI_sun_moon_1587_supplement.md	161	1587-01-09	15:04:30	3 4½	clock	sun		center	decl	20 14½	deg								side not printed
+bookXI_sun_moon_1587_supplement.md	161	1587-01-09	15:04:30	3 4½	clock	sun		center	alt	4 40	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	162	1587-01-09	15:07:30	3 7½	clock	sun		center	distance	43 47	deg		venus		center				[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed
+bookXI_sun_moon_1587_supplement.md	162	1587-01-09	15:07:30	3 7½	clock	sun		center	decl	20 14	deg								side not printed
+bookXI_sun_moon_1587_supplement.md	162	1587-01-09	15:07:30	3 7½	clock	sun		center	alt	4 10	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	163	1587-01-09	15:11:30	3 11½	clock	sun		center	distance	43 46⅓	deg		venus		center				[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed
+bookXI_sun_moon_1587_supplement.md	163	1587-01-09	15:11:30	3 11½	clock	sun		center	decl	20 13	deg								side not printed
+bookXI_sun_moon_1587_supplement.md	163	1587-01-09	15:11:30	3 11½	clock	sun		center	alt	3 50	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	164	1587-01-09	15:14:30	3 14½	clock	sun		center	distance	43 46	deg		venus		center				[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed
+bookXI_sun_moon_1587_supplement.md	164	1587-01-09	15:14:30	3 14½	clock	sun		center	decl	20 12½	deg								side not printed
+bookXI_sun_moon_1587_supplement.md	164	1587-01-09	15:14:30	3 14½	clock	sun		center	alt	3 30	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	165	1587-01-09	15:19:20	3 19⅓	clock	sun		center	decl	20 11⅙	deg								side not printed
+bookXI_sun_moon_1587_supplement.md	165	1587-01-09	15:19:20	3 19⅓	clock	sun		center	alt	3 10	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	166	1587-01-09	15:22:20	3 22⅓	clock	sun		center	distance	43 45	deg		venus		center				[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed
+bookXI_sun_moon_1587_supplement.md	166	1587-01-09	15:22:20	3 22⅓	clock	sun		center	decl	20 10	deg								side not printed
+bookXI_sun_moon_1587_supplement.md	166	1587-01-09	15:22:20	3 22⅓	clock	sun		center	alt	3 0	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	167	1587-01-09	15:27:30	3 27½	clock	sun		center	distance	43 44	deg		venus		center				[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed
+bookXI_sun_moon_1587_supplement.md	167	1587-01-09	15:27:30	3 27½	clock	sun		center	decl	20 7½	deg								side not printed
+bookXI_sun_moon_1587_supplement.md	167	1587-01-09	15:27:30	3 27½	clock	sun		center	alt	2 30	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	168	1587-01-09	15:30	3 30	clock	sun		center	distance	43 43½	deg		venus		center				[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed
+bookXI_sun_moon_1587_supplement.md	168	1587-01-09	15:30	3 30	clock	sun		center	alt	2 20	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	172	1587-01-09	15:33:30	3 33½	clock	venus		center	decl	5 11¾	deg	S							'Decl. ♀ Auſt.'
+bookXI_sun_moon_1587_supplement.md	172	1587-01-09	15:33:30	3 33½	clock	venus		center	alt	28 5	deg								
+bookXI_sun_moon_1587_supplement.md	173	1587-01-09	15:33:30	3 33½	approx	venus		center	decl	5 11½	deg	S					altero		time of l.172 (row above); S as l.172
+bookXI_sun_moon_1587_supplement.md	179	1587-01-09	15:41:30	3 41½	clock	sun		center	distance	43 36½	deg		venus		center				[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; 'Sequentes obſeruationes Solis ſunt videndo medium ☉' (l.175): centre
+bookXI_sun_moon_1587_supplement.md	179	1587-01-09	15:41:30	3 41½	clock	sun		center	decl	20 0	deg								'Sequentes obſeruationes Solis ſunt videndo medium ☉' (l.175): centre; side not printed
+bookXI_sun_moon_1587_supplement.md	179	1587-01-09	15:41:30	3 41½	clock	sun		center	alt	1 0	deg					Radium			'Sequentes obſeruationes Solis ſunt videndo medium ☉' (l.175): centre
+bookXI_sun_moon_1587_supplement.md	180	1587-01-09	15:45	3 45	clock	sun		center	distance	43 33½	deg		venus		center				[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; 'Sequentes obſeruationes Solis ſunt videndo medium ☉' (l.175): centre
+bookXI_sun_moon_1587_supplement.md	180	1587-01-09	15:45	3 45	clock	sun		center	decl	19 58½	deg								'Sequentes obſeruationes Solis ſunt videndo medium ☉' (l.175): centre; side not printed
+bookXI_sun_moon_1587_supplement.md	180	1587-01-09	15:45	3 45	clock	sun		center	alt	0 40	deg					Radium			'Sequentes obſeruationes Solis ſunt videndo medium ☉' (l.175): centre
+bookXI_sun_moon_1587_supplement.md	181	1587-01-09	15:48:30	3 48½	clock	sun		center	distance	43 32	deg		venus		center				[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; 'Sequentes obſeruationes Solis ſunt videndo medium ☉' (l.175): centre
+bookXI_sun_moon_1587_supplement.md	181	1587-01-09	15:48:30	3 48½	clock	sun		center	decl	19 56½	deg								'Sequentes obſeruationes Solis ſunt videndo medium ☉' (l.175): centre; side not printed
+bookXI_sun_moon_1587_supplement.md	181	1587-01-09	15:48:30	3 48½	clock	sun		center	alt	0 30	deg					Radium			'Sequentes obſeruationes Solis ſunt videndo medium ☉' (l.175): centre
+bookXI_sun_moon_1587_supplement.md	182	1587-01-09	15:51:15	3 51¼	clock	sun		center	distance	43 31	deg		venus		center				[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; 'Sequentes obſeruationes Solis ſunt videndo medium ☉' (l.175): centre
+bookXI_sun_moon_1587_supplement.md	184	1587-01-09	15:52:35	3 52 35"	clock	sun		center	other	3 52 35"	time								'☉ Med. occ.': the clock time the Sun's centre set
+bookXI_sun_moon_1587_supplement.md	184	1587-01-09	15:52:35	3 52 35"	clock	sun		center	distance	43 29	deg		venus		center				[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; '☉ Med. occ. diſt. a ♀ 43 29' (centre)
+bookXI_sun_moon_1587_supplement.md	190	1587-01-09	17:36	5 36	clock	venus		center	distance	49 14	deg		star	luc. ♈					'Inter ♀ & luc. ♈'
+bookXI_sun_moon_1587_supplement.md	190	1587-01-09	17:36	5 36	clock	venus		center	alt	20½	deg								
+bookXI_sun_moon_1587_supplement.md	191	1587-01-09	17:39:30	5 39½	clock	venus		center	distance	49 14¼	deg		star	luc. ♈					'♀ a luc. ♈'
+bookXI_sun_moon_1587_supplement.md	191	1587-01-09	17:39:30	5 39½	clock	venus		center	alt	19⅔	deg								
+bookXI_sun_moon_1587_supplement.md	192	1587-01-09	17:43	5 43	clock	venus		center	decl	5 9½	deg	S					vno		
+bookXI_sun_moon_1587_supplement.md	193	1587-01-09	17:43	5 43	approx	venus		center	decl	5 9	deg	S					altero		time of l.192 (row above); S as 'M.' l.192
+bookXI_sun_moon_1587_supplement.md	194	1587-01-09	17:49	5 49	clock	venus		center	distance	49 14	deg		star	luc. ♈					'♀ a luc. ♈'
+bookXI_sun_moon_1587_supplement.md	194	1587-01-09	17:49	5 49	clock	venus		center	alt	18 30	deg								
+bookXI_sun_moon_1587_supplement.md	195	1587-01-09	17:49	5 49	approx	venus		center	decl	5 8	deg	S							time of l.194 (row above)
+bookXI_sun_moon_1587_supplement.md	196	1587-01-09	17:55	5 55	clock	venus		center	distance	49 13½	deg		star	luc. ♈					'♀ a luc. ♈'
+bookXI_sun_moon_1587_supplement.md	196	1587-01-09	17:55	5 55	clock	venus		center	alt	18 0	deg								
+bookXI_sun_moon_1587_supplement.md	197	1587-01-09	17:55	5 55	approx	venus		center	decl	5 8	deg	S							time of l.196 (row above); S as 'M.' l.195
+bookXI_sun_moon_1587_supplement.md	198	1587-01-09	17:55	5 55	approx	venus		center	decl	5 8¼	deg	S					alt.		time of l.196; S as 'M.' l.195
+bookXI_sun_moon_1587_supplement.md	200	1587-01-09	17:39:05	5 39 5	clock	star	Luc. ♈	center	transit_time	5 39 5	time								'Tranſiuit Luc. ♈ per Mer.'; 'Hinc poterit verificari tempus'
+bookXI_sun_moon_1587_supplement.md	200	1587-01-09	17:39:05	5 39 5	clock	star	Luc. ♈	center	alt_merid	55 34¼	deg					volub.			
+bookXI_sun_moon_1587_supplement.md	204	1587-01-09	18:06:30	6 6½	clock	venus		center	hour_angle	49 15	deg	W							column '♀ occid.'
+bookXI_sun_moon_1587_supplement.md	204	1587-01-09	18:06:30	6 6½	clock	star	Aldeb.	center	hour_angle	30 1	deg	E							column 'Aldeb. or.'
+bookXI_sun_moon_1587_supplement.md	204	1587-01-09	18:06:30	6 6½	clock	venus		center	alt	16¾	deg								
+bookXI_sun_moon_1587_supplement.md	205	1587-01-09	18:08:20	6 8⅓	clock	venus		center	hour_angle	49 43½	deg	W							column '♀ occid.'
+bookXI_sun_moon_1587_supplement.md	205	1587-01-09	18:08:20	6 8⅓	clock	star	Aldeb.	center	hour_angle	29 34	deg	E							column 'Aldeb. or.'
+bookXI_sun_moon_1587_supplement.md	205	1587-01-09	18:08:20	6 8⅓	clock	venus		center	alt	16½	deg								
+bookXI_sun_moon_1587_supplement.md	206	1587-01-09	18:10:05	6 10¹⁄₁₂	clock	venus		center	hour_angle	50 7	deg	W							column '♀ occid.'
+bookXI_sun_moon_1587_supplement.md	206	1587-01-09	18:10:05	6 10¹⁄₁₂	clock	star	Aldeb.	center	hour_angle	29 9	deg	E							column 'Aldeb. or.'
+bookXI_sun_moon_1587_supplement.md	206	1587-01-09	18:10:05	6 10¹⁄₁₂	clock	venus		center	alt	16¼	deg								
+bookXI_sun_moon_1587_supplement.md	207	1587-01-09	18:11:20	6 11⅓	clock	venus		center	hour_angle	50 28	deg	W							column '♀ occid.'
+bookXI_sun_moon_1587_supplement.md	207	1587-01-09	18:11:20	6 11⅓	clock	star	Aldeb.	center	hour_angle	28 48½	deg	E							column 'Aldeb. or.'
+bookXI_sun_moon_1587_supplement.md	207	1587-01-09	18:11:20	6 11⅓	clock	venus		center	alt	16⅙	deg								
+bookXI_sun_moon_1587_supplement.md	211	1587-01-09	18:13	6 13	clock	venus		center	decl	5 8	deg						vno		side not printed
+bookXI_sun_moon_1587_supplement.md	211	1587-01-09	18:13	6 13	clock	venus		center	alt	15⅚	deg								
+bookXI_sun_moon_1587_supplement.md	212	1587-01-09	18:13	6 13	approx	venus		center	decl	5 7¾	deg						altero		time of l.211 (row above)
+bookXI_sun_moon_1587_supplement.md	222	1587-01-14	12:18	12 18	clock	sun		center	distance	42 11½	deg		venus		center				[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed
+bookXI_sun_moon_1587_supplement.md	222	1587-01-14	12:18	12 18	clock	sun		center	alt	14 46	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	223	1587-01-14	12:20:30	12 20½	clock	sun		center	distance	42 11⅔	deg		venus		center				[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed
+bookXI_sun_moon_1587_supplement.md	223	1587-01-14	12:20:30	12 20½	clock	sun		center	alt	14 45	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	224	1587-01-14	12:22	12 22	clock	sun		center	distance	42 11¼	deg		venus		center				[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed
+bookXI_sun_moon_1587_supplement.md	224	1587-01-14	12:22	12 22	clock	sun		center	alt	14 44	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	225	1587-01-14	12:23	12 23	clock	sun		center	distance	42 11½	deg		venus		center				[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed
+bookXI_sun_moon_1587_supplement.md	225	1587-01-14	12:23	12 23	clock	sun		center	alt	14 43	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	229	1587-01-14	12:34	12 34	clock	venus		center	decl	3 12⅓	deg	S					vno		
+bookXI_sun_moon_1587_supplement.md	230	1587-01-14	12:34	12 34	approx	venus		center	decl	3 11½	deg	S						Repetita	time of l.229 (row above); S as 'M.' l.229
+bookXI_sun_moon_1587_supplement.md	231	1587-01-14	12:40	12 40	clock	venus		center	decl	3 12½	deg	S					alt.	Repetita	
+bookXI_sun_moon_1587_supplement.md	232	1587-01-14	12:40	12 40	approx	venus		center	alt	26½	deg								'Alt. ♀ circa hæc tempora' (time of l.231)
+bookXI_sun_moon_1587_supplement.md	233	1587-01-14	12:45	12 45	clock	venus		center	alt	26 20½	deg								'Altit. ♀ antemerid.' (Venus before the meridian)
+bookXI_sun_moon_1587_supplement.md	234	1587-01-14	12:46:30	12 46½	clock	venus		center	azimuth	31 43	deg	E							'Az. ♀ or.'
+bookXI_sun_moon_1587_supplement.md	235	1587-01-14	12:46:30	12 46½	approx	venus		center	alt	26 31½	deg								time of l.234 (row above)
+bookXI_sun_moon_1587_supplement.md	236	1587-01-14	12:46:30	12 46½	approx	venus		center	decl	3 13	deg	S				Arm.			'Declin. ♀ tunc per Arm.' (time of l.234); S as 'M.' l.229-231
+bookXI_sun_moon_1587_supplement.md	237	1587-01-14	12:48:45	12 48¾	clock	venus		center	azimuth	31 20	deg	E							'Az. or.'
+bookXI_sun_moon_1587_supplement.md	238	1587-01-14	12:48:45	12 48¾	approx	venus		center	alt	26 38¾	deg								time of l.237 (row above)
+bookXI_sun_moon_1587_supplement.md	248	1587-01-14	12:51	12 51	clock	sun		center	distance	42 11	deg		venus		center	Sextantem			[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed
+bookXI_sun_moon_1587_supplement.md	248	1587-01-14	12:51	12 51	clock	sun		center	alt	14 5	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	248	1587-01-14	12:51	12 51	clock	venus		center	alt	27	deg							fere	
+bookXI_sun_moon_1587_supplement.md	249	1587-01-14	12:53:30	12 53½	clock	sun		center	distance	42 11	deg		venus		center	Sextantem			[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed
+bookXI_sun_moon_1587_supplement.md	249	1587-01-14	12:53:30	12 53½	clock	sun		center	alt	14 2	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	250	1587-01-14	12:56	12 56	clock	sun		center	distance	42 10⅚	deg		venus		center	Sextantem			[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed
+bookXI_sun_moon_1587_supplement.md	250	1587-01-14	12:56	12 56	clock	sun		center	alt	13 57	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	251	1587-01-14	12:58:30	12 58½	clock	sun		center	distance	42 10¾	deg		venus		center	Sextantem			[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed
+bookXI_sun_moon_1587_supplement.md	251	1587-01-14	12:58:30	12 58½	clock	sun		center	alt	13 52	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	251	1587-01-14	12:58:30	12 58½	clock	venus		center	alt	27¼	deg								
+bookXI_sun_moon_1587_supplement.md	252	1587-01-14	13:00:30	1 0½	clock	sun		center	distance	42 10½	deg		venus		center	Sextantem			[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed
+bookXI_sun_moon_1587_supplement.md	252	1587-01-14	13:00:30	1 0½	clock	sun		center	alt	13 48	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	253	1587-01-14	13:03:30	1 3½	clock	sun		center	distance	42 10½	deg		venus		center	Sextantem			[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed
+bookXI_sun_moon_1587_supplement.md	259	1587-01-14	13:05	1 5	clock	venus		center	decl	3 12½	deg						vno		side not printed
+bookXI_sun_moon_1587_supplement.md	260	1587-01-14	13:05	1 5	approx	venus		center	decl	3 12¼	deg						altero		time of l.259 (row above)
+bookXI_sun_moon_1587_supplement.md	261	1587-01-14	14:41:20	2 41⅓	clock	venus		center	transit_time	2 41⅓	time								'Tranſiuit ♀ ſtella Merid.'
+bookXI_sun_moon_1587_supplement.md	261	1587-01-14	14:41:20	2 41⅓	clock	venus		center	alt_merid	30 55¼	deg					Volub.			
+bookXI_sun_moon_1587_supplement.md	262	1587-01-14	14:41:20	2 41⅓	approx	venus		center	alt_merid	30 54½	deg					Tychon.			time of l.261 (row above)
+bookXI_sun_moon_1587_supplement.md	263	1587-01-14	14:50	2 50	clock	venus		center	decl	3 10½	deg	S					vno		
+bookXI_sun_moon_1587_supplement.md	264	1587-01-14	14:50	2 50	approx	venus		center	decl	3 10¼	deg	S					altero		time of l.263 (row above); S as l.263
+bookXI_sun_moon_1587_supplement.md	270	1587-01-14	15:02	3 2	clock	sun		center	distance	42 4⅓	deg		venus		center	Sextantem			[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed
+bookXI_sun_moon_1587_supplement.md	270	1587-01-14	15:02	3 2	clock	sun		center	alt	6 5	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	271	1587-01-14	15:08	3 8	clock	sun		center	distance	42 4	deg		venus		center	Sextantem			[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed
+bookXI_sun_moon_1587_supplement.md	271	1587-01-14	15:08	3 8	clock	sun		center	alt	5½	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	272	1587-01-14	15:09	3 9	clock	sun		center	distance	42 3⅔	deg		venus		center	Sextantem			[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed
+bookXI_sun_moon_1587_supplement.md	272	1587-01-14	15:09	3 9	clock	sun		center	alt	5 25	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	272	1587-01-14	15:09	3 9	clock	venus		center	alt	30 42	deg								
+bookXI_sun_moon_1587_supplement.md	273	1587-01-14	15:13	3 13	clock	sun		center	distance	42 3¼	deg		venus		center	Sextantem			[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed
+bookXI_sun_moon_1587_supplement.md	273	1587-01-14	15:13	3 13	clock	sun		center	alt	4 50	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	273	1587-01-14	15:13	3 13	clock	venus		center	alt	30 33⅔	deg								
+bookXI_sun_moon_1587_supplement.md	274	1587-01-14	15:15:10	3 15⅙	clock	sun		center	distance	42 3½	deg		venus		center	Sextantem			[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed
+bookXI_sun_moon_1587_supplement.md	274	1587-01-14	15:15:10	3 15⅙	clock	sun		center	alt	4 40	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	274	1587-01-14	15:15:10	3 15⅙	clock	venus		center	alt	30 30	deg								
+bookXI_sun_moon_1587_supplement.md	275	1587-01-14	15:39:25	3 39 25"	clock	sun		center	distance	41 57	deg		venus		center	Sextantem			[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed
+bookXI_sun_moon_1587_supplement.md	275	1587-01-14	15:39:25	3 39 25"	clock	sun		center	alt	2⅓	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	275	1587-01-14	15:39:25	3 39 25"	clock	venus		center	alt	29 44½	deg								
+bookXI_sun_moon_1587_supplement.md	276	1587-01-14	15:42:30	3 42 30	clock	sun		center	distance	41 56	deg		venus		center	Sextantem			[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed
+bookXI_sun_moon_1587_supplement.md	276	1587-01-14	15:42:30	3 42 30	clock	sun		center	alt	2⅙	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	276	1587-01-14	15:42:30	3 42 30	clock	venus		center	alt	29 35½	deg								
+bookXI_sun_moon_1587_supplement.md	278	1587-01-14	15:16:10	3 16⅙	clock	venus		center	decl	3 10	deg								side not printed
+bookXI_sun_moon_1587_supplement.md	278	1587-01-14	15:16:10	3 16⅙	clock	venus		center	decl	3 10¼	deg						altero		side not printed
+bookXI_sun_moon_1587_supplement.md	284	1587-01-14	16:01:20	4 1⅓	clock	venus		center	decl	3 8½	deg							repetita	side not printed
+bookXI_sun_moon_1587_supplement.md	284	1587-01-14	16:01:20	4 1⅓	clock	venus		center	alt	28	deg							fere	'♀ fere 28 p.'
+bookXI_sun_moon_1587_supplement.md	285	1587-01-14	16:01:20	4 1⅓	approx	venus		center	decl	3 8¾	deg						Altero		time of l.284 (row above)
+bookXI_sun_moon_1587_supplement.md	286	1587-01-14	16:37	4 37	clock	jupiter		center	decl	23 27⅔	deg								side not printed
+bookXI_sun_moon_1587_supplement.md	286	1587-01-14	16:37	4 37	clock	jupiter		center	alt	23 43	deg								
+bookXI_sun_moon_1587_supplement.md	287	1587-01-14	16:37	4 37	approx	jupiter		center	decl	23 27½	deg						altero		time of l.286 (row above)
+bookXI_sun_moon_1587_supplement.md	288	1587-01-14	16:42	4 42	clock	venus		center	decl	3 7⅓	deg								side not printed
+bookXI_sun_moon_1587_supplement.md	288	1587-01-14	16:42	4 42	clock	venus		center	alt	26 0	deg								
+bookXI_sun_moon_1587_supplement.md	289	1587-01-14	16:42	4 42	approx	venus		center	decl	3 7⅓	deg						altero		time of l.288 (row above)
+bookXI_sun_moon_1587_supplement.md	295	1587-01-14	16:46:30	4 46½	clock	venus		center	distance	40 19¼	deg		saturn		center	Sextantem			'Diſt. inter ♀ & ♄'
+bookXI_sun_moon_1587_supplement.md	295	1587-01-14	16:46:30	4 46½	clock	venus		center	alt	25 30	deg								
+bookXI_sun_moon_1587_supplement.md	295	1587-01-14	16:46:30	4 46½	clock	saturn		center	alt	41 36	deg								
+bookXI_sun_moon_1587_supplement.md	296	1587-01-14	16:48:30	4 48½	clock	venus		center	distance	40 19	deg		saturn		center	Sextantem			'Diſt. inter ♀ & ♄'
+bookXI_sun_moon_1587_supplement.md	296	1587-01-14	16:48:30	4 48½	clock	venus		center	alt	25 20	deg								
+bookXI_sun_moon_1587_supplement.md	296	1587-01-14	16:48:30	4 48½	clock	saturn		center	alt	41 37	deg								
+bookXI_sun_moon_1587_supplement.md	297	1587-01-14	16:50	4 50	clock	venus		center	distance	40 19	deg		saturn		center	Sextantem			'Diſt. inter ♀ & ♄'
+bookXI_sun_moon_1587_supplement.md	297	1587-01-14	16:50	4 50	clock	venus		center	alt	25 15	deg								
+bookXI_sun_moon_1587_supplement.md	297	1587-01-14	16:50	4 50	clock	saturn		center	alt	41 39	deg								
+bookXI_sun_moon_1587_supplement.md	298	1587-01-14	16:55	4 55	clock	venus		center	distance	40 19	deg		saturn		center	Sextantem			'Diſt. inter ♀ & ♄'
+bookXI_sun_moon_1587_supplement.md	298	1587-01-14	16:55	4 55	clock	venus		center	alt	24 40	deg								
+bookXI_sun_moon_1587_supplement.md	298	1587-01-14	16:55	4 55	clock	saturn		center	alt	41 54	deg								
+bookXI_sun_moon_1587_supplement.md	304	1587-01-14	16:58	4 58	clock	venus		center	distance	45 51⅓	deg		star	luc. ♈					'Inter ♀ & luc. ♈'
+bookXI_sun_moon_1587_supplement.md	304	1587-01-14	16:58	4 58	clock	venus		center	alt	24½	deg								
+bookXI_sun_moon_1587_supplement.md	305	1587-01-14	17:02	5 2	clock	venus		center	distance	45 51	deg		star	luc. ♈					'Inter ♀ & luc. ♈'
+bookXI_sun_moon_1587_supplement.md	305	1587-01-14	17:02	5 2	clock	venus		center	alt	24	deg								
+bookXI_sun_moon_1587_supplement.md	306	1587-01-14	17:04	5 4	clock	venus		center	distance	45 51	deg		star	luc. ♈					'Inter ♀ & luc. ♈'
+bookXI_sun_moon_1587_supplement.md	306	1587-01-14	17:04	5 4	clock	venus		center	alt	23¾	deg								
+bookXI_sun_moon_1587_supplement.md	307	1587-01-14	17:05:30	5 5½	clock	venus		center	distance	45 51	deg		star	luc. ♈					'Inter ♀ & luc. ♈'
+bookXI_sun_moon_1587_supplement.md	307	1587-01-14	17:05:30	5 5½	clock	venus		center	alt	23½	deg								
+bookXI_sun_moon_1587_supplement.md	309	1587-01-14	17:09	5 9	clock	venus		center	decl	3 6¾	deg	S						vtroque	
+bookXI_sun_moon_1587_supplement.md	317	1587-01-15	13:30	1 30	clock	sun		center	distance	41 47¼	deg		venus		center	Sext.			[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed
+bookXI_sun_moon_1587_supplement.md	317	1587-01-15	13:30	1 30	clock	sun		center	alt	12 40	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	318	1587-01-15	13:35	1 35	clock	sun		center	distance	41 46½	deg		venus		center	Sext.			[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed
+bookXI_sun_moon_1587_supplement.md	318	1587-01-15	13:35	1 35	clock	sun		center	alt	12 25	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	319	1587-01-15	13:38	1 38	clock	sun		center	distance	41 46	deg		venus		center	Sext.		min.	[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed
+bookXI_sun_moon_1587_supplement.md	319	1587-01-15	13:38	1 38	clock	sun		center	alt	12 10	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	320	1587-01-15	13:41	1 41	clock	sun		center	distance	41 46	deg		venus		center	Sext.			[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed
+bookXI_sun_moon_1587_supplement.md	320	1587-01-15	13:41	1 41	clock	sun		center	alt	12 0	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	321	1587-01-15	13:50	1 50	clock	sun		center	distance	41 45	deg		venus		center	Sext.			[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed
+bookXI_sun_moon_1587_supplement.md	321	1587-01-15	13:50	1 50	clock	sun		center	alt	11 25	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	322	1587-01-15	13:54	1 54	clock	sun		center	distance	41 44¾	deg		venus		center	Sext.			[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed
+bookXI_sun_moon_1587_supplement.md	322	1587-01-15	13:54	1 54	clock	sun		center	alt	11 15	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	330	1587-01-15	14:01	2 1	clock	venus		center	decl	2 48⅓	deg	S					vno		
+bookXI_sun_moon_1587_supplement.md	331	1587-01-15	14:05	2 5	clock	venus		center	decl	2 48	deg	S					alt.		S as 'M.' l.330
+bookXI_sun_moon_1587_supplement.md	337	1587-01-15	14:08	2 8	clock	sun		center	distance	41 44	deg		venus		center	Sext.			[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed
+bookXI_sun_moon_1587_supplement.md	337	1587-01-15	14:08	2 8	clock	sun		center	alt	10 23	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	338	1587-01-15	14:10	2 10	clock	sun		center	distance	41 44	deg		venus		center	Sext.			[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed
+bookXI_sun_moon_1587_supplement.md	338	1587-01-15	14:10	2 10	clock	sun		center	alt	10 15	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	339	1587-01-15	14:20	2 20	clock	sun		center	distance	41 43¾	deg		venus		center	Sext.			[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed
+bookXI_sun_moon_1587_supplement.md	339	1587-01-15	14:20	2 20	clock	sun		center	alt	9 40	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	340	1587-01-15	14:22:30	2 22½	clock	sun		center	distance	41 43¼	deg		venus		center	Sext.			[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed
+bookXI_sun_moon_1587_supplement.md	340	1587-01-15	14:22:30	2 22½	clock	sun		center	alt	9 25	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	341	1587-01-15	14:26	2 26	clock	sun		center	distance	41 42½	deg		venus		center	Sext.			[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed
+bookXI_sun_moon_1587_supplement.md	341	1587-01-15	14:26	2 26	clock	sun		center	alt	9 0	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	342	1587-01-15	14:29	2 29	clock	sun		center	distance	41 42⅓	deg		venus		center	Sext.			[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed
+bookXI_sun_moon_1587_supplement.md	342	1587-01-15	14:29	2 29	clock	sun		center	alt	8 50	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	348	1587-01-15	14:35	2 35	clock	venus		center	decl	2 48	deg	S						vt prius	S as 'M.' l.330
+bookXI_sun_moon_1587_supplement.md	349	1587-01-15	14:37:40	2 37 40"	clock	venus		center	transit_time	2 37 40"	time								'Tranſiuit ſtella Veneris per Mer.'
+bookXI_sun_moon_1587_supplement.md	349	1587-01-15	14:37:40	2 37 40"	clock	venus		center	alt_merid	31 18⅙	deg					Q. Volub.			
+bookXI_sun_moon_1587_supplement.md	350	1587-01-15	14:37:40	2 37 40"	approx	venus		center	alt_merid	31 18	deg					Mural. ſuper.			time of l.349 (row above)
+bookXI_sun_moon_1587_supplement.md	351	1587-01-15	14:40:30	2 40½	clock	venus		center	decl	2 48	deg	S					vno		S as 'M.' l.330
+bookXI_sun_moon_1587_supplement.md	352	1587-01-15	14:43:30	2 43½	clock	venus		center	decl	2 48¼	deg	S					altero		S as 'M.' l.330
+bookXI_sun_moon_1587_supplement.md	358	1587-01-15	14:51:30	2 51½	clock	sun		center	distance	41 41	deg		venus		center	Sextantem			[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed
+bookXI_sun_moon_1587_supplement.md	358	1587-01-15	14:51:30	2 51½	clock	sun		center	alt	7 10	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	359	1587-01-15	14:54:30	2 54½	clock	sun		center	distance	41 40½	deg		venus		center	Sextantem			[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed
+bookXI_sun_moon_1587_supplement.md	359	1587-01-15	14:54:30	2 54½	clock	sun		center	alt	6 40	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	360	1587-01-15	14:57	2 57	clock	sun		center	distance	41 40½	deg		venus		center	Sextantem			[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed
+bookXI_sun_moon_1587_supplement.md	360	1587-01-15	14:57	2 57	clock	sun		center	alt	6 13	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	361	1587-01-15	15:03	3 3	clock	sun		center	distance	41 40	deg		venus		center	Sextantem			[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed
+bookXI_sun_moon_1587_supplement.md	361	1587-01-15	15:03	3 3	clock	sun		center	alt	5 50	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	362	1587-01-15	15:05	3 5	clock	sun		center	distance	41 39½	deg		venus		center	Sextantem			[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed
+bookXI_sun_moon_1587_supplement.md	362	1587-01-15	15:05	3 5	clock	sun		center	alt	5 40	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	368	1587-01-15	15:12	3 12	clock	sun		center	distance	41 38½	deg		venus		center				[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed; 'Repetita diſtantia' (l.364)
+bookXI_sun_moon_1587_supplement.md	368	1587-01-15	15:12	3 12	clock	sun		center	alt	5 0	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	369	1587-01-15	15:25	3 25	clock	sun		center	distance	41 36¾	deg		venus		center				[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed; 'Repetita diſtantia' (l.364)
+bookXI_sun_moon_1587_supplement.md	369	1587-01-15	15:25	3 25	clock	sun		center	alt	3 30	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	370	1587-01-15	15:28	3 28	clock	sun		center	distance	41 36⅙	deg		venus		center			Melior	[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed; 'Repetita diſtantia' (l.364)
+bookXI_sun_moon_1587_supplement.md	370	1587-01-15	15:28	3 28	clock	sun		center	alt	3 20	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	371	1587-01-15	15:30:30	3 30½	clock	sun		center	distance	41 36	deg		venus		center				[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed; 'Repetita diſtantia' (l.364)
+bookXI_sun_moon_1587_supplement.md	371	1587-01-15	15:30:30	3 30½	clock	sun		center	alt	3 15	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	372	1587-01-15	15:32	3 32	clock	sun		center	distance	41 35½	deg		venus		center				[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed; 'Repetita diſtantia' (l.364)
+bookXI_sun_moon_1587_supplement.md	372	1587-01-15	15:32	3 32	clock	sun		center	alt	3 5	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	373	1587-01-15	15:34	3 34	clock	sun		center	distance	41 35	deg		venus		center				[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed; 'Repetita diſtantia' (l.364)
+bookXI_sun_moon_1587_supplement.md	373	1587-01-15	15:34	3 34	clock	sun		center	alt	2 52	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	381	1587-01-15	15:40:30	3 40½	clock	sun		center	distance	41 33½	deg		venus		center	Sextantem			[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed
+bookXI_sun_moon_1587_supplement.md	381	1587-01-15	15:40:30	3 40½	clock	sun		center	alt	2 15	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	382	1587-01-15	15:43	3 43	clock	sun		center	distance	41 31¾	deg		venus		center	Sextantem			[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed
+bookXI_sun_moon_1587_supplement.md	382	1587-01-15	15:43	3 43	clock	sun		center	alt	2 0	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	383	1587-01-15	15:45	3 45	clock	sun		center	distance	41 30½	deg		venus		center	Sextantem			[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed
+bookXI_sun_moon_1587_supplement.md	383	1587-01-15	15:45	3 45	clock	sun		center	alt	1 45	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	384	1587-01-15	15:47:30	3 47½	clock	sun		center	distance	41 29¼	deg		venus		center	Sextantem			[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed
+bookXI_sun_moon_1587_supplement.md	384	1587-01-15	15:47:30	3 47½	clock	sun		center	alt	1 30	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	388	1587-01-15	15:52	3 52	clock	venus		center	decl	2 45½	deg	S							'Mer.'
+bookXI_sun_moon_1587_supplement.md	388	1587-01-15	15:52	3 52	clock	venus		center	alt	29⅓	deg								
+bookXI_sun_moon_1587_supplement.md	388	1587-01-15	15:52	3 52	clock	venus		center	decl	2 45⅙	deg	S					altero		S as 'Mer.'
+bookXI_sun_moon_1587_supplement.md	394	1587-01-15	16:06:30	4 6½	clock	venus		center	ra_diff	110 52¾	deg		jupiter						'Inter ♃ & ♀ diſt. æquat.' (directly measured; planet reference)
+bookXI_sun_moon_1587_supplement.md	395	1587-01-15	16:10	4 10	clock	venus		center	ra_diff	110 53	deg		jupiter						'Inter ♃ & ♀ diſt. æquat.' (directly measured; planet reference)
+bookXI_sun_moon_1587_supplement.md	396	1587-01-15	16:11:30	4 11½	clock	venus		center	ra_diff	110 53⅙	deg		jupiter						'Inter ♃ & ♀ diſt. æquat.' (directly measured; planet reference)
+bookXI_sun_moon_1587_supplement.md	396	1587-01-15	16:11:30	4 11½	clock	venus		center	alt	28 18½	deg								
+bookXI_sun_moon_1587_supplement.md	396	1587-01-15	16:11:30	4 11½	clock	jupiter		center	alt	20 10	deg								
+bookXI_sun_moon_1587_supplement.md	397	1587-01-15	16:13	4 13	clock	venus		center	ra_diff	110 53⅙	deg		jupiter						'Inter ♃ & ♀ diſt. æquat.' (directly measured; planet reference)
+bookXI_sun_moon_1587_supplement.md	397	1587-01-15	16:13	4 13	clock	venus		center	alt	28 12	deg								
+bookXI_sun_moon_1587_supplement.md	397	1587-01-15	16:13	4 13	clock	jupiter		center	alt	20 20	deg								
+bookXI_sun_moon_1587_supplement.md	398	1587-01-15	16:15:30	4 15½	clock	venus		center	ra_diff	110 53⅙	deg		jupiter						'Inter ♃ & ♀ diſt. æquat.' (directly measured; planet reference)
+bookXI_sun_moon_1587_supplement.md	398	1587-01-15	16:15:30	4 15½	clock	venus		center	alt	28 4	deg								
+bookXI_sun_moon_1587_supplement.md	398	1587-01-15	16:15:30	4 15½	clock	jupiter		center	alt	20 35	deg								
+bookXI_sun_moon_1587_supplement.md	399	1587-01-15	16:17	4 17	clock	venus		center	ra_diff	110 53⅙	deg		jupiter						'Inter ♃ & ♀ diſt. æquat.' (directly measured; planet reference)
+bookXI_sun_moon_1587_supplement.md	399	1587-01-15	16:17	4 17	clock	venus		center	alt	27 57	deg								
+bookXI_sun_moon_1587_supplement.md	399	1587-01-15	16:17	4 17	clock	jupiter		center	alt	20 50	deg								
+bookXI_sun_moon_1587_supplement.md	400	1587-01-15	16:19	4 19	clock	venus		center	ra_diff	110 53¼	deg		jupiter						'Inter ♃ & ♀ diſt. æquat.' (directly measured; planet reference)
+bookXI_sun_moon_1587_supplement.md	400	1587-01-15	16:19	4 19	clock	venus		center	alt	27 50	deg								
+bookXI_sun_moon_1587_supplement.md	400	1587-01-15	16:19	4 19	clock	jupiter		center	alt	21 15	deg								
+bookXI_sun_moon_1587_supplement.md	401	1587-01-15	16:20:30	4 20½	clock	venus		center	ra_diff	110 53	deg		jupiter					bis	'Inter ♃ & ♀ diſt. æquat.' (directly measured; planet reference)
+bookXI_sun_moon_1587_supplement.md	401	1587-01-15	16:20:30	4 20½	clock	venus		center	alt	27 42	deg								
+bookXI_sun_moon_1587_supplement.md	401	1587-01-15	16:20:30	4 20½	clock	jupiter		center	alt	21 45	deg								
+bookXI_sun_moon_1587_supplement.md	405	1587-01-15	16:25	4 25	clock	venus		center	decl	2 44⅓	deg						vno		side not printed
+bookXI_sun_moon_1587_supplement.md	405	1587-01-15	16:25	4 25	clock	venus		center	decl	2 45	deg						altero		side not printed
+bookXI_sun_moon_1587_supplement.md	411	1587-01-15	16:38:30	4 38½	clock	venus		center	distance	39 48	deg		saturn		center	Sextantem			'♀ a ♄'
+bookXI_sun_moon_1587_supplement.md	411	1587-01-15	16:38:30	4 38½	clock	venus		center	decl	2 44½	deg								side not printed
+bookXI_sun_moon_1587_supplement.md	411	1587-01-15	16:38:30	4 38½	clock	venus		center	alt	26 25	deg								
+bookXI_sun_moon_1587_supplement.md	412	1587-01-15	16:41	4 41	clock	venus		center	distance	39 48½	deg		saturn		center	Sextantem			'♀ a ♄'
+bookXI_sun_moon_1587_supplement.md	412	1587-01-15	16:41	4 41	clock	venus		center	decl	2 44½	deg								side not printed
+bookXI_sun_moon_1587_supplement.md	412	1587-01-15	16:41	4 41	clock	venus		center	alt	26 12½	deg								
+bookXI_sun_moon_1587_supplement.md	413	1587-01-15	16:43	4 43	clock	venus		center	distance	39 47½	deg		saturn		center	Sextantem			'♀ a ♄'
+bookXI_sun_moon_1587_supplement.md	413	1587-01-15	16:43	4 43	clock	venus		center	decl	2 44	deg								side not printed
+bookXI_sun_moon_1587_supplement.md	413	1587-01-15	16:43	4 43	clock	venus		center	alt	26 4	deg								
+bookXI_sun_moon_1587_supplement.md	414	1587-01-15	16:46	4 46	clock	venus		center	distance	39 47¼	deg		saturn		center	Sextantem			'♀ a ♄'
+bookXI_sun_moon_1587_supplement.md	414	1587-01-15	16:46	4 46	clock	venus		center	decl	2 44	deg								side not printed
+bookXI_sun_moon_1587_supplement.md	414	1587-01-15	16:46	4 46	clock	venus		center	alt	25 47	deg								
+bookXI_sun_moon_1587_supplement.md	415	1587-01-15	16:48	4 48	clock	venus		center	distance	39 47½	deg		saturn		center	Sextantem			'♀ a ♄'
+bookXI_sun_moon_1587_supplement.md	415	1587-01-15	16:48	4 48	clock	venus		center	decl	2 44	deg								side not printed
+bookXI_sun_moon_1587_supplement.md	415	1587-01-15	16:48	4 48	clock	venus		center	alt	25 37	deg								
+bookXI_sun_moon_1587_supplement.md	416	1587-01-15	16:50:30	4 50½	clock	venus		center	distance	39 47¼	deg		saturn		center	Sextantem			'♀ a ♄'
+bookXI_sun_moon_1587_supplement.md	416	1587-01-15	16:50:30	4 50½	clock	venus		center	decl	2 44	deg								side not printed
+bookXI_sun_moon_1587_supplement.md	416	1587-01-15	16:50:30	4 50½	clock	venus		center	alt	25 24	deg								
+bookXI_sun_moon_1587_supplement.md	424	1587-01-15	16:53	4 53	clock	venus		center	hour_angle	33 55	deg	W							column '♀ occid.'
+bookXI_sun_moon_1587_supplement.md	424	1587-01-15	16:53	4 53	clock	saturn		center	hour_angle	4 29¾	deg	E							column '♄ orient.'
+bookXI_sun_moon_1587_supplement.md	425	1587-01-15	16:55	4 55	clock	venus		center	hour_angle	34 24½	deg	W							column '♀ occid.'
+bookXI_sun_moon_1587_supplement.md	425	1587-01-15	16:55	4 55	clock	saturn		center	hour_angle	4 0	deg	E							column '♄ orient.'
+bookXI_sun_moon_1587_supplement.md	426	1587-01-15	16:57	4 57	clock	venus		center	hour_angle	34 53	deg	W							column '♀ occid.'
+bookXI_sun_moon_1587_supplement.md	426	1587-01-15	16:57	4 57	clock	saturn		center	hour_angle	3 30½	deg	E							column '♄ orient.'
+bookXI_sun_moon_1587_supplement.md	438	1587-01-15	17:32:30	5 32½	clock	venus		center	distance	45 12¾	deg		star	Lucida ♈		Sextantem			'Inter ♀ & luc. ♈'
+bookXI_sun_moon_1587_supplement.md	438	1587-01-15	17:32:30	5 32½	clock	venus		center	decl	2 45	deg	S						M.	column 'Declin. ♀'; 'M.' printed on the first row
+bookXI_sun_moon_1587_supplement.md	438	1587-01-15	17:32:30	5 32½	clock	venus		center	alt	21 20	deg								
+bookXI_sun_moon_1587_supplement.md	439	1587-01-15	17:35	5 35	clock	venus		center	distance	45 12¾	deg		star	Lucida ♈		Sextantem			'Inter ♀ & luc. ♈'
+bookXI_sun_moon_1587_supplement.md	439	1587-01-15	17:35	5 35	clock	venus		center	decl	2 44	deg								column 'Declin. ♀'; 'M.' printed on the first row
+bookXI_sun_moon_1587_supplement.md	439	1587-01-15	17:35	5 35	clock	venus		center	alt	21 0	deg								
+bookXI_sun_moon_1587_supplement.md	440	1587-01-15	17:38	5 38	clock	venus		center	distance	45 12¾	deg		star	Lucida ♈		Sextantem			'Inter ♀ & luc. ♈'
+bookXI_sun_moon_1587_supplement.md	440	1587-01-15	17:38	5 38	clock	venus		center	decl	2 44	deg								column 'Declin. ♀'; 'M.' printed on the first row
+bookXI_sun_moon_1587_supplement.md	440	1587-01-15	17:38	5 38	clock	venus		center	alt	20 40	deg								
+bookXI_sun_moon_1587_supplement.md	444	1587-01-16	14:45	H. 2¾	approx	venus		center	azimuth	3 15	deg	W							'in Azim. occ.'; 'Circa H. 2¾'
+bookXI_sun_moon_1587_supplement.md	444	1587-01-16	14:45	H. 2¾	approx	venus		center	alt	31 40	deg								'Circa H. 2¾'
+bookXI_sun_moon_1587_supplement.md	448	1587-01-16	14:51:30	2 51½	clock	venus		center	decl	2 24	deg	S					vno		'Mer.'
+bookXI_sun_moon_1587_supplement.md	449	1587-01-16	14:51:30	2 51½	approx	venus		center	decl	2 23	deg	S					altero		time of l.448 (row above); S as 'Mer.' l.448
+bookXI_sun_moon_1587_supplement.md	450	1587-01-16	14:53:04	2 53 4"	clock	venus		center	azimuth	5 18	deg	W							'Azim. ♀ occ.'
+bookXI_sun_moon_1587_supplement.md	451	1587-01-16	14:53:04	2 53 4"	approx	venus		center	alt	31 35	deg								time of l.450 (row above)
+bookXI_sun_moon_1587_supplement.md	459	1587-01-16	14:57	2 57	clock	sun		center	distance	41 15¾	deg		venus		center				[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed
+bookXI_sun_moon_1587_supplement.md	459	1587-01-16	14:57	2 57	clock	sun		center	alt	6 30	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	459	1587-01-16	14:57	2 57	clock	venus		center	azimuth	6 35	deg								column 'Azim. ♀' (side not printed in this table)
+bookXI_sun_moon_1587_supplement.md	460	1587-01-16	14:59:45	2 59¾	clock	sun		center	distance	41 15	deg		venus		center				[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed
+bookXI_sun_moon_1587_supplement.md	460	1587-01-16	14:59:45	2 59¾	clock	sun		center	alt	6 20	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	461	1587-01-16	15:02:30	3 2½	clock	sun		center	distance	41 14	deg		venus		center				[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed
+bookXI_sun_moon_1587_supplement.md	461	1587-01-16	15:02:30	3 2½	clock	sun		center	alt	6 5	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	461	1587-01-16	15:02:30	3 2½	clock	venus		center	azimuth	7 55	deg								column 'Azim. ♀' (side not printed in this table)
+bookXI_sun_moon_1587_supplement.md	462	1587-01-16	15:05:45	3 5¾	clock	sun		center	distance	41 13¾	deg		venus		center				[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed
+bookXI_sun_moon_1587_supplement.md	462	1587-01-16	15:05:45	3 5¾	clock	sun		center	alt	5 45	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	462	1587-01-16	15:05:45	3 5¾	clock	venus		center	azimuth	8 55	deg								column 'Azim. ♀' (side not printed in this table)
+bookXI_sun_moon_1587_supplement.md	463	1587-01-16	15:08:30	3 8½	clock	sun		center	distance	41 13½	deg		venus		center				[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed
+bookXI_sun_moon_1587_supplement.md	463	1587-01-16	15:08:30	3 8½	clock	sun		center	alt	5 30	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	463	1587-01-16	15:08:30	3 8½	clock	venus		center	azimuth	9 44	deg								column 'Azim. ♀' (side not printed in this table)
+bookXI_sun_moon_1587_supplement.md	464	1587-01-16	15:11	3 11	clock	sun		center	distance	41 13	deg		venus		center				[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed
+bookXI_sun_moon_1587_supplement.md	464	1587-01-16	15:11	3 11	clock	sun		center	alt	5 10	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	465	1587-01-16	15:14	3 14	clock	sun		center	distance	41 12¾	deg		venus		center				[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed
+bookXI_sun_moon_1587_supplement.md	465	1587-01-16	15:14	3 14	clock	sun		center	alt	5 0	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	465	1587-01-16	15:14	3 14	clock	venus		center	azimuth	11 17	deg								column 'Azim. ♀' (side not printed in this table)
+bookXI_sun_moon_1587_supplement.md	466	1587-01-16	15:18	3 18	clock	sun		center	distance	41 12¼	deg		venus		center				[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed
+bookXI_sun_moon_1587_supplement.md	466	1587-01-16	15:18	3 18	clock	sun		center	alt	4 35	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	466	1587-01-16	15:18	3 18	clock	venus		center	azimuth	12 40	deg								column 'Azim. ♀' (side not printed in this table)
+bookXI_sun_moon_1587_supplement.md	467	1587-01-16	15:26	3 26	clock	sun		center	distance	41 11¼	deg		venus		center				[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed
+bookXI_sun_moon_1587_supplement.md	467	1587-01-16	15:26	3 26	clock	sun		center	alt	3 50	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	473	1587-01-16	15:29	3 29	clock	sun		center	distance	41 11	deg		venus		center				[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed; 'paullo alia ratione' (l.469)
+bookXI_sun_moon_1587_supplement.md	473	1587-01-16	15:29	3 29	clock	sun		center	alt	3 30	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	473	1587-01-16	15:29	3 29	clock	venus		center	azimuth	15 45	deg								column 'Azim. ♀' (side not printed in this table)
+bookXI_sun_moon_1587_supplement.md	474	1587-01-16	15:32	3 32	clock	sun		center	distance	41 10¾	deg		venus		center				[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed; 'paullo alia ratione' (l.469)
+bookXI_sun_moon_1587_supplement.md	474	1587-01-16	15:32	3 32	clock	sun		center	alt	3 10	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	474	1587-01-16	15:32	3 32	clock	venus		center	azimuth	16 30	deg								column 'Azim. ♀' (side not printed in this table)
+bookXI_sun_moon_1587_supplement.md	475	1587-01-16	15:35	3 35	clock	sun		center	distance	41 10	deg		venus		center				[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed; 'paullo alia ratione' (l.469)
+bookXI_sun_moon_1587_supplement.md	475	1587-01-16	15:35	3 35	clock	sun		center	alt	2 50	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	475	1587-01-16	15:35	3 35	clock	venus		center	azimuth	17 17	deg								column 'Azim. ♀' (side not printed in this table)
+bookXI_sun_moon_1587_supplement.md	476	1587-01-16	15:39	3 39	clock	sun		center	distance	41 9¼	deg		venus		center				[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed; 'paullo alia ratione' (l.469)
+bookXI_sun_moon_1587_supplement.md	476	1587-01-16	15:39	3 39	clock	sun		center	alt	2 40	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	476	1587-01-16	15:39	3 39	clock	venus		center	azimuth	18 30	deg								column 'Azim. ♀' (side not printed in this table)
+bookXI_sun_moon_1587_supplement.md	477	1587-01-16	15:45:30	3 45½	clock	sun		center	distance	41 7	deg		venus		center				[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed; 'paullo alia ratione' (l.469)
+bookXI_sun_moon_1587_supplement.md	477	1587-01-16	15:45:30	3 45½	clock	sun		center	alt	2 5	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	477	1587-01-16	15:45:30	3 45½	clock	venus		center	azimuth	20 26	deg								column 'Azim. ♀' (side not printed in this table)
+bookXI_sun_moon_1587_supplement.md	478	1587-01-16	15:49	3 49	clock	sun		center	distance	41 5	deg		venus		center				[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed; 'paullo alia ratione' (l.469)
+bookXI_sun_moon_1587_supplement.md	478	1587-01-16	15:49	3 49	clock	sun		center	alt	1 30	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	478	1587-01-16	15:49	3 49	clock	venus		center	azimuth	21 24	deg								column 'Azim. ♀' (side not printed in this table)
+bookXI_sun_moon_1587_supplement.md	479	1587-01-16	15:51:45	3 51¾	clock	sun		center	distance	41 3½	deg		venus		center				[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed; 'paullo alia ratione' (l.469)
+bookXI_sun_moon_1587_supplement.md	479	1587-01-16	15:51:45	3 51¾	clock	sun		center	alt	1 15	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	479	1587-01-16	15:51:45	3 51¾	clock	venus		center	azimuth	22 7	deg								column 'Azim. ♀' (side not printed in this table)
+bookXI_sun_moon_1587_supplement.md	480	1587-01-16	15:54:30	3 54½	clock	sun		center	distance	41 2⅓	deg		venus		center				[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed; 'paullo alia ratione' (l.469)
+bookXI_sun_moon_1587_supplement.md	480	1587-01-16	15:54:30	3 54½	clock	sun		center	alt	1 0	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	480	1587-01-16	15:54:30	3 54½	clock	venus		center	azimuth	22 53	deg								column 'Azim. ♀' (side not printed in this table)
+bookXI_sun_moon_1587_supplement.md	481	1587-01-16	15:57:45	3 57¾	clock	sun		center	distance	41 0	deg		venus		center				[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed; 'paullo alia ratione' (l.469)
+bookXI_sun_moon_1587_supplement.md	481	1587-01-16	15:57:45	3 57¾	clock	sun		center	alt	0 35	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	481	1587-01-16	15:57:45	3 57¾	clock	venus		center	azimuth	23 45	deg								column 'Azim. ♀' (side not printed in this table)
+bookXI_sun_moon_1587_supplement.md	485	1587-01-16	15:26	3 26	clock	sun		center	decl	18 35½	deg								side not printed
+bookXI_sun_moon_1587_supplement.md	486	1587-01-16	15:29	3 29	clock	sun		center	decl	18 34	deg								side not printed
+bookXI_sun_moon_1587_supplement.md	487	1587-01-16	15:32	3 32	clock	sun		center	decl	18 32½	deg								side not printed
+bookXI_sun_moon_1587_supplement.md	488	1587-01-16	15:35	3 35	clock	sun		center	decl	18 31¾	deg								side not printed
+bookXI_sun_moon_1587_supplement.md	489	1587-01-16	15:39	3 39	clock	sun		center	decl	18 30½	deg								side not printed
+bookXI_sun_moon_1587_supplement.md	490	1587-01-16	15:45:30	3 45½	clock	sun		center	decl	18 29	deg								side not printed
+bookXI_sun_moon_1587_supplement.md	491	1587-01-16	15:51:45	3 51¾	clock	sun		center	decl	18 23½	deg								side not printed
+bookXI_sun_moon_1587_supplement.md	492	1587-01-16	15:54:30	3 54½	clock	sun		center	decl	18 22½	deg								side not printed
+bookXI_sun_moon_1587_supplement.md	493	1587-01-16	15:57:45	3 57¾	clock	sun		center	decl	19 20	deg								side not printed; printed 19 20, kept as printed (the series runs 18 35½ ... 18 22½); not emended (l.495)
+bookXI_sun_moon_1587_supplement.md	497	1587-01-16	16:02	4 2	clock	venus		center	decl	2 22	deg	S							'auſtr.'
+bookXI_sun_moon_1587_supplement.md	497	1587-01-16	16:02	4 2	clock	venus		center	alt	29 3	deg								
+bookXI_sun_moon_1587_supplement.md	497	1587-01-16	16:02	4 2	clock	venus		center	decl	2 22⅙	deg	S					Altero		S as l.497 'auſtr.'
+bookXI_sun_moon_1587_supplement.md	503	1587-01-16	16:23	4 23	clock	venus		center	ra_diff	110 19	deg		jupiter						'æquatoria diſtantia ♃ & ♀ per Armillas' (l.499); planet reference
+bookXI_sun_moon_1587_supplement.md	503	1587-01-16	16:23	4 23	clock	jupiter		center	alt	22 45	deg								
+bookXI_sun_moon_1587_supplement.md	503	1587-01-16	16:23	4 23	clock	venus		center	alt	27 46	deg								
+bookXI_sun_moon_1587_supplement.md	504	1587-01-16	16:25	4 25	clock	venus		center	ra_diff	110 19	deg		jupiter						'æquatoria diſtantia ♃ & ♀ per Armillas' (l.499); planet reference
+bookXI_sun_moon_1587_supplement.md	504	1587-01-16	16:25	4 25	clock	jupiter		center	alt	23 5	deg								
+bookXI_sun_moon_1587_supplement.md	504	1587-01-16	16:25	4 25	clock	venus		center	alt	27 36	deg								
+bookXI_sun_moon_1587_supplement.md	505	1587-01-16	16:27	4 27	clock	venus		center	ra_diff	110 19⅙	deg		jupiter						'æquatoria diſtantia ♃ & ♀ per Armillas' (l.499); planet reference
+bookXI_sun_moon_1587_supplement.md	505	1587-01-16	16:27	4 27	clock	jupiter		center	alt	23 15	deg								
+bookXI_sun_moon_1587_supplement.md	505	1587-01-16	16:27	4 27	clock	venus		center	alt	27 28	deg								
+bookXI_sun_moon_1587_supplement.md	506	1587-01-16	16:30	4 30	clock	venus		center	ra_diff	110 19	deg		jupiter						'æquatoria diſtantia ♃ & ♀ per Armillas' (l.499); planet reference
+bookXI_sun_moon_1587_supplement.md	506	1587-01-16	16:30	4 30	clock	jupiter		center	alt	23 40	deg								
+bookXI_sun_moon_1587_supplement.md	506	1587-01-16	16:30	4 30	clock	venus		center	alt	27 15	deg								
+bookXI_sun_moon_1587_supplement.md	507	1587-01-16	16:33:30	4 33½	clock	venus		center	ra_diff	110 18¾	deg		jupiter						'æquatoria diſtantia ♃ & ♀ per Armillas' (l.499); planet reference
+bookXI_sun_moon_1587_supplement.md	507	1587-01-16	16:33:30	4 33½	clock	jupiter		center	alt	24 20	deg								
+bookXI_sun_moon_1587_supplement.md	507	1587-01-16	16:33:30	4 33½	clock	venus		center	alt	26 58	deg								
+bookXI_sun_moon_1587_supplement.md	508	1587-01-16	16:35	4 35	clock	venus		center	ra_diff	110 19	deg		jupiter						'æquatoria diſtantia ♃ & ♀ per Armillas' (l.499); planet reference
+bookXI_sun_moon_1587_supplement.md	508	1587-01-16	16:35	4 35	clock	jupiter		center	alt	25 35	deg								
+bookXI_sun_moon_1587_supplement.md	508	1587-01-16	16:35	4 35	clock	venus		center	alt	26 51½	deg								
+bookXI_sun_moon_1587_supplement.md	510	1587-01-16	16:36	4 36	clock	venus		center	decl	2 21¾	deg	S							'merid.'
+bookXI_sun_moon_1587_supplement.md	510	1587-01-16	16:36	4 36	clock	venus		center	decl	2 21⅛	deg	S					altero		S as 'merid.'
+bookXI_sun_moon_1587_supplement.md	516	1587-01-16	16:44:30	4 44½	clock	venus		center	distance	39 17½	deg		saturn		center	Sextantem			'Diſt. ♀ a ♄'
+bookXI_sun_moon_1587_supplement.md	516	1587-01-16	16:44:30	4 44½	clock	saturn		center	hour_angle	5 30½	deg	E							'♄ a Mer. or.'
+bookXI_sun_moon_1587_supplement.md	516	1587-01-16	16:44:30	4 44½	clock	venus		center	alt	26 10	deg								
+bookXI_sun_moon_1587_supplement.md	517	1587-01-16	16:46:45	4 46¾	clock	venus		center	distance	39 17⅓	deg		saturn		center	Sextantem			'Diſt. ♀ a ♄'
+bookXI_sun_moon_1587_supplement.md	518	1587-01-16	16:49	4 49	clock	venus		center	distance	39 17⅓	deg		saturn		center	Sextantem			'Diſt. ♀ a ♄'
+bookXI_sun_moon_1587_supplement.md	518	1587-01-16	16:49	4 49	clock	saturn		center	hour_angle	4 33½	deg	E							'♄ a Mer. or.'
+bookXI_sun_moon_1587_supplement.md	518	1587-01-16	16:49	4 49	clock	venus		center	alt	25 45	deg								
+bookXI_sun_moon_1587_supplement.md	519	1587-01-16	16:52	4 52	clock	venus		center	distance	39 17	deg		saturn		center	Sextantem			'Diſt. ♀ a ♄'
+bookXI_sun_moon_1587_supplement.md	519	1587-01-16	16:52	4 52	clock	saturn		center	hour_angle	3 46	deg	E							'♄ a Mer. or.'
+bookXI_sun_moon_1587_supplement.md	519	1587-01-16	16:52	4 52	clock	venus		center	alt	25 28	deg								
+bookXI_sun_moon_1587_supplement.md	520	1587-01-16	16:57	4 57	clock	venus		center	distance	39 17	deg		saturn		center	Sextantem			'Diſt. ♀ a ♄'
+bookXI_sun_moon_1587_supplement.md	520	1587-01-16	16:57	4 57	clock	saturn		center	hour_angle	2 39½	deg	E							'♄ a Mer. or.'
+bookXI_sun_moon_1587_supplement.md	520	1587-01-16	16:57	4 57	clock	venus		center	alt	25 4	deg								
+bookXI_sun_moon_1587_supplement.md	521	1587-01-16	16:59	4 59	clock	venus		center	distance	39 16½	deg		saturn		center	Sextantem			'Diſt. ♀ a ♄'
+bookXI_sun_moon_1587_supplement.md	521	1587-01-16	16:59	4 59	clock	saturn		center	hour_angle	2 11	deg	E							'♄ a Mer. or.'
+bookXI_sun_moon_1587_supplement.md	521	1587-01-16	16:59	4 59	clock	venus		center	alt	24 54	deg								
+bookXI_sun_moon_1587_supplement.md	523	1587-01-16	17:02	5 2	clock	venus		center	decl	2 21	deg	S							'M.'
+bookXI_sun_moon_1587_supplement.md	527	1587-01-16	17:37	5 37	clock	venus		center	hour_angle	45 27	deg	W							column '♀ occid.'
+bookXI_sun_moon_1587_supplement.md	527	1587-01-16	17:37	5 37	clock	saturn		center	hour_angle	7 28	deg	W							column '♄ occid.'
+bookXI_sun_moon_1587_supplement.md	528	1587-01-16	17:39	5 39	clock	venus		center	hour_angle	45 57	deg	W							column '♀ occid.'
+bookXI_sun_moon_1587_supplement.md	528	1587-01-16	17:39	5 39	clock	saturn		center	hour_angle	7 56½	deg	W							column '♄ occid.'
+bookXI_sun_moon_1587_supplement.md	529	1587-01-16	17:40:30	5 40½	clock	venus		center	hour_angle	46 16	deg	W							column '♀ occid.'
+bookXI_sun_moon_1587_supplement.md	529	1587-01-16	17:40:30	5 40½	clock	saturn		center	hour_angle	8 16½	deg	W							column '♄ occid.'
+bookXI_sun_moon_1587_supplement.md	530	1587-01-16	17:43	5 43	clock	venus		center	hour_angle	46 56	deg	W							column '♀ occid.'
+bookXI_sun_moon_1587_supplement.md	530	1587-01-16	17:43	5 43	clock	saturn		center	hour_angle	8 56½	deg	W							column '♄ occid.'
+bookXI_sun_moon_1587_supplement.md	532	1587-01-16	17:43	circa has obſeruationes	approx	venus		center	alt	20	deg								'Altitudo ♀ circa has obſeruationes 20 grad.' (time of l.530, the row above)
+bookXI_sun_moon_1587_supplement.md	550	1587-01-24	11:45	11 45	clock	venus		center	hour_angle	37 11½	deg	E							column '♀ orient.'
+bookXI_sun_moon_1587_supplement.md	550	1587-01-24	11:45	11 45	clock	sun		center	hour_angle	3 44¾	deg	E				Armillas			column '☉ orient.'; 'per Armillas a Sole' (l.546); solar point not printed
+bookXI_sun_moon_1587_supplement.md	551	1587-01-24	11:47	11 47	clock	venus		center	hour_angle	36 39	deg	E							column '♀ orient.'
+bookXI_sun_moon_1587_supplement.md	551	1587-01-24	11:47	11 47	clock	sun		center	hour_angle	3 12¼	deg	E				Armillas			column '☉ orient.'; 'per Armillas a Sole' (l.546); solar point not printed
+bookXI_sun_moon_1587_supplement.md	552	1587-01-24	11:49	11 49	clock	venus		center	hour_angle	36 10½	deg	E							column '♀ orient.'
+bookXI_sun_moon_1587_supplement.md	552	1587-01-24	11:49	11 49	clock	sun		center	hour_angle	2 46	deg	E				Armillas			column '☉ orient.'; 'per Armillas a Sole' (l.546); solar point not printed
+bookXI_sun_moon_1587_supplement.md	553	1587-01-24	11:50	11 50	clock	venus		center	hour_angle	35 50¾	deg	E							column '♀ orient.'
+bookXI_sun_moon_1587_supplement.md	553	1587-01-24	11:50	11 50	clock	sun		center	hour_angle	2 26½	deg	E				Armillas			column '☉ orient.'; 'per Armillas a Sole' (l.546); solar point not printed
+bookXI_sun_moon_1587_supplement.md	554	1587-01-24	11:53	11 53	clock	venus		center	hour_angle	35 30	deg	E							column '♀ orient.'
+bookXI_sun_moon_1587_supplement.md	554	1587-01-24	11:53	11 53	clock	sun		center	hour_angle	2 5	deg	E				Armillas			column '☉ orient.'; 'per Armillas a Sole' (l.546); solar point not printed
+bookXI_sun_moon_1587_supplement.md	555	1587-01-24	11:55	11 55	clock	venus		center	hour_angle	35 9¾	deg	E							column '♀ orient.'
+bookXI_sun_moon_1587_supplement.md	555	1587-01-24	11:55	11 55	clock	sun		center	hour_angle	1 44¾	deg	E				Armillas			column '☉ orient.'; 'per Armillas a Sole' (l.546); solar point not printed
+bookXI_sun_moon_1587_supplement.md	563	1587-01-24	11:57	11 57	clock	venus		center	decl	0 24¼	deg	N					vno		
+bookXI_sun_moon_1587_supplement.md	564	1587-01-24	11:57	11 57	approx	venus		center	decl	0 24¾	deg	N					altero		time of l.563 (row above); N as 'B.' l.563
+bookXI_sun_moon_1587_supplement.md	570	1587-01-24	12:06	12 6	clock	sun		center	distance	37 7⅓	deg		venus		center	Sext.		dubia	[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed; 'Inter ♀ et ☉ per Sext.'
+bookXI_sun_moon_1587_supplement.md	571	1587-01-24	12:08:15	12 8¼	clock	sun		center	distance	37 6⅚	deg		venus		center	Sext.		II	[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed; 'Inter ♀ et ☉ per Sext.'
+bookXI_sun_moon_1587_supplement.md	572	1587-01-24	12:11	12 11	clock	sun		center	distance	37 6	deg		venus		center	Sext.		III	[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed; 'Inter ♀ et ☉ per Sext.'
+bookXI_sun_moon_1587_supplement.md	573	1587-01-24	12:12:30	12 12½	clock	sun		center	distance	37 6	deg		venus		center	Sext.		IV	[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed; 'Inter ♀ et ☉ per Sext.'
+bookXI_sun_moon_1587_supplement.md	574	1587-01-24	12:14	12 14	clock	sun		center	distance	37 5	deg		venus		center	Sext.		V	[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed; 'Inter ♀ et ☉ per Sext.'
+bookXI_sun_moon_1587_supplement.md	575	1587-01-24	12:16	12 16	clock	sun		center	distance	37 6	deg		venus		center	Sext.		VI	[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed; 'Inter ♀ et ☉ per Sext.'
+bookXI_sun_moon_1587_supplement.md	576	1587-01-24	12:17	12 17	clock	sun		center	distance	37 6⅙	deg		venus		center	Sext.		VII	[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed; 'Inter ♀ et ☉ per Sext.'
+bookXI_sun_moon_1587_supplement.md	577	1587-01-24	12:19:30	12 19½	clock	sun		center	distance	37 5¾	deg		venus		center	Sext.		VIII	[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed; 'Inter ♀ et ☉ per Sext.'
+bookXI_sun_moon_1587_supplement.md	578	1587-01-24	12:21	12 21	clock	sun		center	distance	37 5	deg		venus		center	Sext.		IX	[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed; 'Inter ♀ et ☉ per Sext.'
+bookXI_sun_moon_1587_supplement.md	579	1587-01-24	12:22:30	12 22½	clock	sun		center	distance	37 5½	deg		venus		center	Sext.		X	[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed; 'Inter ♀ et ☉ per Sext.'
+bookXI_sun_moon_1587_supplement.md	585	1587-01-24	12:26:15	12 26¼	clock	sun		center	decl	16 34⅚	deg						vno		'Repetebatur decl. ☉' (repeated after the meridian declination 16 35 / 16 34⅚ of the Sun file, s87a:63-64; a later reading, not a copy); side not printed
+bookXI_sun_moon_1587_supplement.md	586	1587-01-24	12:27:30	12 27½	clock	sun		center	decl	16 34⅚	deg						altero		side not printed
+bookXI_sun_moon_1587_supplement.md	587	1587-01-24	13:31	1 31	clock	venus		center	decl	0 26	deg	N							'Bor.'
+bookXI_sun_moon_1587_supplement.md	588	1587-01-24	13:33	1 33	clock	venus		center	decl	0 25½	deg	N					altero		N as 'Bor.' l.587
+bookXI_sun_moon_1587_supplement.md	589	1587-01-24	13:34	1 34	clock	sun		center	decl	16 33	deg								side not printed
+bookXI_sun_moon_1587_supplement.md	589	1587-01-24	13:34	1 34	clock	sun		center	alt	14 50	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	590	1587-01-24	13:34	1 34	approx	sun		center	decl	16 32¾	deg						altero		time of l.589 (row above); side not printed
+bookXI_sun_moon_1587_supplement.md	594	1587-01-24	13:37:30	1 37½	clock	venus		center	hour_angle	9 4½	deg	E							column '♀ or.'
+bookXI_sun_moon_1587_supplement.md	594	1587-01-24	13:37:30	1 37½	clock	sun		center	hour_angle	24 18	deg	W							column '☉ occ.'; solar point not printed
+bookXI_sun_moon_1587_supplement.md	595	1587-01-24	13:39	1 39	clock	venus		center	hour_angle	8 49½	deg	E							column '♀ or.'
+bookXI_sun_moon_1587_supplement.md	595	1587-01-24	13:39	1 39	clock	sun		center	hour_angle	24 33	deg	W							column '☉ occ.'; solar point not printed
+bookXI_sun_moon_1587_supplement.md	595	1587-01-24	13:39	1 39	clock	venus		center	alt	34 2½	deg								'♀' printed in the cell
+bookXI_sun_moon_1587_supplement.md	596	1587-01-24				venus		center	hour_angle	8 11½	deg	E							column '♀ or.'; no time printed on this row (a separate reading between the timed rows above and below)
+bookXI_sun_moon_1587_supplement.md	596	1587-01-24				sun		center	hour_angle	25 10	deg	W							column '☉ occ.'; solar point not printed; no time printed on this row (a separate reading between the timed rows above and below)
+bookXI_sun_moon_1587_supplement.md	596	1587-01-24				sun		center	alt	14½	deg								'☉' printed in the cell; no time printed on this row (a separate reading between the timed rows above and below)
+bookXI_sun_moon_1587_supplement.md	597	1587-01-24	13:42	1 42	clock	venus		center	hour_angle	7 55⅓	deg	E							column '♀ or.'
+bookXI_sun_moon_1587_supplement.md	597	1587-01-24	13:42	1 42	clock	sun		center	hour_angle	25 26	deg	W							column '☉ occ.'; solar point not printed
+bookXI_sun_moon_1587_supplement.md	597	1587-01-24	13:42	1 42	clock	sun		center	alt	14⅓	deg								body label '☉' printed above in the column (l.596)
+bookXI_sun_moon_1587_supplement.md	598	1587-01-24				venus		center	hour_angle	7 33½	deg	E							column '♀ or.'; no time printed on this row (a separate reading between the timed rows above and below)
+bookXI_sun_moon_1587_supplement.md	598	1587-01-24				sun		center	hour_angle	25 47⅓	deg	W							column '☉ occ.'; solar point not printed; no time printed on this row (a separate reading between the timed rows above and below)
+bookXI_sun_moon_1587_supplement.md	599	1587-01-24	13:45	1 45	clock	venus		center	hour_angle	7 10	deg	E							column '♀ or.'
+bookXI_sun_moon_1587_supplement.md	599	1587-01-24	13:45	1 45	clock	sun		center	hour_angle	26 11½	deg	W							column '☉ occ.'; solar point not printed
+bookXI_sun_moon_1587_supplement.md	599	1587-01-24	13:45	1 45	clock	sun		center	alt	14	deg								body label '☉' printed above in the column (l.596)
+bookXI_sun_moon_1587_supplement.md	600	1587-01-24	13:47:30	1 47½	clock	venus		center	hour_angle	6 31¾	deg	E							column '♀ or.'
+bookXI_sun_moon_1587_supplement.md	600	1587-01-24	13:47:30	1 47½	clock	sun		center	hour_angle	26 50⅙	deg	W							column '☉ occ.'; solar point not printed
+bookXI_sun_moon_1587_supplement.md	608	1587-01-24	13:51	1 51	clock	sun		center	distance	37 2¼	deg		venus		center	Sext.			[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed
+bookXI_sun_moon_1587_supplement.md	608	1587-01-24	13:51	1 51	clock	sun		center	decl	16 32⅔	deg								side not printed
+bookXI_sun_moon_1587_supplement.md	608	1587-01-24	13:51	1 51	clock	sun		center	alt	13 50	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	609	1587-01-24	13:53	1 53	clock	sun		center	distance	37 2⅙	deg		venus		center	Sext.			[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed
+bookXI_sun_moon_1587_supplement.md	609	1587-01-24	13:53	1 53	clock	sun		center	decl	16 32½	deg								side not printed
+bookXI_sun_moon_1587_supplement.md	609	1587-01-24	13:53	1 53	clock	sun		center	alt	13 40	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	610	1587-01-24	13:57	1 57	clock	sun		center	distance	37 2	deg		venus		center	Sext.			[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed
+bookXI_sun_moon_1587_supplement.md	610	1587-01-24	13:57	1 57	clock	sun		center	decl	16 32½	deg								side not printed
+bookXI_sun_moon_1587_supplement.md	610	1587-01-24	13:57	1 57	clock	sun		center	alt	13 30	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	611	1587-01-24	14:01	2 1	clock	sun		center	distance	37 1¾	deg		venus		center	Sext.			[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed
+bookXI_sun_moon_1587_supplement.md	611	1587-01-24	14:01	2 1	clock	sun		center	decl	16 31¾	deg								side not printed
+bookXI_sun_moon_1587_supplement.md	611	1587-01-24	14:01	2 1	clock	sun		center	alt	13 15	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	612	1587-01-24	14:04	2 4	clock	sun		center	distance	37 1½	deg		venus		center	Sext.			[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed
+bookXI_sun_moon_1587_supplement.md	612	1587-01-24	14:04	2 4	clock	sun		center	decl	16 31⅔	deg								side not printed
+bookXI_sun_moon_1587_supplement.md	612	1587-01-24	14:04	2 4	clock	sun		center	alt	13 5	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	613	1587-01-24	14:08	2 8	clock	sun		center	distance	37 1	deg		venus		center	Sext.			[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed
+bookXI_sun_moon_1587_supplement.md	613	1587-01-24	14:08	2 8	clock	sun		center	decl	16 31⅔	deg								side not printed
+bookXI_sun_moon_1587_supplement.md	613	1587-01-24	14:08	2 8	clock	sun		center	alt	12 50	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	615	1587-01-24	14:15:15	2 15¼	clock	venus		center	transit_time	2 15¼	time								'Tranſiuit ♀ per Merid.'
+bookXI_sun_moon_1587_supplement.md	615	1587-01-24	14:15:15	2 15¼	clock	venus		center	alt_merid	34 31¾	deg					Volub.			
+bookXI_sun_moon_1587_supplement.md	615	1587-01-24	14:15:15	2 15¼	clock	venus		center	alt_merid	34 30 40"	deg					Tychonicum			
+bookXI_sun_moon_1587_supplement.md	615	1587-01-24	14:15:15	2 15¼	clock	venus		center	alt_merid	34 31¼	deg					Sextantem			
+bookXI_sun_moon_1587_supplement.md	617	1587-01-24				venus		center	decl	0 26	deg	N							'Declinatio ♀ cum eſſet iuxta Merid. 0 26 B.'; no clock printed
+bookXI_sun_moon_1587_supplement.md	617	1587-01-24				venus		center	decl	0 26½	deg	N					altero		N as 'B.'; no clock printed
+bookXI_sun_moon_1587_supplement.md	621	1587-01-24	14:27:30	2 27½	clock	sun		center	distance	36 59⅚	deg		venus		center				[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed
+bookXI_sun_moon_1587_supplement.md	621	1587-01-24	14:27:30	2 27½	clock	sun		center	decl	16 30⅔	deg								side not printed
+bookXI_sun_moon_1587_supplement.md	621	1587-01-24	14:27:30	2 27½	clock	sun		center	alt	11 15	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	621	1587-01-24	14:27:30	2 27½	clock	venus		center	alt	34 27⅔	deg								
+bookXI_sun_moon_1587_supplement.md	622	1587-01-24	14:33	2 33	clock	sun		center	distance	36 59⅔	deg		venus		center				[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed
+bookXI_sun_moon_1587_supplement.md	622	1587-01-24	14:33	2 33	clock	sun		center	decl	16 30½	deg								side not printed
+bookXI_sun_moon_1587_supplement.md	622	1587-01-24	14:33	2 33	clock	sun		center	alt	10 50	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	622	1587-01-24	14:33	2 33	clock	venus		center	alt	34 23½	deg								
+bookXI_sun_moon_1587_supplement.md	623	1587-01-24	14:37	2 37	clock	sun		center	distance	36 59	deg		venus		center				[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed
+bookXI_sun_moon_1587_supplement.md	623	1587-01-24	14:37	2 37	clock	sun		center	decl	16 30⅓	deg								side not printed
+bookXI_sun_moon_1587_supplement.md	623	1587-01-24	14:37	2 37	clock	sun		center	alt	10 30	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	623	1587-01-24	14:37	2 37	clock	venus		center	alt	34 19	deg								
+bookXI_sun_moon_1587_supplement.md	624	1587-01-24	14:41	2 41	clock	sun		center	distance	36 58½	deg		venus		center				[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed
+bookXI_sun_moon_1587_supplement.md	624	1587-01-24	14:41	2 41	clock	sun		center	decl	16 30	deg								side not printed
+bookXI_sun_moon_1587_supplement.md	624	1587-01-24	14:41	2 41	clock	sun		center	alt	10 15	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	624	1587-01-24	14:41	2 41	clock	venus		center	alt	34 16½	deg								
+bookXI_sun_moon_1587_supplement.md	625	1587-01-24	14:45	2 45	clock	sun		center	distance	36 58	deg		venus		center				[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed
+bookXI_sun_moon_1587_supplement.md	625	1587-01-24	14:45	2 45	clock	sun		center	decl	16 29¾	deg								side not printed
+bookXI_sun_moon_1587_supplement.md	625	1587-01-24	14:45	2 45	clock	sun		center	alt	9 45	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	625	1587-01-24	14:45	2 45	clock	venus		center	alt	34 11⅓	deg								
+bookXI_sun_moon_1587_supplement.md	626	1587-01-24	14:49	2 49	clock	sun		center	distance	36 57⅓	deg		venus		center				[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed
+bookXI_sun_moon_1587_supplement.md	626	1587-01-24	14:49	2 49	clock	sun		center	decl	16 29⅙	deg								side not printed
+bookXI_sun_moon_1587_supplement.md	626	1587-01-24	14:49	2 49	clock	sun		center	alt	9 30	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	626	1587-01-24	14:49	2 49	clock	venus		center	alt	34 5	deg								
+bookXI_sun_moon_1587_supplement.md	627	1587-01-24	14:52	2 52	clock	sun		center	distance	36 57	deg		venus		center				[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed
+bookXI_sun_moon_1587_supplement.md	627	1587-01-24	14:52	2 52	clock	sun		center	decl	16 28⅔	deg								side not printed
+bookXI_sun_moon_1587_supplement.md	627	1587-01-24	14:52	2 52	clock	sun		center	alt	9 20	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	627	1587-01-24	14:52	2 52	clock	venus		center	alt	34 2½	deg								
+bookXI_sun_moon_1587_supplement.md	633	1587-01-24	14:56	2 56	clock	venus		center	decl	0 26¼	deg	N					vno		
+bookXI_sun_moon_1587_supplement.md	634	1587-01-24	14:56	2 56	approx	venus		center	decl	0 26⅙	deg	N					alt.		time of l.633 (row above); N as l.633
+bookXI_sun_moon_1587_supplement.md	635	1587-01-24	16:27	4 27	clock	venus		center	decl	0 28	deg	N							'Decl. ♀ B.'
+bookXI_sun_moon_1587_supplement.md	635	1587-01-24	16:27	4 27	clock	venus		center	alt	28 29	deg								
+bookXI_sun_moon_1587_supplement.md	636	1587-01-24	16:27	4 27	approx	venus		center	decl	0 28¼	deg	N					alt.		time of l.635 (row above); N as l.635
+bookXI_sun_moon_1587_supplement.md	642	1587-01-24	16:36:30	4 36½	clock	jupiter		center	hour_angle	71 2	deg	E							column '♃ orient.'; 'per armillas maiores ſubterraneas' (l.638); 'Poſtea magis coarctatis rimulis pinnacidiorum' printed beside the rows from 4 41 (l.651-653)
+bookXI_sun_moon_1587_supplement.md	642	1587-01-24	16:36:30	4 36½	clock	venus		center	hour_angle	35 43¼	deg	W							column '♀ occid.'; 'per armillas maiores ſubterraneas' (l.638); 'Poſtea magis coarctatis rimulis pinnacidiorum' printed beside the rows from 4 41 (l.651-653)
+bookXI_sun_moon_1587_supplement.md	642	1587-01-24	16:36:30	4 36½	clock	jupiter		center	alt	29 40	deg								'per armillas maiores ſubterraneas' (l.638); 'Poſtea magis coarctatis rimulis pinnacidiorum' printed beside the rows from 4 41 (l.651-653)
+bookXI_sun_moon_1587_supplement.md	642	1587-01-24	16:36:30	4 36½	clock	venus		center	alt	27 33	deg								'per armillas maiores ſubterraneas' (l.638); 'Poſtea magis coarctatis rimulis pinnacidiorum' printed beside the rows from 4 41 (l.651-653)
+bookXI_sun_moon_1587_supplement.md	643	1587-01-24	16:39	4 39	clock	jupiter		center	hour_angle	70 24¾	deg	E							column '♃ orient.'; 'per armillas maiores ſubterraneas' (l.638); 'Poſtea magis coarctatis rimulis pinnacidiorum' printed beside the rows from 4 41 (l.651-653)
+bookXI_sun_moon_1587_supplement.md	643	1587-01-24	16:39	4 39	clock	venus		center	hour_angle	36 20⅓	deg	W							column '♀ occid.'; 'per armillas maiores ſubterraneas' (l.638); 'Poſtea magis coarctatis rimulis pinnacidiorum' printed beside the rows from 4 41 (l.651-653)
+bookXI_sun_moon_1587_supplement.md	643	1587-01-24	16:39	4 39	clock	jupiter		center	alt	30 5	deg								'per armillas maiores ſubterraneas' (l.638); 'Poſtea magis coarctatis rimulis pinnacidiorum' printed beside the rows from 4 41 (l.651-653)
+bookXI_sun_moon_1587_supplement.md	643	1587-01-24	16:39	4 39	clock	venus		center	alt	27 19	deg								'per armillas maiores ſubterraneas' (l.638); 'Poſtea magis coarctatis rimulis pinnacidiorum' printed beside the rows from 4 41 (l.651-653)
+bookXI_sun_moon_1587_supplement.md	644	1587-01-24	16:41	4 41	clock	jupiter		center	hour_angle	69 54	deg	E							column '♃ orient.'; 'per armillas maiores ſubterraneas' (l.638); 'Poſtea magis coarctatis rimulis pinnacidiorum' printed beside the rows from 4 41 (l.651-653)
+bookXI_sun_moon_1587_supplement.md	644	1587-01-24	16:41	4 41	clock	venus		center	hour_angle	36 51⅚	deg	W							column '♀ occid.'; 'per armillas maiores ſubterraneas' (l.638); 'Poſtea magis coarctatis rimulis pinnacidiorum' printed beside the rows from 4 41 (l.651-653)
+bookXI_sun_moon_1587_supplement.md	644	1587-01-24	16:41	4 41	clock	jupiter		center	alt	30 20	deg								'per armillas maiores ſubterraneas' (l.638); 'Poſtea magis coarctatis rimulis pinnacidiorum' printed beside the rows from 4 41 (l.651-653)
+bookXI_sun_moon_1587_supplement.md	644	1587-01-24	16:41	4 41	clock	venus		center	alt	27 7	deg								'per armillas maiores ſubterraneas' (l.638); 'Poſtea magis coarctatis rimulis pinnacidiorum' printed beside the rows from 4 41 (l.651-653)
+bookXI_sun_moon_1587_supplement.md	645	1587-01-24	16:43:30	4 43½	clock	jupiter		center	hour_angle	69 16¾	deg	E							column '♃ orient.'; 'per armillas maiores ſubterraneas' (l.638); 'Poſtea magis coarctatis rimulis pinnacidiorum' printed beside the rows from 4 41 (l.651-653)
+bookXI_sun_moon_1587_supplement.md	645	1587-01-24	16:43:30	4 43½	clock	venus		center	hour_angle	37 27	deg	W							column '♀ occid.'; 'per armillas maiores ſubterraneas' (l.638); 'Poſtea magis coarctatis rimulis pinnacidiorum' printed beside the rows from 4 41 (l.651-653)
+bookXI_sun_moon_1587_supplement.md	645	1587-01-24	16:43:30	4 43½	clock	jupiter		center	alt	30 40	deg								'per armillas maiores ſubterraneas' (l.638); 'Poſtea magis coarctatis rimulis pinnacidiorum' printed beside the rows from 4 41 (l.651-653)
+bookXI_sun_moon_1587_supplement.md	645	1587-01-24	16:43:30	4 43½	clock	venus		center	alt	26 53	deg								'per armillas maiores ſubterraneas' (l.638); 'Poſtea magis coarctatis rimulis pinnacidiorum' printed beside the rows from 4 41 (l.651-653)
+bookXI_sun_moon_1587_supplement.md	646	1587-01-24	16:46:30	4 46½	clock	jupiter		center	hour_angle	68 31¾	deg	E							column '♃ orient.'; 'per armillas maiores ſubterraneas' (l.638); 'Poſtea magis coarctatis rimulis pinnacidiorum' printed beside the rows from 4 41 (l.651-653)
+bookXI_sun_moon_1587_supplement.md	646	1587-01-24	16:46:30	4 46½	clock	venus		center	hour_angle	38 13½	deg	W							column '♀ occid.'; 'per armillas maiores ſubterraneas' (l.638); 'Poſtea magis coarctatis rimulis pinnacidiorum' printed beside the rows from 4 41 (l.651-653)
+bookXI_sun_moon_1587_supplement.md	646	1587-01-24	16:46:30	4 46½	clock	jupiter		center	alt	31 0	deg								'per armillas maiores ſubterraneas' (l.638); 'Poſtea magis coarctatis rimulis pinnacidiorum' printed beside the rows from 4 41 (l.651-653)
+bookXI_sun_moon_1587_supplement.md	646	1587-01-24	16:46:30	4 46½	clock	venus		center	alt	26 35	deg								'per armillas maiores ſubterraneas' (l.638); 'Poſtea magis coarctatis rimulis pinnacidiorum' printed beside the rows from 4 41 (l.651-653)
+bookXI_sun_moon_1587_supplement.md	647	1587-01-24	16:49	4 49	clock	jupiter		center	hour_angle	67 53⅔	deg	E							column '♃ orient.'; 'per armillas maiores ſubterraneas' (l.638); 'Poſtea magis coarctatis rimulis pinnacidiorum' printed beside the rows from 4 41 (l.651-653)
+bookXI_sun_moon_1587_supplement.md	647	1587-01-24	16:49	4 49	clock	venus		center	hour_angle	38 52⅓	deg	W							column '♀ occid.'; 'per armillas maiores ſubterraneas' (l.638); 'Poſtea magis coarctatis rimulis pinnacidiorum' printed beside the rows from 4 41 (l.651-653)
+bookXI_sun_moon_1587_supplement.md	647	1587-01-24	16:49	4 49	clock	jupiter		center	alt	31 20	deg								'per armillas maiores ſubterraneas' (l.638); 'Poſtea magis coarctatis rimulis pinnacidiorum' printed beside the rows from 4 41 (l.651-653)
+bookXI_sun_moon_1587_supplement.md	647	1587-01-24	16:49	4 49	clock	venus		center	alt	26 20	deg								'per armillas maiores ſubterraneas' (l.638); 'Poſtea magis coarctatis rimulis pinnacidiorum' printed beside the rows from 4 41 (l.651-653)
+bookXI_sun_moon_1587_supplement.md	648	1587-01-24	16:51	4 51	clock	jupiter		center	hour_angle	67 22¾	deg	E							column '♃ orient.'; 'per armillas maiores ſubterraneas' (l.638); 'Poſtea magis coarctatis rimulis pinnacidiorum' printed beside the rows from 4 41 (l.651-653)
+bookXI_sun_moon_1587_supplement.md	648	1587-01-24	16:51	4 51	clock	venus		center	hour_angle	39 22½	deg	W							column '♀ occid.'; 'per armillas maiores ſubterraneas' (l.638); 'Poſtea magis coarctatis rimulis pinnacidiorum' printed beside the rows from 4 41 (l.651-653)
+bookXI_sun_moon_1587_supplement.md	648	1587-01-24	16:51	4 51	clock	jupiter		center	alt	31 45	deg								'per armillas maiores ſubterraneas' (l.638); 'Poſtea magis coarctatis rimulis pinnacidiorum' printed beside the rows from 4 41 (l.651-653)
+bookXI_sun_moon_1587_supplement.md	648	1587-01-24	16:51	4 51	clock	venus		center	alt	26 7	deg								'per armillas maiores ſubterraneas' (l.638); 'Poſtea magis coarctatis rimulis pinnacidiorum' printed beside the rows from 4 41 (l.651-653)
+bookXI_sun_moon_1587_supplement.md	649	1587-01-24	16:53:30	4 53½	clock	jupiter		center	hour_angle	66 43½	deg	E							column '♃ orient.'; 'per armillas maiores ſubterraneas' (l.638); 'Poſtea magis coarctatis rimulis pinnacidiorum' printed beside the rows from 4 41 (l.651-653)
+bookXI_sun_moon_1587_supplement.md	649	1587-01-24	16:53:30	4 53½	clock	venus		center	hour_angle	40 2½	deg	W							column '♀ occid.'; 'per armillas maiores ſubterraneas' (l.638); 'Poſtea magis coarctatis rimulis pinnacidiorum' printed beside the rows from 4 41 (l.651-653)
+bookXI_sun_moon_1587_supplement.md	649	1587-01-24	16:53:30	4 53½	clock	jupiter		center	alt	32 10	deg								'per armillas maiores ſubterraneas' (l.638); 'Poſtea magis coarctatis rimulis pinnacidiorum' printed beside the rows from 4 41 (l.651-653)
+bookXI_sun_moon_1587_supplement.md	649	1587-01-24	16:53:30	4 53½	clock	venus		center	alt	25 53	deg								'per armillas maiores ſubterraneas' (l.638); 'Poſtea magis coarctatis rimulis pinnacidiorum' printed beside the rows from 4 41 (l.651-653)
+bookXI_sun_moon_1587_supplement.md	655	1587-01-24	16:55	4 55	clock	venus		center	decl	0 29	deg	N							'B.'
+bookXI_sun_moon_1587_supplement.md	655	1587-01-24	16:55	4 55	clock	venus		center	alt	25½	deg								
+bookXI_sun_moon_1587_supplement.md	655	1587-01-24	16:55	4 55	clock	venus		center	decl	0 29	deg	N					altero		second printed '0 29' ('altero 0 29'); N as 'B.'
+bookXI_sun_moon_1587_supplement.md	661	1587-01-24	17:02	5 2	clock	venus		center	distance	36 24½	deg		saturn		center	Sext.			'Diſt. ♀ & ♄, per Sext.'
+bookXI_sun_moon_1587_supplement.md	661	1587-01-24	17:02	5 2	clock	venus		center	alt	25 3	deg								
+bookXI_sun_moon_1587_supplement.md	662	1587-01-24	17:04	5 4	clock	venus		center	distance	36 24¼	deg		saturn		center	Sext.			'Diſt. ♀ & ♄, per Sext.'
+bookXI_sun_moon_1587_supplement.md	662	1587-01-24	17:04	5 4	clock	venus		center	alt	24 51½	deg								
+bookXI_sun_moon_1587_supplement.md	663	1587-01-24	17:05:30	5 5½	clock	venus		center	distance	36 24½	deg		saturn		center	Sext.			'Diſt. ♀ & ♄, per Sext.'
+bookXI_sun_moon_1587_supplement.md	663	1587-01-24	17:05:30	5 5½	clock	venus		center	alt	24 40½	deg								
+bookXI_sun_moon_1587_supplement.md	664	1587-01-24	17:06:45	5 6¾	clock	venus		center	distance	36 24½	deg		saturn		center	Sext.			'Diſt. ♀ & ♄, per Sext.'
+bookXI_sun_moon_1587_supplement.md	664	1587-01-24	17:06:45	5 6¾	clock	venus		center	alt	24 33	deg								
+bookXI_sun_moon_1587_supplement.md	670	1587-01-24	17:11	5 11	clock	venus		center	distance	40 46	deg		star	Lucida ♈		Sextantem			'♀ a luc. ♈'
+bookXI_sun_moon_1587_supplement.md	670	1587-01-24	17:11	5 11	clock	venus		center	alt	24 6½	deg								
+bookXI_sun_moon_1587_supplement.md	671	1587-01-24	17:13	5 13	clock	venus		center	distance	40 46⅓	deg		star	Lucida ♈		Sextantem			'♀ a luc. ♈'
+bookXI_sun_moon_1587_supplement.md	671	1587-01-24	17:13	5 13	clock	venus		center	alt	23 54	deg								
+bookXI_sun_moon_1587_supplement.md	672	1587-01-24	17:14:30	5 14½	clock	venus		center	distance	40 46⅙	deg		star	Lucida ♈		Sextantem			'♀ a luc. ♈'
+bookXI_sun_moon_1587_supplement.md	672	1587-01-24	17:14:30	5 14½	clock	venus		center	alt	23 41½	deg								
+bookXI_sun_moon_1587_supplement.md	673	1587-01-24	17:16:30	5 16½	clock	venus		center	distance	40 46	deg		star	Lucida ♈		Sextantem			'♀ a luc. ♈'
+bookXI_sun_moon_1587_supplement.md	673	1587-01-24	17:16:30	5 16½	clock	venus		center	alt	23 24	deg								
+bookXI_sun_moon_1587_supplement.md	675	1587-01-24	17:48	5 48	clock	venus		center	decl	0 30	deg	N							'B.'
+bookXI_sun_moon_1587_supplement.md	675	1587-01-24	17:48	5 48	clock	venus		center	alt	17½	deg								
+bookXI_sun_moon_1587_supplement.md	683	1587-01-26	14:07:08	2ᴴ 7' 8"	clock	venus		center	transit_time	2ᴴ 7' 8"	time								'♀ per Merid.'
+bookXI_sun_moon_1587_supplement.md	683	1587-01-26	14:07:08	2ᴴ 7' 8"	clock	venus		center	alt_merid	35 7	deg					Q. Volub.			
+bookXI_sun_moon_1587_supplement.md	683	1587-01-26	14:07:08	2ᴴ 7' 8"	clock	venus		center	alt_merid	35 7¾	deg					Q. Tychon.			
+bookXI_sun_moon_1587_supplement.md	687	1587-01-26	14:17:10	2 17⅙	clock	venus		center	decl	1 0¼	deg	N							'B.'
+bookXI_sun_moon_1587_supplement.md	687	1587-01-26	14:17:10	2 17⅙	clock	venus		center	decl	1 0½	deg	N					altero		N as 'B.'
+bookXI_sun_moon_1587_supplement.md	691	1587-01-26	14:27	2 27	clock	sun		center	distance	35 35½	deg		venus		center	Sext.			[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed
+bookXI_sun_moon_1587_supplement.md	691	1587-01-26	14:27	2 27	clock	sun		center	decl	15 55½	deg								side not printed
+bookXI_sun_moon_1587_supplement.md	691	1587-01-26	14:27	2 27	clock	sun		center	alt	11 50	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	692	1587-01-26	14:33	2 33	clock	sun		center	distance	35 35¼	deg		venus		center	Sext.			[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed
+bookXI_sun_moon_1587_supplement.md	692	1587-01-26	14:33	2 33	clock	sun		center	decl	15 55½	deg								side not printed
+bookXI_sun_moon_1587_supplement.md	692	1587-01-26	14:33	2 33	clock	sun		center	alt	11 10	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	693	1587-01-26	14:36	2 36	clock	sun		center	distance	35 34⅔	deg		venus		center	Sext.			[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed
+bookXI_sun_moon_1587_supplement.md	693	1587-01-26	14:36	2 36	clock	sun		center	decl	15 55⅓	deg								side not printed
+bookXI_sun_moon_1587_supplement.md	693	1587-01-26	14:36	2 36	clock	sun		center	alt	11 0	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	694	1587-01-26	14:46	2 46	clock	sun		center	distance	35 34½	deg		venus		center	Sext.			[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed
+bookXI_sun_moon_1587_supplement.md	694	1587-01-26	14:46	2 46	clock	sun		center	decl	15 54¾	deg								side not printed
+bookXI_sun_moon_1587_supplement.md	694	1587-01-26	14:46	2 46	clock	sun		center	alt	10 5	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	695	1587-01-26	14:55	2 55	clock	sun		center	distance	35 34	deg		venus		center	Sext.			[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed
+bookXI_sun_moon_1587_supplement.md	695	1587-01-26	14:55	2 55	clock	sun		center	decl	15 54⅓	deg								side not printed
+bookXI_sun_moon_1587_supplement.md	695	1587-01-26	14:55	2 55	clock	sun		center	alt	9 20	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	696	1587-01-26	15:02	3 2	clock	sun		center	distance	35 33¾	deg		venus		center	Sext.			[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed
+bookXI_sun_moon_1587_supplement.md	696	1587-01-26	15:02	3 2	clock	sun		center	decl	15 54	deg								side not printed
+bookXI_sun_moon_1587_supplement.md	696	1587-01-26	15:02	3 2	clock	sun		center	alt	8 50	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	697	1587-01-26	15:10	3 10	clock	sun		center	distance	35 33	deg		venus		center	Sext.			[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed
+bookXI_sun_moon_1587_supplement.md	697	1587-01-26	15:10	3 10	clock	sun		center	decl	15 53⅙	deg								side not printed
+bookXI_sun_moon_1587_supplement.md	697	1587-01-26	15:10	3 10	clock	sun		center	alt	8 0	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	698	1587-01-26	15:12	3 12	clock	sun		center	distance	35 32¾	deg		venus		center	Sext.			[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed
+bookXI_sun_moon_1587_supplement.md	698	1587-01-26	15:12	3 12	clock	sun		center	decl	15 52⅔	deg								side not printed
+bookXI_sun_moon_1587_supplement.md	698	1587-01-26	15:12	3 12	clock	sun		center	alt	7 45	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	699	1587-01-26	15:14	3 14	clock	sun		center	distance	35 33	deg		venus		center	Sext.			[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed
+bookXI_sun_moon_1587_supplement.md	699	1587-01-26	15:14	3 14	clock	sun		center	decl	15 52½	deg								side not printed
+bookXI_sun_moon_1587_supplement.md	699	1587-01-26	15:14	3 14	clock	sun		center	alt	7 30	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	700	1587-01-26	15:19	3 19	clock	sun		center	distance	35 32	deg		venus		center	Sext.			[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed
+bookXI_sun_moon_1587_supplement.md	700	1587-01-26	15:19	3 19	clock	sun		center	decl	15 52	deg								side not printed
+bookXI_sun_moon_1587_supplement.md	700	1587-01-26	15:19	3 19	clock	sun		center	alt	6 50	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	702	1587-01-26	15:24:15	3 24¼	clock	venus		center	decl	1 2½	deg						vno		side not printed
+bookXI_sun_moon_1587_supplement.md	702	1587-01-26	15:24:15	3 24¼	clock	venus		center	decl	1 2¾	deg						altero		side not printed
+bookXI_sun_moon_1587_supplement.md	702	1587-01-26	15:24:15	3 24¼	clock	venus		center	alt	32 55	deg								
+bookXI_sun_moon_1587_supplement.md	706	1587-01-26	15:34	3 34	clock	sun		center	distance	35 30	deg		venus		center				[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed
+bookXI_sun_moon_1587_supplement.md	706	1587-01-26	15:34	3 34	clock	sun		center	decl	15 50¾	deg								side not printed
+bookXI_sun_moon_1587_supplement.md	706	1587-01-26	15:34	3 34	clock	sun		center	alt	5 15	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	707	1587-01-26	15:37	3 37	clock	sun		center	distance	35 29½	deg		venus		center				[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed
+bookXI_sun_moon_1587_supplement.md	707	1587-01-26	15:37	3 37	clock	sun		center	decl	15 50	deg								side not printed
+bookXI_sun_moon_1587_supplement.md	707	1587-01-26	15:37	3 37	clock	sun		center	alt	5 0	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	708	1587-01-26	15:39:30	3 39½	clock	sun		center	distance	35 29½	deg		venus		center				[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed
+bookXI_sun_moon_1587_supplement.md	708	1587-01-26	15:39:30	3 39½	clock	sun		center	alt	4 45	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	709	1587-01-26	15:42	3 42	clock	sun		center	distance	35 27⅔	deg		venus		center				[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed
+bookXI_sun_moon_1587_supplement.md	709	1587-01-26	15:42	3 42	clock	sun		center	alt	4 35	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	710	1587-01-26	15:44	3 44	clock	sun		center	distance	35 27½	deg		venus		center				[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed
+bookXI_sun_moon_1587_supplement.md	710	1587-01-26	15:44	3 44	clock	sun		center	alt	4 20	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	712	1587-01-26	15:47:20	3 47⅓	clock	venus		center	decl	1 3½	deg								'Fuit tunc Decl. ♀'; side not printed
+bookXI_sun_moon_1587_supplement.md	712	1587-01-26	15:47:20	3 47⅓	clock	venus		center	decl	1 3¼	deg						altero		side not printed
+bookXI_sun_moon_1587_supplement.md	712	1587-01-26	15:47:20	3 47⅓	clock	venus		center	alt	31 33	deg					Volub.			
+bookXI_sun_moon_1587_supplement.md	718	1587-01-26	16:37	4 37	clock	jupiter		center	hour_angle	68 35	deg	E							column '♃ or.'; 'æquatoria diſt. ♃ & ♀' (l.714)
+bookXI_sun_moon_1587_supplement.md	718	1587-01-26	16:37	4 37	clock	venus		center	hour_angle	37 33	deg	W							column '♀ occ.'; 'æquatoria diſt. ♃ & ♀' (l.714)
+bookXI_sun_moon_1587_supplement.md	718	1587-01-26	16:37	4 37	clock	venus		center	alt	27⅓	deg								'æquatoria diſt. ♃ & ♀' (l.714)
+bookXI_sun_moon_1587_supplement.md	719	1587-01-26	16:39	4 39	clock	jupiter		center	hour_angle	67 59	deg	E							column '♃ or.'; 'æquatoria diſt. ♃ & ♀' (l.714)
+bookXI_sun_moon_1587_supplement.md	719	1587-01-26	16:39	4 39	clock	venus		center	hour_angle	38 11⅔	deg	W							column '♀ occ.'; 'æquatoria diſt. ♃ & ♀' (l.714)
+bookXI_sun_moon_1587_supplement.md	719	1587-01-26	16:39	4 39	clock	venus		center	alt	27⅙	deg								'æquatoria diſt. ♃ & ♀' (l.714)
+bookXI_sun_moon_1587_supplement.md	720	1587-01-26	16:41:30	4 41½	clock	jupiter		center	hour_angle	67 30	deg	E						Serenior prioribus	column '♃ or.'; 'æquatoria diſt. ♃ & ♀' (l.714)
+bookXI_sun_moon_1587_supplement.md	720	1587-01-26	16:41:30	4 41½	clock	venus		center	hour_angle	38 39½	deg	W						Serenior prioribus	column '♀ occ.'; 'æquatoria diſt. ♃ & ♀' (l.714)
+bookXI_sun_moon_1587_supplement.md	721	1587-01-26	16:43:30	4 43½	clock	jupiter		center	hour_angle	66 56⅔	deg	E						bona	column '♃ or.'; 'æquatoria diſt. ♃ & ♀' (l.714)
+bookXI_sun_moon_1587_supplement.md	721	1587-01-26	16:43:30	4 43½	clock	venus		center	hour_angle	39 12	deg	W						bona	column '♀ occ.'; 'æquatoria diſt. ♃ & ♀' (l.714)
+bookXI_sun_moon_1587_supplement.md	721	1587-01-26	16:43:30	4 43½	clock	venus		center	alt	27	deg								'æquatoria diſt. ♃ & ♀' (l.714)
+bookXI_sun_moon_1587_supplement.md	722	1587-01-26	16:46	4 46	clock	jupiter		center	hour_angle	66 24	deg	E						melior	column '♃ or.'; 'æquatoria diſt. ♃ & ♀' (l.714)
+bookXI_sun_moon_1587_supplement.md	722	1587-01-26	16:46	4 46	clock	venus		center	hour_angle	39 45⅙	deg	W						melior	column '♀ occ.'; 'æquatoria diſt. ♃ & ♀' (l.714)
+bookXI_sun_moon_1587_supplement.md	722	1587-01-26	16:46	4 46	clock	venus		center	alt	26⅔	deg								'æquatoria diſt. ♃ & ♀' (l.714)
+bookXI_sun_moon_1587_supplement.md	723	1587-01-26	16:48	4 48	clock	jupiter		center	hour_angle	65 53⅓	deg	E							column '♃ or.'; 'æquatoria diſt. ♃ & ♀' (l.714)
+bookXI_sun_moon_1587_supplement.md	723	1587-01-26	16:48	4 48	clock	venus		center	hour_angle	40 16⅙	deg	W							column '♀ occ.'; 'æquatoria diſt. ♃ & ♀' (l.714)
+bookXI_sun_moon_1587_supplement.md	723	1587-01-26	16:48	4 48	clock	venus		center	alt	26⅓	deg								'æquatoria diſt. ♃ & ♀' (l.714)
+bookXI_sun_moon_1587_supplement.md	729	1587-01-26	16:51	4 51	clock	venus		center	decl	1 4⅙	deg								side not printed
+bookXI_sun_moon_1587_supplement.md	729	1587-01-26	16:51	4 51	clock	venus		center	alt	26	deg								
+bookXI_sun_moon_1587_supplement.md	730	1587-01-26	16:51	4 51	approx	venus		center	decl	1 4¼	deg						altero		time of l.729 (row above)
+bookXI_sun_moon_1587_supplement.md	731	1587-01-26	17:16	5 16	clock	venus		center	distance	36 0⅚	deg		saturn		center	Sext.			'♀ a ♄' 'per Sext.' (l.732)
+bookXI_sun_moon_1587_supplement.md	731	1587-01-26	17:16	5 16	clock	venus		center	alt	23	deg								
+bookXI_sun_moon_1587_supplement.md	732	1587-01-26	17:23	5 23	clock	venus		center	distance	36 0¾	deg		saturn		center	Sext.			'per Sext.' (♀ a ♄, l.731)
+bookXI_sun_moon_1587_supplement.md	733	1587-01-26	17:29	5 29	clock	venus		center	distance	40 6	deg		star	luc. ♈					'♀ a luc. ♈'
+bookXI_sun_moon_1587_supplement.md	733	1587-01-26	17:29	5 29	clock	venus		center	alt	22	deg								
+bookXI_sun_moon_1587_supplement.md	734	1587-01-26	17:34	5 34	clock	venus		center	distance	40 6⅙	deg		star	luc. ♈					from luc. ♈ as l.733
+bookXI_sun_moon_1587_supplement.md	734	1587-01-26	17:34	5 34	clock	venus		center	alt	21⅔	deg								
+bookXI_sun_moon_1587_supplement.md	744	1587-01-28	12:18	12 18	clock	sun		center	distance	34 15	deg		venus		center	Sext.			[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed; 'Inter ♀ a ☉, per Sext.'
+bookXI_sun_moon_1587_supplement.md	745	1587-01-28	12:20	12 20	clock	sun		center	distance	34 16½	deg		venus		center	Sext.		²	[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed; 'Inter ♀ a ☉, per Sext.'; 'Lineis inducta' (footnote ², l.754): this reading is struck through in the codex
+bookXI_sun_moon_1587_supplement.md	746	1587-01-28	12:22	12 22	clock	sun		center	distance	34 15	deg		venus		center	Sext.			[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed; 'Inter ♀ a ☉, per Sext.'
+bookXI_sun_moon_1587_supplement.md	747	1587-01-28	12:24	12 24	clock	sun		center	distance	34 14	deg		venus		center	Sext.		bene	[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed; 'Inter ♀ a ☉, per Sext.'
+bookXI_sun_moon_1587_supplement.md	748	1587-01-28	12:25:45	12 25¾	clock	sun		center	distance	34 13¾	deg		venus		center	Sext.			[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed; 'Inter ♀ a ☉, per Sext.'
+bookXI_sun_moon_1587_supplement.md	750	1587-01-28	12:30:30	12 30½	clock	venus		center	decl	1 35½	deg	N							'B.'
+bookXI_sun_moon_1587_supplement.md	750	1587-01-28	12:30:30	12 30½	approx	venus		center	decl	1 34½	deg	N						Repetita ... melior	N as 'B.'; repeated after the first reading (time printed once at the start of the line)
+bookXI_sun_moon_1587_supplement.md	766	1587-01-30	10:05	10 5	clock	venus		center	decl	2 2¾	deg	N							'Borea'; 'vnico pinnacidio'
+bookXI_sun_moon_1587_supplement.md	770	1587-01-30	10:39:30	10 39½	clock	venus		center	hour_angle	48 2¼	deg	E							column '♀ orient.'
+bookXI_sun_moon_1587_supplement.md	770	1587-01-30	10:39:30	10 39½	clock	sun		center	hour_angle	19 48	deg	E							column '☉ orient.'; solar point not printed
+bookXI_sun_moon_1587_supplement.md	770	1587-01-30	10:39:30	10 39½	clock	sun		center	alt	17	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	771	1587-01-30	10:43:30	10 43½	clock	venus		center	hour_angle	47 4¼	deg	E							column '♀ orient.'
+bookXI_sun_moon_1587_supplement.md	771	1587-01-30	10:43:30	10 43½	clock	sun		center	hour_angle	18 48½	deg	E							column '☉ orient.'; solar point not printed
+bookXI_sun_moon_1587_supplement.md	771	1587-01-30	10:43:30	10 43½	clock	sun		center	alt	17½	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	772	1587-01-30	10:49	10 49	clock	venus		center	hour_angle	45 38½	deg	E							column '♀ orient.'
+bookXI_sun_moon_1587_supplement.md	772	1587-01-30	10:49	10 49	clock	sun		center	hour_angle	17 24¼	deg	E							column '☉ orient.'; solar point not printed
+bookXI_sun_moon_1587_supplement.md	772	1587-01-30	10:49	10 49	clock	sun		center	alt	17⅔	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	773	1587-01-30	10:51:30	10 51½	clock	venus		center	hour_angle	45 3⅓	deg	E							column '♀ orient.'
+bookXI_sun_moon_1587_supplement.md	773	1587-01-30	10:51:30	10 51½	clock	sun		center	hour_angle	16 47½	deg	E							column '☉ orient.'; solar point not printed
+bookXI_sun_moon_1587_supplement.md	773	1587-01-30	10:51:30	10 51½	clock	sun		center	alt	17⅚	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	774	1587-01-30	10:56	10 56	clock	venus		center	hour_angle	43 52¾	deg	E							column '♀ orient.'
+bookXI_sun_moon_1587_supplement.md	774	1587-01-30	10:56	10 56	clock	sun		center	hour_angle	15 37¾	deg	E							column '☉ orient.'; solar point not printed
+bookXI_sun_moon_1587_supplement.md	774	1587-01-30	10:56	10 56	clock	sun		center	alt	18	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	778	1587-01-30	11:02	11 2	clock	venus		center	decl	2 3	deg	N							'B.'
+bookXI_sun_moon_1587_supplement.md	782	1587-01-30	11:08	11 8	clock	sun		center	distance	32 39⅔	deg		venus		center	Sext. Vet.			[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed
+bookXI_sun_moon_1587_supplement.md	782	1587-01-30	11:08	11 8	clock	sun		center	alt	18 30	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	783	1587-01-30	11:11	11 11	clock	sun		center	distance	32 40¼	deg		venus		center	Sext. Vet.			[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed
+bookXI_sun_moon_1587_supplement.md	783	1587-01-30	11:11	11 11	clock	sun		center	alt	18 35	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	784	1587-01-30	11:13	11 13	clock	sun		center	distance	32 40½	deg		venus		center	Sext. Vet.			[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed
+bookXI_sun_moon_1587_supplement.md	784	1587-01-30	11:13	11 13	clock	sun		center	alt	18 40	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	785	1587-01-30	11:15:30	11 15½	clock	sun		center	distance	32 40½	deg		venus		center	Sext. Vet.			[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed
+bookXI_sun_moon_1587_supplement.md	785	1587-01-30	11:15:30	11 15½	clock	sun		center	alt	18 45	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	786	1587-01-30	11:18:30	11 18½	clock	sun		center	distance	32 40⅔	deg		venus		center	Sext. Vet.			[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed
+bookXI_sun_moon_1587_supplement.md	787	1587-01-30	11:26	11 26	clock	sun		center	distance	32 40	deg		venus		center	Sext. Vet.			[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed
+bookXI_sun_moon_1587_supplement.md	788	1587-01-30	11:29:30	11 29½	clock	sun		center	distance	32 40⅓	deg		venus		center	Sext. Vet.			[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed
+bookXI_sun_moon_1587_supplement.md	789	1587-01-30	11:31:30	11 31½	clock	sun		center	distance	32 40	deg		venus		center	Sext. Vet.			[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed
+bookXI_sun_moon_1587_supplement.md	791	1587-01-30	11:38	11 38	clock	venus		center	decl	2 3	deg	N							'B.'
+bookXI_sun_moon_1587_supplement.md	797	1587-01-30	12:05	12 5	clock	sun		center	distance	32 38	deg		venus		center				[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed
+bookXI_sun_moon_1587_supplement.md	798	1587-01-30	12:07:30	12 7½	clock	sun		center	distance	32 37⅔	deg		venus		center				[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed
+bookXI_sun_moon_1587_supplement.md	799	1587-01-30	12:09	12 9	clock	sun		center	distance	32 38½	deg		venus		center				[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed
+bookXI_sun_moon_1587_supplement.md	800	1587-01-30	12:13	12 13	clock	sun		center	distance	32 38	deg		venus		center				[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed
+bookXI_sun_moon_1587_supplement.md	802	1587-01-30	13:39	1 39	clock	venus		center	decl	2 6¼	deg								'Fuit Decl. ♀'; side not printed
+bookXI_sun_moon_1587_supplement.md	802	1587-01-30	13:39	1 39	clock	venus		center	alt	36⅙	deg								
+bookXI_sun_moon_1587_supplement.md	802	1587-01-30	13:39	1 39	approx	venus		center	decl	2 5	deg							Repetita ... melior	first 'Repetita 2 5'; repeated after the 1 39 reading (time printed once)
+bookXI_sun_moon_1587_supplement.md	802	1587-01-30	13:39	1 39	approx	venus		center	decl	2 5	deg							Repetita ... bona	second 'Repetita 2 5'; repeated after the 1 39 reading (time printed once)
+bookXI_sun_moon_1587_supplement.md	806	1587-01-30	13:49	1 49	clock	sun		center	distance	32 33⅚	deg		venus		center	Sext.			[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed
+bookXI_sun_moon_1587_supplement.md	807	1587-01-30	13:51:15	1 51¼	clock	sun		center	distance	32 33½	deg		venus		center	Sext.			[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed
+bookXI_sun_moon_1587_supplement.md	807	1587-01-30	13:51:15	1 51¼	clock	sun		center	alt	15 40	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	809	1587-01-30	13:52:30	1 52½	clock	venus		center	transit_time	1 52½	time								'tranſiuit ♀ per Merid.'
+bookXI_sun_moon_1587_supplement.md	809	1587-01-30	13:52:30	1 52½	clock	venus		center	alt_merid	36 11¾	deg					Volub.		bona	
+bookXI_sun_moon_1587_supplement.md	809	1587-01-30	13:52:30	1 52½	clock	venus		center	alt_merid	36 11	deg					Muralem			
+bookXI_sun_moon_1587_supplement.md	811	1587-01-30	13:54:15	1 54¼	clock	venus		center	decl	2 5¼	deg					Armillas			side not printed
+bookXI_sun_moon_1587_supplement.md	815	1587-01-30	13:57	1 57	clock	sun		center	distance	32 33	deg		venus		center	Sext. vet.			[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed; instrument from the remarks column (l.815, 817, 820, 822)
+bookXI_sun_moon_1587_supplement.md	815	1587-01-30	13:57	1 57	clock	sun		center	alt	15 10	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	816	1587-01-30	14:00	2 0	clock	sun		center	distance	32 33	deg		venus		center	Sext. vet.			[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed; instrument from the remarks column (l.815, 817, 820, 822)
+bookXI_sun_moon_1587_supplement.md	816	1587-01-30	14:00	2 0	clock	sun		center	alt	15 0	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	817	1587-01-30	14:05	2 5	clock	sun		center	distance	32 32½	deg		venus		center	Sext. nouum			[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed; instrument from the remarks column (l.815, 817, 820, 822)
+bookXI_sun_moon_1587_supplement.md	817	1587-01-30	14:05	2 5	clock	sun		center	alt	14 50	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	817	1587-01-30	14:05	2 5	clock	venus		center	alt	36 7	deg								
+bookXI_sun_moon_1587_supplement.md	818	1587-01-30	14:08:30	2 8½	clock	sun		center	distance	32 32	deg		venus		center	Sext. nouum			[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed; instrument from the remarks column (l.815, 817, 820, 822)
+bookXI_sun_moon_1587_supplement.md	818	1587-01-30	14:08:30	2 8½	clock	sun		center	alt	14 30	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	818	1587-01-30	14:08:30	2 8½	clock	venus		center	alt	36 5	deg								
+bookXI_sun_moon_1587_supplement.md	819	1587-01-30	14:14	2 14	clock	sun		center	distance	32 31½	deg		venus		center	Sext. nouum			[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed; instrument from the remarks column (l.815, 817, 820, 822)
+bookXI_sun_moon_1587_supplement.md	819	1587-01-30	14:14	2 14	clock	sun		center	alt	14 10	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	819	1587-01-30	14:14	2 14	clock	venus		center	alt	36 1	deg								
+bookXI_sun_moon_1587_supplement.md	820	1587-01-30	14:18	2 18	clock	sun		center	distance	32 32½	deg		venus		center	Sext. vet.			[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed; instrument from the remarks column (l.815, 817, 820, 822)
+bookXI_sun_moon_1587_supplement.md	820	1587-01-30	14:18	2 18	clock	sun		center	alt	13 50	deg								'Alt. ☉': solar point not printed; Sun in thin clouds from 2 18 on (l.825)
+bookXI_sun_moon_1587_supplement.md	820	1587-01-30	14:18	2 18	clock	venus		center	alt	35 58	deg								
+bookXI_sun_moon_1587_supplement.md	821	1587-01-30	14:22:30	2 22½	clock	sun		center	distance	32 32	deg		venus		center	Sext. vet.			[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed; instrument from the remarks column (l.815, 817, 820, 822)
+bookXI_sun_moon_1587_supplement.md	821	1587-01-30	14:22:30	2 22½	clock	sun		center	alt	13 20	deg								'Alt. ☉': solar point not printed; Sun in thin clouds from 2 18 on (l.825)
+bookXI_sun_moon_1587_supplement.md	821	1587-01-30	14:22:30	2 22½	clock	venus		center	alt	35 55	deg								
+bookXI_sun_moon_1587_supplement.md	822	1587-01-30	14:28	2 28	clock	sun		center	distance	32 30	deg		venus		center	Sext. nouum			[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed; instrument from the remarks column (l.815, 817, 820, 822)
+bookXI_sun_moon_1587_supplement.md	822	1587-01-30	14:28	2 28	clock	sun		center	alt	12 55	deg								'Alt. ☉': solar point not printed; Sun in thin clouds from 2 18 on (l.825)
+bookXI_sun_moon_1587_supplement.md	822	1587-01-30	14:28	2 28	clock	venus		center	alt	35 43	deg								
+bookXI_sun_moon_1587_supplement.md	823	1587-01-30	14:35	2 35	clock	sun		center	distance	32 30½	deg		venus		center	Sext. nouum			[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed; instrument from the remarks column (l.815, 817, 820, 822)
+bookXI_sun_moon_1587_supplement.md	827	1587-01-30	14:40	2 40	clock	venus		center	decl	2 6	deg						vno		side not printed
+bookXI_sun_moon_1587_supplement.md	827	1587-01-30	14:40	2 40	clock	venus		center	decl	2 5¾	deg						altero		side not printed
+bookXI_sun_moon_1587_supplement.md	827	1587-01-30	14:40	2 40	clock	venus		center	alt	35 26	deg								
+bookXI_sun_moon_1587_supplement.md	831	1587-01-30	16:56	4 56	clock	venus		center	decl	2 9⅙	deg						vno		side not printed
+bookXI_sun_moon_1587_supplement.md	831	1587-01-30	16:56	4 56	clock	venus		center	decl	2 9	deg						altero		side not printed
+bookXI_sun_moon_1587_supplement.md	831	1587-01-30	16:56	4 56	clock	venus		center	alt	24⅓	deg								
+bookXI_sun_moon_1587_supplement.md	835	1587-01-30	17:03	5 3	clock	jupiter		center	hour_angle	57 34½	deg	E							column '♃ or.'
+bookXI_sun_moon_1587_supplement.md	835	1587-01-30	17:03	5 3	clock	venus		center	hour_angle	47 54½	deg	W							column '♀ occ.'
+bookXI_sun_moon_1587_supplement.md	835	1587-01-30	17:03	5 3	clock	jupiter		center	alt	37¼	deg								
+bookXI_sun_moon_1587_supplement.md	835	1587-01-30	17:03	5 3	clock	venus		center	alt	24 5	deg								
+bookXI_sun_moon_1587_supplement.md	836	1587-01-30	17:05:30	5 5½	clock	jupiter		center	hour_angle	56 52¼	deg	E							column '♃ or.'
+bookXI_sun_moon_1587_supplement.md	836	1587-01-30	17:05:30	5 5½	clock	venus		center	hour_angle	48 36¾	deg	W							column '♀ occ.'
+bookXI_sun_moon_1587_supplement.md	836	1587-01-30	17:05:30	5 5½	clock	jupiter		center	alt	37 35	deg								
+bookXI_sun_moon_1587_supplement.md	836	1587-01-30	17:05:30	5 5½	clock	venus		center	alt	23 45	deg								
+bookXI_sun_moon_1587_supplement.md	837	1587-01-30	17:07:30	5 7½	clock	jupiter		center	hour_angle	56 19¼	deg	E							column '♃ or.'
+bookXI_sun_moon_1587_supplement.md	837	1587-01-30	17:07:30	5 7½	clock	venus		center	hour_angle	49 9⅚	deg	W							column '♀ occ.'
+bookXI_sun_moon_1587_supplement.md	837	1587-01-30	17:07:30	5 7½	clock	jupiter		center	alt	38 0	deg								
+bookXI_sun_moon_1587_supplement.md	837	1587-01-30	17:07:30	5 7½	clock	venus		center	alt	23 30	deg								
+bookXI_sun_moon_1587_supplement.md	838	1587-01-30	17:10	5 10	clock	jupiter		center	hour_angle	55 42½	deg	E							column '♃ or.'
+bookXI_sun_moon_1587_supplement.md	838	1587-01-30	17:10	5 10	clock	venus		center	hour_angle	49 46¾	deg	W							column '♀ occ.'
+bookXI_sun_moon_1587_supplement.md	838	1587-01-30	17:10	5 10	clock	jupiter		center	alt	38 30	deg								
+bookXI_sun_moon_1587_supplement.md	838	1587-01-30	17:10	5 10	clock	venus		center	alt	23 10	deg								
+bookXI_sun_moon_1587_supplement.md	844	1587-01-30	17:19	5 19	clock	venus		center	decl	2 10	deg								side not printed
+bookXI_sun_moon_1587_supplement.md	844	1587-01-30	17:19	5 19	clock	venus		center	decl	2 9¾	deg						altero		side not printed
+bookXI_sun_moon_1587_supplement.md	844	1587-01-30	17:19	5 19	clock	venus		center	alt	22⅙	deg								
+bookXI_sun_moon_1587_supplement.md	850	1587-01-30	17:40	5 40	clock	venus		center	distance	39 11¾	deg		star	luc. ♈					'♀ a luc. ♈'
+bookXI_sun_moon_1587_supplement.md	850	1587-01-30	17:40	5 40	clock	venus		center	decl	2 10½	deg	N							column 'Decl. ♀ B.'
+bookXI_sun_moon_1587_supplement.md	850	1587-01-30	17:40	5 40	clock	venus		center	alt	19½	deg								
+bookXI_sun_moon_1587_supplement.md	851	1587-01-30	17:42:30	5 42½	clock	venus		center	distance	39 12	deg		star	luc. ♈					'♀ a luc. ♈'
+bookXI_sun_moon_1587_supplement.md	851	1587-01-30	17:42:30	5 42½	clock	venus		center	decl	2 10½	deg	N							column 'Decl. ♀ B.'
+bookXI_sun_moon_1587_supplement.md	851	1587-01-30	17:42:30	5 42½	clock	venus		center	alt	19⅙	deg								
+bookXI_sun_moon_1587_supplement.md	852	1587-01-30	17:44	5 44	clock	venus		center	distance	39 12	deg		star	luc. ♈					'♀ a luc. ♈'
+bookXI_sun_moon_1587_supplement.md	852	1587-01-30	17:44	5 44	clock	venus		center	decl	2 10½	deg	N							column 'Decl. ♀ B.'
+bookXI_sun_moon_1587_supplement.md	852	1587-01-30	17:44	5 44	clock	venus		center	alt	19 0	deg								
+bookXI_sun_moon_1587_supplement.md	856	1587-01-30	18:39:50	H. 6 M. 39⅚	clock	star	Aldeboram	center	transit_time	6 M. 39⅚	time								'obſeruabatur tranſitus Aldeboram per Meridiem' to check the clock ('Horologium etiam bene his diebus mouebatur'); also printed on pp. 175 and 208 as 6 39 50 (l.858), entered once
+bookXI_sun_moon_1587_supplement.md	856	1587-01-30	18:39:50	H. 6 M. 39⅚	clock	star	Aldeboram	center	alt_merid	49 42	deg					Volub.			
+bookXI_sun_moon_1587_supplement.md	856	1587-01-30	18:39:50	H. 6 M. 39⅚	clock	star	Aldeboram	center	alt_merid	49 41⅚	deg					Tychon.			
+bookXI_sun_moon_1587_supplement.md	876	1587-04-05	04:08:10	4 8⅙	clock	venus		center	decl	4 32⅔	deg	S						Auſt.	column 'Decl. ♀'; 'Auſt.' printed on the first row
+bookXI_sun_moon_1587_supplement.md	877	1587-04-05	04:10	4 10	clock	venus		center	alt	3 38½	deg								
+bookXI_sun_moon_1587_supplement.md	878	1587-04-05	04:15:30	4 15½	clock	venus		center	distance	52 15	deg		star	Vultur					'Inter ♀ & Vultur'
+bookXI_sun_moon_1587_supplement.md	878	1587-04-05	04:15:30	4 15½	clock	venus		center	decl	4 34¼	deg								column 'Decl. ♀'; 'Auſt.' printed on the first row
+bookXI_sun_moon_1587_supplement.md	878	1587-04-05	04:15:30	4 15½	clock	venus		center	alt	4 26	deg								
+bookXI_sun_moon_1587_supplement.md	879	1587-04-05	04:17:50	4 17⅚	clock	venus		center	distance	52 16⅔	deg		star	Vultur					'Inter ♀ & Vultur'
+bookXI_sun_moon_1587_supplement.md	879	1587-04-05	04:17:50	4 17⅚	clock	venus		center	decl	4 35½	deg								column 'Decl. ♀'; 'Auſt.' printed on the first row
+bookXI_sun_moon_1587_supplement.md	879	1587-04-05	04:17:50	4 17⅚	clock	venus		center	alt	4 44	deg								
+bookXI_sun_moon_1587_supplement.md	883	1587-04-05	04:20:20	4 20⅓	clock	venus		center	distance	52 17½	deg		star	Vultur		Sext. vet.			'Per Sext. vet.' (Venus-Vultur, l.874)
+bookXI_sun_moon_1587_supplement.md	883	1587-04-05	04:20:20	4 20⅓	clock	venus		center	decl	4 35¾	deg					Arm. ſubt.			side not printed in this table
+bookXI_sun_moon_1587_supplement.md	883	1587-04-05	04:20:20	4 20⅓	clock	venus		center	alt	5 9	deg					Volub.			
+bookXI_sun_moon_1587_supplement.md	884	1587-04-05	04:23:10	4 23⅙	clock	venus		center	distance	52 19	deg		star	Vultur		Sext. vet.			'Per Sext. vet.' (Venus-Vultur, l.874)
+bookXI_sun_moon_1587_supplement.md	884	1587-04-05	04:23:10	4 23⅙	clock	venus		center	decl	4 36¼	deg					Arm. ſubt.			side not printed in this table
+bookXI_sun_moon_1587_supplement.md	884	1587-04-05	04:23:10	4 23⅙	clock	venus		center	alt	5 28	deg					Volub.			
+bookXI_sun_moon_1587_supplement.md	885	1587-04-05	04:26:30	4 26½	clock	venus		center	distance	52 19¼	deg		star	Vultur		Sext. vet.			'Per Sext. vet.' (Venus-Vultur, l.874)
+bookXI_sun_moon_1587_supplement.md	885	1587-04-05	04:26:30	4 26½	clock	venus		center	decl	4 36¼	deg					Arm. ſubt.			side not printed in this table
+bookXI_sun_moon_1587_supplement.md	885	1587-04-05	04:26:30	4 26½	clock	venus		center	alt	5 53	deg					Volub.			
+bookXI_sun_moon_1587_supplement.md	886	1587-04-05	04:56	4 56	clock	venus		center	decl	4 38	deg					Arm. ſubt.			side not printed in this table
+bookXI_sun_moon_1587_supplement.md	886	1587-04-05	04:56	4 56	clock	venus		center	alt	9 41	deg					Volub.			
+bookXI_sun_moon_1587_supplement.md	890	1587-04-05	04:59	4 59	clock	sun		center	distance	41 23	deg		venus		center				[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed
+bookXI_sun_moon_1587_supplement.md	890	1587-04-05	04:59	4 59	clock	venus		center	decl	4 38	deg								side not printed
+bookXI_sun_moon_1587_supplement.md	890	1587-04-05	04:59	4 59	clock	venus		center	alt	10 5	deg								
+bookXI_sun_moon_1587_supplement.md	890	1587-04-05	04:59	4 59	clock	sun		center	alt	0 31½	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	891	1587-04-05	05:02:30	5 2½	clock	sun		center	distance	41 24	deg		venus		center				[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed
+bookXI_sun_moon_1587_supplement.md	891	1587-04-05	05:02:30	5 2½	clock	venus		center	decl	4 38½	deg								side not printed
+bookXI_sun_moon_1587_supplement.md	891	1587-04-05	05:02:30	5 2½	clock	sun		center	alt	1 15	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	892	1587-04-05	05:05	5 5	clock	sun		center	distance	41 24¾	deg		venus		center				[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed
+bookXI_sun_moon_1587_supplement.md	892	1587-04-05	05:05	5 5	clock	venus		center	decl	4 38¾	deg								side not printed
+bookXI_sun_moon_1587_supplement.md	892	1587-04-05	05:05	5 5	clock	sun		center	alt	1 40	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	893	1587-04-05	05:08:15	5 8¼	clock	sun		center	distance	41 25	deg		venus		center				[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed
+bookXI_sun_moon_1587_supplement.md	893	1587-04-05	05:08:15	5 8¼	clock	sun		center	alt	2 0	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	894	1587-04-05	05:13:50	5 13⅚	clock	sun		center	distance	41 27	deg		venus		center				[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed
+bookXI_sun_moon_1587_supplement.md	894	1587-04-05	05:13:50	5 13⅚	clock	venus		center	decl	4 38⅚	deg								side not printed
+bookXI_sun_moon_1587_supplement.md	894	1587-04-05	05:13:50	5 13⅚	clock	venus		center	alt	11 55	deg								
+bookXI_sun_moon_1587_supplement.md	894	1587-04-05	05:13:50	5 13⅚	clock	sun		center	alt	2 45	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	895	1587-04-05	05:17:40	5 17⅔	clock	sun		center	distance	41 28	deg		venus		center				[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed
+bookXI_sun_moon_1587_supplement.md	895	1587-04-05	05:17:40	5 17⅔	clock	venus		center	decl	4 39¼	deg								side not printed
+bookXI_sun_moon_1587_supplement.md	895	1587-04-05	05:17:40	5 17⅔	clock	venus		center	alt	12 32	deg								
+bookXI_sun_moon_1587_supplement.md	895	1587-04-05	05:17:40	5 17⅔	clock	sun		center	alt	3 10	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	896	1587-04-05	05:20	5 20	clock	sun		center	distance	41 28⅔	deg		venus		center				[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed
+bookXI_sun_moon_1587_supplement.md	896	1587-04-05	05:20	5 20	clock	venus		center	decl	4 39½	deg								side not printed
+bookXI_sun_moon_1587_supplement.md	896	1587-04-05	05:20	5 20	clock	venus		center	alt	12 51	deg								
+bookXI_sun_moon_1587_supplement.md	896	1587-04-05	05:20	5 20	clock	sun		center	alt	3 30	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	908	1587-08-17	03:28	3ᴴ 28'	clock	venus		center	decl	19 30	deg								side not printed
+bookXI_sun_moon_1587_supplement.md	910	1587-08-17	03:28	tunc temporis	approx	venus		center	distance	10	min		jupiter		center	Radium			'Diſtantia illorum per Radium obſeruabatur tunc temporis ſcrupulorum ſaltem 10' (time of l.908); planet reference
+bookXI_sun_moon_1587_supplement.md	916	1587-08-17	03:31	3 31	clock	venus		center	decl	19 30⅙	deg							repet.	side not printed
+bookXI_sun_moon_1587_supplement.md	917	1587-08-17	03:33	3 33	clock	venus		center	distance	0 8	deg		jupiter		center	Radium		Repetita	Venus-Jupiter, 'per Radium'; planet reference
+bookXI_sun_moon_1587_supplement.md	918	1587-08-17	03:33	3 33	approx	venus		center	distance	0 7	deg		jupiter		center	Radium		eadem mox repetita	Venus-Jupiter, 'per Radium'; planet reference; time of l.917 (row above)
+bookXI_sun_moon_1587_supplement.md	919	1587-08-17	03:33	3 33	clock	venus		center	alt	11 52½	deg								'Fuit vtriusque altitudo' (one number for Venus and Jupiter)
+bookXI_sun_moon_1587_supplement.md	920	1587-08-17	03:36:15	3 36¼	clock	venus		center	alt	12 5	deg								
+bookXI_sun_moon_1587_supplement.md	921	1587-08-17	03:36:15	3 36¼	approx	venus		center	azimuth	73 7	deg								'Azim. a Sept.': counted from the north, side not printed (adapter needed); time of l.920 (row above)
+bookXI_sun_moon_1587_supplement.md	929	1587-08-17	03:41	3 41	clock	venus		center	distance	22 19¾	deg		star	boreali Cap. ♊		Sext.			'vtriusque diſtantia a boreali Cap. ♊ per Sext.' (l.925)
+bookXI_sun_moon_1587_supplement.md	930	1587-08-17	03:42	3 42	clock	venus		center	distance	22 20	deg		star	boreali Cap. ♊		Sext.			'vtriusque diſtantia a boreali Cap. ♊ per Sext.' (l.925)
+bookXI_sun_moon_1587_supplement.md	930	1587-08-17	03:42	3 42	clock	venus		center	alt	15 G.	deg							proxime	
+bookXI_sun_moon_1587_supplement.md	931	1587-08-17	03:50	3 50	clock	venus		center	decl	19 29½	deg								side not printed
+bookXI_sun_moon_1587_supplement.md	932	1587-08-17	03:50	3 50	approx	venus		center	decl	19 29¾	deg							Repetita ... bona	time of l.931 (row above)
+bookXI_sun_moon_1587_supplement.md	933	1587-08-17	03:50	3 50	approx	venus		center	distance	0 6	deg		jupiter		center	Radium		bonæ	Venus-Jupiter, 'per Radium'; planet reference; 'Diſtantia vtriusque per Radium'; time of l.931 (no time printed on this row)
+bookXI_sun_moon_1587_supplement.md	934	1587-08-17	03:50	3 50	approx	venus		center	distance	0 6	deg		jupiter		center	Radium		bonæ	Venus-Jupiter, 'per Radium'; planet reference; 'Diſtantia vtriusque per Radium'; time of l.931 (no time printed on this row)
+bookXI_sun_moon_1587_supplement.md	935	1587-08-17	03:50	3 50	approx	venus		center	distance	0 6	deg		jupiter		center	Radium		bonæ	Venus-Jupiter, 'per Radium'; planet reference; 'Diſtantia vtriusque per Radium'; time of l.931 (no time printed on this row)
+bookXI_sun_moon_1587_supplement.md	943	1587-08-17	05:04	5 4	clock	sun		center	distance	28 8	deg		venus		center				[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed
+bookXI_sun_moon_1587_supplement.md	944	1587-08-17	05:06:30	5 6½	clock	sun		center	distance	28 8⅔	deg		venus		center				[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed
+bookXI_sun_moon_1587_supplement.md	944	1587-08-17	05:06:30	5 6½	clock	sun		center	alt	2	deg							G. fere	'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	945	1587-08-17	05:08	5 8	clock	sun		center	distance	28 8⅔	deg		venus		center				[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed
+bookXI_sun_moon_1587_supplement.md	945	1587-08-17	05:08	5 8	clock	sun		center	alt	2 10	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	946	1587-08-17	05:10:30	5 10½	clock	venus		center	decl	19 26½	deg								side not printed
+bookXI_sun_moon_1587_supplement.md	947	1587-08-17	05:12	5 12	clock	venus		center	decl	19 26½	deg							Repetita	side not printed
+bookXI_sun_moon_1587_supplement.md	948	1587-08-17	05:13:30	5 13½	clock	sun		center	distance	28 9¼	deg		venus		center				[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed
+bookXI_sun_moon_1587_supplement.md	948	1587-08-17	05:13:30	5 13½	clock	sun		center	alt	2 50	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	949	1587-08-17	05:16	5 16	clock	sun		center	distance	28 11	deg		venus		center				[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed
+bookXI_sun_moon_1587_supplement.md	949	1587-08-17	05:16	5 16	clock	sun		center	alt	3 10	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	950	1587-08-17	05:18	5 18	clock	sun		center	distance	28 12	deg		venus		center				[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed
+bookXI_sun_moon_1587_supplement.md	950	1587-08-17	05:18	5 18	clock	sun		center	alt	3 20	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	951	1587-08-17	05:19:30	5 19½	clock	sun		center	distance	28 12½	deg		venus		center				[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed
+bookXI_sun_moon_1587_supplement.md	951	1587-08-17	05:19:30	5 19½	clock	sun		center	alt	3 40	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	953	1587-08-17	05:21:45	5 21¾	clock	sun		center	azimuth	103	deg								[unsupported: azimuth counted from the north ('103 g. a Sept.'), side not printed; the model's azimuth is counted from the meridian with a printed side; adapter needed]; solar point not printed; at this time the Sun file prints decl 10 32½ and alt 3 50 (s87b:242-243, l.1309), not re-entered here (l.955)
+bookXI_sun_moon_1587_supplement.md	959	1587-08-17	05:26	5 26	clock	sun		center	distance	28 13½	deg		venus		center				[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed
+bookXI_sun_moon_1587_supplement.md	959	1587-08-17	05:26	5 26	clock	sun		center	alt	4 30	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	960	1587-08-17	05:28	5 28	clock	sun		center	distance	28 14	deg		venus		center				[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed
+bookXI_sun_moon_1587_supplement.md	960	1587-08-17	05:28	5 28	clock	sun		center	alt	4 45	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	961	1587-08-17	05:30	5 30	clock	sun		center	distance	28 14½	deg		venus		center			vel ⅓	[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed; printed '28 14½ vel ⅓': primary 28 14½ as printed first; the alternative ⅓ is source-only (not applied)
+bookXI_sun_moon_1587_supplement.md	961	1587-08-17	05:30	5 30	clock	sun		center	alt	5 0	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	962	1587-08-17	05:36	5 36	clock	sun		center	distance	28 15½	deg		venus		center				[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed
+bookXI_sun_moon_1587_supplement.md	962	1587-08-17	05:36	5 36	clock	sun		center	alt	5 45	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	963	1587-08-17	05:38	5 38	clock	sun		center	distance	28 16½	deg		venus		center				[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed
+bookXI_sun_moon_1587_supplement.md	963	1587-08-17	05:38	5 38	clock	sun		center	alt	6 0	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	964	1587-08-17	05:40:30	5 40½	clock	sun		center	distance	28 18	deg		venus		center				[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed
+bookXI_sun_moon_1587_supplement.md	964	1587-08-17	05:40:30	5 40½	clock	sun		center	alt	6 20	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	965	1587-08-17	05:42:30	5 42½	clock	sun		center	distance	28 16½	deg		venus		center				[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed
+bookXI_sun_moon_1587_supplement.md	965	1587-08-17	05:42:30	5 42½	clock	sun		center	alt	6 45	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	966	1587-08-17	05:44	5 44	clock	sun		center	distance	28 17¼	deg		venus		center				[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed
+bookXI_sun_moon_1587_supplement.md	966	1587-08-17	05:44	5 44	clock	sun		center	alt	6 55	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	967	1587-08-17	05:46	5 46	clock	sun		center	distance	28 18	deg		venus		center				[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed
+bookXI_sun_moon_1587_supplement.md	967	1587-08-17	05:46	5 46	clock	sun		center	alt	7 10	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	968	1587-08-17	05:47:45	5 47¾	clock	sun		center	distance	28 18⅔	deg		venus		center				[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed
+bookXI_sun_moon_1587_supplement.md	968	1587-08-17	05:47:45	5 47¾	clock	sun		center	alt	7 22	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	969	1587-08-17	05:50	5 50	clock	sun		center	distance	28 19½	deg		venus		center				[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed
+bookXI_sun_moon_1587_supplement.md	969	1587-08-17	05:50	5 50	clock	sun		center	alt	7 35	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	970	1587-08-17	05:51	5 51	clock	sun		center	distance	28 20	deg		venus		center				[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed
+bookXI_sun_moon_1587_supplement.md	970	1587-08-17	05:51	5 51	clock	sun		center	alt	7 50	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	971	1587-08-17	05:53:30	5 53½	clock	sun		center	distance	28 20⅓	deg		venus		center				[unsupported: distance/RA difference to a planet (planet reference; no planet ephemeris in this model)]; solar point not printed
+bookXI_sun_moon_1587_supplement.md	971	1587-08-17	05:53:30	5 53½	clock	sun		center	alt	8 10	deg								'Alt. ☉': solar point not printed
+bookXI_sun_moon_1587_supplement.md	973	1587-08-17	06:00	6 0	clock	venus		center	decl	19 25	deg	N							'B.'
+bookXI_sun_moon_1587_supplement.md	975	1587-08-17	06:34:30	6 34½	clock	venus		center	decl	19 25	deg	N						Repetita	N as 'B.' l.973

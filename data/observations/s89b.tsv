@@ -1,0 +1,180 @@
+file	line	date	time	time_raw	time_kind	body	name	point	quantity	value_raw	unit	dir	ref_body	ref_name	ref_point	instrument	pinnule	remark	note
+bookXI_sun_moon_1589_supplement.md	19	1589-01-03	08:47	8 47	clock	sun		center	distance	44 49¾	deg		venus		center				clock corrected at H. 7¼ (l.13); Sun–Venus distance ("♀ & ☉"); limbs not printed
+bookXI_sun_moon_1589_supplement.md	19	1589-01-03	08:47	8 47	clock	sun		center	alt	2 36	deg								clock corrected at H. 7¼ (l.13)
+bookXI_sun_moon_1589_supplement.md	19	1589-01-03	08:47	8 47	clock	sun		center	azimuth	44 20	deg								clock corrected at H. 7¼ (l.13); MANE heading; side of the azimuth not printed
+bookXI_sun_moon_1589_supplement.md	20	1589-01-03	08:49	8 49	clock	sun		center	distance	44 50	deg		venus		center				clock corrected at H. 7¼ (l.13); Sun–Venus distance ("♀ & ☉"); limbs not printed
+bookXI_sun_moon_1589_supplement.md	20	1589-01-03	08:49	8 49	clock	sun		center	alt	2 44	deg								clock corrected at H. 7¼ (l.13)
+bookXI_sun_moon_1589_supplement.md	20	1589-01-03	08:49	8 49	clock	sun		center	azimuth	43 50	deg								clock corrected at H. 7¼ (l.13); MANE heading; side of the azimuth not printed
+bookXI_sun_moon_1589_supplement.md	26	1589-01-03	08:55	8 55	clock	sun		center	distance	44 51½	deg		venus		center				clock corrected at H. 7¼ (l.13); Sun–Venus distance ("♀ & ☉"); limbs not printed
+bookXI_sun_moon_1589_supplement.md	26	1589-01-03	08:55	8 55	clock	sun		center	alt	3 19	deg								clock corrected at H. 7¼ (l.13)
+bookXI_sun_moon_1589_supplement.md	26	1589-01-03	08:55	8 55	clock	sun		center	azimuth	42 38	deg								clock corrected at H. 7¼ (l.13); MANE heading; side of the azimuth not printed
+bookXI_sun_moon_1589_supplement.md	26	1589-01-03	08:55	8 55	clock	sun		center	decl	21 17	deg	S							clock corrected at H. 7¼ (l.13); "Decl. ☉ aust."
+bookXI_sun_moon_1589_supplement.md	27	1589-01-03	08:59	8 59	clock	sun		center	distance	44 51½	deg		venus		center				clock corrected at H. 7¼ (l.13); Sun–Venus distance ("♀ & ☉"); limbs not printed
+bookXI_sun_moon_1589_supplement.md	27	1589-01-03	08:59	8 59	clock	sun		center	alt	3 38	deg								clock corrected at H. 7¼ (l.13)
+bookXI_sun_moon_1589_supplement.md	27	1589-01-03	08:59	8 59	clock	sun		center	azimuth	41 54	deg								clock corrected at H. 7¼ (l.13); MANE heading; side of the azimuth not printed
+bookXI_sun_moon_1589_supplement.md	27	1589-01-03	08:59	8 59	clock	sun		center	decl	21 17½	deg	S							clock corrected at H. 7¼ (l.13); "Decl. ☉ aust."
+bookXI_sun_moon_1589_supplement.md	28	1589-01-03	09:01	9 1	clock	sun		center	distance	44 52	deg		venus		center				clock corrected at H. 7¼ (l.13); Sun–Venus distance ("♀ & ☉"); limbs not printed
+bookXI_sun_moon_1589_supplement.md	28	1589-01-03	09:01	9 1	clock	sun		center	alt	3 51	deg								clock corrected at H. 7¼ (l.13)
+bookXI_sun_moon_1589_supplement.md	28	1589-01-03	09:01	9 1	clock	sun		center	azimuth	41 25	deg								clock corrected at H. 7¼ (l.13); MANE heading; side of the azimuth not printed
+bookXI_sun_moon_1589_supplement.md	28	1589-01-03	09:01	9 1	clock	sun		center	decl	21 17⅚	deg	S							clock corrected at H. 7¼ (l.13); "Decl. ☉ aust."
+bookXI_sun_moon_1589_supplement.md	29	1589-01-03	09:04	9 4	clock	sun		center	distance	44 52	deg		venus		center				clock corrected at H. 7¼ (l.13); Sun–Venus distance ("♀ & ☉"); limbs not printed
+bookXI_sun_moon_1589_supplement.md	29	1589-01-03	09:04	9 4	clock	sun		center	alt	4 3	deg								clock corrected at H. 7¼ (l.13)
+bookXI_sun_moon_1589_supplement.md	29	1589-01-03	09:04	9 4	clock	sun		center	azimuth	40 50	deg								clock corrected at H. 7¼ (l.13); MANE heading; side of the azimuth not printed
+bookXI_sun_moon_1589_supplement.md	29	1589-01-03	09:04	9 4	clock	sun		center	decl	21 18¼	deg	S							clock corrected at H. 7¼ (l.13); "Decl. ☉ aust."
+bookXI_sun_moon_1589_supplement.md	30	1589-01-03	09:08	9 8	clock	sun		center	distance	44 52¼	deg		venus		center				clock corrected at H. 7¼ (l.13); Sun–Venus distance ("♀ & ☉"); limbs not printed
+bookXI_sun_moon_1589_supplement.md	30	1589-01-03	09:08	9 8	clock	sun		center	alt	4 25	deg								clock corrected at H. 7¼ (l.13)
+bookXI_sun_moon_1589_supplement.md	30	1589-01-03	09:08	9 8	clock	sun		center	azimuth	40 0	deg								clock corrected at H. 7¼ (l.13); MANE heading; side of the azimuth not printed
+bookXI_sun_moon_1589_supplement.md	30	1589-01-03	09:08	9 8	clock	sun		center	decl	21 18½	deg	S							clock corrected at H. 7¼ (l.13); "Decl. ☉ aust."
+bookXI_sun_moon_1589_supplement.md	31	1589-01-03	09:14	9 14	clock	sun		center	distance	44 53	deg		venus		center				clock corrected at H. 7¼ (l.13); Sun–Venus distance ("♀ & ☉"); limbs not printed
+bookXI_sun_moon_1589_supplement.md	31	1589-01-03	09:14	9 14	clock	sun		center	alt	4 50	deg								clock corrected at H. 7¼ (l.13)
+bookXI_sun_moon_1589_supplement.md	31	1589-01-03	09:14	9 14	clock	sun		center	azimuth	38 39	deg								clock corrected at H. 7¼ (l.13); MANE heading; side of the azimuth not printed
+bookXI_sun_moon_1589_supplement.md	31	1589-01-03	09:14	9 14	clock	sun		center	decl	21 19¼	deg	S							clock corrected at H. 7¼ (l.13); "Decl. ☉ aust."
+bookXI_sun_moon_1589_supplement.md	32	1589-01-03	09:20	9 20	clock	sun		center	distance	44 52¾	deg		venus		center				clock corrected at H. 7¼ (l.13); Sun–Venus distance ("♀ & ☉"); limbs not printed
+bookXI_sun_moon_1589_supplement.md	32	1589-01-03	09:20	9 20	clock	sun		center	alt	5 23	deg								clock corrected at H. 7¼ (l.13)
+bookXI_sun_moon_1589_supplement.md	32	1589-01-03	09:20	9 20	clock	sun		center	azimuth	37 26	deg								clock corrected at H. 7¼ (l.13); MANE heading; side of the azimuth not printed
+bookXI_sun_moon_1589_supplement.md	32	1589-01-03	09:20	9 20	clock	sun		center	decl	21 20	deg	S							clock corrected at H. 7¼ (l.13); "Decl. ☉ aust."
+bookXI_sun_moon_1589_supplement.md	33	1589-01-03	09:23	9 23	clock	sun		center	distance	44 53¼	deg		venus		center				clock corrected at H. 7¼ (l.13); Sun–Venus distance ("♀ & ☉"); limbs not printed
+bookXI_sun_moon_1589_supplement.md	33	1589-01-03	09:23	9 23	clock	sun		center	alt	5 37	deg								clock corrected at H. 7¼ (l.13)
+bookXI_sun_moon_1589_supplement.md	33	1589-01-03	09:23	9 23	clock	sun		center	azimuth	36 56	deg								clock corrected at H. 7¼ (l.13); MANE heading; side of the azimuth not printed
+bookXI_sun_moon_1589_supplement.md	33	1589-01-03	09:23	9 23	clock	sun		center	decl	21 20⅚	deg	S							clock corrected at H. 7¼ (l.13); "Decl. ☉ aust."
+bookXI_sun_moon_1589_supplement.md	34	1589-01-03	09:26:45	9 26¾	clock	sun		center	distance	44 53¾	deg		venus		center				clock corrected at H. 7¼ (l.13); Sun–Venus distance ("♀ & ☉"); limbs not printed
+bookXI_sun_moon_1589_supplement.md	34	1589-01-03	09:26:45	9 26¾	clock	sun		center	alt	5 53	deg								clock corrected at H. 7¼ (l.13)
+bookXI_sun_moon_1589_supplement.md	34	1589-01-03	09:26:45	9 26¾	clock	sun		center	azimuth	36 10	deg								clock corrected at H. 7¼ (l.13); MANE heading; side of the azimuth not printed
+bookXI_sun_moon_1589_supplement.md	34	1589-01-03	09:26:45	9 26¾	clock	sun		center	decl	21 21	deg	S							clock corrected at H. 7¼ (l.13); "Decl. ☉ aust."
+bookXI_sun_moon_1589_supplement.md	35	1589-01-03	09:30	9 30	clock	sun		center	distance	44 54	deg		venus		center				clock corrected at H. 7¼ (l.13); Sun–Venus distance ("♀ & ☉"); limbs not printed
+bookXI_sun_moon_1589_supplement.md	35	1589-01-03	09:30	9 30	clock	sun		center	alt	6 9	deg								clock corrected at H. 7¼ (l.13)
+bookXI_sun_moon_1589_supplement.md	35	1589-01-03	09:30	9 30	clock	sun		center	azimuth	35 30	deg								clock corrected at H. 7¼ (l.13); MANE heading; side of the azimuth not printed
+bookXI_sun_moon_1589_supplement.md	35	1589-01-03	09:30	9 30	clock	sun		center	decl	21 21⅙	deg	S							clock corrected at H. 7¼ (l.13); "Decl. ☉ aust."
+bookXI_sun_moon_1589_supplement.md	36	1589-01-03	09:37	9 37	clock	sun		center	distance	44 54	deg		venus		center				clock corrected at H. 7¼ (l.13); Sun–Venus distance ("♀ & ☉"); limbs not printed
+bookXI_sun_moon_1589_supplement.md	36	1589-01-03	09:37	9 37	clock	sun		center	alt	6 40	deg								clock corrected at H. 7¼ (l.13)
+bookXI_sun_moon_1589_supplement.md	36	1589-01-03	09:37	9 37	clock	sun		center	azimuth	34 5	deg								clock corrected at H. 7¼ (l.13); MANE heading; side of the azimuth not printed
+bookXI_sun_moon_1589_supplement.md	36	1589-01-03	09:37	9 37	clock	sun		center	decl	21 22	deg	S							clock corrected at H. 7¼ (l.13); "Decl. ☉ aust."
+bookXI_sun_moon_1589_supplement.md	37	1589-01-03	09:46	9 46	clock	sun		center	distance	44 54¼	deg		venus		center				clock corrected at H. 7¼ (l.13); Sun–Venus distance ("♀ & ☉"); limbs not printed
+bookXI_sun_moon_1589_supplement.md	37	1589-01-03	09:46	9 46	clock	sun		center	alt	7 19	deg								clock corrected at H. 7¼ (l.13)
+bookXI_sun_moon_1589_supplement.md	37	1589-01-03	09:46	9 46	clock	sun		center	azimuth	32 12	deg								clock corrected at H. 7¼ (l.13); MANE heading; side of the azimuth not printed
+bookXI_sun_moon_1589_supplement.md	38	1589-01-03	09:56	9 56	clock	sun		center	distance	44 54½	deg		venus		center				clock corrected at H. 7¼ (l.13); Sun–Venus distance ("♀ & ☉"); limbs not printed
+bookXI_sun_moon_1589_supplement.md	38	1589-01-03	09:56	9 56	clock	sun		center	alt	8 1½	deg								clock corrected at H. 7¼ (l.13)
+bookXI_sun_moon_1589_supplement.md	38	1589-01-03	09:56	9 56	clock	sun		center	azimuth	30 0	deg								clock corrected at H. 7¼ (l.13); MANE heading; side of the azimuth not printed
+bookXI_sun_moon_1589_supplement.md	38	1589-01-03	09:56	9 56	clock	sun		center	decl	21 22⅔	deg	S							clock corrected at H. 7¼ (l.13); "Decl. ☉ aust."
+bookXI_sun_moon_1589_supplement.md	39	1589-01-03	09:59:20	9 59⅓	clock	sun		center	distance	44 54½	deg		venus		center				clock corrected at H. 7¼ (l.13); Sun–Venus distance ("♀ & ☉"); limbs not printed
+bookXI_sun_moon_1589_supplement.md	39	1589-01-03	09:59:20	9 59⅓	clock	sun		center	alt	8 9½	deg								clock corrected at H. 7¼ (l.13)
+bookXI_sun_moon_1589_supplement.md	39	1589-01-03	09:59:20	9 59⅓	clock	sun		center	azimuth	29 14	deg								clock corrected at H. 7¼ (l.13); MANE heading; side of the azimuth not printed
+bookXI_sun_moon_1589_supplement.md	40	1589-01-03	10:01	10 1	clock	sun		center	distance	44 54½	deg		venus		center				clock corrected at H. 7¼ (l.13); Sun–Venus distance ("♀ & ☉"); limbs not printed
+bookXI_sun_moon_1589_supplement.md	40	1589-01-03	10:01	10 1	clock	sun		center	alt	8 16	deg								clock corrected at H. 7¼ (l.13)
+bookXI_sun_moon_1589_supplement.md	40	1589-01-03	10:01	10 1	clock	sun		center	azimuth	28 52	deg								clock corrected at H. 7¼ (l.13); MANE heading; side of the azimuth not printed
+bookXI_sun_moon_1589_supplement.md	40	1589-01-03	10:01	10 1	clock	sun		center	decl	21 22¾	deg	S							clock corrected at H. 7¼ (l.13); "Decl. ☉ aust."
+bookXI_sun_moon_1589_supplement.md	41	1589-01-03	10:26	10 26	clock	sun		center	distance	44 55¾	deg		venus		center				clock corrected at H. 7¼ (l.13); Sun–Venus distance ("♀ & ☉"); limbs not printed
+bookXI_sun_moon_1589_supplement.md	41	1589-01-03	10:26	10 26	clock	sun		center	alt	9 47	deg								clock corrected at H. 7¼ (l.13)
+bookXI_sun_moon_1589_supplement.md	41	1589-01-03	10:26	10 26	clock	sun		center	azimuth	23 40	deg								clock corrected at H. 7¼ (l.13); MANE heading; side of the azimuth not printed
+bookXI_sun_moon_1589_supplement.md	41	1589-01-03	10:26	10 26	clock	sun		center	decl	21 23	deg	S							clock corrected at H. 7¼ (l.13); "Decl. ☉ aust."
+bookXI_sun_moon_1589_supplement.md	42	1589-01-03	10:27:30	10 27½	clock	sun		center	distance	44 56⅙	deg		venus		center				clock corrected at H. 7¼ (l.13); Sun–Venus distance ("♀ & ☉"); limbs not printed
+bookXI_sun_moon_1589_supplement.md	42	1589-01-03	10:27:30	10 27½	clock	sun		center	alt	9 54	deg								clock corrected at H. 7¼ (l.13)
+bookXI_sun_moon_1589_supplement.md	42	1589-01-03	10:27:30	10 27½	clock	sun		center	azimuth	23 10	deg								clock corrected at H. 7¼ (l.13); MANE heading; side of the azimuth not printed
+bookXI_sun_moon_1589_supplement.md	42	1589-01-03	10:27:30	10 27½	clock	sun		center	decl	21 23¾	deg	S							clock corrected at H. 7¼ (l.13); "Decl. ☉ aust."
+bookXI_sun_moon_1589_supplement.md	43	1589-01-03	10:29	10 29	clock	sun		center	distance	44 55¾	deg		venus		center				clock corrected at H. 7¼ (l.13); Sun–Venus distance ("♀ & ☉"); limbs not printed
+bookXI_sun_moon_1589_supplement.md	43	1589-01-03	10:29	10 29	clock	sun		center	alt	10 0	deg								clock corrected at H. 7¼ (l.13)
+bookXI_sun_moon_1589_supplement.md	43	1589-01-03	10:29	10 29	clock	sun		center	azimuth	22 45	deg								clock corrected at H. 7¼ (l.13); MANE heading; side of the azimuth not printed
+bookXI_sun_moon_1589_supplement.md	43	1589-01-03	10:29	10 29	clock	sun		center	decl	21 24	deg	S							clock corrected at H. 7¼ (l.13); "Decl. ☉ aust."
+bookXI_sun_moon_1589_supplement.md	59	1589-01-06	08:28:20	8 28⅓	clock	sun		center	distance	44 25¼	deg		venus		center				clock verified at H. 6½ (l.55); Sun–Venus distance ("Inter ☉ & ♀"); limbs not printed
+bookXI_sun_moon_1589_supplement.md	59	1589-01-06	08:28:20	8 28⅓	clock	sun		center	alt	1 40	deg								clock verified at H. 6½ (l.55)
+bookXI_sun_moon_1589_supplement.md	59	1589-01-06	08:28:20	8 28⅓	clock	sun		center	azimuth	47 35	deg								clock verified at H. 6½ (l.55); MANE heading; side of the azimuth not printed
+bookXI_sun_moon_1589_supplement.md	60	1589-01-06	08:31:10	8 31⅙	clock	sun		center	distance	44 26	deg		venus		center				clock verified at H. 6½ (l.55); Sun–Venus distance ("Inter ☉ & ♀"); limbs not printed
+bookXI_sun_moon_1589_supplement.md	60	1589-01-06	08:31:10	8 31⅙	clock	sun		center	alt	1 58	deg								clock verified at H. 6½ (l.55)
+bookXI_sun_moon_1589_supplement.md	60	1589-01-06	08:31:10	8 31⅙	clock	sun		center	azimuth	46 58	deg								clock verified at H. 6½ (l.55); MANE heading; side of the azimuth not printed
+bookXI_sun_moon_1589_supplement.md	61	1589-01-06	08:35	8 35	clock	sun		center	distance	44 26⅔	deg		venus		center				clock verified at H. 6½ (l.55); Sun–Venus distance ("Inter ☉ & ♀"); limbs not printed
+bookXI_sun_moon_1589_supplement.md	61	1589-01-06	08:35	8 35	clock	sun		center	alt	2 19	deg								clock verified at H. 6½ (l.55)
+bookXI_sun_moon_1589_supplement.md	61	1589-01-06	08:35	8 35	clock	sun		center	azimuth	46 12	deg								clock verified at H. 6½ (l.55); MANE heading; side of the azimuth not printed
+bookXI_sun_moon_1589_supplement.md	62	1589-01-06	08:40:50	8 40⅚	clock	sun		center	distance	44 28¼	deg		venus		center				clock verified at H. 6½ (l.55); Sun–Venus distance ("Inter ☉ & ♀"); limbs not printed
+bookXI_sun_moon_1589_supplement.md	62	1589-01-06	08:40:50	8 40⅚	clock	sun		center	alt	2 43½	deg								clock verified at H. 6½ (l.55)
+bookXI_sun_moon_1589_supplement.md	62	1589-01-06	08:40:50	8 40⅚	clock	sun		center	azimuth	44 55	deg								clock verified at H. 6½ (l.55); MANE heading; side of the azimuth not printed
+bookXI_sun_moon_1589_supplement.md	62	1589-01-06	08:40:50	8 40⅚	clock	sun		center	decl	20 44½	deg								clock verified at H. 6½ (l.55); N/S not printed
+bookXI_sun_moon_1589_supplement.md	63	1589-01-06	08:44	8 44	clock	sun		center	distance	44 29⅙	deg		venus		center				clock verified at H. 6½ (l.55); Sun–Venus distance ("Inter ☉ & ♀"); limbs not printed
+bookXI_sun_moon_1589_supplement.md	63	1589-01-06	08:44	8 44	clock	sun		center	alt	3 13½	deg								clock verified at H. 6½ (l.55)
+bookXI_sun_moon_1589_supplement.md	63	1589-01-06	08:44	8 44	clock	sun		center	azimuth	44 10	deg								clock verified at H. 6½ (l.55); MANE heading; side of the azimuth not printed
+bookXI_sun_moon_1589_supplement.md	63	1589-01-06	08:44	8 44	clock	sun		center	decl	20 44¾	deg								clock verified at H. 6½ (l.55); N/S not printed
+bookXI_sun_moon_1589_supplement.md	64	1589-01-06	08:53:40	8 53⅔	clock	sun		center	distance	44 30	deg		venus		center				clock verified at H. 6½ (l.55); Sun–Venus distance ("Inter ☉ & ♀"); limbs not printed
+bookXI_sun_moon_1589_supplement.md	64	1589-01-06	08:53:40	8 53⅔	clock	sun		center	alt	4 7	deg								clock verified at H. 6½ (l.55)
+bookXI_sun_moon_1589_supplement.md	64	1589-01-06	08:53:40	8 53⅔	clock	sun		center	azimuth	42 10	deg								clock verified at H. 6½ (l.55); MANE heading; side of the azimuth not printed
+bookXI_sun_moon_1589_supplement.md	64	1589-01-06	08:53:40	8 53⅔	clock	sun		center	decl	20 46½	deg								clock verified at H. 6½ (l.55); N/S not printed
+bookXI_sun_moon_1589_supplement.md	65	1589-01-06	09:00:30	9 0½	clock	sun		center	distance	44 31	deg		venus		center				clock verified at H. 6½ (l.55); Sun–Venus distance ("Inter ☉ & ♀"); limbs not printed
+bookXI_sun_moon_1589_supplement.md	65	1589-01-06	09:00:30	9 0½	clock	sun		center	alt	4 44	deg								clock verified at H. 6½ (l.55)
+bookXI_sun_moon_1589_supplement.md	65	1589-01-06	09:00:30	9 0½	clock	sun		center	azimuth	40 40	deg								clock verified at H. 6½ (l.55); MANE heading; side of the azimuth not printed
+bookXI_sun_moon_1589_supplement.md	65	1589-01-06	09:00:30	9 0½	clock	sun		center	decl	20 47⅔	deg								clock verified at H. 6½ (l.55); N/S not printed
+bookXI_sun_moon_1589_supplement.md	66	1589-01-06	09:03:40	9 3⅔	clock	sun		center	distance	44 31⅓	deg		venus		center				clock verified at H. 6½ (l.55); Sun–Venus distance ("Inter ☉ & ♀"); limbs not printed
+bookXI_sun_moon_1589_supplement.md	66	1589-01-06	09:03:40	9 3⅔	clock	sun		center	alt	5 2	deg								clock verified at H. 6½ (l.55)
+bookXI_sun_moon_1589_supplement.md	66	1589-01-06	09:03:40	9 3⅔	clock	sun		center	azimuth	39 55	deg								clock verified at H. 6½ (l.55); MANE heading; side of the azimuth not printed
+bookXI_sun_moon_1589_supplement.md	66	1589-01-06	09:03:40	9 3⅔	clock	sun		center	decl	20 48	deg								clock verified at H. 6½ (l.55); N/S not printed
+bookXI_sun_moon_1589_supplement.md	67	1589-01-06	09:08:30	9 8½	clock	sun		center	distance	44 31⅔	deg		venus		center				clock verified at H. 6½ (l.55); Sun–Venus distance ("Inter ☉ & ♀"); limbs not printed
+bookXI_sun_moon_1589_supplement.md	67	1589-01-06	09:08:30	9 8½	clock	sun		center	alt	5 28	deg								clock verified at H. 6½ (l.55)
+bookXI_sun_moon_1589_supplement.md	67	1589-01-06	09:08:30	9 8½	clock	sun		center	azimuth	38 50	deg								clock verified at H. 6½ (l.55); MANE heading; side of the azimuth not printed
+bookXI_sun_moon_1589_supplement.md	67	1589-01-06	09:08:30	9 8½	clock	sun		center	decl	20 48½	deg								clock verified at H. 6½ (l.55); N/S not printed
+bookXI_sun_moon_1589_supplement.md	68	1589-01-06	09:12:50	9 12⅚	clock	sun		center	distance	44 32¼	deg		venus		center				clock verified at H. 6½ (l.55); Sun–Venus distance ("Inter ☉ & ♀"); limbs not printed
+bookXI_sun_moon_1589_supplement.md	68	1589-01-06	09:12:50	9 12⅚	clock	sun		center	alt	5 49½	deg								clock verified at H. 6½ (l.55)
+bookXI_sun_moon_1589_supplement.md	68	1589-01-06	09:12:50	9 12⅚	clock	sun		center	azimuth	37 52	deg								clock verified at H. 6½ (l.55); MANE heading; side of the azimuth not printed
+bookXI_sun_moon_1589_supplement.md	68	1589-01-06	09:12:50	9 12⅚	clock	sun		center	decl	20 48½	deg								clock verified at H. 6½ (l.55); N/S not printed; first of two values stacked in the cell; limb/pinnule not labelled
+bookXI_sun_moon_1589_supplement.md	68	1589-01-06	09:12:50	9 12⅚	clock	sun		center	decl	20 49	deg								clock verified at H. 6½ (l.55); N/S not printed; second of two values stacked in the cell; limb/pinnule not labelled
+bookXI_sun_moon_1589_supplement.md	69	1589-01-06	09:19:30	9 19½	clock	sun		center	distance	44 32½	deg		venus		center				clock verified at H. 6½ (l.55); Sun–Venus distance ("Inter ☉ & ♀"); limbs not printed
+bookXI_sun_moon_1589_supplement.md	69	1589-01-06	09:19:30	9 19½	clock	sun		center	alt	6 24	deg								clock verified at H. 6½ (l.55)
+bookXI_sun_moon_1589_supplement.md	69	1589-01-06	09:19:30	9 19½	clock	sun		center	azimuth	36 20	deg								clock verified at H. 6½ (l.55); MANE heading; side of the azimuth not printed
+bookXI_sun_moon_1589_supplement.md	69	1589-01-06	09:19:30	9 19½	clock	sun		center	decl	20 49½	deg								clock verified at H. 6½ (l.55); N/S not printed; first of two values stacked in the cell; limb/pinnule not labelled
+bookXI_sun_moon_1589_supplement.md	69	1589-01-06	09:19:30	9 19½	clock	sun		center	decl	20 49	deg								clock verified at H. 6½ (l.55); N/S not printed; second of two values stacked in the cell; limb/pinnule not labelled
+bookXI_sun_moon_1589_supplement.md	70	1589-01-06	09:25:40	9 25⅔	clock	sun		center	distance	44 32½	deg		venus		center				clock verified at H. 6½ (l.55); Sun–Venus distance ("Inter ☉ & ♀"); limbs not printed
+bookXI_sun_moon_1589_supplement.md	70	1589-01-06	09:25:40	9 25⅔	clock	sun		center	alt	6 55	deg								clock verified at H. 6½ (l.55)
+bookXI_sun_moon_1589_supplement.md	70	1589-01-06	09:25:40	9 25⅔	clock	sun		center	azimuth	34 55	deg								clock verified at H. 6½ (l.55); MANE heading; side of the azimuth not printed
+bookXI_sun_moon_1589_supplement.md	70	1589-01-06	09:25:40	9 25⅔	clock	sun		center	decl	20 50	deg								clock verified at H. 6½ (l.55); N/S not printed; first of two values stacked in the cell; limb/pinnule not labelled
+bookXI_sun_moon_1589_supplement.md	70	1589-01-06	09:25:40	9 25⅔	clock	sun		center	decl	20 49¼	deg								clock verified at H. 6½ (l.55); N/S not printed; second of two values stacked in the cell; limb/pinnule not labelled
+bookXI_sun_moon_1589_supplement.md	71	1589-01-06	09:29:30	9 29½	clock	sun		center	distance	44 32¼	deg		venus		center				clock verified at H. 6½ (l.55); Sun–Venus distance ("Inter ☉ & ♀"); limbs not printed
+bookXI_sun_moon_1589_supplement.md	71	1589-01-06	09:29:30	9 29½	clock	sun		center	alt	7 12½	deg								clock verified at H. 6½ (l.55)
+bookXI_sun_moon_1589_supplement.md	71	1589-01-06	09:29:30	9 29½	clock	sun		center	azimuth	34 0	deg								clock verified at H. 6½ (l.55); MANE heading; side of the azimuth not printed
+bookXI_sun_moon_1589_supplement.md	72	1589-01-06	09:37:20	9 37⅓	clock	sun		center	distance	44 32½	deg		venus		center				clock verified at H. 6½ (l.55); Sun–Venus distance ("Inter ☉ & ♀"); limbs not printed
+bookXI_sun_moon_1589_supplement.md	72	1589-01-06	09:37:20	9 37⅓	clock	sun		center	alt	7 51	deg								clock verified at H. 6½ (l.55)
+bookXI_sun_moon_1589_supplement.md	72	1589-01-06	09:37:20	9 37⅓	clock	sun		center	azimuth	32 12	deg								clock verified at H. 6½ (l.55); MANE heading; side of the azimuth not printed
+bookXI_sun_moon_1589_supplement.md	72	1589-01-06	09:37:20	9 37⅓	clock	sun		center	decl	20 50⅔	deg								clock verified at H. 6½ (l.55); N/S not printed
+bookXI_sun_moon_1589_supplement.md	82	1589-01-07	07:30:10	7 30 10″	clock	star	Spica	center	hour_angle	36 2	deg	W							clock verified at H. 5 to Spica and Cor ♌ (l.78); l.85 clock error insensible; column "Spica occ."
+bookXI_sun_moon_1589_supplement.md	83	1589-01-07	07:34:55	7 34 55	clock	star	Spica	center	hour_angle	37 15	deg	W							clock verified at H. 5 to Spica and Cor ♌ (l.78); l.85 clock error insensible; column "Spica occ."
+bookXI_sun_moon_1589_supplement.md	91	1589-01-07	08:35:20	8 35⅓	clock	sun		center	distance	44 21⅙	deg		venus		center				clock verified at H. 5 (l.78); Sun–Venus distance ("Inter ☉ & ♀"); limbs not printed
+bookXI_sun_moon_1589_supplement.md	91	1589-01-07	08:35:20	8 35⅓	clock	sun		center	alt	2 18	deg								clock verified at H. 5 (l.78)
+bookXI_sun_moon_1589_supplement.md	91	1589-01-07	08:35:20	8 35⅓	clock	sun		center	azimuth	46 19	deg								clock verified at H. 5 (l.78); MANE heading; side of the azimuth not printed
+bookXI_sun_moon_1589_supplement.md	91	1589-01-07	08:35:20	8 35⅓	clock	sun		center	decl	20 30	deg								clock verified at H. 5 (l.78); N/S not printed
+bookXI_sun_moon_1589_supplement.md	92	1589-01-07	08:41:20	8 41⅓	clock	sun		center	distance	44 21⅔	deg		venus		center				clock verified at H. 5 (l.78); Sun–Venus distance ("Inter ☉ & ♀"); limbs not printed
+bookXI_sun_moon_1589_supplement.md	92	1589-01-07	08:41:20	8 41⅓	clock	sun		center	alt	3 3	deg								clock verified at H. 5 (l.78)
+bookXI_sun_moon_1589_supplement.md	92	1589-01-07	08:41:20	8 41⅓	clock	sun		center	azimuth	45 0	deg								clock verified at H. 5 (l.78); MANE heading; side of the azimuth not printed
+bookXI_sun_moon_1589_supplement.md	92	1589-01-07	08:41:20	8 41⅓	clock	sun		center	decl	20 32	deg								clock verified at H. 5 (l.78); N/S not printed
+bookXI_sun_moon_1589_supplement.md	93	1589-01-07	08:44:30	8 44½	clock	sun		center	distance	44 21⅔	deg		venus		center				clock verified at H. 5 (l.78); Sun–Venus distance ("Inter ☉ & ♀"); limbs not printed
+bookXI_sun_moon_1589_supplement.md	93	1589-01-07	08:44:30	8 44½	clock	sun		center	alt	3 21	deg								clock verified at H. 5 (l.78)
+bookXI_sun_moon_1589_supplement.md	93	1589-01-07	08:44:30	8 44½	clock	sun		center	azimuth	44 20	deg								clock verified at H. 5 (l.78); MANE heading; side of the azimuth not printed
+bookXI_sun_moon_1589_supplement.md	94	1589-01-07	08:55:50	8 55⅚	clock	sun		center	distance	44 21¾	deg		venus		center				clock verified at H. 5 (l.78); Sun–Venus distance ("Inter ☉ & ♀"); limbs not printed
+bookXI_sun_moon_1589_supplement.md	94	1589-01-07	08:55:50	8 55⅚	clock	sun		center	alt	4 21	deg								clock verified at H. 5 (l.78)
+bookXI_sun_moon_1589_supplement.md	94	1589-01-07	08:55:50	8 55⅚	clock	sun		center	azimuth	42 0	deg								clock verified at H. 5 (l.78); MANE heading; side of the azimuth not printed
+bookXI_sun_moon_1589_supplement.md	94	1589-01-07	08:55:50	8 55⅚	clock	sun		center	decl	20 35	deg								clock verified at H. 5 (l.78); N/S not printed
+bookXI_sun_moon_1589_supplement.md	95	1589-01-07	08:58:30	8 58½	clock	sun		center	distance	44 22	deg		venus		center				clock verified at H. 5 (l.78); Sun–Venus distance ("Inter ☉ & ♀"); limbs not printed
+bookXI_sun_moon_1589_supplement.md	95	1589-01-07	08:58:30	8 58½	clock	sun		center	alt	4 39	deg								clock verified at H. 5 (l.78)
+bookXI_sun_moon_1589_supplement.md	95	1589-01-07	08:58:30	8 58½	clock	sun		center	azimuth	41 20	deg								clock verified at H. 5 (l.78); MANE heading; side of the azimuth not printed
+bookXI_sun_moon_1589_supplement.md	95	1589-01-07	08:58:30	8 58½	clock	sun		center	decl	20 35⅙	deg								clock verified at H. 5 (l.78); N/S not printed; first of two values stacked in the cell; limb/pinnule not labelled
+bookXI_sun_moon_1589_supplement.md	95	1589-01-07	08:58:30	8 58½	clock	sun		center	decl	20 35½	deg								clock verified at H. 5 (l.78); N/S not printed; second of two values stacked in the cell; limb/pinnule not labelled
+bookXI_sun_moon_1589_supplement.md	96	1589-01-07	09:02:40	9 2⅔	clock	sun		center	distance	44 22¼	deg		venus		center				clock verified at H. 5 (l.78); Sun–Venus distance ("Inter ☉ & ♀"); limbs not printed
+bookXI_sun_moon_1589_supplement.md	96	1589-01-07	09:02:40	9 2⅔	clock	sun		center	alt	5 1	deg								clock verified at H. 5 (l.78)
+bookXI_sun_moon_1589_supplement.md	96	1589-01-07	09:02:40	9 2⅔	clock	sun		center	azimuth	40 24	deg								clock verified at H. 5 (l.78); MANE heading; side of the azimuth not printed
+bookXI_sun_moon_1589_supplement.md	96	1589-01-07	09:02:40	9 2⅔	clock	sun		center	decl	20 36	deg								clock verified at H. 5 (l.78); N/S not printed; first of two values stacked in the cell; limb/pinnule not labelled
+bookXI_sun_moon_1589_supplement.md	96	1589-01-07	09:02:40	9 2⅔	clock	sun		center	decl	20 35⅓	deg								clock verified at H. 5 (l.78); N/S not printed; second of two values stacked in the cell; limb/pinnule not labelled
+bookXI_sun_moon_1589_supplement.md	97	1589-01-07	09:07:40	9 7⅔	clock	sun		center	distance	44 22¾	deg		venus		center				clock verified at H. 5 (l.78); Sun–Venus distance ("Inter ☉ & ♀"); limbs not printed
+bookXI_sun_moon_1589_supplement.md	97	1589-01-07	09:07:40	9 7⅔	clock	sun		center	alt	5 29	deg								clock verified at H. 5 (l.78)
+bookXI_sun_moon_1589_supplement.md	97	1589-01-07	09:07:40	9 7⅔	clock	sun		center	azimuth	39 16	deg								clock verified at H. 5 (l.78); MANE heading; side of the azimuth not printed
+bookXI_sun_moon_1589_supplement.md	97	1589-01-07	09:07:40	9 7⅔	clock	sun		center	decl	20 36¼	deg								clock verified at H. 5 (l.78); N/S not printed; first of two values stacked in the cell; limb/pinnule not labelled
+bookXI_sun_moon_1589_supplement.md	97	1589-01-07	09:07:40	9 7⅔	clock	sun		center	decl	20 36½	deg								clock verified at H. 5 (l.78); N/S not printed; second of two values stacked in the cell; limb/pinnule not labelled
+bookXI_sun_moon_1589_supplement.md	98	1589-01-07	09:11:50	9 11⅚	clock	sun		center	distance	44 22¾	deg		venus		center				clock verified at H. 5 (l.78); Sun–Venus distance ("Inter ☉ & ♀"); limbs not printed
+bookXI_sun_moon_1589_supplement.md	98	1589-01-07	09:11:50	9 11⅚	clock	sun		center	alt	5 51	deg								clock verified at H. 5 (l.78)
+bookXI_sun_moon_1589_supplement.md	98	1589-01-07	09:11:50	9 11⅚	clock	sun		center	azimuth	38 24	deg								clock verified at H. 5 (l.78); MANE heading; side of the azimuth not printed
+bookXI_sun_moon_1589_supplement.md	98	1589-01-07	09:11:50	9 11⅚	clock	sun		center	decl	20 37½	deg						vtroque.		clock verified at H. 5 (l.78); N/S not printed
+bookXI_sun_moon_1589_supplement.md	99	1589-01-07	09:14:40	9 14⅔	clock	sun		center	distance	44 22½	deg		venus		center				clock verified at H. 5 (l.78); Sun–Venus distance ("Inter ☉ & ♀"); limbs not printed
+bookXI_sun_moon_1589_supplement.md	99	1589-01-07	09:14:40	9 14⅔	clock	sun		center	alt	6 5	deg								clock verified at H. 5 (l.78)
+bookXI_sun_moon_1589_supplement.md	99	1589-01-07	09:14:40	9 14⅔	clock	sun		center	azimuth	37 30	deg								clock verified at H. 5 (l.78); MANE heading; side of the azimuth not printed
+bookXI_sun_moon_1589_supplement.md	99	1589-01-07	09:14:40	9 14⅔	clock	sun		center	decl	20 37⅔	deg								clock verified at H. 5 (l.78); N/S not printed
+bookXI_sun_moon_1589_supplement.md	100	1589-01-07	09:17:50	9 17⅚	clock	sun		center	distance	44 23½	deg		venus		center				clock verified at H. 5 (l.78); Sun–Venus distance ("Inter ☉ & ♀"); limbs not printed
+bookXI_sun_moon_1589_supplement.md	100	1589-01-07	09:17:50	9 17⅚	clock	sun		center	alt	6 23	deg								clock verified at H. 5 (l.78)
+bookXI_sun_moon_1589_supplement.md	100	1589-01-07	09:17:50	9 17⅚	clock	sun		center	azimuth	37 4	deg								clock verified at H. 5 (l.78); MANE heading; side of the azimuth not printed
+bookXI_sun_moon_1589_supplement.md	100	1589-01-07	09:17:50	9 17⅚	clock	sun		center	decl	20 38	deg								clock verified at H. 5 (l.78); N/S not printed
+bookXI_sun_moon_1589_supplement.md	101	1589-01-07	09:21	9 21	clock	sun		center	distance	44 23¼	deg		venus		center				clock verified at H. 5 (l.78); Sun–Venus distance ("Inter ☉ & ♀"); limbs not printed
+bookXI_sun_moon_1589_supplement.md	101	1589-01-07	09:21	9 21	clock	sun		center	alt	6 37	deg								clock verified at H. 5 (l.78)
+bookXI_sun_moon_1589_supplement.md	101	1589-01-07	09:21	9 21	clock	sun		center	azimuth	36 20	deg								clock verified at H. 5 (l.78); MANE heading; side of the azimuth not printed
+bookXI_sun_moon_1589_supplement.md	101	1589-01-07	09:21	9 21	clock	sun		center	decl	20 38⅙	deg								clock verified at H. 5 (l.78); N/S not printed

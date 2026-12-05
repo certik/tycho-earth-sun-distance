@@ -1,0 +1,147 @@
+file	line	date	time	time_raw	time_kind	body	name	point	quantity	value_raw	unit	dir	ref_body	ref_name	ref_point	instrument	pinnule	remark	note
+bookXII_moon_1592_pp188-211.md	2116	1592-09-02	19:27:30	7 27½	clock	moon		west	distance	3 33	deg		jupiter		center				"Obſeruabatur occid. limbus ☾ a Ioue"
+bookXII_moon_1592_pp188-211.md	2116	1592-09-02	19:27:30	7 27½	clock	moon		upper	decl	21 0	deg					Armill.			printed "ſup. cor."; N/S not printed
+bookXII_moon_1592_pp188-211.md	2117	1592-09-02	19:27:30	7 27½	clock	moon		lower	decl	21 33	deg					Armill.			printed "infer."; N/S not printed
+bookXII_moon_1592_pp188-211.md	2116	1592-09-02	19:27:30	7 27½	clock	moon		center	alt	7 50	deg					Quad. min.			"Altit. per Quad. min.": body/limb not printed, taken as Moon
+bookXII_moon_1592_pp188-211.md	2118	1592-09-02	19:35:30	7 35½	clock	moon		west	distance	3 29	deg		jupiter		center				"Obſeruabatur occid. limbus ☾ a Ioue"
+bookXII_moon_1592_pp188-211.md	2118	1592-09-02	19:35:30	7 35½	clock	moon		upper	decl	20 59	deg					Armill.			limb by size as labelled l.2116-2117 (sup. ~21 0, inf. ~21 33); N/S not printed
+bookXII_moon_1592_pp188-211.md	2119	1592-09-02	19:35:30	7 35½	clock	moon		lower	decl	21 31½	deg					Armill.			limb by size as labelled l.2116-2117 (sup. ~21 0, inf. ~21 33); N/S not printed
+bookXII_moon_1592_pp188-211.md	2118	1592-09-02	19:35:30	7 35½	clock	moon		center	alt	7 20	deg					Quad. min.			"Altit. per Quad. min.": body/limb not printed, taken as Moon
+bookXII_moon_1592_pp188-211.md	2125	1592-09-02	19:45:20	7 45⅓	clock	moon		west	distance	28 45	deg		star	ſexta num. in hum. ♐	center				"Occid. limb. ☾ diſtabat a ſexta num. in hum. ♐"
+bookXII_moon_1592_pp188-211.md	2125	1592-09-02	19:45:20	7 45⅓	clock	moon		lower	decl	21 36	deg					Armill.			printed "inf."; N/S not printed
+bookXII_moon_1592_pp188-211.md	2126	1592-09-02	19:45:20	7 45⅓	clock	moon		upper	decl	21 2	deg					Armill.			printed "ſup."; N/S not printed
+bookXII_moon_1592_pp188-211.md	2127	1592-09-02	19:51	7 51	clock	moon		upper	decl	21 2½	deg					Armill.			limb by size as labelled l.2116-2117 (sup. ~21 0, inf. ~21 33); N/S not printed
+bookXII_moon_1592_pp188-211.md	2128	1592-09-02	19:51	7 51	clock	moon		lower	decl	21 30	deg					Armill.			limb by size as labelled l.2116-2117 (sup. ~21 0, inf. ~21 33); N/S not printed
+bookXII_moon_1592_pp188-211.md	2127	1592-09-02	19:51	7 51	clock	moon		center	alt	6 5	deg					Quad. min.			"Altit. per Quad. min.": body/limb not printed, taken as Moon
+bookXII_moon_1592_pp188-211.md	2129	1592-09-02	19:56:20	7 56⅓	clock	moon		west	distance	28 43	deg		star	ſexta num. in hum. ♐	center				"Occid. limb. ☾ diſtabat a ſexta num. in hum. ♐"
+bookXII_moon_1592_pp188-211.md	2129	1592-09-02	19:56:20	7 56⅓	clock	moon		center	alt	5 30	deg					Quad. min.			"Altit. per Quad. min.": body/limb not printed, taken as Moon
+bookXII_moon_1592_pp188-211.md	2130	1592-09-02	20:00:15	8 0¼	clock	moon		west	distance	28 37	deg		star	ſexta num. in hum. ♐	center				"Occid. limb. ☾ diſtabat a ſexta num. in hum. ♐"
+bookXII_moon_1592_pp188-211.md	2130	1592-09-02	20:00:15	8 0¼	clock	moon		upper	decl	21 2½	deg					Armill.			limb by size as labelled l.2116-2117 (sup. ~21 0, inf. ~21 33); N/S not printed
+bookXII_moon_1592_pp188-211.md	2131	1592-09-02	20:00:15	8 0¼	clock	moon		lower	decl	21 29½	deg					Armill.			limb by size as labelled l.2116-2117 (sup. ~21 0, inf. ~21 33); N/S not printed
+bookXII_moon_1592_pp188-211.md	2130	1592-09-02	20:00:15	8 0¼	clock	moon		center	alt	5 10	deg					Quad. min.			"Altit. per Quad. min.": body/limb not printed, taken as Moon
+bookXII_moon_1592_pp188-211.md	2137	1592-09-02	20:05:45	8 5¾	clock	star	Vultur.	center	hour_angle	2 6	deg	E				Armill.			"pro horologio corrigendo"
+bookXII_moon_1592_pp188-211.md	2148	1592-09-03	17:44:20	5 44 20" corr.	corr	moon		west	transit_time	5 44 20	time								"Tranſitus occid. limbi per Merid."; clock 17:53:30 (H. 5 53½')
+bookXII_moon_1592_pp188-211.md	2152	1592-09-03	17:44:20	5 44 20" corr.	corr	moon		upper	alt_merid	10 50	deg					Chalyb.			at west-limb transit (l.2148); clock 17:53:30
+bookXII_moon_1592_pp188-211.md	2153	1592-09-03	17:44:20	5 44 20" corr.	corr	moon		lower	alt_merid	10 16⅚	deg					Chalyb.			at west-limb transit (l.2148); clock 17:53:30
+bookXII_moon_1592_pp188-211.md	2154	1592-09-03	17:44:20	5 44 20" corr.	corr	moon		upper	alt_merid	10 49½	deg					Volub.			at west-limb transit (l.2148); clock 17:53:30
+bookXII_moon_1592_pp188-211.md	2155	1592-09-03	17:44:20	5 44 20" corr.	corr	moon		lower	alt_merid	10 17	deg					Volub.			at west-limb transit (l.2148); clock 17:53:30
+bookXII_moon_1592_pp188-211.md	2161	1592-09-03	18:06:30	6 6½	clock	moon		upper	decl	23 25	deg	S				Armill.			dir S from Calculus (l.2348 "Declin. M. centri ☾")
+bookXII_moon_1592_pp188-211.md	2162	1592-09-03	18:06:30	6 6½	clock	moon		lower	decl	23 50½	deg	S				Armill.			dir S from Calculus (l.2348 "Declin. M. centri ☾")
+bookXII_moon_1592_pp188-211.md	2163	1592-09-03	18:18:30	6 18½	clock	moon		upper	decl	23 24	deg	S				Armill.			dir S from Calculus (l.2348 "Declin. M. centri ☾")
+bookXII_moon_1592_pp188-211.md	2164	1592-09-03	18:18:30	6 18½	clock	moon		lower	decl	23 50	deg	S				Armill.			dir S from Calculus (l.2348 "Declin. M. centri ☾")
+bookXII_moon_1592_pp188-211.md	2170	1592-09-03	18:20	6 20	clock	moon		west	azimuth	5 0	deg	W							"Azim. occ. limbi ☾"; dir W: after meridian transit at 5 44 corr (l.2148)
+bookXII_moon_1592_pp188-211.md	2170	1592-09-03	18:20	6 20	clock	moon		upper	alt	10 34	deg								
+bookXII_moon_1592_pp188-211.md	2171	1592-09-03	18:20	6 20	clock	moon		lower	alt	10 10	deg								
+bookXII_moon_1592_pp188-211.md	2172	1592-09-03	18:28:35	6 28 35	clock	moon		upper	decl	23 25⅓	deg	S				Armill.			dir S from Calculus (l.2348 "Declin. M. centri ☾")
+bookXII_moon_1592_pp188-211.md	2173	1592-09-03	18:28:35	6 28 35	clock	moon		lower	decl	23 51	deg	S				Armill.			dir S from Calculus (l.2348 "Declin. M. centri ☾")
+bookXII_moon_1592_pp188-211.md	2172	1592-09-03	18:28:35	6 28 35	clock	moon		west	azimuth	7 16	deg	W							"Azim. occ. limbi ☾"; dir W: after meridian transit at 5 44 corr (l.2148)
+bookXII_moon_1592_pp188-211.md	2172	1592-09-03	18:28:35	6 28 35	clock	moon		upper	alt	10 27½	deg								
+bookXII_moon_1592_pp188-211.md	2173	1592-09-03	18:28:35	6 28 35	clock	moon		lower	alt	10 0	deg								
+bookXII_moon_1592_pp188-211.md	2181	1592-09-03	18:34:40	6 34⅔	clock	moon		west	azimuth	8 32	deg	W							"Azim. occ. limbi ☾"; dir W: after meridian transit at 5 44 corr (l.2148)
+bookXII_moon_1592_pp188-211.md	2181	1592-09-03	18:34:40	6 34⅔	clock	moon		upper	alt	10 21	deg								
+bookXII_moon_1592_pp188-211.md	2182	1592-09-03	18:34:40	6 34⅔	clock	moon		lower	alt	9 53	deg								
+bookXII_moon_1592_pp188-211.md	2183	1592-09-03	18:39	6 39 0	clock	moon		upper	decl	23 27	deg	S				Armill.		fere	dir S from Calculus (l.2348 "Declin. M. centri ☾")
+bookXII_moon_1592_pp188-211.md	2185	1592-09-03	18:39	6 39 0	clock	moon		lower	decl	23 53	deg	S				Armill.			dir S from Calculus (l.2348 "Declin. M. centri ☾")
+bookXII_moon_1592_pp188-211.md	2183	1592-09-03	18:39	6 39 0	clock	moon		west	azimuth	9 25	deg	W							"Azim. occ. limbi ☾"; dir W: after meridian transit at 5 44 corr (l.2148)
+bookXII_moon_1592_pp188-211.md	2183	1592-09-03	18:39	6 39 0	clock	moon		upper	alt	10 15½	deg								
+bookXII_moon_1592_pp188-211.md	2185	1592-09-03	18:39	6 39 0	clock	moon		lower	alt	9 47	deg								
+bookXII_moon_1592_pp188-211.md	2186	1592-09-03	18:51:55	6 51 55	clock	moon		west	distance	8 5	deg		jupiter		center			* incerta propter diej lucem	"Diſt. ♃ ab occ. limb. ☾"
+bookXII_moon_1592_pp188-211.md	2196	1592-09-03	18:52:30	6 52 30	clock	moon		west	azimuth	12 20	deg	W							"Azim. occ. limbi ☾"; dir W: after meridian transit at 5 44 corr (l.2148)
+bookXII_moon_1592_pp188-211.md	2196	1592-09-03	18:52:30	6 52 30	clock	moon		upper	alt	9 55⅚	deg								single value in "Altit. ſup./inf." column, continues the sup. series
+bookXII_moon_1592_pp188-211.md	2197	1592-09-03	18:45	6 45 0 corr.	corr	moon		west	distance	8 5	deg		jupiter		center				"Diſt. ♃ ab occ. limb. ☾"; clock 18:56:40 (6 56⅔); Calculus l.2345 uses H. 6 45'
+bookXII_moon_1592_pp188-211.md	2199	1592-09-03	18:57:20	6 57⅓	clock	moon		upper	decl	23 28	deg	S				Armill.			dir S from Calculus (l.2348 "Declin. M. centri ☾")
+bookXII_moon_1592_pp188-211.md	2200	1592-09-03	18:57:20	6 57⅓	clock	moon		lower	decl	23 55	deg	S				Armill.			dir S from Calculus (l.2348 "Declin. M. centri ☾")
+bookXII_moon_1592_pp188-211.md	2199	1592-09-03	18:57:20	6 57⅓	clock	moon		west	azimuth	13 19	deg	W							"Azim. occ. limbi ☾"; dir W: after meridian transit at 5 44 corr (l.2148)
+bookXII_moon_1592_pp188-211.md	2199	1592-09-03	18:57:20	6 57⅓	clock	moon		upper	alt	9 47⅔	deg								single value in "Altit. ſup./inf." column, continues the sup. series
+bookXII_moon_1592_pp188-211.md	2201	1592-09-03	19:03:30	7 3½	clock	moon		west	distance	8 7¼	deg		jupiter		center				"Diſt. ♃ ab occ. limb. ☾"
+bookXII_moon_1592_pp188-211.md	2202	1592-09-03	19:04:20	7 4⅓	clock	moon		upper	decl	23 28	deg	S				Armill.			dir S from Calculus (l.2348 "Declin. M. centri ☾")
+bookXII_moon_1592_pp188-211.md	2203	1592-09-03	19:04:20	7 4⅓	clock	moon		lower	decl	23 57	deg	S				Armill.			dir S from Calculus (l.2348 "Declin. M. centri ☾")
+bookXII_moon_1592_pp188-211.md	2204	1592-09-03	19:19	7 19 0	clock	moon		upper	decl	23 26	deg	S				Armill.			dir S from Calculus (l.2348 "Declin. M. centri ☾")
+bookXII_moon_1592_pp188-211.md	2205	1592-09-03	19:19	7 19 0	clock	moon		lower	decl	23 58⅙	deg	S				Armill.		in vltimis extremitatibus	dir S from Calculus (l.2348 "Declin. M. centri ☾")
+bookXII_moon_1592_pp188-211.md	2204	1592-09-03	19:19	7 19 0	clock	moon		west	distance	8 11	deg		jupiter		center			fere	"Diſt. ♃ ab occ. limb. ☾"
+bookXII_moon_1592_pp188-211.md	2214	1592-09-03	19:15:30	7 15½ corr.	corr	star	lucida Vulturis	center	hour_angle	12 10	deg	E				Armill.			clock 19:29:00 (7 29)
+bookXII_moon_1592_pp188-211.md	2215	1592-09-03	19:30:30	7 30½	clock	star	luc. Vult.	center	hour_angle	11 46	deg	E				Armill.			"Eadem luc. Vult."; orient. as l.2214
+bookXII_moon_1592_pp188-211.md	2216	1592-09-03	19:32	7 32	clock	star	luc. Vult.	center	hour_angle	11 22	deg	E				Armill.			printed "Eadem vt prius" (= luc. Vult. orient.)
+bookXII_moon_1592_pp188-211.md	2228	1592-09-03	19:37	7 37	clock	moon		west	distance	8 16⅔	deg		jupiter		center				"Diſt. occid. limbi a ♃"
+bookXII_moon_1592_pp188-211.md	2229	1592-09-03	19:43:10	7 43⅙	clock	moon		west	distance	8 19	deg		jupiter		center				"Eadem diſtantia"
+bookXII_moon_1592_pp188-211.md	2230	1592-09-03	19:43:10	7 43⅙	clock	star	Vultur	center	hour_angle	8 38	deg	E				Armill.			"Vultur orient."; no time printed, stacked under the 7 43⅙ row
+bookXII_moon_1592_pp188-211.md	2231	1592-09-03	19:33:10	7 33 10 corr.	corr	star	Vultur	center	hour_angle	7 45	deg	E				Armill.			"Vultur or."; clock 19:47:20 (7 47⅓)
+bookXII_moon_1592_pp188-211.md	2232	1592-09-03	19:33:10	7 33 10 corr.	corr	moon		upper	decl	23 28	deg	S				Armill.			clock 19:47:20 (7 47⅓); dir S from Calculus (l.2348 "Declin. M. centri ☾")
+bookXII_moon_1592_pp188-211.md	2233	1592-09-03	19:33:10	7 33 10 corr.	corr	moon		lower	decl	23 58	deg	S				Armill.			clock 19:47:20 (7 47⅓); dir S from Calculus (l.2348 "Declin. M. centri ☾")
+bookXII_moon_1592_pp188-211.md	2234	1592-09-03	19:52:40	7 52⅔	clock	moon		west	distance	8 25	deg		jupiter		center				"Eadem diſt. ♃ & ☾"
+bookXII_moon_1592_pp188-211.md	2330	1592-09-03	19:44	H. 7 44'	corr	jupiter		center	distance	25 20½	deg		star	6 in humero ♐	center				quoted in Calculus (Pro aſc. recta viſa ♃); raw log not in range; Calculus times seem corrected (cf. l.2345 H. 6 45')
+bookXII_moon_1592_pp188-211.md	2331	1592-09-03				jupiter		center	other	21 49	deg	S							"Declin. viſa ♃ M." quoted in Calculus; probably observed armillary decl; raw log not in range
+bookXII_moon_1592_pp188-211.md	2333	1592-09-03				star	6 in hum. ♐	center	other	26 36	deg	S							"Declin. viſa eius in hum. ♐ M." quoted in Calculus; probably observed decl; raw log not in range
+bookXII_moon_1592_pp188-211.md	2246	1592-09-04	18:13:10	6 13⅙	clock	moon		west	azimuth	5 37	deg	E							"☾ occ. limb. Azim. or."
+bookXII_moon_1592_pp188-211.md	2246	1592-09-04	18:13:10	6 13⅙	clock	moon		upper	alt	9 5½	deg								alt printed "ſup.cor." / "inf."
+bookXII_moon_1592_pp188-211.md	2247	1592-09-04	18:13:10	6 13⅙	clock	moon		lower	alt	8 36½	deg								alt printed "ſup.cor." / "inf."
+bookXII_moon_1592_pp188-211.md	2246	1592-09-04	18:13:10	6 13⅙	clock	moon		upper	decl	24 50	deg	S				Armill.			limb from the labelled pair l.2277-2278 (sup. smaller); dir S from Calculus (l.2446 "Declin. viſa centri 25 5 M.")
+bookXII_moon_1592_pp188-211.md	2247	1592-09-04	18:13:10	6 13⅙	clock	moon		lower	decl	25 17	deg	S				Armill.			limb from the labelled pair l.2277-2278 (sup. smaller); dir S from Calculus (l.2446 "Declin. viſa centri 25 5 M.")
+bookXII_moon_1592_pp188-211.md	2248	1592-09-04	18:18:55	6 18 55	clock	moon		west	azimuth	4 25	deg	E							"☾ occ. limb. Azim. or."
+bookXII_moon_1592_pp188-211.md	2248	1592-09-04	18:18:55	6 18 55	clock	moon		upper	alt	9 10⅓	deg								
+bookXII_moon_1592_pp188-211.md	2249	1592-09-04	18:18:55	6 18 55	clock	moon		lower	alt	8 41	deg								
+bookXII_moon_1592_pp188-211.md	2248	1592-09-04	18:18:55	6 18 55	clock	moon		upper	decl	24 50	deg	S				Armill.			limb from the labelled pair l.2277-2278 (sup. smaller); dir S from Calculus (l.2446 "Declin. viſa centri 25 5 M.")
+bookXII_moon_1592_pp188-211.md	2249	1592-09-04	18:18:55	6 18 55	clock	moon		lower	decl	25 17	deg	S				Armill.			limb from the labelled pair l.2277-2278 (sup. smaller); dir S from Calculus (l.2446 "Declin. viſa centri 25 5 M.")
+bookXII_moon_1592_pp188-211.md	2250	1592-09-04	18:23:02	6 23 2	clock	moon		west	azimuth	3 35	deg	E							"☾ occ. limb. Azim. or."
+bookXII_moon_1592_pp188-211.md	2250	1592-09-04	18:23:02	6 23 2	clock	moon		upper	alt	9 12½	deg								
+bookXII_moon_1592_pp188-211.md	2251	1592-09-04	18:23:02	6 23 2	clock	moon		lower	alt	8 43⅓	deg								
+bookXII_moon_1592_pp188-211.md	2250	1592-09-04	18:23:02	6 23 2	clock	moon		upper	decl	24 49¾	deg	S				Armill.			limb from the labelled pair l.2277-2278 (sup. smaller); dir S from Calculus (l.2446 "Declin. viſa centri 25 5 M.")
+bookXII_moon_1592_pp188-211.md	2251	1592-09-04	18:23:02	6 23 2	clock	moon		lower	decl	25 17	deg	S				Armill.			limb from the labelled pair l.2277-2278 (sup. smaller); dir S from Calculus (l.2446 "Declin. viſa centri 25 5 M.")
+bookXII_moon_1592_pp188-211.md	2252	1592-09-04	18:34	6 34 0	clock	moon		upper	decl	24 51	deg	S				Armill.		Declin. vt prius	limb from the labelled pair l.2277-2278 (sup. smaller); dir S from Calculus (l.2446 "Declin. viſa centri 25 5 M.")
+bookXII_moon_1592_pp188-211.md	2253	1592-09-04	18:34	6 34 0	clock	moon		lower	decl	25 17¾	deg	S				Armill.			limb from the labelled pair l.2277-2278 (sup. smaller); dir S from Calculus (l.2446 "Declin. viſa centri 25 5 M.")
+bookXII_moon_1592_pp188-211.md	2260	1592-09-04	18:37:20	6 37⅓ corr.	corr	moon		west	transit_time	6 37⅓	time								"Tranſiuit occid. limb. ☾ per meridianum"; clock 18:39:22
+bookXII_moon_1592_pp188-211.md	2262	1592-09-04	18:37:20	6 37⅓ corr.	corr	moon		upper	alt_merid	9 17⅔	deg					Volub.			"iuxta vtrumque cornu"; clock 18:39:22
+bookXII_moon_1592_pp188-211.md	2263	1592-09-04	18:37:20	6 37⅓ corr.	corr	moon		lower	alt_merid	8 46⅚	deg					Volub.			clock 18:39:22
+bookXII_moon_1592_pp188-211.md	2264	1592-09-04	18:37:20	6 37⅓ corr.	corr	moon		upper	alt_merid	9 15	deg					Chalyb.		fere	clock 18:39:22
+bookXII_moon_1592_pp188-211.md	2265	1592-09-04	18:37:20	6 37⅓ corr.	corr	moon		lower	alt_merid	8 45⅙	deg					Chalyb.			clock 18:39:22
+bookXII_moon_1592_pp188-211.md	2266	1592-09-04	18:37:20	6 37⅓ corr.	corr	moon		upper	decl	24 50	deg	S				Armill.			"Declin. vnius"; limb by size (sup. smaller); dir S from Calculus (l.2446 "Declin. viſa centri 25 5 M."); clock 18:39:22
+bookXII_moon_1592_pp188-211.md	2267	1592-09-04	18:37:20	6 37⅓ corr.	corr	moon		lower	decl	25 19	deg	S				Armill.			"alterius"; limb by size; dir S from Calculus (l.2446 "Declin. viſa centri 25 5 M."); clock 18:39:22
+bookXII_moon_1592_pp188-211.md	2276	1592-09-04	18:47:30	6 47½ corr.	corr	moon		west	distance	19 55	deg		jupiter		center				"Diſtabat occid. limbus ☾ a ♃"; clock 18:49:30
+bookXII_moon_1592_pp188-211.md	2277	1592-09-04	18:47:30	6 47½ corr.	corr	moon		upper	decl	24 50⅙	deg	S				Armill.		Bona	dir S from Calculus (l.2446 "Declin. viſa centri 25 5 M."); clock 18:49:30
+bookXII_moon_1592_pp188-211.md	2278	1592-09-04	18:47:30	6 47½ corr.	corr	moon		lower	decl	25 20	deg	S				Armill.		Bona	"Bona declin." covers both; dir S from Calculus (l.2446 "Declin. viſa centri 25 5 M."); clock 18:49:30
+bookXII_moon_1592_pp188-211.md	2279	1592-09-04	18:52:30	6 52½	clock	moon		west	distance	19 57⅙	deg		jupiter		center			dubia	"Eadem diſt. ♃"
+bookXII_moon_1592_pp188-211.md	2281	1592-09-04	18:52:30	6 52½	clock	moon		upper	decl	24 50⅚	deg	S				Armill.			limb from the labelled pair l.2277-2278 (sup. smaller); dir S from Calculus (l.2446 "Declin. viſa centri 25 5 M.")
+bookXII_moon_1592_pp188-211.md	2282	1592-09-04	18:52:30	6 52½	clock	moon		lower	decl	25 19½	deg	S				Armill.			limb from the labelled pair l.2277-2278 (sup. smaller); dir S from Calculus (l.2446 "Declin. viſa centri 25 5 M.")
+bookXII_moon_1592_pp188-211.md	2283	1592-09-04	18:56:40	6 56⅔	clock	moon		west	distance	19 57½	deg		jupiter		center				"Eadem diſt."
+bookXII_moon_1592_pp188-211.md	2284	1592-09-04	18:59	6 59	clock	moon		west	distance	19 58	deg		jupiter		center				"Eadem diſt."
+bookXII_moon_1592_pp188-211.md	2285	1592-09-04	18:59	6 59	clock	moon		upper	decl	24 50⅔	deg	S				Armill.			limb from the labelled pair l.2277-2278 (sup. smaller); dir S from Calculus (l.2446 "Declin. viſa centri 25 5 M.")
+bookXII_moon_1592_pp188-211.md	2286	1592-09-04	18:59	6 59	clock	moon		lower	decl	25 20	deg	S				Armill.			limb from the labelled pair l.2277-2278 (sup. smaller); dir S from Calculus (l.2446 "Declin. viſa centri 25 5 M.")
+bookXII_moon_1592_pp188-211.md	2287	1592-09-04	19:02	7 2	clock	moon		west	distance	19 59	deg		jupiter		center				"Eadem diſt. ☾"
+bookXII_moon_1592_pp188-211.md	2295	1592-09-04	18:59:30	6 59 30 corr.	corr	star	luc. Vult.	center	hour_angle	15 11½	deg	E				Armill.			"Pro horologio"; clock 19:04:03 (7 4' 3")
+bookXII_moon_1592_pp188-211.md	2297	1592-09-04	19:21:55	7 21 55	clock	star	Lucida Vult.	center	hour_angle	11 5	deg	E				Armill.			"Pro horologio"
+bookXII_moon_1592_pp188-211.md	2299	1592-09-04	19:17:45	7 17 45 corr.	corr	star	Lucida Vult.	center	hour_angle	10 37	deg	E				Armill.			"Eadem diſt. æquat."; clock 19:23:00 (7 23 0)
+bookXII_moon_1592_pp188-211.md	2303	1592-09-04				star	Infer. cornu ♑	center	alt_merid	18 9⅚	deg					Volub.			
+bookXII_moon_1592_pp188-211.md	2304	1592-09-04				star	Infer. cornu ♑	center	alt_merid	18 8	deg					Chalyb.			
+bookXII_moon_1592_pp188-211.md	2305	1592-09-04				star	Infer. cornu ♑	center	decl	15 57¼	deg	S				Armill.			"Declin. eiusdem"; dir S from Calculus (l.2438 "Decl. inf. cornu ♑ viſa … M.")
+bookXII_moon_1592_pp188-211.md	2306	1592-09-04				star	Infer. cornu ♑	center	decl	15 58	deg	S				Armill.			dir S from Calculus (l.2438 "Decl. inf. cornu ♑ viſa … M.")
+bookXII_moon_1592_pp188-211.md	2427	1592-09-04	19:33	H. 7 33'	corr	jupiter		center	distance	46 44	deg		star	inf. cornu ♑	center				quoted in Calculus (Pro ♃ eadem Veſpera obſeruato); raw log not in range; Calculus times seem corrected
+bookXII_moon_1592_pp188-211.md	2437	1592-09-04				jupiter		center	decl	21 50	deg	S							"Declin. ♃ obſeruata 21 50 M." quoted in Calculus; raw log not in range
+bookXII_moon_1592_pp188-211.md	2510	1592-12-08	18:48	H. 6 48'	clock	moon		west	hour_angle	76 37	deg	E				Armill.			"Diſtantia æquatoria occidentalis limbi ☾ a Meridie ad ortum"; clock set arbitrarily (l.2504)
+bookXII_moon_1592_pp188-211.md	2512	1592-12-08	18:48:30	6 48½	clock	moon		upper	alt	26 55	deg					Volub.			clock set arbitrarily (l.2504)
+bookXII_moon_1592_pp188-211.md	2518	1592-12-08	18:51:30	H. 6 51½	clock	moon		upper	alt	27 13½	deg								
+bookXII_moon_1592_pp188-211.md	2519	1592-12-08	18:51:30	H. 6 51½	clock	moon		west	azimuth	92 22	deg	E							"Azimuth occid. limbi"; dir E: before the meridian transit at 12 11½ (l.2571)
+bookXII_moon_1592_pp188-211.md	2525	1592-12-08	20:48:20	H. 8 48⅓	clock	moon		upper	alt	42 32	deg								
+bookXII_moon_1592_pp188-211.md	2526	1592-12-08	20:48:20	H. 8 48⅓	clock	moon		west	azimuth	67 45	deg	E							"Azim. occident." taken as occid. limbi (as l.2519); dir E: before the meridian transit at 12 11½ (l.2571)
+bookXII_moon_1592_pp188-211.md	2528	1592-12-08	20:50:25	8 50' 25"	clock	moon		east	hour_angle	48 28	deg	E				Armill.			"Diſt. orient. limbi in æquatore a Meridie"; dir E: before the meridian transit at 12 11½ (l.2571)
+bookXII_moon_1592_pp188-211.md	2537	1592-12-08	21:00:20	9 0⅓ corr.	corr	moon		east	hour_angle	46 20	deg	E				Armill.			[derived time: Tycho's lunar reduction ("pro horologio corrigendo hæc faciunt" l.2532; Correctio Horologij ex obſeruatione Altitudinum ☾ l.2608–2629; printed pp. 210–211): this corrected time comes from the Moon's computed position, not an independent clock; the raw clock time below is used] "Diſtantia æquatoria or."; limb not printed, taken as orient. limbi as in l.2527/2547; clock 20:58:40 (H. 8 58⅔)
+bookXII_moon_1592_pp188-211.md	2548	1592-12-08	21:04:30	9 4½ corr.	corr	moon		east	hour_angle	45 21	deg	E				Armill.			[derived time: Tycho's lunar reduction ("pro horologio corrigendo hæc faciunt" l.2532; Correctio Horologij ex obſeruatione Altitudinum ☾ l.2608–2629; printed pp. 210–211): this corrected time comes from the Moon's computed position, not an independent clock; the raw clock time below is used] "Diſt. æquat. orient. limbi"; clock 21:02:40 (H.9 2⅔); dir E: before the meridian transit at 12 11½ (l.2571)
+bookXII_moon_1592_pp188-211.md	2549	1592-12-08	21:07:30	9 7 30 corr.	corr	moon		upper	alt	44 40	deg								[derived time: Tycho's lunar reduction ("pro horologio corrigendo hæc faciunt" l.2532; Correctio Horologij ex obſeruatione Altitudinum ☾ l.2608–2629; printed pp. 210–211): this corrected time comes from the Moon's computed position, not an independent clock; the raw clock time below is used] clock 21:05:00 (9 5); corr. time derived from this alt./azim. (l.2629)
+bookXII_moon_1592_pp188-211.md	2550	1592-12-08	21:07:30	9 7 30 corr.	corr	moon		west	azimuth	63 32	deg	E							[derived time: Tycho's lunar reduction ("pro horologio corrigendo hæc faciunt" l.2532; Correctio Horologij ex obſeruatione Altitudinum ☾ l.2608–2629; printed pp. 210–211): this corrected time comes from the Moon's computed position, not an independent clock; the raw clock time below is used] "Azim. occ. limbi"; clock 21:05:00 (9 5); dir E: before the meridian transit at 12 11½ (l.2571)
+bookXII_moon_1592_pp188-211.md	2551	1592-12-08	21:09	9 9	clock	moon		east	hour_angle	43 58	deg	E				Armill.			"Diſt. æquat. orient. limbi"; dir E: before the meridian transit at 12 11½ (l.2571)
+bookXII_moon_1592_pp188-211.md	2553	1592-12-08	21:14:20	9 14⅓	clock	moon		upper	alt	45 44	deg								
+bookXII_moon_1592_pp188-211.md	2554	1592-12-08	21:14:20	9 14⅓	clock	moon		west	azimuth	61 15	deg	E							"Azim. occid. limbi"; dir E: before the meridian transit at 12 11½ (l.2571)
+bookXII_moon_1592_pp188-211.md	2556	1592-12-08	21:14:20	9 14⅓	clock	moon		east	hour_angle	42 43	deg	E				Armill.			"Diſt. orient. limbi a Merid. in æquat."; dir E: before the meridian transit at 12 11½ (l.2571)
+bookXII_moon_1592_pp188-211.md	2562	1592-12-08	21:43:30	9 43½	clock	moon		upper	decl	24 9	deg					Armill.			N/S not printed (sup. > inf. would imply N)
+bookXII_moon_1592_pp188-211.md	2563	1592-12-08	21:43:30	9 43½	clock	moon		lower	decl	23 37	deg					Armill.			N/S not printed (sup. > inf. would imply N)
+bookXII_moon_1592_pp188-211.md	2569	1592-12-09	00:02	12 2	clock	moon		upper	decl	24 20	deg					Armill.			after midnight of 8 Dec evening; N/S not printed (sup. > inf. would imply N)
+bookXII_moon_1592_pp188-211.md	2570	1592-12-09	00:02	12 2	clock	moon		lower	decl	23 47½	deg					Armill.			after midnight of 8 Dec evening; N/S not printed (sup. > inf. would imply N)
+bookXII_moon_1592_pp188-211.md	2571	1592-12-09	00:11:30	12 11½	clock	moon		west	transit_time	12 11½	time								"Tranſitus occid. limbi ☾ per Merid."; after midnight of 8 Dec evening
+bookXII_moon_1592_pp188-211.md	2574	1592-12-09	00:11:30	12 11½	clock	moon		upper	alt_merid	58 25⅚	deg					Volub.			at west-limb transit (l.2571)
+bookXII_moon_1592_pp188-211.md	2575	1592-12-09	00:11:30	12 11½	clock	moon		upper	alt_merid	58 26	deg					Chalyb.			at west-limb transit (l.2571)
+bookXII_moon_1592_pp188-211.md	2576	1592-12-09	00:11:30	12 11½	clock	moon		lower	alt_merid	57 51½	deg					Volub.			at west-limb transit (l.2571)
+bookXII_moon_1592_pp188-211.md	2577	1592-12-09	00:11:30	12 11½	clock	moon		lower	alt_merid	57 51¾	deg					Chalyb.			at west-limb transit (l.2571)
+bookXII_moon_1592_pp188-211.md	2578	1592-12-09	00:14:20	12 14⅓	clock	moon		east	transit_time	12 14⅓	time								"Tranſitus or. limbi"; after midnight of 8 Dec evening
+bookXII_moon_1592_pp188-211.md	2592	1592-12-08				moon		center	alt	34¾	deg					Quadr. portat. minorem			Sorø (Tycho himself); "Cum ☾ quaſi media eßet in vmbra, Altitudo eius P. 34¾"; no time; limb not printed
+bookXII_moon_1592_pp188-211.md	2598	1592-12-08				moon		upper	alt	41 20	deg					Quadr. portat. minorem		Primo	Sorø (Tycho himself); "Quando vltimus finis deliquij erat … ſuperior limbus"; no time
+bookXII_moon_1592_pp188-211.md	2599	1592-12-08				moon		upper	alt	41 50	deg					Quadr. portat. minorem		Secundo	Sorø (Tycho himself); "Quando vltimus finis deliquij erat … ſuperior limbus"; no time
+bookXII_moon_1592_pp188-211.md	2600	1592-12-08				moon		upper	alt	42 25	deg					Quadr. portat. minorem		Tertio	Sorø (Tycho himself); "Quando vltimus finis deliquij erat … ſuperior limbus"; no time

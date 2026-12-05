@@ -1,0 +1,396 @@
+file	line	date	time	time_raw	time_kind	body	name	point	quantity	value_raw	unit	dir	ref_body	ref_name	ref_point	instrument	pinnule	remark	note
+bookXII_sun_1591_pp106-117.md	10	1591-01-05				sun		center	alt_merid	12 57¾	deg					Chalyb.			
+bookXII_sun_1591_pp106-117.md	11	1591-01-05				sun		center	alt_merid	12 58⅚	deg					Volub.			
+bookXII_sun_1591_pp106-117.md	13	1591-01-05				sun		center	alt_merid	12 56¾	deg					Mural.	vet.		"veteri pinnacid."
+bookXII_sun_1591_pp106-117.md	14	1591-01-05				sun		center	decl	21 8¼	deg					Armill. max.			instrument label spans both lines
+bookXII_sun_1591_pp106-117.md	15	1591-01-05				sun		center	decl	21 8⅔	deg					Armill. max.			
+bookXII_sun_1591_pp106-117.md	24	1591-01-07				sun		center	alt_merid	13 20⅔	deg					Chalyb.			
+bookXII_sun_1591_pp106-117.md	25	1591-01-07				sun		center	alt_merid	13 20⅓	deg					Volub.			
+bookXII_sun_1591_pp106-117.md	26	1591-01-07				sun		center	decl	20 45½	deg					Armill. max.			instrument label spans both lines
+bookXII_sun_1591_pp106-117.md	27	1591-01-07				sun		center	decl	20 45¾	deg					Armill. max.			
+bookXII_sun_1591_pp106-117.md	36	1591-01-13				sun		center	alt_merid	14 39⅙	deg					Volub.			
+bookXII_sun_1591_pp106-117.md	37	1591-01-13				sun		center	alt_merid	14 38⅚	deg					Chalyb.			
+bookXII_sun_1591_pp106-117.md	38	1591-01-13				sun		center	decl	19 29⅓	deg					Armill.			instrument label spans both lines
+bookXII_sun_1591_pp106-117.md	39	1591-01-13				sun		center	decl	19 29⅙	deg					Armill.			
+bookXII_sun_1591_pp106-117.md	48	1591-01-21				sun		center	alt_merid	16 40⅓	deg					Chalyb.			
+bookXII_sun_1591_pp106-117.md	49	1591-01-21				sun		center	alt_merid	16 41⅓	deg					Volub.			
+bookXII_sun_1591_pp106-117.md	50	1591-01-21				sun		center	decl	17 26⅔	deg					Armill. max.			instrument label spans both lines
+bookXII_sun_1591_pp106-117.md	51	1591-01-21				sun		center	decl	17 26¼	deg					Armill. max.			
+bookXII_sun_1591_pp106-117.md	60	1591-01-22				sun		center	alt_merid	16 58¼	deg					Chalyb.			
+bookXII_sun_1591_pp106-117.md	61	1591-01-22				sun		center	alt_merid	16 58⅚	deg					Volub.			
+bookXII_sun_1591_pp106-117.md	62	1591-01-22				sun		center	decl	17 8½	deg					Armill. æquat.			instrument label spans both lines
+bookXII_sun_1591_pp106-117.md	63	1591-01-22				sun		center	decl	17 8⅙	deg					Armill. æquat.			
+bookXII_sun_1591_pp106-117.md	73	1591-01-22	18:11:20	H. 6 11⅓'	clock	star	Sequens humerus Orionis	center	hour_angle	34 54	deg	E				Armill.			twilight observation: trace of twilight still visible
+bookXII_sun_1591_pp106-117.md	74	1591-01-22	18:13:10	6 13⅙	clock	star	Seq. hum. Or.	center	hour_angle	34 28	deg	E				Armill.			twilight observation: no twilight left (Moon light); "orient." printed on l.73
+bookXII_sun_1591_pp106-117.md	80	1591-01-23	18:00	H. 6 0'	clock	star	Sin. hum. Or.	center	hour_angle	45 4	deg	E				Armill.			date marked [?] by the editor (day missing in codex); twilight observation: twilight no longer seen
+bookXII_sun_1591_pp106-117.md	81	1591-01-23	18:05	6 5	clock	star	Sin. hum Or.	center	hour_angle	44 6	deg	E				Armill.			date marked [?] by the editor (day missing in codex); twilight observation: no trace left
+bookXII_sun_1591_pp106-117.md	82	1591-01-23	18:07	6 7	clock	star	Sin. hum.	center	hour_angle	43 31½	deg	E				Armill.			date marked [?] by the editor (day missing in codex); twilight observation; "orient." printed on l.80-81 only
+bookXII_sun_1591_pp106-117.md	89	1591-01-24				sun		center	alt_merid	17 32⅔	deg					Chalyb.			
+bookXII_sun_1591_pp106-117.md	90	1591-01-24				sun		center	alt_merid	17 33	deg					Volub.			
+bookXII_sun_1591_pp106-117.md	91	1591-01-24				sun		center	decl	16 35½	deg					Armill. ſubterr.			"Declin. per Armill. ſubterraneas" spans both lines
+bookXII_sun_1591_pp106-117.md	92	1591-01-24				sun		center	decl	16 35	deg					Armill. ſubterr.			
+bookXII_sun_1591_pp106-117.md	101	1591-01-31				sun		center	alt_merid	19 42⅓	deg					Chalyb.			
+bookXII_sun_1591_pp106-117.md	102	1591-01-31				sun		center	alt_merid	19 42⅔	deg					Volub.			
+bookXII_sun_1591_pp106-117.md	103	1591-01-31				sun		center	decl	14 24¾	deg					Armill.			instrument label spans both lines
+bookXII_sun_1591_pp106-117.md	104	1591-01-31				sun		center	decl	14 24⅔	deg					Armill.			
+bookXII_sun_1591_pp106-117.md	119	1591-02-07				sun		center	alt_merid	22 3½	deg					Chalyb.			
+bookXII_sun_1591_pp106-117.md	120	1591-02-07				sun		center	alt_merid	22 3	deg					Volub.			
+bookXII_sun_1591_pp106-117.md	121	1591-02-07				sun		center	decl	12 2	deg					Armill. ſubterr. max.			"per Armill. ſubterraneas maxim." spans both lines
+bookXII_sun_1591_pp106-117.md	122	1591-02-07				sun		center	decl	12 2½	deg					Armill. ſubterr. max.			
+bookXII_sun_1591_pp106-117.md	135	1591-02-09				sun		center	alt_merid	22 45½	deg					Chalyb.			
+bookXII_sun_1591_pp106-117.md	136	1591-02-09				sun		center	alt_merid	22 45⅔	deg					Volub.			
+bookXII_sun_1591_pp106-117.md	137	1591-02-09				sun		center	decl	11 22½	deg					Armillas			instrument label spans both lines
+bookXII_sun_1591_pp106-117.md	138	1591-02-09				sun		center	decl	11 22⅙	deg					Armillas			
+bookXII_sun_1591_pp106-117.md	147	1591-02-17				sun		center	alt_merid	25 41 10"	deg					Chalyb.			
+bookXII_sun_1591_pp106-117.md	148	1591-02-17				sun		center	alt_merid	25 41 20	deg					Volub.			
+bookXII_sun_1591_pp106-117.md	149	1591-02-17				sun		center	decl	8 25⅓	deg					Armill. max.			instrument label spans both lines
+bookXII_sun_1591_pp106-117.md	150	1591-02-17				sun		center	decl	8 26⅙	deg					Armill. max.			
+bookXII_sun_1591_pp106-117.md	154	1591-02-17	17:15	H. 5 M. 15	clock	sun		center	other	5 M. 15	time								sunset time ("occidebat ☉"); text adds "Tempus horologij annotatum ex æquatore ad ☉ corrigebatur" - unclear whether 5 15 is before or after that correction; limb not printed
+bookXII_sun_1591_pp106-117.md	161	1591-02-18				sun		center	alt_merid	26 3⅙	deg					Chalyb.			
+bookXII_sun_1591_pp106-117.md	162	1591-02-18				sun		center	alt_merid	26 3⅚	deg					Volub.			
+bookXII_sun_1591_pp106-117.md	163	1591-02-18				sun		center	decl	8 3	deg					Armillas			instrument label spans both lines
+bookXII_sun_1591_pp106-117.md	164	1591-02-18				sun		center	decl	8 3⅚	deg					Armillas			
+bookXII_sun_1591_pp106-117.md	173	1591-02-19				sun		center	alt_merid	26 26½	deg					Volub.			
+bookXII_sun_1591_pp106-117.md	174	1591-02-19				sun		center	alt_merid	26 26	deg					Chalyb.			
+bookXII_sun_1591_pp106-117.md	175	1591-02-19				sun		center	decl	7 40	deg					Armill.			instrument label spans both lines
+bookXII_sun_1591_pp106-117.md	176	1591-02-19				sun		center	decl	7 39½	deg					Armill.			
+bookXII_sun_1591_pp106-117.md	187	1591-02-20				sun		center	alt_merid	26 48⅓	deg					Chalyb.			
+bookXII_sun_1591_pp106-117.md	188	1591-02-20				sun		center	alt_merid	26 49	deg					Volub.			
+bookXII_sun_1591_pp106-117.md	189	1591-02-20				sun		center	decl	7 17½	deg					Armill.			instrument label spans both lines
+bookXII_sun_1591_pp106-117.md	190	1591-02-20				sun		center	decl	7 17⅓	deg					Armill.			
+bookXII_sun_1591_pp106-117.md	203	1591-02-22				sun		center	alt_merid	27 34	deg					Volub.			
+bookXII_sun_1591_pp106-117.md	204	1591-02-22				sun		center	alt_merid	27 34⅔	deg					Chalyb.			
+bookXII_sun_1591_pp106-117.md	205	1591-02-22				sun		center	decl	6 30⅚	deg					Armillas			instrument label spans both lines
+bookXII_sun_1591_pp106-117.md	206	1591-02-22				sun		center	decl	6 31	deg					Armillas			
+bookXII_sun_1591_pp106-117.md	215	1591-02-26				sun		center	alt_merid	29 6⅚	deg					Chalyb.			
+bookXII_sun_1591_pp106-117.md	216	1591-02-26				sun		center	alt_merid	29 6⅔	deg					Volub.			
+bookXII_sun_1591_pp106-117.md	217	1591-02-26				sun		center	decl	4 59	deg					Armillas			instrument label spans both lines
+bookXII_sun_1591_pp106-117.md	218	1591-02-26				sun		center	decl	4 59⅓	deg					Armillas			
+bookXII_sun_1591_pp106-117.md	227	1591-03-17				sun		center	alt_merid	36 34½	deg					Chalyb.			
+bookXII_sun_1591_pp106-117.md	228	1591-03-17				sun		center	alt_merid	36 34⅓	deg					Volub.			
+bookXII_sun_1591_pp106-117.md	229	1591-03-17				sun		center	alt_merid	36 34⅚	deg					Mural.	vet.		
+bookXII_sun_1591_pp106-117.md	230	1591-03-17				sun		center	alt_merid	36 35	deg					Mural.	nouo		"nov."
+bookXII_sun_1591_pp106-117.md	231	1591-03-17				sun		center	decl	2 28	deg					Arm. ſubt.			instrument label spans both lines
+bookXII_sun_1591_pp106-117.md	232	1591-03-17				sun		center	decl	2 27⅚	deg					Arm. ſubt.			
+bookXII_sun_1591_pp106-117.md	263	1591-03-17	19:41	H. 7 41'	clock	star	Luc. hum. Or.	center	hour_angle	7 35	deg	E				Armill.			twilight observation ("Die 17, Veſperi"): twilight still visible; time printed on the line above; "orient." from column header
+bookXII_sun_1591_pp106-117.md	265	1591-03-17	19:44	7 44	clock	star	Luc. hum. Or.	center	hour_angle	7 0	deg	E				Armill.			twilight observation ("Die 17, Veſperi"): some twilight seemed to remain; time printed on the line above; "orient." from column header
+bookXII_sun_1591_pp106-117.md	267	1591-03-17	19:46	7 46	clock	star	Luc. hum. Or.	center	hour_angle	6 27	deg	E				Armill.			twilight observation ("Die 17, Veſperi"): no trace of twilight left; time printed on the line above; "orient." from column header
+bookXII_sun_1591_pp106-117.md	278	1591-04-04				sun		center	alt_merid	43 22⅚	deg					Chalyb.			
+bookXII_sun_1591_pp106-117.md	279	1591-04-04				sun		center	alt_merid	43 22⅙	deg					Volub.			
+bookXII_sun_1591_pp106-117.md	280	1591-04-04				sun		center	decl	9 17	deg					Armillas			instrument label spans both lines
+bookXII_sun_1591_pp106-117.md	281	1591-04-04				sun		center	decl	9 17¼	deg					Armillas			
+bookXII_sun_1591_pp106-117.md	291	1591-04-04	20:54	H. 8 54'	clock	star	Luc. Hydræ	center	hour_angle	25 15	deg	W				Armill.			twilight observation: no trace of twilight; time and name on l.289-290
+bookXII_sun_1591_pp106-117.md	298	1591-04-05				sun		center	alt_merid	43 43¾	deg					Volub.			
+bookXII_sun_1591_pp106-117.md	299	1591-04-05				sun		center	alt_merid	43 43½	deg					Chalyb.			
+bookXII_sun_1591_pp106-117.md	300	1591-04-05				sun		center	decl	9 39	deg					Armillas			instrument label spans both lines
+bookXII_sun_1591_pp106-117.md	301	1591-04-05				sun		center	decl	9 38⅓	deg					Armillas			
+bookXII_sun_1591_pp106-117.md	312	1591-04-10				sun		center	alt_merid	45 28⅚	deg					Volub.			instrument label in brackets, from codex V (footnote)
+bookXII_sun_1591_pp106-117.md	313	1591-04-10				sun		center	alt_merid	45 28⅔	deg					Chalyb.			instrument label in brackets, from codex V (footnote)
+bookXII_sun_1591_pp106-117.md	314	1591-04-10				sun		center	decl	11 24 30"	deg					Armillas			instrument label spans both lines
+bookXII_sun_1591_pp106-117.md	315	1591-04-10				sun		center	decl	11 24 30	deg					Armillas			
+bookXII_sun_1591_pp106-117.md	324	1591-04-12				sun		center	alt_merid	46 10⅙	deg					Chalyb.			"per Chal."
+bookXII_sun_1591_pp106-117.md	325	1591-04-12				sun		center	alt_merid	46 10	deg					Volub.			
+bookXII_sun_1591_pp106-117.md	331	1591-04-12				sun		center	decl	12 5	deg					Armillas			instrument label spans both lines
+bookXII_sun_1591_pp106-117.md	332	1591-04-12				sun		center	decl	12 4⅔	deg					Armillas			
+bookXII_sun_1591_pp106-117.md	338	1591-04-12				sun		center	other	18½									Sun's image (shadow) through a square aperture in a wooden canal, in parts of which the canal is 1000; raw measure of the Sun's apparent diameter; I: new large canal, aperture 10 parts; at noon
+bookXII_sun_1591_pp106-117.md	339	1591-04-12				sun		center	other	24⅔									Sun's image (shadow) through a square aperture in a wooden canal, in parts of which the canal is 1000; raw measure of the Sun's apparent diameter; II: old small canal on top of the new, side 1660 parts, aperture 10; at noon
+bookXII_sun_1591_pp106-117.md	340	1591-04-12				sun		center	other	18⅓									Sun's image (shadow) through a square aperture in a wooden canal, in parts of which the canal is 1000; raw measure of the Sun's apparent diameter; III: small old canal alone, aperture 10 parts; at noon
+bookXII_sun_1591_pp106-117.md	341	1591-04-12				sun		center	other	14⅙									Sun's image (shadow) through a square aperture in a wooden canal, in parts of which the canal is 1000; raw measure of the Sun's apparent diameter; IV: small canal, aperture 5 parts; at noon
+bookXII_sun_1591_pp106-117.md	347	1591-04-12	21:09:20	H. 9 9⅓'	clock	star	Spica	center	hour_angle	21 23	deg	E				Armill.			twilight observation: twilight still visible
+bookXII_sun_1591_pp106-117.md	348	1591-04-12	21:13:30	9 13½	clock	star	Spica	center	hour_angle	20 15	deg	E				Armill.			twilight observation: twilight still visible
+bookXII_sun_1591_pp106-117.md	348	1591-04-12	21:13:30	9 13½	approx	star	Aldeb.	center	alt	1¼	deg							circiter	"Circa hoc tempus erat altit. Aldeb. circiter 1¼ g."; 1¼ degrees
+bookXII_sun_1591_pp106-117.md	349	1591-04-12	21:21:10	9 21⅙	clock	star	Spica	center	hour_angle	18 16	deg	E				Armill.			twilight observation: trace remained but becoming doubtful
+bookXII_sun_1591_pp106-117.md	349	1591-04-12	21:21:10	9 21⅙	clock	star	capitis Meduſæ	center	alt	9 40	deg								"Tunc erat altit. capitis Meduſæ 9 40"
+bookXII_sun_1591_pp106-117.md	361	1591-04-13				sun		center	alt_merid	46 30	deg					Chalyb.			
+bookXII_sun_1591_pp106-117.md	362	1591-04-13				sun		center	alt_merid	46 30	deg					Volub.			
+bookXII_sun_1591_pp106-117.md	363	1591-04-13				sun		center	decl	12 25⅔	deg					Armill. max.			instrument label spans both lines
+bookXII_sun_1591_pp106-117.md	364	1591-04-13				sun		center	decl	12 25	deg					Armill. max.			
+bookXII_sun_1591_pp106-117.md	374	1591-04-13	13:00	Circiter horam 1 poſt Meridiem	approx	sun		center	other	18³⁄₅									Sun's image (shadow) through a square aperture in a wooden canal, in parts of which the canal is 1000; raw measure of the Sun's apparent diameter; I: larger wooden canal
+bookXII_sun_1591_pp106-117.md	375	1591-04-13	13:00	Circiter horam 1 poſt Meridiem	approx	sun		center	other	24½									Sun's image (shadow) through a square aperture in a wooden canal, in parts of which the canal is 1000; raw measure of the Sun's apparent diameter; II: small canal placed on the larger
+bookXII_sun_1591_pp106-117.md	376	1591-04-13	13:00	Circiter horam 1 poſt Meridiem	approx	sun		center	other	18½									Sun's image (shadow) through a square aperture in a wooden canal, in parts of which the canal is 1000; raw measure of the Sun's apparent diameter; III: smaller canal
+bookXII_sun_1591_pp106-117.md	383	1591-04-23				sun		center	alt_merid	49 39⅓	deg					Chalyb.			
+bookXII_sun_1591_pp106-117.md	384	1591-04-23				sun		center	alt_merid	49 38⅔	deg					Volub.			
+bookXII_sun_1591_pp106-117.md	385	1591-04-23				sun		center	decl	15 35⅔	deg					Armill.			instrument label spans both lines
+bookXII_sun_1591_pp106-117.md	386	1591-04-23				sun		center	decl	15 35⅓	deg					Armill.			
+bookXII_sun_1591_pp106-117.md	395	1591-04-24				sun		center	alt_merid	49 57⅓	deg					Chalyb.			
+bookXII_sun_1591_pp106-117.md	396	1591-04-24				sun		center	alt_merid	49 56⅓	deg					Volub.			
+bookXII_sun_1591_pp106-117.md	397	1591-04-24				sun		center	decl	15 51⅔	deg					Armill.			instrument label spans both lines
+bookXII_sun_1591_pp106-117.md	398	1591-04-24				sun		center	decl	15 51½	deg					Armill.			
+bookXII_sun_1591_pp106-117.md	407	1591-04-25				sun		center	alt_merid	50 14⅔	deg					Chalyb.			
+bookXII_sun_1591_pp106-117.md	408	1591-04-25				sun		center	alt_merid	50 14	deg					Volub.			
+bookXII_sun_1591_pp106-117.md	409	1591-04-25				sun		center	alt_merid	50 15⅔	deg					Mural.			
+bookXII_sun_1591_pp106-117.md	410	1591-04-25				sun		center	alt_merid	50 15¾	deg					Mural.			second Mural. reading (pinnule not printed)
+bookXII_sun_1591_pp106-117.md	411	1591-04-25				sun		center	decl	16 9½	deg					Armill.			instrument label spans both lines
+bookXII_sun_1591_pp106-117.md	412	1591-04-25				sun		center	decl	16 8¾	deg					Armill.			
+bookXII_sun_1591_pp106-117.md	421	1591-04-26				sun		center	alt_merid	50 31⅔	deg					Chalyb.			
+bookXII_sun_1591_pp106-117.md	422	1591-04-26				sun		center	alt_merid	50 31	deg					Volub.			
+bookXII_sun_1591_pp106-117.md	428	1591-04-26				sun		center	decl	16 27	deg					Armill. max.			instrument label spans both lines
+bookXII_sun_1591_pp106-117.md	429	1591-04-26				sun		center	decl	16 27¾	deg					Armill. max.			
+bookXII_sun_1591_pp106-117.md	438	1591-04-26				sun		center	other	18⅔									Sun's image (shadow) through a square aperture in a wooden canal, in parts of which the canal is 1000; raw measure of the Sun's apparent diameter; I: new wooden canal; "circa ipſum meridiem"
+bookXII_sun_1591_pp106-117.md	440	1591-04-26				sun		center	other	24⅔									Sun's image (shadow) through a square aperture in a wooden canal, in parts of which the canal is 1000; raw measure of the Sun's apparent diameter; II: new and old canal together; "circa ipſum meridiem"
+bookXII_sun_1591_pp106-117.md	441	1591-04-26				sun		center	other	18 35									Sun's image (shadow) through a square aperture in a wooden canal, in parts of which the canal is 1000; raw measure of the Sun's apparent diameter; III: old canal alone; printed "18 35" (perhaps 18⅗); "circa ipſum meridiem"
+bookXII_sun_1591_pp106-117.md	450	1591-04-27				sun		center	alt_merid	50 48⅓	deg					Chalyb.			
+bookXII_sun_1591_pp106-117.md	451	1591-04-27				sun		center	alt_merid	50 47⅚	deg					Volub.			
+bookXII_sun_1591_pp106-117.md	452	1591-04-27				sun		center	decl	16 44⅓	deg					Armillas			instrument label spans both lines
+bookXII_sun_1591_pp106-117.md	453	1591-04-27				sun		center	decl	16 44	deg					Armillas			
+bookXII_sun_1591_pp106-117.md	462	1591-04-29				sun		center	alt_merid	51 20⅔	deg					Chalyb.			
+bookXII_sun_1591_pp106-117.md	463	1591-04-29				sun		center	alt_merid	51 20	deg					Volub.			
+bookXII_sun_1591_pp106-117.md	464	1591-04-29				sun		center	alt_merid	51 22⅔	deg					Mural.			
+bookXII_sun_1591_pp106-117.md	465	1591-04-29				sun		center	alt_merid	51 22⅚	deg					Mural.			second Mural. reading (pinnule not printed)
+bookXII_sun_1591_pp106-117.md	466	1591-04-29				sun		center	decl	17 18	deg					Armill.			instrument not printed
+bookXII_sun_1591_pp106-117.md	467	1591-04-29				sun		center	decl	17 17½	deg					Armill.			instrument not printed
+bookXII_sun_1591_pp106-117.md	476	1591-04-30				sun		center	alt_merid	51 37⅓	deg					Chalyb.			
+bookXII_sun_1591_pp106-117.md	477	1591-04-30				sun		center	alt_merid	51 37	deg					Volub.			
+bookXII_sun_1591_pp106-117.md	478	1591-04-30				sun		center	alt_merid	51 38⅙	deg					Mural.			
+bookXII_sun_1591_pp106-117.md	479	1591-04-30				sun		center	alt_merid	51 38¼	deg					Mural.			second Mural. reading (pinnule not printed)
+bookXII_sun_1591_pp106-117.md	480	1591-04-30				sun		center	decl	17 32⅙	deg					Armill.			instrument label spans both lines
+bookXII_sun_1591_pp106-117.md	481	1591-04-30				sun		center	decl	17 32½	deg					Armill.			
+bookXII_sun_1591_pp106-117.md	492	1591-05-02				sun		center	alt_merid	52 9¼	deg					Chalyb.			
+bookXII_sun_1591_pp106-117.md	493	1591-05-02				sun		center	alt_merid	52 7⅔	deg					Volub.			
+bookXII_sun_1591_pp106-117.md	494	1591-05-02				sun		center	decl	18 4	deg					Armill.			instrument label spans both lines
+bookXII_sun_1591_pp106-117.md	495	1591-05-02				sun		center	decl	18 3½	deg					Armill.			
+bookXII_sun_1591_pp106-117.md	506	1591-05-12				sun		center	alt_merid	54 24¾	deg					Chalyb.			
+bookXII_sun_1591_pp106-117.md	507	1591-05-12				sun		center	alt_merid	54 25⅙	deg					Volub.			
+bookXII_sun_1591_pp106-117.md	508	1591-05-12				sun		center	decl	20 20⅓	deg					Armill.			instrument label spans both lines
+bookXII_sun_1591_pp106-117.md	509	1591-05-12				sun		center	decl	20 20	deg					Armill.			
+bookXII_sun_1591_pp106-117.md	518	1591-05-13				sun		center	alt_merid	54 36¾	deg					Chalyb.			
+bookXII_sun_1591_pp106-117.md	519	1591-05-13				sun		center	alt_merid	54 36⅚	deg					Volub.			
+bookXII_sun_1591_pp106-117.md	520	1591-05-13				sun		center	decl	20 31⅓	deg					Armillas			instrument label spans both lines
+bookXII_sun_1591_pp106-117.md	521	1591-05-13				sun		center	decl	20 31⅔	deg					Armillas			
+bookXII_sun_1591_pp106-117.md	530	1591-05-13	14:00	hora circiter 2 P. M.	approx	sun		center	other	18¾									Sun's image (shadow) through a square aperture in a wooden canal, in parts of which the canal is 1000; raw measure of the Sun's apparent diameter; I: larger canal ("Quantitas ☉ⁱˢ")
+bookXII_sun_1591_pp106-117.md	532	1591-05-13	14:00	hora circiter 2 P. M.	approx	sun		center	other	18½									Sun's image (shadow) through a square aperture in a wooden canal, in parts of which the canal is 1000; raw measure of the Sun's apparent diameter; II: smaller old canal
+bookXII_sun_1591_pp106-117.md	534	1591-05-13	14:00	hora circiter 2 P. M.	approx	sun		center	other	24⅔									Sun's image (shadow) through a square aperture in a wooden canal, in parts of which the canal is 1000; raw measure of the Sun's apparent diameter; III: both canals together
+bookXII_sun_1591_pp106-117.md	543	1591-05-17				sun		center	alt_merid	55 21	deg					Chalyb.			
+bookXII_sun_1591_pp106-117.md	544	1591-05-17				sun		center	alt_merid	55 21¼	deg					Volub.			
+bookXII_sun_1591_pp106-117.md	545	1591-05-17				sun		center	decl	21 15½	deg					Armill. ſubterr.			instrument label spans both lines
+bookXII_sun_1591_pp106-117.md	546	1591-05-17				sun		center	decl	21 16	deg					Armill. ſubterr.			
+bookXII_sun_1591_pp106-117.md	555	1591-05-21				sun		center	alt_merid	56 0	deg					Chalyb.			
+bookXII_sun_1591_pp106-117.md	556	1591-05-21				sun		center	alt_merid	55 59⅓	deg					Volub.			
+bookXII_sun_1591_pp106-117.md	557	1591-05-21				sun		center	decl	21 53⅙	deg					Armill.			instrument label spans both lines
+bookXII_sun_1591_pp106-117.md	558	1591-05-21				sun		center	decl	21 53	deg					Armill.			
+bookXII_sun_1591_pp106-117.md	567	1591-05-28				sun		center	alt_merid	56 55	deg					Chalyb.		incerta propter nubes	
+bookXII_sun_1591_pp106-117.md	569	1591-05-28				sun		center	decl	22 49	deg					Armill. ſubterr.		æque incerta	
+bookXII_sun_1591_pp106-117.md	583	1591-06-12	04:58	4ᴴ 58ᴹ	clock	sun		center	decl	23 35	deg					Arm. mai. ſubterr.			"Declin. ☉ / per Arm. mai. ſubterr." spans both lines; MANE
+bookXII_sun_1591_pp106-117.md	584	1591-06-12	04:58	4ᴴ 58ᴹ	clock	sun		center	decl	23 35⅙	deg					Arm. mai. ſubterr.			
+bookXII_sun_1591_pp106-117.md	586	1591-06-12	04:58	4ᴴ 58ᴹ	clock	sun		center	decl	23 37	deg					Armill. min. nouas			
+bookXII_sun_1591_pp106-117.md	587	1591-06-12	04:58	4ᴴ 58ᴹ	clock	sun		center	alt	9 43	deg					Volub.			
+bookXII_sun_1591_pp106-117.md	589	1591-06-12				sun		center	decl	23 33¼	deg					Armill. mai.	vno	incertæ propter impedimenta tignorum	bracketed group, time not printed (between 4 58 and 5 39½); remark from l.596 ("Hæ duæ obſeruationes")
+bookXII_sun_1591_pp106-117.md	590	1591-06-12				sun		center	alt	11 16	deg					Volub.		incertæ propter impedimenta tignorum	bracketed group, time not printed (between 4 58 and 5 39½); remark from l.596
+bookXII_sun_1591_pp106-117.md	592	1591-06-12				sun		center	decl	23 32	deg					Arm. mai.	vno	incertæ propter impedimenta tignorum	bracketed group, time not printed (between 4 58 and 5 39½); remark from l.596
+bookXII_sun_1591_pp106-117.md	594	1591-06-12				sun		center	decl	23 35	deg					Arm. nouas minores		incertæ propter impedimenta tignorum	bracketed group, time not printed (between 4 58 and 5 39½); remark from l.596
+bookXII_sun_1591_pp106-117.md	600	1591-06-12	05:39:30	5 39½	clock	sun		center	decl	23 33½	deg					Armill. mai.			"Declin. / per maiores Armill." spans both lines
+bookXII_sun_1591_pp106-117.md	601	1591-06-12	05:39:30	5 39½	clock	sun		center	decl	23 33	deg					Armill. mai.			
+bookXII_sun_1591_pp106-117.md	602	1591-06-12	05:39:30	5 39½	clock	sun		center	decl	23 34	deg					Armill. min.		fere	
+bookXII_sun_1591_pp106-117.md	603	1591-06-12	05:39:30	5 39½	clock	sun		center	alt	14 56	deg					Volub.			
+bookXII_sun_1591_pp106-117.md	604	1591-06-12	05:49	5 49	clock	sun		center	decl	23 31¾	deg					Armill. mai.			"Declin. per Armill. / maiores" spans both lines
+bookXII_sun_1591_pp106-117.md	605	1591-06-12	05:49	5 49	clock	sun		center	decl	23 32⅙	deg					Armill. mai.			
+bookXII_sun_1591_pp106-117.md	606	1591-06-12	05:49	5 49	clock	sun		center	alt	16 8	deg					Volub.			
+bookXII_sun_1591_pp106-117.md	614	1591-06-12	07:01:50	H. 7 1⅚	clock	sun		center	decl	23 31⅔	deg					Armill.			instrument not printed
+bookXII_sun_1591_pp106-117.md	615	1591-06-12	07:01:50	H. 7 1⅚	clock	sun		center	decl	23 31½	deg					Armill.			instrument not printed
+bookXII_sun_1591_pp106-117.md	616	1591-06-12	07:01:50	H. 7 1⅚	clock	sun		center	alt	26 0⅔	deg								instrument not printed
+bookXII_sun_1591_pp106-117.md	617	1591-06-12	07:01:50	H. 7 1⅚	clock	sun		center	azimuth	96 0	deg	E							"Azim. a merid. ad ort."
+bookXII_sun_1591_pp106-117.md	618	1591-06-12	07:01:50	H. 7 1⅚	clock	sun		center	decl	23 30½	deg					Armill. nouas			
+bookXII_sun_1591_pp106-117.md	619	1591-06-12	07:11:30	H. 7 11½	clock	sun		center	alt	27 21⅔	deg								instrument not printed
+bookXII_sun_1591_pp106-117.md	620	1591-06-12	07:11:30	H. 7 11½	clock	sun		center	azimuth	92 0	deg	E							dir E from "Azim. a merid. ad ort." (l.617), morning series
+bookXII_sun_1591_pp106-117.md	622	1591-06-12	07:11:30	H. 7 11½	clock	sun		center	decl	23 31½	deg					Armill. max.	vtroque		"vtroque pinnac."
+bookXII_sun_1591_pp106-117.md	629	1591-06-12	07:21:30	7 21½	clock	sun		center	alt	28 42⅚	deg					Chalyb.			
+bookXII_sun_1591_pp106-117.md	630	1591-06-12	07:21:30	7 21½	clock	sun		center	alt	28 43½	deg					Volub.			
+bookXII_sun_1591_pp106-117.md	632	1591-06-12	07:21:30	7 21½	clock	sun		center	azimuth	90	deg	E							"Tunc erat ☉ in 90 gradu a meridie verſus ortum" (azimuth 90 E at that time)
+bookXII_sun_1591_pp106-117.md	636	1591-06-12	07:21:30	7 21½	clock	sun		center	decl	23 31½	deg					Armill. max.			no time printed; continues the 7 21½ observation after the remark on l.632; "Declin. / per max. Armill." spans both lines
+bookXII_sun_1591_pp106-117.md	637	1591-06-12	07:21:30	7 21½	clock	sun		center	decl	23 32⅙	deg					Armill. max.			no time printed; continues the 7 21½ observation after the remark on l.632; 
+bookXII_sun_1591_pp106-117.md	638	1591-06-12	07:21:30	7 21½	clock	sun		center	decl	23 30	deg					Armill. nouas			no time printed; continues the 7 21½ observation after the remark on l.632; 
+bookXII_sun_1591_pp106-117.md	639	1591-06-12	07:21:30	7 21½	clock	sun		center	decl	23 33	deg					Armill. nouas			no time printed; continues the 7 21½ observation after the remark on l.632; second value under "per nouas"
+bookXII_sun_1591_pp106-117.md	640	1591-06-12	07:36	7 36	clock	sun		center	alt	30 46	deg								instrument not printed
+bookXII_sun_1591_pp106-117.md	641	1591-06-12	07:36	7 36	clock	sun		center	azimuth	87 0	deg	E							dir E from "Azim. a merid. ad ort." (l.617), morning series
+bookXII_sun_1591_pp106-117.md	642	1591-06-12	07:36	7 36	clock	sun		center	decl	23 32	deg					Armill. max.			instrument label spans both lines
+bookXII_sun_1591_pp106-117.md	643	1591-06-12	07:36	7 36	clock	sun		center	decl	23 31⅙	deg					Armill. max.			
+bookXII_sun_1591_pp106-117.md	644	1591-06-12	07:45:30	7 45½	clock	sun		center	alt	32 2⅔	deg								instrument not printed
+bookXII_sun_1591_pp106-117.md	645	1591-06-12	07:45:30	7 45½	clock	sun		center	azimuth	85 0	deg	E							dir E from "Azim. a merid. ad ort." (l.617), morning series
+bookXII_sun_1591_pp106-117.md	646	1591-06-12	07:45:30	7 45½	clock	sun		center	decl	23 30¾	deg					Armill. max.			instrument label spans both lines
+bookXII_sun_1591_pp106-117.md	647	1591-06-12	07:45:30	7 45½	clock	sun		center	decl	23 31⅙	deg					Armill. max.			
+bookXII_sun_1591_pp106-117.md	648	1591-06-12	07:45:30	7 45½	clock	sun		center	decl	23 30¼	deg					Armill. min. nouas			instrument label spans both lines
+bookXII_sun_1591_pp106-117.md	649	1591-06-12	07:45:30	7 45½	clock	sun		center	decl	23 32	deg					Armill. min. nouas			
+bookXII_sun_1591_pp106-117.md	650	1591-06-12	07:54:40	7 54⅔	clock	sun		center	alt	33 20	deg								instrument not printed
+bookXII_sun_1591_pp106-117.md	651	1591-06-12	07:54:40	7 54⅔	clock	sun		center	azimuth	83 0	deg	E							dir E from "Azim. a merid. ad ort." (l.617), morning series
+bookXII_sun_1591_pp106-117.md	652	1591-06-12	07:54:40	7 54⅔	clock	sun		center	decl	23 31¼	deg					Armill. max.			instrument label spans both lines
+bookXII_sun_1591_pp106-117.md	653	1591-06-12	07:54:40	7 54⅔	clock	sun		center	decl	23 31	deg					Armill. max.			
+bookXII_sun_1591_pp106-117.md	654	1591-06-12	08:03:50	8 3⅚	clock	sun		center	alt	34 35½	deg								instrument not printed
+bookXII_sun_1591_pp106-117.md	655	1591-06-12	08:03:50	8 3⅚	clock	sun		center	decl	23 31⅙	deg					Armill. max.			
+bookXII_sun_1591_pp106-117.md	656	1591-06-12	08:06:10	8 6⅙	clock	sun		center	hour_angle	61 55 0	deg	E				Armill.			"Tunc erat ☉ orientalis"
+bookXII_sun_1591_pp106-117.md	657	1591-06-12	08:10	8 10	clock	sun		center	hour_angle	61 0	deg	E				Armill.			"Erat ☉ orient."
+bookXII_sun_1591_pp106-117.md	658	1591-06-12	08:12:50	8 12⅚	clock	sun		center	decl	23 31¼	deg					Armill.			instrument not printed
+bookXII_sun_1591_pp106-117.md	659	1591-06-12	08:12:50	8 12⅚	clock	sun		center	alt	35 49½	deg								instrument not printed
+bookXII_sun_1591_pp106-117.md	660	1591-06-12	08:12:50	8 12⅚	clock	sun		center	azimuth	79 0	deg	E							dir E from "Azim. a merid. ad ort." (l.617), morning series
+bookXII_sun_1591_pp106-117.md	661	1591-06-12	08:12:50	8 12⅚	clock	sun		center	hour_angle	60 20	deg	E				Armill.			"☉ orientalis"
+bookXII_sun_1591_pp106-117.md	667	1591-06-12	08:04:40	H. 8 4' 40"	clock	sun		center	decl	23 30	deg					Armill. min.			after "Correcto horologio." (l.663); instrument label spans both lines
+bookXII_sun_1591_pp106-117.md	668	1591-06-12	08:04:40	H. 8 4' 40"	clock	sun		center	decl	23 31½	deg					Armill. min.			after "Correcto horologio." (l.663); 
+bookXII_sun_1591_pp106-117.md	669	1591-06-12	08:04:40	H. 8 4' 40"	clock	sun		center	hour_angle	59 9	deg	E				Armill.			after "Correcto horologio." (l.663); "☉ orient."
+bookXII_sun_1591_pp106-117.md	670	1591-06-12	08:36	8 36	clock	sun		center	alt	40 56	deg								after "Correcto horologio." (l.663); instrument not printed
+bookXII_sun_1591_pp106-117.md	671	1591-06-12	08:36	8 36	clock	sun		center	decl	23 30¾	deg					Armill. max.			after "Correcto horologio." (l.663); 
+bookXII_sun_1591_pp106-117.md	672	1591-06-12	08:36	8 36	clock	sun		center	decl	23 32	deg					Armill. min.			after "Correcto horologio." (l.663); 
+bookXII_sun_1591_pp106-117.md	673	1591-06-12	08:36	8 36	clock	sun		center	decl	23 29	deg					Armill. min.			after "Correcto horologio." (l.663); second value under "per minores Arm."
+bookXII_sun_1591_pp106-117.md	674	1591-06-12	08:36	8 36	clock	sun		center	hour_angle	50 48	deg	E				Armill.			after "Correcto horologio." (l.663); "Tempus in æquatore"; dir E from the morning "☉ orient." series
+bookXII_sun_1591_pp106-117.md	675	1591-06-12	08:55:45	8 55¾	clock	sun		center	alt	43 29⅔	deg								after "Correcto horologio." (l.663); instrument not printed
+bookXII_sun_1591_pp106-117.md	676	1591-06-12	08:55:45	8 55¾	clock	sun		center	azimuth	65 0	deg	E							after "Correcto horologio." (l.663); dir E from "Azim. a merid. ad ort." (l.617), morning series
+bookXII_sun_1591_pp106-117.md	677	1591-06-12	08:55:45	8 55¾	clock	sun		center	decl	23 31⅓	deg					Armill. max.	vno		after "Correcto horologio." (l.663); "per Max., vno pin."
+bookXII_sun_1591_pp106-117.md	678	1591-06-12	08:55:45	8 55¾	clock	sun		center	decl	23 31	deg					Armill. min.			after "Correcto horologio." (l.663); "per minores / Armillas" spans l.678-679
+bookXII_sun_1591_pp106-117.md	679	1591-06-12	08:55:45	8 55¾	clock	sun		center	decl	23 30	deg					Armill. min.			after "Correcto horologio." (l.663); 
+bookXII_sun_1591_pp106-117.md	680	1591-06-12	08:55:45	8 55¾	clock	sun		center	hour_angle	45 55	deg	E				Armill.			after "Correcto horologio." (l.663); "☉ orient."
+bookXII_sun_1591_pp106-117.md	681	1591-06-12	09:14:10	9 14⅙	clock	sun		center	alt	45 46¾	deg								after "Correcto horologio." (l.663); instrument not printed
+bookXII_sun_1591_pp106-117.md	682	1591-06-12	09:14:10	9 14⅙	clock	sun		center	azimuth	60 0	deg	E							after "Correcto horologio." (l.663); dir E from "Azim. a merid. ad ort." (l.617), morning series
+bookXII_sun_1591_pp106-117.md	688	1591-06-12	09:14:10	9 14⅙	clock	sun		center	decl	23 30⅔	deg					Armill. max.			after "Correcto horologio." (l.663); next column; "Declin. / per Armill. maximas" spans both lines
+bookXII_sun_1591_pp106-117.md	689	1591-06-12	09:14:10	9 14⅙	clock	sun		center	decl	23 31⅙	deg					Armill. max.			after "Correcto horologio." (l.663); 
+bookXII_sun_1591_pp106-117.md	690	1591-06-12	09:14:10	9 14⅙	clock	sun		center	hour_angle	41 17½	deg	E				Armill.			after "Correcto horologio." (l.663); "☉ orient."
+bookXII_sun_1591_pp106-117.md	691	1591-06-12	09:35:37.5	9 35⅝	clock	sun		center	alt	48 14	deg								after "Correcto horologio." (l.663); instrument not printed
+bookXII_sun_1591_pp106-117.md	692	1591-06-12	09:35:37.5	9 35⅝	clock	sun		center	azimuth	54 0	deg	E							after "Correcto horologio." (l.663); dir E from "Azim. a merid. ad ort." (l.617), morning series
+bookXII_sun_1591_pp106-117.md	693	1591-06-12	09:35:37.5	9 35⅝	clock	sun		center	decl	23 30	deg					Armill. max.			after "Correcto horologio." (l.663); 
+bookXII_sun_1591_pp106-117.md	694	1591-06-12	09:35:37.5	9 35⅝	clock	sun		center	decl	23 30⅔	deg					Armill. max.			after "Correcto horologio." (l.663); 
+bookXII_sun_1591_pp106-117.md	695	1591-06-12	09:35:37.5	9 35⅝	clock	sun		center	hour_angle	36 5	deg	E				Armill.			after "Correcto horologio." (l.663); "☉ orient."
+bookXII_sun_1591_pp106-117.md	696	1591-06-12	09:56	9 56	clock	sun		center	alt	50 21⅓	deg								after "Correcto horologio." (l.663); instrument not printed
+bookXII_sun_1591_pp106-117.md	697	1591-06-12	09:56	9 56	clock	sun		center	azimuth	48 0	deg	E							after "Correcto horologio." (l.663); dir E from "Azim. a merid. ad ort." (l.617), morning series
+bookXII_sun_1591_pp106-117.md	698	1591-06-12	09:56	9 56	clock	sun		center	decl	23 30½	deg					Armill. max.			after "Correcto horologio." (l.663); instrument label spans both lines
+bookXII_sun_1591_pp106-117.md	699	1591-06-12	09:56	9 56	clock	sun		center	decl	23 31	deg					Armill. max.			after "Correcto horologio." (l.663); 
+bookXII_sun_1591_pp106-117.md	700	1591-06-12	10:48:20	10 48⅓	clock	sun		center	alt	55 5¾	deg								after "Correcto horologio." (l.663); instrument not printed
+bookXII_sun_1591_pp106-117.md	701	1591-06-12	10:48:20	10 48⅓	clock	sun		center	azimuth	29 0	deg	E							after "Correcto horologio." (l.663); dir E from "Azim. a merid. ad ort." (l.617), morning series
+bookXII_sun_1591_pp106-117.md	702	1591-06-12	10:48:20	10 48⅓	clock	sun		center	decl	23 31	deg					Armill.			after "Correcto horologio." (l.663); instrument not printed
+bookXII_sun_1591_pp106-117.md	703	1591-06-12	10:48:20	10 48⅓	clock	sun		center	decl	23 31⅙	deg					Armill.			after "Correcto horologio." (l.663); instrument not printed
+bookXII_sun_1591_pp106-117.md	710	1591-06-12				sun		center	alt_merid	57 35⅔	deg					Volub.			
+bookXII_sun_1591_pp106-117.md	711	1591-06-12				sun		center	alt_merid	57 36	deg					Chalyb.			
+bookXII_sun_1591_pp106-117.md	712	1591-06-12				sun		center	alt_merid	57 36	deg					Mural.			
+bookXII_sun_1591_pp106-117.md	713	1591-06-12				sun		center	alt_merid	57 35½	deg					Mural.			second Mural. reading (pinnule not printed)
+bookXII_sun_1591_pp106-117.md	714	1591-06-12				sun		center	decl	23 31⅙	deg					Armill. mai.			instrument label spans both lines
+bookXII_sun_1591_pp106-117.md	715	1591-06-12				sun		center	decl	23 31	deg					Armill. mai.			
+bookXII_sun_1591_pp106-117.md	716	1591-06-12				sun		center	decl	23 30	deg					Armill. min.			instrument label spans both lines
+bookXII_sun_1591_pp106-117.md	717	1591-06-12				sun		center	decl	23 31	deg					Armill. min.			
+bookXII_sun_1591_pp106-117.md	727	1591-06-12				sun		center	other	18⅓									Sun's image (shadow) through a square aperture in a wooden canal, in parts of which the canal is 1000; raw measure of the Sun's apparent diameter; I: new wooden canal alone; noon
+bookXII_sun_1591_pp106-117.md	728	1591-06-12				sun		center	other	24½								fere	Sun's image (shadow) through a square aperture in a wooden canal, in parts of which the canal is 1000; raw measure of the Sun's apparent diameter; II: old small canal on the new, side 1660; noon; "æqualium fere"
+bookXII_sun_1591_pp106-117.md	729	1591-06-12				sun		center	other	18⅓									Sun's image (shadow) through a square aperture in a wooden canal, in parts of which the canal is 1000; raw measure of the Sun's apparent diameter; III: small canal alone; noon
+bookXII_sun_1591_pp106-117.md	741	1591-06-12	13:51:10	1 51⅙	clock	sun		center	decl	23 30	deg					Armill. min. nouas			afternoon table; first of two readings
+bookXII_sun_1591_pp106-117.md	741	1591-06-12	13:51:10	1 51⅙	clock	sun		center	decl	23 29	deg					Armill. min. nouas		paulo plus	afternoon table; second of two readings
+bookXII_sun_1591_pp106-117.md	741	1591-06-12	13:51:10	1 51⅙	clock	sun		center	decl	23 30¾	deg					Arm. mai. ſubterr.			afternoon table; first of two readings
+bookXII_sun_1591_pp106-117.md	741	1591-06-12	13:51:10	1 51⅙	clock	sun		center	decl	23 30¾	deg					Arm. mai. ſubterr.			afternoon table; second of two readings
+bookXII_sun_1591_pp106-117.md	741	1591-06-12	13:51:10	1 51⅙	clock	sun		center	alt	51 29	deg								afternoon table; instrument not printed
+bookXII_sun_1591_pp106-117.md	741	1591-06-12	13:51:10	1 51⅙	clock	sun		center	azimuth	44 30	deg	W							afternoon table; "Azim. ☉ a mer. verſ. occ."
+bookXII_sun_1591_pp106-117.md	742	1591-06-12	14:44:30	2 44½	clock	sun		center	decl	23 29	deg					Armill. min. nouas			afternoon table; first of two readings
+bookXII_sun_1591_pp106-117.md	742	1591-06-12	14:44:30	2 44½	clock	sun		center	decl	23 29	deg					Armill. min. nouas		paulo plus	afternoon table; second of two readings
+bookXII_sun_1591_pp106-117.md	742	1591-06-12	14:44:30	2 44½	clock	sun		center	decl	23 30½	deg					Arm. mai. ſubterr.			afternoon table; first of two readings
+bookXII_sun_1591_pp106-117.md	742	1591-06-12	14:44:30	2 44½	clock	sun		center	decl	23 30⅓	deg					Arm. mai. ſubterr.			afternoon table; second of two readings
+bookXII_sun_1591_pp106-117.md	742	1591-06-12	14:44:30	2 44½	clock	sun		center	alt	45 25	deg								afternoon table; instrument not printed
+bookXII_sun_1591_pp106-117.md	742	1591-06-12	14:44:30	2 44½	clock	sun		center	azimuth	61 0	deg	W							afternoon table; "Azim. ☉ a mer. verſ. occ."
+bookXII_sun_1591_pp106-117.md	743	1591-06-12	15:07	3 7	clock	sun		center	decl	23 30½	deg					Arm. mai. ſubterr.			afternoon table; first of two readings
+bookXII_sun_1591_pp106-117.md	743	1591-06-12	15:07	3 7	clock	sun		center	decl	23 30	deg					Arm. mai. ſubterr.			afternoon table; second of two readings
+bookXII_sun_1591_pp106-117.md	743	1591-06-12	15:07	3 7	clock	sun		center	alt	42 34	deg								afternoon table; instrument not printed
+bookXII_sun_1591_pp106-117.md	743	1591-06-12	15:07	3 7	clock	sun		center	azimuth	67 0	deg	W							afternoon table; "Azim. ☉ a mer. verſ. occ."
+bookXII_sun_1591_pp106-117.md	744	1591-06-12	15:18:20	3 18⅓	clock	sun		center	decl	23 29	deg					Armill. min. nouas			afternoon table; first of two readings
+bookXII_sun_1591_pp106-117.md	744	1591-06-12	15:18:20	3 18⅓	clock	sun		center	decl	23 29½	deg					Armill. min. nouas			afternoon table; second of two readings
+bookXII_sun_1591_pp106-117.md	744	1591-06-12	15:18:20	3 18⅓	clock	sun		center	decl	23 30½	deg					Arm. mai. ſubterr.			afternoon table; first of two readings
+bookXII_sun_1591_pp106-117.md	744	1591-06-12	15:18:20	3 18⅓	clock	sun		center	decl	23 30⅔	deg					Arm. mai. ſubterr.			afternoon table; second of two readings
+bookXII_sun_1591_pp106-117.md	744	1591-06-12	15:18:20	3 18⅓	clock	sun		center	alt	41 2	deg								afternoon table; instrument not printed
+bookXII_sun_1591_pp106-117.md	744	1591-06-12	15:18:20	3 18⅓	clock	sun		center	azimuth	70 0	deg	W							afternoon table; "Azim. ☉ a mer. verſ. occ."
+bookXII_sun_1591_pp106-117.md	744	1591-06-12	15:18:20	3 18⅓	clock	sun		center	hour_angle	50 30	deg	W				Armill.			afternoon table; "Tempus in æquat., ☉ occid."
+bookXII_sun_1591_pp106-117.md	745	1591-06-12	15:45:10	3 45⅙	clock	sun		center	decl	23 30⅓	deg					Arm. mai. ſubterr.			afternoon table; first of two readings
+bookXII_sun_1591_pp106-117.md	745	1591-06-12	15:45:10	3 45⅙	clock	sun		center	alt	38 12⅛	deg								afternoon table; instrument not printed
+bookXII_sun_1591_pp106-117.md	745	1591-06-12	15:45:10	3 45⅙	clock	sun		center	azimuth	75 0	deg	W							afternoon table; "Azim. ☉ a mer. verſ. occ."
+bookXII_sun_1591_pp106-117.md	745	1591-06-12	15:45:10	3 45⅙	clock	sun		center	hour_angle	56 19	deg	W				Armill.			afternoon table; "Tempus in æquat., ☉ occid."
+bookXII_sun_1591_pp106-117.md	746	1591-06-12	16:04:30	corr. 4½	corr	sun		center	decl	23 30	deg					Armill. min. nouas			afternoon table; clock 16:06:45 ("4 6¾"); first of two readings
+bookXII_sun_1591_pp106-117.md	746	1591-06-12	16:04:30	corr. 4½	corr	sun		center	decl	23 30½	deg					Armill. min. nouas			afternoon table; clock 16:06:45 ("4 6¾"); second of two readings
+bookXII_sun_1591_pp106-117.md	746	1591-06-12	16:04:30	corr. 4½	corr	sun		center	decl	23 29½	deg					Arm. mai. ſubterr.			afternoon table; clock 16:06:45 ("4 6¾"); first of two readings
+bookXII_sun_1591_pp106-117.md	746	1591-06-12	16:04:30	corr. 4½	corr	sun		center	decl	23 30⅓	deg					Arm. mai. ſubterr.			afternoon table; clock 16:06:45 ("4 6¾"); second of two readings
+bookXII_sun_1591_pp106-117.md	746	1591-06-12	16:04:30	corr. 4½	corr	sun		center	alt	35 19¼	deg								afternoon table; clock 16:06:45 ("4 6¾"); instrument not printed
+bookXII_sun_1591_pp106-117.md	746	1591-06-12	16:04:30	corr. 4½	corr	sun		center	azimuth	80 0	deg	W							afternoon table; clock 16:06:45 ("4 6¾"); "Azim. ☉ a mer. verſ. occ."
+bookXII_sun_1591_pp106-117.md	746	1591-06-12	16:04:30	corr. 4½	corr	sun		center	hour_angle	61 7	deg	W				Armill.			afternoon table; clock 16:06:45 ("4 6¾"); "Tempus in æquat., ☉ occid."
+bookXII_sun_1591_pp106-117.md	747	1591-06-12	16:12:20	4 12⅓	clock	sun		center	decl	23 29	deg					Armill. min. nouas			afternoon table; first of two readings
+bookXII_sun_1591_pp106-117.md	747	1591-06-12	16:12:20	4 12⅓	clock	sun		center	decl	23 29⅚	deg					Arm. mai. ſubterr.			afternoon table; first of two readings
+bookXII_sun_1591_pp106-117.md	747	1591-06-12	16:12:20	4 12⅓	clock	sun		center	alt	32 38¼	deg								afternoon table; instrument not printed
+bookXII_sun_1591_pp106-117.md	747	1591-06-12	16:12:20	4 12⅓	clock	sun		center	azimuth	84 0	deg	W							afternoon table; "Azim. ☉ a mer. verſ. occ."
+bookXII_sun_1591_pp106-117.md	747	1591-06-12	16:12:20	4 12⅓	clock	sun		center	hour_angle	65 40	deg	W				Armill.			afternoon table; "Tempus in æquat., ☉ occid."
+bookXII_sun_1591_pp106-117.md	748	1591-06-12	16:49:20	4 49⅓	clock	sun		center	decl	23 30¾	deg					Arm. mai. ſubterr.			afternoon table; first of two readings
+bookXII_sun_1591_pp106-117.md	748	1591-06-12	16:49:20	4 49⅓	clock	sun		center	decl	23 29½	deg					Arm. mai. ſubterr.			afternoon table; second of two readings
+bookXII_sun_1591_pp106-117.md	748	1591-06-12	16:49:20	4 49⅓	clock	sun		center	alt	28 51	deg					Volub.			afternoon table; "per Vol."
+bookXII_sun_1591_pp106-117.md	748	1591-06-12	16:49:20	4 49⅓	clock	sun		center	alt	28 50	deg					Chalyb.			afternoon table; "28 50 per Chal." printed under the azimuth
+bookXII_sun_1591_pp106-117.md	748	1591-06-12	16:49:20	4 49⅓	clock	sun		center	azimuth	90 0	deg	W							afternoon table; "Azim. ☉ a mer. verſ. occ."
+bookXII_sun_1591_pp106-117.md	748	1591-06-12	16:49:20	4 49⅓	clock	sun		center	hour_angle	73 11	deg	W				Armill.			afternoon table; "Tempus in æquat., ☉ occid."
+bookXII_sun_1591_pp106-117.md	749	1591-06-12	17:19	5 19	clock	sun		center	decl	23 31¼	deg					Arm. mai. ſubterr.			afternoon table; first of two readings
+bookXII_sun_1591_pp106-117.md	749	1591-06-12	17:19	5 19	clock	sun		center	decl	23 30	deg					Arm. mai. ſubterr.			afternoon table; second of two readings
+bookXII_sun_1591_pp106-117.md	749	1591-06-12	17:19	5 19	clock	sun		center	alt	25 0	deg								afternoon table; instrument not printed; round altitudes, time read when Sun reached them
+bookXII_sun_1591_pp106-117.md	749	1591-06-12	17:19	5 19	clock	sun		center	hour_angle	79 41	deg	W				Armill.			afternoon table; "Tempus in æquat., ☉ occid."
+bookXII_sun_1591_pp106-117.md	750	1591-06-12	17:33:45	5 33¾	clock	sun		center	decl	23 29½	deg					Armill. min. nouas			afternoon table; first of two readings
+bookXII_sun_1591_pp106-117.md	750	1591-06-12	17:33:45	5 33¾	clock	sun		center	decl	23 30	deg					Armill. min. nouas			afternoon table; second of two readings
+bookXII_sun_1591_pp106-117.md	750	1591-06-12	17:33:45	5 33¾	clock	sun		center	decl	23 30⅔	deg					Arm. mai. ſubterr.			afternoon table; first of two readings
+bookXII_sun_1591_pp106-117.md	750	1591-06-12	17:33:45	5 33¾	clock	sun		center	decl	23 30½	deg					Arm. mai. ſubterr.			afternoon table; second of two readings
+bookXII_sun_1591_pp106-117.md	750	1591-06-12	17:33:45	5 33¾	clock	sun		center	alt	23 0	deg								afternoon table; instrument not printed; round altitudes, time read when Sun reached them
+bookXII_sun_1591_pp106-117.md	751	1591-06-12	17:47:50	5 47⅚	clock	sun		center	decl	23 30	deg					Armill. min. nouas			afternoon table; first of two readings
+bookXII_sun_1591_pp106-117.md	751	1591-06-12	17:47:50	5 47⅚	clock	sun		center	decl	23 30	deg					Armill. min. nouas			afternoon table; second of two readings
+bookXII_sun_1591_pp106-117.md	751	1591-06-12	17:47:50	5 47⅚	clock	sun		center	decl	23 30⅓	deg					Arm. mai. ſubterr.			afternoon table; first of two readings
+bookXII_sun_1591_pp106-117.md	751	1591-06-12	17:47:50	5 47⅚	clock	sun		center	decl	23 30⅔	deg					Arm. mai. ſubterr.			afternoon table; second of two readings
+bookXII_sun_1591_pp106-117.md	751	1591-06-12	17:47:50	5 47⅚	clock	sun		center	alt	21 0	deg								afternoon table; instrument not printed; round altitudes, time read when Sun reached them
+bookXII_sun_1591_pp106-117.md	752	1591-06-12	18:09:50	6 9⅚	clock	sun		center	decl	23 29½	deg					Armill. min. nouas			afternoon table; first of two readings
+bookXII_sun_1591_pp106-117.md	752	1591-06-12	18:09:50	6 9⅚	clock	sun		center	decl	23 30	deg					Armill. min. nouas			afternoon table; second of two readings
+bookXII_sun_1591_pp106-117.md	752	1591-06-12	18:09:50	6 9⅚	clock	sun		center	decl	23 30⅙	deg					Arm. mai. ſubterr.			afternoon table; first of two readings
+bookXII_sun_1591_pp106-117.md	752	1591-06-12	18:09:50	6 9⅚	clock	sun		center	decl	23 30	deg					Arm. mai. ſubterr.			afternoon table; second of two readings
+bookXII_sun_1591_pp106-117.md	752	1591-06-12	18:09:50	6 9⅚	clock	sun		center	alt	18 0	deg								afternoon table; instrument not printed; round altitudes, time read when Sun reached them
+bookXII_sun_1591_pp106-117.md	753	1591-06-12	18:24:30	6 24½	clock	sun		center	decl	23 30	deg					Armill. min. nouas		bis	afternoon table; first of two readings
+bookXII_sun_1591_pp106-117.md	753	1591-06-12	18:24:30	6 24½	clock	sun		center	decl	23 30	deg					Arm. mai. ſubterr.			afternoon table; first of two readings
+bookXII_sun_1591_pp106-117.md	753	1591-06-12	18:24:30	6 24½	clock	sun		center	decl	23 30½	deg					Arm. mai. ſubterr.			afternoon table; second of two readings
+bookXII_sun_1591_pp106-117.md	753	1591-06-12	18:24:30	6 24½	clock	sun		center	alt	16 0	deg								afternoon table; instrument not printed; round altitudes, time read when Sun reached them
+bookXII_sun_1591_pp106-117.md	754	1591-06-12	18:32	6 32	clock	sun		center	decl	23 30	deg					Armill. min. nouas		bis	afternoon table; first of two readings
+bookXII_sun_1591_pp106-117.md	754	1591-06-12	18:32	6 32	clock	sun		center	decl	23 30⅙	deg					Arm. mai. ſubterr.			afternoon table; first of two readings
+bookXII_sun_1591_pp106-117.md	754	1591-06-12	18:32	6 32	clock	sun		center	decl	23 30¾	deg					Arm. mai. ſubterr.			afternoon table; second of two readings
+bookXII_sun_1591_pp106-117.md	754	1591-06-12	18:32	6 32	clock	sun		center	alt	15 0	deg								afternoon table; instrument not printed; round altitudes, time read when Sun reached them
+bookXII_sun_1591_pp106-117.md	755	1591-06-12	18:47:30	6 47½	clock	sun		center	decl	23 31¼	deg					Arm. mai. ſubterr.			afternoon table; first of two readings
+bookXII_sun_1591_pp106-117.md	755	1591-06-12	18:47:30	6 47½	clock	sun		center	decl	23 31½	deg					Arm. mai. ſubterr.			afternoon table; second of two readings
+bookXII_sun_1591_pp106-117.md	755	1591-06-12	18:47:30	6 47½	clock	sun		center	alt	13 0	deg								afternoon table; instrument not printed; round altitudes, time read when Sun reached them
+bookXII_sun_1591_pp106-117.md	756	1591-06-12	18:55:20	6 55⅓	clock	sun		center	decl	23 32	deg					Armill. min. nouas			afternoon table; first of two readings
+bookXII_sun_1591_pp106-117.md	756	1591-06-12	18:55:20	6 55⅓	clock	sun		center	decl	23 32¼	deg					Armill. min. nouas			afternoon table; second of two readings
+bookXII_sun_1591_pp106-117.md	756	1591-06-12	18:55:20	6 55⅓	clock	sun		center	decl	23 32⅙	deg					Arm. mai. ſubterr.			afternoon table; first of two readings
+bookXII_sun_1591_pp106-117.md	756	1591-06-12	18:55:20	6 55⅓	clock	sun		center	decl	23 31⅚	deg					Arm. mai. ſubterr.			afternoon table; second of two readings
+bookXII_sun_1591_pp106-117.md	756	1591-06-12	18:55:20	6 55⅓	clock	sun		center	alt	12 0	deg								afternoon table; instrument not printed; round altitudes, time read when Sun reached them
+bookXII_sun_1591_pp106-117.md	757	1591-06-12	19:03:10	7 3⅙	clock	sun		center	decl	23 32	deg					Armill. min. nouas			afternoon table; first of two readings
+bookXII_sun_1591_pp106-117.md	757	1591-06-12	19:03:10	7 3⅙	clock	sun		center	decl	23 32¼	deg					Armill. min. nouas			afternoon table; second of two readings
+bookXII_sun_1591_pp106-117.md	757	1591-06-12	19:03:10	7 3⅙	clock	sun		center	decl	23 32⅔	deg					Arm. mai. ſubterr.			afternoon table; first of two readings
+bookXII_sun_1591_pp106-117.md	757	1591-06-12	19:03:10	7 3⅙	clock	sun		center	decl	23 32	deg					Arm. mai. ſubterr.			afternoon table; second of two readings
+bookXII_sun_1591_pp106-117.md	757	1591-06-12	19:03:10	7 3⅙	clock	sun		center	alt	11 0	deg								afternoon table; instrument not printed; round altitudes, time read when Sun reached them
+bookXII_sun_1591_pp106-117.md	757	1591-06-12	19:03:10	7 3⅙	clock	sun		center	hour_angle	116 8	deg	W				Armill.			afternoon table; "Tempus in æquat., ☉ occid."
+bookXII_sun_1591_pp106-117.md	758	1591-06-12	19:11:10	7 11⅙	clock	sun		center	decl	23 33	deg					Armill. min. nouas			afternoon table; first of two readings
+bookXII_sun_1591_pp106-117.md	758	1591-06-12	19:11:10	7 11⅙	clock	sun		center	decl	23 33½	deg					Armill. min. nouas			afternoon table; second of two readings
+bookXII_sun_1591_pp106-117.md	758	1591-06-12	19:11:10	7 11⅙	clock	sun		center	decl	23 32½	deg					Arm. mai. ſubterr.			afternoon table; first of two readings
+bookXII_sun_1591_pp106-117.md	758	1591-06-12	19:11:10	7 11⅙	clock	sun		center	decl	23 32½	deg					Arm. mai. ſubterr.			afternoon table; second of two readings
+bookXII_sun_1591_pp106-117.md	758	1591-06-12	19:11:10	7 11⅙	clock	sun		center	alt	10 0	deg								afternoon table; instrument not printed; round altitudes, time read when Sun reached them
+bookXII_sun_1591_pp106-117.md	758	1591-06-12	19:11:10	7 11⅙	clock	sun		center	hour_angle	117 40	deg	W				Armill.			afternoon table; "Tempus in æquat., ☉ occid."
+bookXII_sun_1591_pp106-117.md	759	1591-06-12	19:19:20	7 19⅓	clock	sun		center	decl	23 32	deg					Armill. min. nouas			afternoon table; first of two readings
+bookXII_sun_1591_pp106-117.md	759	1591-06-12	19:19:20	7 19⅓	clock	sun		center	decl	23 34	deg					Armill. min. nouas			afternoon table; second of two readings
+bookXII_sun_1591_pp106-117.md	759	1591-06-12	19:19:20	7 19⅓	clock	sun		center	decl	23 32⅚	deg					Arm. mai. ſubterr.			afternoon table; first of two readings
+bookXII_sun_1591_pp106-117.md	759	1591-06-12	19:19:20	7 19⅓	clock	sun		center	decl	23 33¼	deg					Arm. mai. ſubterr.			afternoon table; second of two readings
+bookXII_sun_1591_pp106-117.md	759	1591-06-12	19:19:20	7 19⅓	clock	sun		center	alt	9 0	deg								afternoon table; instrument not printed; round altitudes, time read when Sun reached them
+bookXII_sun_1591_pp106-117.md	759	1591-06-12	19:19:20	7 19⅓	clock	sun		center	hour_angle	119 19	deg	W				Armill.			afternoon table; "Tempus in æquat., ☉ occid."
+bookXII_sun_1591_pp106-117.md	760	1591-06-12	19:27:20	7 27⅓	clock	sun		center	decl	23 34	deg					Armill. min. nouas			afternoon table; first of two readings
+bookXII_sun_1591_pp106-117.md	760	1591-06-12	19:27:20	7 27⅓	clock	sun		center	decl	23 34½	deg					Armill. min. nouas			afternoon table; second of two readings
+bookXII_sun_1591_pp106-117.md	760	1591-06-12	19:27:20	7 27⅓	clock	sun		center	decl	23 33	deg					Arm. mai. ſubterr.			afternoon table; first of two readings
+bookXII_sun_1591_pp106-117.md	760	1591-06-12	19:27:20	7 27⅓	clock	sun		center	decl	23 33⅓	deg					Arm. mai. ſubterr.			afternoon table; second of two readings
+bookXII_sun_1591_pp106-117.md	760	1591-06-12	19:27:20	7 27⅓	clock	sun		center	alt	8 0	deg								afternoon table; instrument not printed; round altitudes, time read when Sun reached them
+bookXII_sun_1591_pp106-117.md	760	1591-06-12	19:27:20	7 27⅓	clock	sun		center	hour_angle	120 55	deg	W				Armill.			afternoon table; "Tempus in æquat., ☉ occid."
+bookXII_sun_1591_pp106-117.md	761	1591-06-12	19:36	7 36	clock	sun		center	decl	23 34½	deg					Armill. min. nouas			afternoon table; first of two readings
+bookXII_sun_1591_pp106-117.md	761	1591-06-12	19:36	7 36	clock	sun		center	decl	23 34⅔	deg					Armill. min. nouas			afternoon table; second of two readings
+bookXII_sun_1591_pp106-117.md	761	1591-06-12	19:36	7 36	clock	sun		center	decl	23 34	deg					Arm. mai. ſubterr.			afternoon table; first of two readings
+bookXII_sun_1591_pp106-117.md	761	1591-06-12	19:36	7 36	clock	sun		center	decl	23 34½	deg					Arm. mai. ſubterr.			afternoon table; second of two readings
+bookXII_sun_1591_pp106-117.md	761	1591-06-12	19:36	7 36	clock	sun		center	alt	7 0	deg								afternoon table; instrument not printed; round altitudes, time read when Sun reached them
+bookXII_sun_1591_pp106-117.md	761	1591-06-12	19:36	7 36	clock	sun		center	hour_angle	122 35	deg	W				Armill.			afternoon table; "Tempus in æquat., ☉ occid."
+bookXII_sun_1591_pp106-117.md	762	1591-06-12	19:44:40	7 44⅔	clock	sun		center	decl	23 35½	deg					Armill. min. nouas		bis	afternoon table; first of two readings
+bookXII_sun_1591_pp106-117.md	762	1591-06-12	19:44:40	7 44⅔	clock	sun		center	decl	23 34⅓	deg					Arm. mai. ſubterr.			afternoon table; first of two readings
+bookXII_sun_1591_pp106-117.md	762	1591-06-12	19:44:40	7 44⅔	clock	sun		center	decl	23 34⅔	deg					Arm. mai. ſubterr.			afternoon table; second of two readings
+bookXII_sun_1591_pp106-117.md	762	1591-06-12	19:44:40	7 44⅔	clock	sun		center	alt	6 0	deg								afternoon table; instrument not printed; round altitudes, time read when Sun reached them
+bookXII_sun_1591_pp106-117.md	762	1591-06-12	19:44:40	7 44⅔	clock	sun		center	hour_angle	124 20	deg	W				Armill.			afternoon table; "Tempus in æquat., ☉ occid."
+bookXII_sun_1591_pp106-117.md	763	1591-06-12	19:53:30	7 53½	clock	sun		center	decl	23 36	deg					Armill. min. nouas			afternoon table; first of two readings
+bookXII_sun_1591_pp106-117.md	763	1591-06-12	19:53:30	7 53½	clock	sun		center	decl	23 35½	deg					Armill. min. nouas			afternoon table; second of two readings
+bookXII_sun_1591_pp106-117.md	763	1591-06-12	19:53:30	7 53½	clock	sun		center	decl	23 36	deg					Arm. mai. ſubterr.			afternoon table; first of two readings
+bookXII_sun_1591_pp106-117.md	763	1591-06-12	19:53:30	7 53½	clock	sun		center	decl	23 35⅓	deg					Arm. mai. ſubterr.			afternoon table; second of two readings
+bookXII_sun_1591_pp106-117.md	763	1591-06-12	19:53:30	7 53½	clock	sun		center	alt	5 0	deg								afternoon table; instrument not printed; round altitudes, time read when Sun reached them
+bookXII_sun_1591_pp106-117.md	763	1591-06-12	19:53:30	7 53½	clock	sun		center	hour_angle	126 15	deg	W				Armill.			afternoon table; "Tempus in æquat., ☉ occid."
+bookXII_sun_1591_pp106-117.md	764	1591-06-12	20:02:30	8 2½	clock	sun		center	decl	23 38½	deg					Armill. min. nouas			afternoon table; first of two readings
+bookXII_sun_1591_pp106-117.md	764	1591-06-12	20:02:30	8 2½	clock	sun		center	decl	23 39	deg					Armill. min. nouas			afternoon table; second of two readings
+bookXII_sun_1591_pp106-117.md	764	1591-06-12	20:02:30	8 2½	clock	sun		center	decl	23 38	deg					Arm. mai. ſubterr.			afternoon table; first of two readings
+bookXII_sun_1591_pp106-117.md	764	1591-06-12	20:02:30	8 2½	clock	sun		center	alt	4 0	deg								afternoon table; instrument not printed; round altitudes, time read when Sun reached them
+bookXII_sun_1591_pp106-117.md	764	1591-06-12	20:02:30	8 2½	clock	sun		center	hour_angle	128 0	deg	W				Armill.			afternoon table; "Tempus in æquat., ☉ occid."
+bookXII_sun_1591_pp106-117.md	765	1591-06-12	20:11:40	8 11⅔	clock	sun		center	decl	23 43	deg					Armill. min. nouas		bis	afternoon table; first of two readings
+bookXII_sun_1591_pp106-117.md	765	1591-06-12	20:11:40	8 11⅔	clock	sun		center	alt	3 0	deg								afternoon table; instrument not printed; round altitudes, time read when Sun reached them
+bookXII_sun_1591_pp106-117.md	765	1591-06-12	20:11:40	8 11⅔	clock	sun		center	hour_angle	129 53	deg	W				Armill.			afternoon table; "Tempus in æquat., ☉ occid."

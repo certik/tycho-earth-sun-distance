@@ -1,0 +1,436 @@
+file	line	date	time	time_raw	time_kind	body	name	point	quantity	value_raw	unit	dir	ref_body	ref_name	ref_point	instrument	pinnule	remark	note
+bookXI_moon_1587_pp141-165.md	7	1587-02-25				sun		center	alt_merid	28 42 30	deg								LOCA SOLIS 'Alt. ☉ obſerv.'; duplicate of a meridian-altitude reading in bookXI_sun_1587_pp129-140.md
+bookXI_moon_1587_pp141-165.md	8	1587-02-25				sun		center	alt_merid	28 42 45	deg								LOCA SOLIS 'Alt. ☉ obſerv.'; duplicate of a meridian-altitude reading in bookXI_sun_1587_pp129-140.md
+bookXI_moon_1587_pp141-165.md	9	1587-02-28				sun		center	alt_merid	29 52 25	deg								LOCA SOLIS 'Alt. ☉ obſerv.'; duplicate of a meridian-altitude reading in bookXI_sun_1587_pp129-140.md
+bookXI_moon_1587_pp141-165.md	10	1587-02-28				sun		center	alt_merid	29 52 35	deg								LOCA SOLIS 'Alt. ☉ obſerv.'; duplicate of a meridian-altitude reading in bookXI_sun_1587_pp129-140.md
+bookXI_moon_1587_pp141-165.md	11	1587-03-09				sun		center	alt_merid	33 25 30	deg								LOCA SOLIS 'Alt. ☉ obſerv.'; duplicate of a meridian-altitude reading in bookXI_sun_1587_pp129-140.md
+bookXI_moon_1587_pp141-165.md	12	1587-03-09				sun		center	alt_merid	33 25 0	deg								LOCA SOLIS 'Alt. ☉ obſerv.'; duplicate of a meridian-altitude reading in bookXI_sun_1587_pp129-140.md
+bookXI_moon_1587_pp141-165.md	13	1587-03-10				sun		center	alt_merid	33 48 35	deg								LOCA SOLIS 'Alt. ☉ obſerv.'; duplicate of a meridian-altitude reading in bookXI_sun_1587_pp129-140.md
+bookXI_moon_1587_pp141-165.md	14	1587-03-10				sun		center	alt_merid	33 48 50	deg								LOCA SOLIS 'Alt. ☉ obſerv.'; duplicate of a meridian-altitude reading in bookXI_sun_1587_pp129-140.md
+bookXI_moon_1587_pp141-165.md	15	1587-03-17				sun		center	alt_merid	36 33 30	deg								LOCA SOLIS 'Alt. ☉ obſerv.'; duplicate of a meridian-altitude reading in bookXI_sun_1587_pp129-140.md
+bookXI_moon_1587_pp141-165.md	16	1587-03-17				sun		center	alt_merid	36 34 0	deg								LOCA SOLIS 'Alt. ☉ obſerv.'; duplicate of a meridian-altitude reading in bookXI_sun_1587_pp129-140.md
+bookXI_moon_1587_pp141-165.md	17	1587-09-12				sun		center	alt_merid	34 37 0	deg								LOCA SOLIS 'Alt. ☉ obſerv.'; duplicate of a meridian-altitude reading in bookXI_sun_1587_pp129-140.md
+bookXI_moon_1587_pp141-165.md	18	1587-09-12				sun		center	alt_merid	34 36 20	deg								LOCA SOLIS 'Alt. ☉ obſerv.'; duplicate of a meridian-altitude reading in bookXI_sun_1587_pp129-140.md
+bookXI_moon_1587_pp141-165.md	40	1587-01-06	12:32:15	12ᴴ 32¼ᴹ	clock	moon		west	other	21`\textsuperscript{G}`46ᴹ	deg					Armillæ Zodiacales			ecliptic longitude of west limb in ♈ read on Armillæ Zodiacales set on ☉ at 25 57⅙ ♑ (Ephemerides)
+bookXI_moon_1587_pp141-165.md	41	1587-01-06	12:36:10	12 36⅙	clock	moon		west	other	21 50	deg					Armillæ Zodiacales			ecliptic longitude of west limb in ♈ read on Armillæ Zodiacales set on ☉ at 25 57⅙ ♑ (Ephemerides)
+bookXI_moon_1587_pp141-165.md	42	1587-01-06	12:37:11	12 37 11	clock	moon		west	other	21 52½	deg					Armillæ Zodiacales			ecliptic longitude of west limb in ♈ read on Armillæ Zodiacales set on ☉ at 25 57⅙ ♑ (Ephemerides)
+bookXI_moon_1587_pp141-165.md	43	1587-01-06	12:38:38	12 38 38	clock	moon		west	other	21 55	deg					Armillæ Zodiacales			ecliptic longitude of west limb in ♈ read on Armillæ Zodiacales set on ☉ at 25 57⅙ ♑ (Ephemerides)
+bookXI_moon_1587_pp141-165.md	44	1587-01-06	12:39:00	12 39 0	clock	moon		west	other	21 56¼	deg					Armillæ Zodiacales			ecliptic longitude of west limb in ♈ read on Armillæ Zodiacales set on ☉ at 25 57⅙ ♑ (Ephemerides)
+bookXI_moon_1587_pp141-165.md	61	1587-01-06	14:31:26	2 31 26	clock	moon		west	other	22 43	deg					Armillæ Zodiacales			ecliptic longitude of west limb in ♈ on zodiacal armillae set on ☉ at 26 2 ♑; time on l.55
+bookXI_moon_1587_pp141-165.md	61	1587-01-06	14:31:26	2 31 26	clock	sun		center	alt	6 50	deg								'Altitudo ☉' column; time on l.55
+bookXI_moon_1587_pp141-165.md	62	1587-01-06	14:38:10	2 38 10	clock	moon		west	other	22 47	deg					Armillæ Zodiacales			ecliptic longitude of west limb in ♈ on zodiacal armillae set on ☉ at 26 2 ♑
+bookXI_moon_1587_pp141-165.md	62	1587-01-06	14:38:10	2 38 10	clock	sun		center	alt	6 20	deg								'Altitudo ☉' column
+bookXI_moon_1587_pp141-165.md	63	1587-01-06	14:41:16	2 41 16	clock	moon		west	other	22 47½	deg					Armillæ Zodiacales			ecliptic longitude of west limb in ♈ on zodiacal armillae set on ☉ at 26 2 ♑
+bookXI_moon_1587_pp141-165.md	63	1587-01-06	14:41:16	2 41 16	clock	sun		center	alt	6 0	deg								'Altitudo ☉' column
+bookXI_moon_1587_pp141-165.md	64	1587-01-06	14:45:25	2 45 25	clock	moon		west	other	22 48	deg					Armillæ Zodiacales			ecliptic longitude of west limb in ♈ on zodiacal armillae set on ☉ at 26 2 ♑
+bookXI_moon_1587_pp141-165.md	64	1587-01-06	14:45:25	2 45 25	clock	sun		center	alt	5 45	deg								'Altitudo ☉' column
+bookXI_moon_1587_pp141-165.md	65	1587-01-06	14:49:23	2 49 23	clock	moon		west	other	22 49⅓	deg					Armillæ Zodiacales			ecliptic longitude of west limb in ♈ on zodiacal armillae set on ☉ at 26 2 ♑
+bookXI_moon_1587_pp141-165.md	65	1587-01-06	14:49:23	2 49 23	clock	sun		center	alt	5 15	deg								'Altitudo ☉' column
+bookXI_moon_1587_pp141-165.md	74	1587-01-06	15:29	3 29	corr	moon		west	distance	42 28	deg		venus		center				Tempus correctum
+bookXI_moon_1587_pp141-165.md	74	1587-01-06	15:29	3 29	corr	venus		center	azimuth	7 58	deg	W							Tempus correctum
+bookXI_moon_1587_pp141-165.md	74	1587-01-06	15:29	3 29	corr	venus		center	alt	28 45½	deg								Tempus correctum
+bookXI_moon_1587_pp141-165.md	75	1587-01-06	15:31:20	3 31⅓	corr	moon		west	distance	42 28⅙	deg		venus		center				Tempus correctum
+bookXI_moon_1587_pp141-165.md	76	1587-01-06	15:33:15	3 33¼	corr	moon		west	distance	42 29	deg		venus		center				Tempus correctum
+bookXI_moon_1587_pp141-165.md	76	1587-01-06	15:33:15	3 33¼	corr	venus		center	azimuth	10 12	deg	W							Tempus correctum
+bookXI_moon_1587_pp141-165.md	76	1587-01-06	15:33:15	3 33¼	corr	venus		center	alt	28 56	deg								Tempus correctum
+bookXI_moon_1587_pp141-165.md	77	1587-01-06	15:35	3 35	corr	moon		west	distance	42 30	deg		venus		center				Tempus correctum
+bookXI_moon_1587_pp141-165.md	78	1587-01-06	15:37:45	3 37¾	corr	moon		west	distance	42 31¼	deg		venus		center				Tempus correctum
+bookXI_moon_1587_pp141-165.md	79	1587-01-06	15:38	Repetita	approx	moon		west	distance	42 32¼	deg		venus		center				[given time: not printed; after a corrected time (3 37¾ corr.)] 'Repetita'; time not printed, after 3 37¾ corr.
+bookXI_moon_1587_pp141-165.md	86	1587-01-06	15:45	3 45	clock	moon		upper	decl	7 43	deg	N				Armill.			N: centre 'bor.' l.90
+bookXI_moon_1587_pp141-165.md	87	1587-01-06	15:45	3 45	clock	moon		lower	decl	7 13	deg	N				Armill.			N: centre 'bor.' l.90
+bookXI_moon_1587_pp141-165.md	97	1587-01-06	17:15	5 15	clock	moon		center	distance	1 55	deg		saturn		center	Rad.		quaſi applicans ipſi ♄ corporaliter	'Medium ☾'; time on l.96
+bookXI_moon_1587_pp141-165.md	103	1587-01-06	17:34:37	5 34 37"	clock	moon		west	transit_time	5 34 37"	time								occid. Limbus ☾ per Merid.
+bookXI_moon_1587_pp141-165.md	104	1587-01-06	17:34:37	5 34 37"	clock	moon		upper	alt_merid	42 5⅙	deg								ſuper. cornu; first instrument (not named); time on l.103
+bookXI_moon_1587_pp141-165.md	105	1587-01-06	17:34:37	5 34 37"	clock	moon		lower	alt_merid	41 35¼	deg								infer. cornu; first instrument (not named); time on l.103
+bookXI_moon_1587_pp141-165.md	108	1587-01-06	17:34:37	5 34 37"	clock	moon		upper	alt_merid	42 5⅓	deg								'Eodem tempore Alt. M.' second instrument (not named); time on l.103
+bookXI_moon_1587_pp141-165.md	109	1587-01-06	17:34:37	5 34 37"	clock	moon		lower	alt_merid	41 34⅓	deg								inferioris cornu; second instrument (not named); time on l.103
+bookXI_moon_1587_pp141-165.md	115	1587-01-06	17:39:23	5 39 23"	clock	venus		center	hour_angle	42 1¼	deg	W				Armill.			
+bookXI_moon_1587_pp141-165.md	115	1587-01-06	17:39:23	5 39 23"	clock	star	Luc. ♈	center	hour_angle	2 9½	deg	E				Armill.			
+bookXI_moon_1587_pp141-165.md	115	1587-01-06	17:39:23	5 39 23"	clock	star	Luc. ♈	center	ra_diff	44 10¾	deg	E	venus		center	Armill.			Diſt. æquat.; star east (or.) of Venus (occid.)
+bookXI_moon_1587_pp141-165.md	168	1587-01-06	22:04	H. 10 M. 4	clock	star	oculus ♉	center	hour_angle	27 Gr. 50 M.	deg	W				Armill.			moment of visual ☾–♄ conjunction; repeated l.182 (obſeruatorio ſubterraneo; gives H. 10 M. 10. 13 S.)
+bookXI_moon_1587_pp141-165.md	168	1587-01-06	22:04	H. 10 M. 4	approx	moon		lower	distance	12 M.	min		saturn		center	Radius			'circa coniunctionem'; inferioris cornu to ♄ (also eye estimate ſcrupulis 12)
+bookXI_moon_1587_pp141-165.md	182	1587-01-06	22:04	H. 10 M. 4	approx	star	lucida ♈	center	hour_angle	64 Gr. 45 M.	deg	W				Armillas auſtrales			Petrus Jacobi & Gellius at upper observatory, same conjunction moment (clock time l.168); Tycho derives H. 10 M. 9¾ from it; dir not printed, W as Aldebaran occid.; not for clock
+bookXI_moon_1587_pp141-165.md	195	1587-01-09	16:17	4ᴴ 17ᴹ	clock	moon		upper	decl	16 3	deg	N				Armill.			time on l.194; cornu; Bor. printed l.195
+bookXI_moon_1587_pp141-165.md	196	1587-01-09	16:18	4 18	clock	moon		lower	decl	15 33⅙	deg	N				Armill.			cornu; Bor. printed l.195
+bookXI_moon_1587_pp141-165.md	202	1587-01-09	16:22	4 22	clock	moon		upper	decl	16 3¼	deg	N				Armill.			time on l.201; cornu; Bor. printed l.195
+bookXI_moon_1587_pp141-165.md	203	1587-01-09	16:23	4 23	clock	moon		lower	decl	15 33	deg	N				Armill.			cornu; Bor. printed l.195
+bookXI_moon_1587_pp141-165.md	197	1587-01-09	16:18	4 18	clock	moon		center	diameter	0 29⅚	deg					Armill.			
+bookXI_moon_1587_pp141-165.md	204	1587-01-09	16:23	4 23	clock	moon		center	diameter	0 30¼	deg					Armill.			
+bookXI_moon_1587_pp141-165.md	217	1587-01-09	16:27:30	4 27½	clock	moon		west	hour_angle	50 19	deg	E				Armill.			
+bookXI_moon_1587_pp141-165.md	217	1587-01-09	16:27:30	4 27½	clock	venus		center	hour_angle	24 30	deg	W				Armill.			
+bookXI_moon_1587_pp141-165.md	217	1587-01-09	16:27:30	4 27½	clock	moon		west	ra_diff	74 49	deg	E	venus		center	Armill.			Diſt. æquat.; ☾ or., ♀ occid.
+bookXI_moon_1587_pp141-165.md	217	1587-01-09	16:27:30	4 27½	clock	moon		upper	alt	35 20	deg								ſuper. cornu per l.226
+bookXI_moon_1587_pp141-165.md	217	1587-01-09	16:27:30	4 27½	clock	venus		center	alt	25 40	deg								
+bookXI_moon_1587_pp141-165.md	218	1587-01-09	16:33:30	4 33½	clock	moon		west	hour_angle	48 55¼	deg	E				Armill.			
+bookXI_moon_1587_pp141-165.md	218	1587-01-09	16:33:30	4 33½	clock	venus		center	hour_angle	25 55½	deg	W				Armill.			
+bookXI_moon_1587_pp141-165.md	218	1587-01-09	16:33:30	4 33½	clock	moon		west	ra_diff	74 50¾	deg	E	venus		center	Armill.			Diſt. æquat.; ☾ or., ♀ occid.
+bookXI_moon_1587_pp141-165.md	218	1587-01-09	16:33:30	4 33½	clock	moon		upper	alt	35 30	deg								ſuper. cornu per l.226
+bookXI_moon_1587_pp141-165.md	218	1587-01-09	16:33:30	4 33½	clock	venus		center	alt	25 10	deg								
+bookXI_moon_1587_pp141-165.md	219	1587-01-09	16:35:15	4 35¼	clock	moon		west	hour_angle	48 27½	deg	E				Armill.			
+bookXI_moon_1587_pp141-165.md	219	1587-01-09	16:35:15	4 35¼	clock	venus		center	hour_angle	26 23	deg	W				Armill.			
+bookXI_moon_1587_pp141-165.md	219	1587-01-09	16:35:15	4 35¼	clock	moon		west	ra_diff	74 50½	deg	E	venus		center	Armill.			Diſt. æquat.; ☾ or., ♀ occid.
+bookXI_moon_1587_pp141-165.md	219	1587-01-09	16:35:15	4 35¼	clock	moon		upper	alt	35 45	deg								ſuper. cornu per l.226
+bookXI_moon_1587_pp141-165.md	219	1587-01-09	16:35:15	4 35¼	clock	venus		center	alt	25 5	deg								
+bookXI_moon_1587_pp141-165.md	220	1587-01-09	16:37:30	4 37½	clock	moon		west	hour_angle	47 55	deg	E				Armill.			
+bookXI_moon_1587_pp141-165.md	220	1587-01-09	16:37:30	4 37½	clock	venus		center	hour_angle	26 56¼	deg	W				Armill.			
+bookXI_moon_1587_pp141-165.md	220	1587-01-09	16:37:30	4 37½	clock	moon		west	ra_diff	74 51¼	deg	E	venus		center	Armill.			Diſt. æquat.; ☾ or., ♀ occid.
+bookXI_moon_1587_pp141-165.md	220	1587-01-09	16:37:30	4 37½	clock	moon		upper	alt	36 2	deg								ſuper. cornu per l.226
+bookXI_moon_1587_pp141-165.md	220	1587-01-09	16:37:30	4 37½	clock	venus		center	alt	24 55	deg								
+bookXI_moon_1587_pp141-165.md	231	1587-01-09	16:41:30	4 41½	clock	moon		upper	decl	16 6	deg	N				Armill.			time on l.230; Bor. l.195
+bookXI_moon_1587_pp141-165.md	232	1587-01-09	16:41:30	4 41½	clock	moon		lower	decl	15 35	deg	N				Armill.			Bor. l.195
+bookXI_moon_1587_pp141-165.md	233	1587-01-09	16:41:30	4 41½	clock	moon		center	diameter	0 31	deg					Armill.			
+bookXI_moon_1587_pp141-165.md	240	1587-01-09	18:58	6 58	clock	moon		upper	decl	16 17½	deg	N				Armill.			cornu; Bor. l.195
+bookXI_moon_1587_pp141-165.md	241	1587-01-09	18:58:45	6 58¾	clock	moon		lower	decl	15 46	deg	N				Armill.			Bor. l.195
+bookXI_moon_1587_pp141-165.md	245	1587-01-09	19:00	7 0	clock	star	lucida ♈	center	hour_angle	20 22	deg	W				Armill.			
+bookXI_moon_1587_pp141-165.md	247	1587-01-09	19:00	7 0	clock	moon		west	distance	32 12½	deg		star	lucida ♈	center	Sext.			struck out in codex (footnote ¹ l.255); 'non ſunt ſatis certæ' l.251; taken by a less skilled student l.297
+bookXI_moon_1587_pp141-165.md	248	1587-01-09	19:03	7 3	clock	star	luc. ♈	center	hour_angle	21 10⅓	deg	W				Armill.			
+bookXI_moon_1587_pp141-165.md	249	1587-01-09	19:03	7 3	clock	moon		west	distance	32 13	deg		star	luc. ♈	center	Sext.			'diſt. ☾ vt prius'; struck out in codex (footnote ¹ l.255); 'non ſunt ſatis certæ' l.251; less skilled student l.297
+bookXI_moon_1587_pp141-165.md	261	1587-01-09	19:05	7 5	clock	star	Luc. ♈	center	hour_angle	21 40	deg	W				Armill.			
+bookXI_moon_1587_pp141-165.md	261	1587-01-09	19:05	7 5	clock	moon		west	hour_angle	11 51	deg	E				Armill.			
+bookXI_moon_1587_pp141-165.md	261	1587-01-09	19:05	7 5	clock	moon		west	ra_diff	33 31	deg	E	star	Luc. ♈	center	Armill.			Diſt. æquat.
+bookXI_moon_1587_pp141-165.md	263	1587-01-09	19:06	7 6	clock	star	Luc. ♈	center	hour_angle	21 54	deg	W				Armill.			
+bookXI_moon_1587_pp141-165.md	263	1587-01-09	19:06	7 6	clock	moon		west	hour_angle	11 36¼	deg	E				Armill.			
+bookXI_moon_1587_pp141-165.md	263	1587-01-09	19:06	7 6	clock	moon		west	ra_diff	33 30¼	deg	E	star	Luc. ♈	center	Armill.			Diſt. æquat.
+bookXI_moon_1587_pp141-165.md	265	1587-01-09	19:07:30	7 7½	clock	star	Luc. ♈	center	hour_angle	22 16½	deg	W				Armill.			
+bookXI_moon_1587_pp141-165.md	265	1587-01-09	19:07:30	7 7½	clock	moon		west	hour_angle	11 15¼	deg	E				Armill.			
+bookXI_moon_1587_pp141-165.md	265	1587-01-09	19:07:30	7 7½	clock	moon		west	ra_diff	33 31¾	deg	E	star	Luc. ♈	center	Armill.			Diſt. æquat.
+bookXI_moon_1587_pp141-165.md	266	1587-01-09	19:08:40	7 8⅔	clock	star	Luc. ♈	center	hour_angle	22 34⅙	deg	W				Armill.			
+bookXI_moon_1587_pp141-165.md	266	1587-01-09	19:08:40	7 8⅔	clock	moon		west	hour_angle	10 58¼	deg	E				Armill.			
+bookXI_moon_1587_pp141-165.md	266	1587-01-09	19:08:40	7 8⅔	clock	moon		west	ra_diff	33 32½	deg	E	star	Luc. ♈	center	Armill.		fere	Diſt. æquat.
+bookXI_moon_1587_pp141-165.md	267	1587-01-09	19:10:45	7 10¾	clock	star	Luc. ♈	center	hour_angle	23 5¼	deg	W				Armill.			
+bookXI_moon_1587_pp141-165.md	267	1587-01-09	19:10:45	7 10¾	clock	moon		west	hour_angle	10 28	deg	E				Armill.			
+bookXI_moon_1587_pp141-165.md	267	1587-01-09	19:10:45	7 10¾	clock	moon		west	ra_diff	33 33¼	deg	E	star	Luc. ♈	center	Armill.			Diſt. æquat.
+bookXI_moon_1587_pp141-165.md	271	1587-01-09	19:14	7 14	clock	moon		upper	decl	16 20	deg	N				Armill.			cornu; Bor. l.195
+bookXI_moon_1587_pp141-165.md	272	1587-01-09	19:15	7 15	clock	moon		lower	decl	15 47½	deg	N				Armill.			cornu; Bor. l.195
+bookXI_moon_1587_pp141-165.md	273	1587-01-09	19:15	7 15	clock	moon		center	diameter	0 32½	deg					Armill.			
+bookXI_moon_1587_pp141-165.md	275	1587-01-09	19:17:30	7 17½	clock	moon		upper	decl	16 20	deg	N				Armill.			Repet.; time on l.274; Bor. l.195
+bookXI_moon_1587_pp141-165.md	276	1587-01-09	19:17:30	7 17½	clock	moon		lower	decl	15 47½	deg	N				Armill.			Bor. l.195
+bookXI_moon_1587_pp141-165.md	284	1587-01-09	19:21:20	7 21⅓	clock	star	Luc. ♈	center	hour_angle	25 48	deg	W				Armill.			
+bookXI_moon_1587_pp141-165.md	284	1587-01-09	19:21:20	7 21⅓	clock	moon		west	distance	32 15½	deg		star	luc. ♈	center	Sext.			
+bookXI_moon_1587_pp141-165.md	285	1587-01-09	19:22:40	7 22⅔	clock	star	Luc. ♈	center	hour_angle	26 7	deg	W				Armill.			
+bookXI_moon_1587_pp141-165.md	285	1587-01-09	19:22:40	7 22⅔	clock	moon		west	distance	32 16	deg		star	luc. ♈	center	Sext.			
+bookXI_moon_1587_pp141-165.md	286	1587-01-09	19:23:45	7 23¾	clock	star	Luc. ♈	center	hour_angle	26 28	deg	W				Armill.			
+bookXI_moon_1587_pp141-165.md	286	1587-01-09	19:23:45	7 23¾	clock	moon		west	distance	32 16¼	deg		star	luc. ♈	center	Sext.			
+bookXI_moon_1587_pp141-165.md	293	1587-01-09	19:25	7 25	clock	moon		upper	decl	16 21	deg	N				Armill.			Repetita; time on l.292; Bor. l.195
+bookXI_moon_1587_pp141-165.md	294	1587-01-09	19:26:30	7 26½	clock	moon		lower	decl	15 49	deg	N				Armill.			Bor. l.195
+bookXI_moon_1587_pp141-165.md	301	1587-01-09	19:53:40	7ᴴ53ᴹ40ˢ	clock	moon		west	transit_time	7ᴴ53ᴹ40ˢ	time								Occid. limbus ☾ per Merid.
+bookXI_moon_1587_pp141-165.md	303	1587-01-09	19:53:40	7ᴴ53ᴹ40ˢ	clock	moon		upper	alt_merid	50`\textsuperscript{G·}` 29½	deg					Volub.			cornu ſuperius; time on l.301
+bookXI_moon_1587_pp141-165.md	304	1587-01-09	19:53:40	7ᴴ53ᴹ40ˢ	clock	moon		lower	alt_merid	49 58	deg					Volub.			inferius cornu
+bookXI_moon_1587_pp141-165.md	305	1587-01-09	19:53:40	7ᴴ53ᴹ40ˢ	clock	moon		upper	alt_merid	50 28	deg					Mural.			codex V gives Q. Tychon. 50 28 (footnote l.327)
+bookXI_moon_1587_pp141-165.md	306	1587-01-09	19:53:40	7ᴴ53ᴹ40ˢ	clock	moon		lower	alt_merid	49 56	deg					Mural.			footnote ¹ l.327: codex V gives inferior 49 55⅓ in merid., 49 56 fere
+bookXI_moon_1587_pp141-165.md	308	1587-01-09	19:53:40	7ᴴ53ᴹ40ˢ	clock	star	luc. ♈	center	hour_angle	33 54	deg	W				Armill.			'occ.' l.309; at the ☾ transit
+bookXI_moon_1587_pp141-165.md	310	1587-01-09	20:06:15	8 6 15	clock	star	Aldeb.	center	transit_time	8 6 15	time								Tranſiuit Aldeb. Merid.
+bookXI_moon_1587_pp141-165.md	311	1587-01-09	20:06:15	8 6 15	clock	star	Aldeb.	center	alt_merid	49 41¾	deg								time on l.310
+bookXI_moon_1587_pp141-165.md	319	1587-01-10	01:42:20	H. 1 M. 42⅓	clock	star	cor ♌	center	hour_angle	0 Gr. 46¼ M.	deg	W				Armill.			moment of visual ☾–Aldebaran conjunction, obſeruatorio ſubterraneo (l.323)
+bookXI_moon_1587_pp141-165.md	319	1587-01-10	01:42:20	H. 1 M. 42⅓	approx	moon		lower	distance	0 G. 29 M.	deg		star	Aldeboræ	center	Sext. △ vet.		bis	'tum temporis'
+bookXI_moon_1587_pp141-165.md	319	1587-01-10	01:42:20	H. 1 M. 42⅓	approx	moon		lower	alt	15 40	deg					Quad. Volub.			'Tunc' at the conjunction
+bookXI_moon_1587_pp141-165.md	337	1587-01-10	01:42:20	H. 1 M. 42⅓	approx	star	Canis Minor	center	hour_angle	37 M. 30	deg	W				Armillas minores æquatorias			Petrus Jacobi & Gellius, upper observatory, same conjunction (clock time l.319); printed 'P. 37 M. 30'; Tycho derives 1.40¾ from it; not for clock
+bookXI_moon_1587_pp141-165.md	337	1587-01-10	01:42:20	H. 1 M. 42⅓	approx	moon		lower	distance	0 Gr. 30 M.	deg		star	Aldeboram	center	Radium			Petrus Jacobi, upper observatory, same conjunction; inferiori cornu to star
+bookXI_moon_1587_pp141-165.md	375	1587-01-10	19:02:20	H. 7 2⅓'	clock	moon		upper	decl	17 41½	deg					Armill.			N/S not printed
+bookXI_moon_1587_pp141-165.md	376	1587-01-10	19:02:20	H. 7 2⅓'	clock	moon		lower	decl	17 11	deg					Armill.			N/S not printed
+bookXI_moon_1587_pp141-165.md	377	1587-01-10	19:02:20	H. 7 2⅓'	clock	moon		center	diameter	0 30½	deg					Armill.			
+bookXI_moon_1587_pp141-165.md	386	1587-01-10	19:09:40	7ᴴ 9' 40"	clock	jupiter		center	hour_angle	48 14¾	deg	E				Armill.			
+bookXI_moon_1587_pp141-165.md	386	1587-01-10	19:09:40	7ᴴ 9' 40"	clock	moon		west	hour_angle	22 32	deg	E				Armill.			
+bookXI_moon_1587_pp141-165.md	386	1587-01-10	19:09:40	7ᴴ 9' 40"	clock	moon		west	ra_diff	25 42¾	deg	W	jupiter		center	Armill.			Diſt. æquat.; ☾ less far east than ♃ (both or.)
+bookXI_moon_1587_pp141-165.md	386	1587-01-10	19:09:40	7ᴴ 9' 40"	clock	moon		upper	alt	48⅙	deg								Alt. ſup. cornu ☾ (48⅙ = 48 10)
+bookXI_moon_1587_pp141-165.md	387	1587-01-10	19:10:41	7 10 41	clock	jupiter		center	hour_angle	48 0	deg	E				Armill.			
+bookXI_moon_1587_pp141-165.md	387	1587-01-10	19:10:41	7 10 41	clock	moon		west	hour_angle	22 16½	deg	E				Armill.			
+bookXI_moon_1587_pp141-165.md	387	1587-01-10	19:10:41	7 10 41	clock	moon		west	ra_diff	25 43½	deg	W	jupiter		center	Armill.			Diſt. æquat.; ☾ less far east than ♃ (both or.)
+bookXI_moon_1587_pp141-165.md	388	1587-01-10	19:11:45	7 11 45	clock	jupiter		center	hour_angle	47 43	deg	E				Armill.			
+bookXI_moon_1587_pp141-165.md	388	1587-01-10	19:11:45	7 11 45	clock	moon		west	hour_angle	22 1	deg	E				Armill.			
+bookXI_moon_1587_pp141-165.md	388	1587-01-10	19:11:45	7 11 45	clock	moon		west	ra_diff	25 42	deg	W	jupiter		center	Armill.			Diſt. æquat.; ☾ less far east than ♃ (both or.)
+bookXI_moon_1587_pp141-165.md	388	1587-01-10	19:11:45	7 11 45	clock	moon		upper	alt	48 17	deg								Alt. ſup. cornu ☾
+bookXI_moon_1587_pp141-165.md	389	1587-01-10	19:13:00	7 13 0	clock	jupiter		center	hour_angle	47 22½	deg	E				Armill.			
+bookXI_moon_1587_pp141-165.md	389	1587-01-10	19:13:00	7 13 0	clock	moon		west	hour_angle	21 43	deg	E				Armill.			
+bookXI_moon_1587_pp141-165.md	389	1587-01-10	19:13:00	7 13 0	clock	moon		west	ra_diff	25 39½	deg	W	jupiter		center	Armill.			Diſt. æquat.; ☾ less far east than ♃ (both or.)
+bookXI_moon_1587_pp141-165.md	389	1587-01-10	19:13:00	7 13 0	clock	moon		upper	alt	48 20	deg								Alt. ſup. cornu ☾
+bookXI_moon_1587_pp141-165.md	390	1587-01-10	19:14:30	7 14 30	clock	jupiter		center	hour_angle	46 58	deg	E				Armill.			
+bookXI_moon_1587_pp141-165.md	390	1587-01-10	19:14:30	7 14 30	clock	moon		west	hour_angle	21 18	deg	E				Armill.			
+bookXI_moon_1587_pp141-165.md	390	1587-01-10	19:14:30	7 14 30	clock	moon		west	ra_diff	25 40	deg	W	jupiter		center	Armill.			Diſt. æquat.; ☾ less far east than ♃ (both or.)
+bookXI_moon_1587_pp141-165.md	390	1587-01-10	19:14:30	7 14 30	clock	moon		upper	alt	48 26	deg								Alt. ſup. cornu ☾
+bookXI_moon_1587_pp141-165.md	391	1587-01-10	19:17:31	7 17 31	clock	jupiter		center	hour_angle	46 14½	deg	E				Armill.			
+bookXI_moon_1587_pp141-165.md	391	1587-01-10	19:17:31	7 17 31	clock	moon		west	hour_angle	20 35	deg	E				Armill.			
+bookXI_moon_1587_pp141-165.md	391	1587-01-10	19:17:31	7 17 31	clock	moon		west	ra_diff	25 39½	deg	W	jupiter		center	Armill.			Diſt. æquat.; ☾ less far east than ♃ (both or.)
+bookXI_moon_1587_pp141-165.md	391	1587-01-10	19:17:31	7 17 31	clock	moon		upper	alt	48 39⅚	deg								Alt. ſup. cornu ☾
+bookXI_moon_1587_pp141-165.md	392	1587-01-10	19:19:51	7 19 51	clock	jupiter		center	hour_angle	45 37½	deg	E				Armill.			
+bookXI_moon_1587_pp141-165.md	392	1587-01-10	19:19:51	7 19 51	clock	moon		west	hour_angle	20 1	deg	E				Armill.			
+bookXI_moon_1587_pp141-165.md	392	1587-01-10	19:19:51	7 19 51	clock	moon		west	ra_diff	25 36½	deg	W	jupiter		center	Armill.			Diſt. æquat.; ☾ less far east than ♃ (both or.)
+bookXI_moon_1587_pp141-165.md	392	1587-01-10	19:19:51	7 19 51	clock	moon		upper	alt	48 50	deg								Alt. ſup. cornu ☾
+bookXI_moon_1587_pp141-165.md	397	1587-01-10	19:26:25	7 26 25	clock	jupiter		center	hour_angle	44 1¾	deg	E				Armill.			
+bookXI_moon_1587_pp141-165.md	397	1587-01-10	19:26:25	7 26 25	clock	moon		west	hour_angle	18 26	deg	E				Armill.			
+bookXI_moon_1587_pp141-165.md	397	1587-01-10	19:26:25	7 26 25	clock	moon		west	ra_diff	25 35¾	deg	W	jupiter		center	Armill.			Diſt. æquat.; ☾ less far east than ♃ (both or.)
+bookXI_moon_1587_pp141-165.md	397	1587-01-10	19:26:25	7 26 25	clock	moon		upper	alt	49 17½	deg								Alt. ſup. cornu ☾
+bookXI_moon_1587_pp141-165.md	398	1587-01-10	19:27:55	7 27 55	clock	jupiter		center	hour_angle	43 39½	deg	E				Armill.			
+bookXI_moon_1587_pp141-165.md	398	1587-01-10	19:27:55	7 27 55	clock	moon		west	hour_angle	18 3¾	deg	E				Armill.			
+bookXI_moon_1587_pp141-165.md	398	1587-01-10	19:27:55	7 27 55	clock	moon		west	ra_diff	25 35¾	deg	W	jupiter		center	Armill.			Diſt. æquat.; ☾ less far east than ♃ (both or.)
+bookXI_moon_1587_pp141-165.md	398	1587-01-10	19:27:55	7 27 55	clock	moon		upper	alt	49 21	deg								Alt. ſup. cornu ☾
+bookXI_moon_1587_pp141-165.md	394	1587-01-10	19:22	7 22	clock	moon		upper	decl	17 42	deg					Armill.			Repetita declin. ſuper. cornu, time on l.393; N/S not printed
+bookXI_moon_1587_pp141-165.md	394	1587-01-10	19:22	7 22	clock	moon		upper	alt	48 58½	deg								Alt. ſup. cornu column; time of l.393
+bookXI_moon_1587_pp141-165.md	395	1587-01-10	19:22	7 22	clock	moon		lower	decl	17 12½	deg					Armill.			N/S not printed
+bookXI_moon_1587_pp141-165.md	396	1587-01-10	19:22	7 22	clock	moon		center	diameter	0 29½	deg					Armill.			
+bookXI_moon_1587_pp141-165.md	408	1587-01-10	20:10	8 10	clock	moon		upper	decl	17 44¼	deg					Armill.			N/S not printed
+bookXI_moon_1587_pp141-165.md	409	1587-01-10	20:10	8 10	clock	moon		lower	decl	17 15	deg					Armill.			N/S not printed
+bookXI_moon_1587_pp141-165.md	416	1587-01-10	20:15:30	8 15½	clock	moon		upper	decl	17 43	deg					Armill.			N/S not printed
+bookXI_moon_1587_pp141-165.md	417	1587-01-10	20:15:30	8 15½	clock	moon		lower	decl	17 16	deg					Armill.			N/S not printed
+bookXI_moon_1587_pp141-165.md	418	1587-01-10	20:15:30	8 15½	clock	moon		upper	alt	51 24½	deg								Alt. ſup. cornu ☾
+bookXI_moon_1587_pp141-165.md	435	1587-01-15	00:16:10	12 16⅙	clock	moon		west	transit_time	12 16⅙	time								Occ. limb. ☾ in Merid.; 12h after noon of 14 Jan = 00:16 A.M.
+bookXI_moon_1587_pp141-165.md	437	1587-01-15	00:16:10	12 16⅙	clock	moon		upper	alt_merid	47 19¼	deg								ſuper. limbus at west-limb transit; time on l.435
+bookXI_moon_1587_pp141-165.md	438	1587-01-15	00:18:30	12 18 30"	clock	moon		east	transit_time	12 18 30"	time								Orient. limb. ☾ in Merid.
+bookXI_moon_1587_pp141-165.md	439	1587-01-15	00:18:30	12 18 30"	clock	moon		lower	alt_merid	46 45½	deg								infer. limbus at east-limb transit; time on l.438
+bookXI_moon_1587_pp141-165.md	441	1587-01-15	00:18:30	12 18 30"	clock	moon		center	diameter	0 33¾	deg								Diameter ☾ apparens = difference of the two altitudes
+bookXI_moon_1587_pp141-165.md	443	1587-01-15	00:56:20	12 56⅓	clock	moon		upper	decl	13 6½	deg	N				Armill.			time on l.442; B. printed
+bookXI_moon_1587_pp141-165.md	444	1587-01-15	00:56:20	12 56⅓	clock	moon		lower	decl	12 34½	deg	N				Armill.			B. l.443
+bookXI_moon_1587_pp141-165.md	445	1587-01-15	00:56:20	12 56⅓	clock	moon		center	diameter	0 32	deg					Armill.			
+bookXI_moon_1587_pp141-165.md	452	1587-01-15	01:03:08	1 3 8	clock	moon		east	hour_angle	10 45½	deg	W				Armill.			
+bookXI_moon_1587_pp141-165.md	452	1587-01-15	01:03:08	1 3 8	clock	star	Cor ♌	center	hour_angle	4 3½	deg	E				Armill.			
+bookXI_moon_1587_pp141-165.md	452	1587-01-15	01:03:08	1 3 8	clock	moon		east	ra_diff	14 49	deg	W	star	Cor ♌	center	Armill.			Diſt. æquat.; ☾ occ., Cor ♌ or.
+bookXI_moon_1587_pp141-165.md	453	1587-01-15	01:05:20	1 5 20	clock	moon		east	hour_angle	11 18½	deg	W				Armill.			
+bookXI_moon_1587_pp141-165.md	453	1587-01-15	01:05:20	1 5 20	clock	star	Cor ♌	center	hour_angle	3 31	deg	E				Armill.			
+bookXI_moon_1587_pp141-165.md	453	1587-01-15	01:05:20	1 5 20	clock	moon		east	ra_diff	14 49½	deg	W	star	Cor ♌	center	Armill.			Diſt. æquat.; ☾ occ., Cor ♌ or.
+bookXI_moon_1587_pp141-165.md	454	1587-01-15	01:07:25	1 7 25	clock	moon		east	hour_angle	11 49	deg	W				Armill.			
+bookXI_moon_1587_pp141-165.md	454	1587-01-15	01:07:25	1 7 25	clock	star	Cor ♌	center	hour_angle	2 59	deg	E				Armill.			
+bookXI_moon_1587_pp141-165.md	454	1587-01-15	01:07:25	1 7 25	clock	moon		east	ra_diff	14 48	deg	W	star	Cor ♌	center	Armill.			Diſt. æquat.; ☾ occ., Cor ♌ or.
+bookXI_moon_1587_pp141-165.md	455	1587-01-15	01:08:50	1 8 50	clock	moon		east	hour_angle	12 11½	deg	W				Armill.			
+bookXI_moon_1587_pp141-165.md	455	1587-01-15	01:08:50	1 8 50	clock	star	Cor ♌	center	hour_angle	2 35½	deg	E				Armill.			
+bookXI_moon_1587_pp141-165.md	455	1587-01-15	01:08:50	1 8 50	clock	moon		east	ra_diff	14 47	deg	W	star	Cor ♌	center	Armill.			Diſt. æquat.; ☾ occ., Cor ♌ or.
+bookXI_moon_1587_pp141-165.md	456	1587-01-15	01:10:58	1 10 58	clock	moon		east	hour_angle	12 40½	deg	W				Armill.			
+bookXI_moon_1587_pp141-165.md	456	1587-01-15	01:10:58	1 10 58	clock	star	Cor ♌	center	hour_angle	2 6	deg	E				Armill.			
+bookXI_moon_1587_pp141-165.md	456	1587-01-15	01:10:58	1 10 58	clock	moon		east	ra_diff	14 46½	deg	W	star	Cor ♌	center	Armill.			Diſt. æquat.; ☾ occ., Cor ♌ or.
+bookXI_moon_1587_pp141-165.md	457	1587-01-15	01:13:15	1 13 15	clock	moon		east	hour_angle	13 14	deg	W				Armill.			
+bookXI_moon_1587_pp141-165.md	457	1587-01-15	01:13:15	1 13 15	clock	star	Cor ♌	center	hour_angle	1 30½	deg	E				Armill.			
+bookXI_moon_1587_pp141-165.md	457	1587-01-15	01:13:15	1 13 15	clock	moon		east	ra_diff	14 44½	deg	W	star	Cor ♌	center	Armill.			Diſt. æquat.; ☾ occ., Cor ♌ or.
+bookXI_moon_1587_pp141-165.md	459	1587-01-15	01:16:45	1 16¾	clock	moon		upper	decl	13 3½	deg	N				Armill.			time on l.458; B. l.443
+bookXI_moon_1587_pp141-165.md	460	1587-01-15	01:16:45	1 16¾	clock	moon		lower	decl	12 31	deg	N				Armill.			B. l.443
+bookXI_moon_1587_pp141-165.md	461	1587-01-15	01:16:45	1 16¾	clock	moon		center	diameter	0 32½	deg					Armill.			
+bookXI_moon_1587_pp141-165.md	463	1587-01-15	01:16:45	1 16¾	approx	moon		upper	alt	45 38	deg								'Tunc' = at the declination of l.458
+bookXI_moon_1587_pp141-165.md	467	1587-01-15	01:23:40	1 23 40	clock	jupiter		center	hour_angle	49 41½	deg	W				Armill.			
+bookXI_moon_1587_pp141-165.md	467	1587-01-15	01:23:40	1 23 40	clock	moon		east	hour_angle	15 44¾	deg	W				Armill.			
+bookXI_moon_1587_pp141-165.md	467	1587-01-15	01:23:40	1 23 40	clock	moon		east	ra_diff	33 56¾	deg	E	jupiter		center	Armill.			Diſt. æquat.; ♃ farther west
+bookXI_moon_1587_pp141-165.md	468	1587-01-15	01:25:55	1 25 55	clock	jupiter		center	hour_angle	50 12½	deg	W				Armill.			
+bookXI_moon_1587_pp141-165.md	468	1587-01-15	01:25:55	1 25 55	clock	moon		east	hour_angle	15 15½	deg	W				Armill.			☾ value inconsistent with Diſt. æquat. (implies 16 15½)
+bookXI_moon_1587_pp141-165.md	468	1587-01-15	01:25:55	1 25 55	clock	moon		east	ra_diff	33 57	deg	E	jupiter		center	Armill.			Diſt. æquat.; ♃ farther west
+bookXI_moon_1587_pp141-165.md	469	1587-01-15	01:27:37	1 27 37	clock	jupiter		center	hour_angle	50 45	deg	W				Armill.			
+bookXI_moon_1587_pp141-165.md	469	1587-01-15	01:27:37	1 27 37	clock	moon		east	hour_angle	16 50	deg	W				Armill.			
+bookXI_moon_1587_pp141-165.md	469	1587-01-15	01:27:37	1 27 37	clock	moon		east	ra_diff	33 55	deg	E	jupiter		center	Armill.			Diſt. æquat.; ♃ farther west
+bookXI_moon_1587_pp141-165.md	470	1587-01-15	01:30:02	1 30 2	clock	jupiter		center	hour_angle	51 15½	deg	W				Armill.			
+bookXI_moon_1587_pp141-165.md	470	1587-01-15	01:30:02	1 30 2	clock	moon		east	hour_angle	17 19	deg	W				Armill.			
+bookXI_moon_1587_pp141-165.md	470	1587-01-15	01:30:02	1 30 2	clock	moon		east	ra_diff	33 56½	deg	E	jupiter		center	Armill.			Diſt. æquat.; ♃ farther west
+bookXI_moon_1587_pp141-165.md	471	1587-01-15	01:31:25	1 31 25	clock	jupiter		center	hour_angle	51 40½	deg	W				Armill.			
+bookXI_moon_1587_pp141-165.md	471	1587-01-15	01:31:25	1 31 25	clock	moon		east	hour_angle	17 42	deg	W				Armill.			
+bookXI_moon_1587_pp141-165.md	471	1587-01-15	01:31:25	1 31 25	clock	moon		east	ra_diff	33 58½	deg	E	jupiter		center	Armill.			Diſt. æquat.; ♃ farther west
+bookXI_moon_1587_pp141-165.md	475	1587-01-15	01:34	1 34	clock	moon		upper	decl	13 1	deg	N				Armill.			B. l.443
+bookXI_moon_1587_pp141-165.md	476	1587-01-15	01:34	1 34	clock	moon		lower	decl	12 29¾	deg	N				Armill.			B. l.443
+bookXI_moon_1587_pp141-165.md	477	1587-01-15	01:34	1 34	clock	moon		center	diameter	0 31¼	deg					Armill.			
+bookXI_moon_1587_pp141-165.md	483	1587-01-15	01:40:30	1 40 30	clock	moon		east	distance	33 59¾	deg		jupiter		center	Sext. △ Vet.		bona, vtere hac.	
+bookXI_moon_1587_pp141-165.md	484	1587-01-15	01:41:21	1 41 21	clock	moon		east	distance	34 0¼	deg		jupiter		center	Sext. △ Vet.		Bonæ obſeruationes iuxta 90 Grad.	
+bookXI_moon_1587_pp141-165.md	485	1587-01-15	01:42:05	1 42 5	clock	moon		east	distance	34 0⅚	deg		jupiter		center	Sext. △ Vet.		Bonæ obſeruationes iuxta 90 Grad.	
+bookXI_moon_1587_pp141-165.md	486	1587-01-15	01:43:29	1 43 29	clock	moon		east	distance	34 1¼	deg		jupiter		center	Sext. △ Vet.		Bonæ obſeruationes iuxta 90 Grad.	
+bookXI_moon_1587_pp141-165.md	491	1587-01-15	01:47	1 47	clock	moon		upper	decl	12 59¾	deg	N				Armill.			Repetita; time on l.490; B. l.443
+bookXI_moon_1587_pp141-165.md	492	1587-01-15	01:47	1 47	clock	moon		lower	decl	12 26½	deg	N				Armill.			B. l.443
+bookXI_moon_1587_pp141-165.md	493	1587-01-15	01:47	1 47	clock	moon		center	diameter	0 33¼	deg					Armill.			
+bookXI_moon_1587_pp141-165.md	499	1587-01-15	01:54:30	1 54½	clock	moon		east	distance	14 9	deg		star	cor ♌	center	Sext. △ veterem			
+bookXI_moon_1587_pp141-165.md	500	1587-01-15	01:55:10	1 55⅙	clock	moon		east	distance	14 7⅔	deg		star	cor ♌	center	Sext. △ veterem			
+bookXI_moon_1587_pp141-165.md	501	1587-01-15	01:56	1 56	clock	moon		east	distance	14 7	deg		star	cor ♌	center	Sext. △ veterem		Eadem repetita	
+bookXI_moon_1587_pp141-165.md	502	1587-01-15	01:58	1 58	clock	moon		east	distance	14 6½	deg		star	cor ♌	center	Sext. △ veterem		Repetita	
+bookXI_moon_1587_pp141-165.md	503	1587-01-15	02:00	2 0	clock	moon		upper	decl	12 57	deg	N				Armill.			B. l.443
+bookXI_moon_1587_pp141-165.md	504	1587-01-15	02:00	2 0	clock	moon		lower	decl	12 25	deg	N				Armill.			B. l.443
+bookXI_moon_1587_pp141-165.md	505	1587-01-15	02:00	2 0	clock	moon		center	diameter	0 32	deg					Armill.			
+bookXI_moon_1587_pp141-165.md	511	1587-01-15	17:52:32	H. 5 52' 32"	clock	moon		center	other	5 52' 32"	time								time of rising of the Moon's centre (oriebatur medium corporis ☾), i.e. apparent altitude 0
+bookXI_moon_1587_pp141-165.md	511	1587-01-15	17:52:32	H. 5 52' 32"	clock	star	Aldeb.	center	hour_angle	27 18	deg	E				Armill.			at the Moon's rising
+bookXI_moon_1587_pp141-165.md	519	1587-01-15	19:45:50	7 45 50	clock	moon		east	distance	45 15	deg		jupiter		center	Sext.			
+bookXI_moon_1587_pp141-165.md	519	1587-01-15	19:45:50	7 45 50	clock	moon		upper	alt	14 50	deg								
+bookXI_moon_1587_pp141-165.md	520	1587-01-15	19:48:00	7 48 0	clock	moon		east	distance	45 15⅔	deg		jupiter		center	Sext.			
+bookXI_moon_1587_pp141-165.md	520	1587-01-15	19:48:00	7 48 0	clock	moon		upper	alt	15 8½	deg								
+bookXI_moon_1587_pp141-165.md	521	1587-01-15	19:53:59	7 53 59	clock	moon		east	distance	45 16	deg		jupiter		center	Sext.			
+bookXI_moon_1587_pp141-165.md	521	1587-01-15	19:53:59	7 53 59	clock	moon		upper	alt	15 55½	deg								
+bookXI_moon_1587_pp141-165.md	522	1587-01-15	19:55:05	7 55 5	clock	moon		east	distance	45 17	deg		jupiter		center	Sext.			
+bookXI_moon_1587_pp141-165.md	522	1587-01-15	19:55:05	7 55 5	clock	moon		upper	alt	16 3	deg								
+bookXI_moon_1587_pp141-165.md	523	1587-01-15	19:56:15	7 56 15	clock	moon		east	distance	45 19	deg		jupiter		center	Sext.			
+bookXI_moon_1587_pp141-165.md	523	1587-01-15	19:56:15	7 56 15	clock	moon		upper	alt	16 12	deg								
+bookXI_moon_1587_pp141-165.md	525	1587-01-15	20:00:30	8 0 30	clock	moon		east	distance	45 21	deg		jupiter		center	Sext.			
+bookXI_moon_1587_pp141-165.md	525	1587-01-15	20:00:30	8 0 30	clock	moon		upper	alt	16 44	deg								
+bookXI_moon_1587_pp141-165.md	526	1587-01-15	20:01:25	8 1 25	clock	moon		east	distance	45 22	deg		jupiter		center	Sext.			
+bookXI_moon_1587_pp141-165.md	526	1587-01-15	20:01:25	8 1 25	clock	moon		upper	alt	16 55	deg								
+bookXI_moon_1587_pp141-165.md	527	1587-01-15	20:02:20	8 2 20	clock	moon		east	distance	45 23½	deg		jupiter		center	Sext.			
+bookXI_moon_1587_pp141-165.md	527	1587-01-15	20:02:20	8 2 20	clock	moon		upper	alt	17 0	deg								
+bookXI_moon_1587_pp141-165.md	528	1587-01-15	20:03:16	8 3 16	clock	moon		east	distance	45 24	deg		jupiter		center	Sext.			
+bookXI_moon_1587_pp141-165.md	528	1587-01-15	20:03:16	8 3 16	clock	moon		upper	alt	17 8	deg								
+bookXI_moon_1587_pp141-165.md	524	1587-01-15	19:57	7 57 0	clock	moon		upper	decl	10 17	deg	N				Armill.			Bor. l.540
+bookXI_moon_1587_pp141-165.md	532	1587-01-15	20:14	8 14	clock	moon		east	hour_angle	72 10	deg	E				Armill.			
+bookXI_moon_1587_pp141-165.md	532	1587-01-15	20:14	8 14	clock	star	Aldeb.	center	hour_angle	8 8⅔	deg	W				Armill.			
+bookXI_moon_1587_pp141-165.md	532	1587-01-15	20:14	8 14	clock	moon		east	ra_diff	80 18⅔	deg	E	star	Aldeb.	center	Armill.			Diſt. æquat.
+bookXI_moon_1587_pp141-165.md	532	1587-01-15	20:14	8 14	clock	moon		upper	alt	18 34	deg								
+bookXI_moon_1587_pp141-165.md	533	1587-01-15	20:16:20	8 16⅓	clock	moon		east	hour_angle	71 37	deg	E				Armill.			
+bookXI_moon_1587_pp141-165.md	533	1587-01-15	20:16:20	8 16⅓	clock	star	Aldeb.	center	hour_angle	8 44	deg	W				Armill.			
+bookXI_moon_1587_pp141-165.md	533	1587-01-15	20:16:20	8 16⅓	clock	moon		east	ra_diff	80 21	deg	E	star	Aldeb.	center	Armill.			Diſt. æquat.
+bookXI_moon_1587_pp141-165.md	533	1587-01-15	20:16:20	8 16⅓	clock	moon		upper	alt	18 43	deg								
+bookXI_moon_1587_pp141-165.md	535	1587-01-15	20:20	8 20	clock	moon		east	hour_angle	70 43⅔	deg	E				Armill.			
+bookXI_moon_1587_pp141-165.md	535	1587-01-15	20:20	8 20	clock	jupiter		center	hour_angle	25 7½	deg	E				Armill.			column header '♃ orient.' l.534
+bookXI_moon_1587_pp141-165.md	535	1587-01-15	20:20	8 20	clock	moon		east	ra_diff	45 36⅙	deg	E	jupiter		center	Armill.			Diſt. æquat.
+bookXI_moon_1587_pp141-165.md	535	1587-01-15	20:20	8 20	clock	moon		upper	alt	19 19	deg								
+bookXI_moon_1587_pp141-165.md	536	1587-01-15	20:22	8 22	clock	moon		east	hour_angle	70 10¾	deg	E				Armill.			
+bookXI_moon_1587_pp141-165.md	536	1587-01-15	20:22	8 22	clock	jupiter		center	hour_angle	24 34	deg	E				Armill.			column header '♃ orient.' l.534
+bookXI_moon_1587_pp141-165.md	536	1587-01-15	20:22	8 22	clock	moon		east	ra_diff	45 36¾	deg	E	jupiter		center	Armill.			Diſt. æquat.
+bookXI_moon_1587_pp141-165.md	536	1587-01-15	20:22	8 22	clock	moon		upper	alt	19 36	deg								
+bookXI_moon_1587_pp141-165.md	540	1587-01-15	20:25	8 25	clock	moon		lower	decl	9 44	deg	N				Armill.			Bor. printed
+bookXI_moon_1587_pp141-165.md	544	1587-01-15	20:32	8 32	clock	moon		east	distance	45 40¾	deg		jupiter		center	Sext.			'Poſtea denuo ☾ a ♃ per Sext.'
+bookXI_moon_1587_pp141-165.md	544	1587-01-15	20:32	8 32	clock	moon		lower	alt	20 27	deg								
+bookXI_moon_1587_pp141-165.md	545	1587-01-15	20:33:50	8 33⅚	clock	moon		east	distance	45 42	deg		jupiter		center	Sext.			'Poſtea denuo ☾ a ♃ per Sext.'
+bookXI_moon_1587_pp141-165.md	545	1587-01-15	20:33:50	8 33⅚	clock	moon		lower	alt	20 40	deg								
+bookXI_moon_1587_pp141-165.md	546	1587-01-15	20:35:20	8 35⅓	clock	moon		east	distance	45 43	deg		jupiter		center	Sext.			'Poſtea denuo ☾ a ♃ per Sext.'
+bookXI_moon_1587_pp141-165.md	546	1587-01-15	20:35:20	8 35⅓	clock	moon		lower	alt	20 51	deg								
+bookXI_moon_1587_pp141-165.md	547	1587-01-15	20:37	8 37	clock	moon		east	distance	45 43½	deg		jupiter		center	Sext.			'Poſtea denuo ☾ a ♃ per Sext.'
+bookXI_moon_1587_pp141-165.md	547	1587-01-15	20:37	8 37	clock	moon		lower	alt	21 5	deg								
+bookXI_moon_1587_pp141-165.md	548	1587-01-15	20:40:30	8 40½	clock	moon		east	distance	36 53¾	deg		star	infer. caput ♊	center	Sext.			'Poſtea denuo ☾ a ♃ per Sext.'
+bookXI_moon_1587_pp141-165.md	548	1587-01-15	20:40:30	8 40½	clock	moon		lower	alt	21 33	deg								
+bookXI_moon_1587_pp141-165.md	549	1587-01-15	20:42:40	8 42⅔	clock	moon		east	distance	36 54¼	deg		star	infer. caput ♊	center	Sext.			'Poſtea denuo ☾ a ♃ per Sext.'
+bookXI_moon_1587_pp141-165.md	549	1587-01-15	20:42:40	8 42⅔	clock	moon		lower	alt	21 48	deg								
+bookXI_moon_1587_pp141-165.md	550	1587-01-15	20:44:15	8 44¼	clock	moon		east	distance	36 55¼	deg		star	infer. caput ♊	center	Sext.			'Poſtea denuo ☾ a ♃ per Sext.'
+bookXI_moon_1587_pp141-165.md	550	1587-01-15	20:44:15	8 44¼	clock	moon		lower	alt	22 1	deg								
+bookXI_moon_1587_pp141-165.md	551	1587-01-15	20:50:20	8 50⅓	clock	moon		east	distance	36 57½	deg		star	infer. caput ♊	center	Sext.			'Poſtea denuo ☾ a ♃ per Sext.'
+bookXI_moon_1587_pp141-165.md	551	1587-01-15	20:50:20	8 50⅓	clock	moon		lower	alt	22 46	deg								
+bookXI_moon_1587_pp141-165.md	552	1587-01-15	20:46	8 46	clock	moon		upper	decl	10 10¼	deg	N				Armill.			Bor. l.540
+bookXI_moon_1587_pp141-165.md	553	1587-01-15	20:48	8 48	clock	moon		lower	decl	9 38½	deg	N				Armill.			Bor. l.540
+bookXI_moon_1587_pp141-165.md	554	1587-01-15	20:48	8 48	clock	moon		center	diameter	0 31¾	deg					Armill.			
+bookXI_moon_1587_pp141-165.md	562	1587-01-15	21:08	9 8	clock	moon		upper	decl	10 7⅔	deg	N				Armill.			time on l.561; Bor. l.540
+bookXI_moon_1587_pp141-165.md	563	1587-01-15	21:08	9 8	clock	moon		lower	decl	9 34	deg	N				Armill.			Bor. l.540
+bookXI_moon_1587_pp141-165.md	565	1587-01-15	21:08	9 8	clock	moon		center	diameter	0 33⅔	deg					Armill.			
+bookXI_moon_1587_pp141-165.md	572	1587-01-15	21:12:30	9 12½	clock	moon		upper	decl	10 7½	deg	N				Armill.			Repetita; time on l.571; Bor. l.540
+bookXI_moon_1587_pp141-165.md	573	1587-01-15	21:12:30	9 12½	clock	moon		lower	decl	9 34	deg	N				Armill.			Bor. l.540
+bookXI_moon_1587_pp141-165.md	575	1587-01-15	21:12:30	9 12½	clock	moon		center	diameter	0 33½	deg					Armill.			
+bookXI_moon_1587_pp141-165.md	577	1587-01-15	21:12:30	9 12½	approx	moon		lower	alt	25 38½	deg								'Fuit tunc' = at the declination of l.571
+bookXI_moon_1587_pp141-165.md	581	1587-01-15	21:22	9 22	clock	moon		center	distance	4 40	deg		star	Regulum	center				printed 'bor. limb. ☾' (northern limb, nearest Regulus; difference in latitude only per l.585); point schema has no north
+bookXI_moon_1587_pp141-165.md	581	1587-01-15	21:22	9 22	clock	moon		lower	alt	26 45	deg								unlabeled column, taken as alt. infer. limbi continuing l.577
+bookXI_moon_1587_pp141-165.md	582	1587-01-15	21:24:45	9 24¾	clock	moon		center	distance	4 41	deg		star	Regulum	center				printed 'bor. limb. ☾' (northern limb, nearest Regulus; difference in latitude only per l.585); point schema has no north
+bookXI_moon_1587_pp141-165.md	582	1587-01-15	21:24:45	9 24¾	clock	moon		lower	alt	27 7	deg								unlabeled column, taken as alt. infer. limbi continuing l.577
+bookXI_moon_1587_pp141-165.md	583	1587-01-15	21:27	9 27	clock	moon		center	distance	4 40	deg		star	Regulum	center				printed 'bor. limb. ☾' (northern limb, nearest Regulus; difference in latitude only per l.585); point schema has no north
+bookXI_moon_1587_pp141-165.md	583	1587-01-15	21:27	9 27	clock	moon		lower	alt	27 25	deg								unlabeled column, taken as alt. infer. limbi continuing l.577
+bookXI_moon_1587_pp141-165.md	598	1587-01-16	02:46:40	2 46 40	clock	moon		upper	decl	9 17	deg	N				Armill.			time on l.597; Bor. printed
+bookXI_moon_1587_pp141-165.md	599	1587-01-16	02:46:40	2 46 40	clock	moon		lower	decl	8 43	deg	N				Armill.			Bor. l.598
+bookXI_moon_1587_pp141-165.md	600	1587-01-16	02:46:40	2 46 40	clock	moon		center	diameter	0 34	deg					Armill.			
+bookXI_moon_1587_pp141-165.md	604	1587-01-16	02:54:10	2 54 10	clock	star	Canis min.	center	hour_angle	62 5½	deg	W				Armill.			
+bookXI_moon_1587_pp141-165.md	604	1587-01-16	02:54:10	2 54 10	clock	moon		east	hour_angle	24 54¾	deg	W				Armill.			
+bookXI_moon_1587_pp141-165.md	604	1587-01-16	02:54:10	2 54 10	clock	moon		east	ra_diff	37 10¾	deg	E	star	Canis min.	center	Armill.			Diſt. æquat.; star farther west
+bookXI_moon_1587_pp141-165.md	605	1587-01-16	02:57:15	2 57 15	clock	star	Canis min.	center	hour_angle	62 50	deg	W				Armill.			
+bookXI_moon_1587_pp141-165.md	605	1587-01-16	02:57:15	2 57 15	clock	moon		east	hour_angle	25 36¼	deg	W				Armill.			
+bookXI_moon_1587_pp141-165.md	605	1587-01-16	02:57:15	2 57 15	clock	moon		east	ra_diff	37 13¾	deg	E	star	Canis min.	center	Armill.			Diſt. æquat.; star farther west
+bookXI_moon_1587_pp141-165.md	606	1587-01-16	02:59:00	2 59 0	clock	star	Canis min.	center	hour_angle	63 15¼	deg	W				Armill.			
+bookXI_moon_1587_pp141-165.md	606	1587-01-16	02:59:00	2 59 0	clock	moon		east	hour_angle	26 4¾	deg	W				Armill.			
+bookXI_moon_1587_pp141-165.md	606	1587-01-16	02:59:00	2 59 0	clock	moon		east	ra_diff	37 10½	deg	E	star	Canis min.	center	Armill.			Diſt. æquat.; star farther west
+bookXI_moon_1587_pp141-165.md	614	1587-01-16	03:01:40	3 1 40	clock	moon		east	distance	39 53	deg		star	infer. cap. ♊	center	Sextant. trigonicum			'Hæc non reſpondent motui ☾' l.624
+bookXI_moon_1587_pp141-165.md	615	1587-01-16	03:03:10	3 3 10	clock	moon		east	distance	39 53⅔	deg		star	infer. cap. ♊	center	Sextant. trigonicum			'Hæc non reſpondent motui ☾' l.624
+bookXI_moon_1587_pp141-165.md	616	1587-01-16	03:04:25	3 4 25	clock	moon		east	distance	39 53⅚	deg		star	infer. cap. ♊	center	Sextant. trigonicum			'Hæc non reſpondent motui ☾' l.624
+bookXI_moon_1587_pp141-165.md	617	1587-01-16	03:05:10	3 5 10	clock	moon		east	distance	39 54	deg		star	infer. cap. ♊	center	Sextant. trigonicum			'Hæc non reſpondent motui ☾' l.624
+bookXI_moon_1587_pp141-165.md	618	1587-01-16	03:06:20	3 6 20	clock	moon		east	distance	39 55	deg		star	infer. cap. ♊	center	Sextant. trigonicum			'Hæc non reſpondent motui ☾' l.624
+bookXI_moon_1587_pp141-165.md	619	1587-01-16	03:09:15	3 9 15	clock	moon		east	distance	52 5¾	deg		star	Spicam ♍	center	Sextant. trigonicum			'Hæc non reſpondent motui ☾' l.624
+bookXI_moon_1587_pp141-165.md	620	1587-01-16	03:10:15	3 10 15	clock	moon		east	distance	52 6	deg		star	Spicam ♍	center	Sextant. trigonicum			'Hæc non reſpondent motui ☾' l.624
+bookXI_moon_1587_pp141-165.md	621	1587-01-16	03:11:17	3 11 17	clock	moon		east	distance	52 6⅓	deg		star	Spicam ♍	center	Sextant. trigonicum			'Hæc non reſpondent motui ☾' l.624
+bookXI_moon_1587_pp141-165.md	622	1587-01-16	03:12:25	3 12 25	clock	moon		east	distance	52 7½	deg		star	Spicam ♍	center	Sextant. trigonicum			'Hæc non reſpondent motui ☾' l.624
+bookXI_moon_1587_pp141-165.md	628	1587-01-16	03:07		approx	moon		upper	alt	38	deg								'Circa medium tempus obſeruationis' of the sextant distances (3 1 40–3 12 25)
+bookXI_moon_1587_pp141-165.md	632	1587-01-16	03:11		approx	star	Spicæ	center	alt	23	deg								when the Spica distances were taken (3 9 15–3 12 25)
+bookXI_moon_1587_pp141-165.md	637	1587-01-16	03:18:30	3 18 30	clock	moon		upper	decl	9 9¾	deg	N				Armill.			time on l.636; B. printed
+bookXI_moon_1587_pp141-165.md	638	1587-01-16	03:18:30	3 18 30	clock	moon		lower	decl	8 37½	deg	N				Armill.			B. l.637
+bookXI_moon_1587_pp141-165.md	639	1587-01-16	03:18:30	3 18 30	clock	moon		center	diameter	0 32¼	deg					Armill.			
+bookXI_moon_1587_pp141-165.md	641	1587-01-16	03:28:45	3 28 45	clock	moon		upper	decl	9 9½	deg	N				Armill.			time on l.640; B. l.637
+bookXI_moon_1587_pp141-165.md	642	1587-01-16	03:28:45	3 28 45	clock	moon		lower	decl	8 35	deg	N				Armill.			B. l.637
+bookXI_moon_1587_pp141-165.md	644	1587-01-16	03:28:45	3 28 45	clock	moon		center	diameter	0 34½	deg					Armill.			
+bookXI_moon_1587_pp141-165.md	650	1587-01-16	03:34:55	3 34 55	clock	moon		east	hour_angle	34 47⅓	deg	W				Armill.			
+bookXI_moon_1587_pp141-165.md	650	1587-01-16	03:34:55	3 34 55	clock	star	Spica ♍	center	hour_angle	14 16	deg	E				Armill.			
+bookXI_moon_1587_pp141-165.md	650	1587-01-16	03:34:55	3 34 55	clock	moon		east	ra_diff	49 3⅓	deg	W	star	Spica ♍	center	Armill.			Diſt. æquat.; ☾ occ., Spica or.
+bookXI_moon_1587_pp141-165.md	650	1587-01-16	03:34:55	3 34 55	clock	moon		upper	alt	35⅔	deg								35⅔ = 35 40
+bookXI_moon_1587_pp141-165.md	651	1587-01-16	03:38:33	3 38 33	clock	moon		east	hour_angle	35 42¼	deg	W				Armill.			
+bookXI_moon_1587_pp141-165.md	651	1587-01-16	03:38:33	3 38 33	clock	star	Spica ♍	center	hour_angle	13 15	deg	E				Armill.			
+bookXI_moon_1587_pp141-165.md	651	1587-01-16	03:38:33	3 38 33	clock	moon		east	ra_diff	48 57¼	deg	W	star	Spica ♍	center	Armill.			Diſt. æquat.; ☾ occ., Spica or.
+bookXI_moon_1587_pp141-165.md	652	1587-01-16	03:40:10	3 40 10	clock	moon		east	hour_angle	36 4½	deg	W				Armill.			
+bookXI_moon_1587_pp141-165.md	652	1587-01-16	03:40:10	3 40 10	clock	star	Spica ♍	center	hour_angle	12 54½	deg	E				Armill.			
+bookXI_moon_1587_pp141-165.md	652	1587-01-16	03:40:10	3 40 10	clock	moon		east	ra_diff	48 59	deg	W	star	Spica ♍	center	Armill.			Diſt. æquat.; ☾ occ., Spica or.
+bookXI_moon_1587_pp141-165.md	653	1587-01-16	03:47:35	3 47 35	clock	moon		east	hour_angle	37 55¼	deg	W				Armill.			
+bookXI_moon_1587_pp141-165.md	653	1587-01-16	03:47:35	3 47 35	clock	star	Spica ♍	center	hour_angle	10 57¾	deg	E				Armill.			
+bookXI_moon_1587_pp141-165.md	653	1587-01-16	03:47:35	3 47 35	clock	moon		east	ra_diff	48 53	deg	W	star	Spica ♍	center	Armill.			Diſt. æquat.; ☾ occ., Spica or.
+bookXI_moon_1587_pp141-165.md	653	1587-01-16	03:47:35	3 47 35	clock	moon		upper	alt	34 35	deg								
+bookXI_moon_1587_pp141-165.md	654	1587-01-16	03:49:05	3 49 5	clock	moon		east	hour_angle	38 15¼	deg	W				Armill.			
+bookXI_moon_1587_pp141-165.md	654	1587-01-16	03:49:05	3 49 5	clock	star	Spica ♍	center	hour_angle	10 39¼	deg	E				Armill.			
+bookXI_moon_1587_pp141-165.md	654	1587-01-16	03:49:05	3 49 5	clock	moon		east	ra_diff	48 54½	deg	W	star	Spica ♍	center	Armill.			Diſt. æquat.; ☾ occ., Spica or.
+bookXI_moon_1587_pp141-165.md	654	1587-01-16	03:49:05	3 49 5	clock	moon		upper	alt	34 20	deg								
+bookXI_moon_1587_pp141-165.md	655	1587-01-16	03:50:45	3 50 45	clock	moon		east	hour_angle	38 43	deg	W				Armill.			
+bookXI_moon_1587_pp141-165.md	655	1587-01-16	03:50:45	3 50 45	clock	star	Spica ♍	center	hour_angle	10 9	deg	E				Armill.			
+bookXI_moon_1587_pp141-165.md	655	1587-01-16	03:50:45	3 50 45	clock	moon		east	ra_diff	48 52	deg	W	star	Spica ♍	center	Armill.			Diſt. æquat.; ☾ occ., Spica or.
+bookXI_moon_1587_pp141-165.md	655	1587-01-16	03:50:45	3 50 45	clock	moon		upper	alt	34 10	deg								
+bookXI_moon_1587_pp141-165.md	659	1587-01-16	03:53:25	3 53 25	clock	moon		upper	decl	9 4½	deg	N				Armill.			B. l.637
+bookXI_moon_1587_pp141-165.md	660	1587-01-16	03:53:25	3 53 25	clock	moon		lower	decl	8 31	deg	N				Armill.			B. l.637
+bookXI_moon_1587_pp141-165.md	661	1587-01-16	03:53:25	3 53 25	clock	moon		center	diameter	0 33½	deg					Armill.			
+bookXI_moon_1587_pp141-165.md	670	1587-01-24	06:38:30	6ᴴ38½ᴹA. M.	clock	moon		upper	decl	18 59	deg	S				Armill.			ſup. cornu; time on l.669; Mer. printed
+bookXI_moon_1587_pp141-165.md	671	1587-01-24	06:38:30	6ᴴ38½ᴹA. M.	clock	moon		lower	decl	19 29½	deg	S				Armill.			Mer. l.670
+bookXI_moon_1587_pp141-165.md	673	1587-01-24	06:38:30	6ᴴ38½ᴹA. M.	clock	moon		lower	alt	12 30	deg								Alt. inf. cornu
+bookXI_moon_1587_pp141-165.md	679	1587-01-24	06:45	6 45	clock	moon		east	ra_diff	64 50	deg		star	Spicam	center	Arm. æquat.			'Obſeruabatur vbique orientalis limbus ☾' l.675; E/W not printed
+bookXI_moon_1587_pp141-165.md	679	1587-01-24	06:45	6 45	clock	moon		lower	alt	12 35	deg								
+bookXI_moon_1587_pp141-165.md	679	1587-01-24	06:45	6 45	clock	star	Spicæ	center	hour_angle	43 27	deg	W				Armill.			W from 'verſus occ.' l.682
+bookXI_moon_1587_pp141-165.md	680	1587-01-24	06:52:45	6 52¾	clock	moon		east	ra_diff	64 52	deg		star	Spicam	center	Arm. æquat.			'Obſeruabatur vbique orientalis limbus ☾' l.675; E/W not printed
+bookXI_moon_1587_pp141-165.md	680	1587-01-24	06:52:45	6 52¾	clock	moon		lower	alt	12 50	deg								
+bookXI_moon_1587_pp141-165.md	680	1587-01-24	06:52:45	6 52¾	clock	star	Spicæ	center	hour_angle	45 25	deg	W				Armill.			W from 'verſus occ.' l.682
+bookXI_moon_1587_pp141-165.md	689	1587-01-24	06:59	6 59	clock	moon		lower	decl	19 29	deg	S				Armill.			Mer. l.670
+bookXI_moon_1587_pp141-165.md	690	1587-01-24	07:00	7 0	clock	moon		upper	decl	18 57½	deg	S				Armill.			Mer. l.670
+bookXI_moon_1587_pp141-165.md	690	1587-01-24	07:00	7 0	clock	moon		lower	alt	13 10	deg								Altit. infer. Limbi ☾ column
+bookXI_moon_1587_pp141-165.md	698	1587-02-05	18:28:10	6 28 10	clock	moon		west	transit_time	6 28 10	time								occid. limbus ☾ per Merid.; clock not corrected for many days (l.737)
+bookXI_moon_1587_pp141-165.md	700	1587-02-05	18:28:10	6 28 10	clock	moon		upper	alt_merid	49 22½	deg								ſup. cornu at west-limb transit
+bookXI_moon_1587_pp141-165.md	701	1587-02-05	18:28:10	6 28 10	clock	moon		lower	alt_merid	48 50	deg								Inferius cornu
+bookXI_moon_1587_pp141-165.md	702	1587-02-05	18:28:10	6 28 10	clock	moon		center	diameter	0 32½	deg								
+bookXI_moon_1587_pp141-165.md	704	1587-02-05	18:32:30	6 32½	clock	moon		upper	decl	15 20	deg	N				Armill.			cornu; time on l.703; B. l.728
+bookXI_moon_1587_pp141-165.md	705	1587-02-05	18:32:30	6 32½	clock	moon		lower	decl	14 47	deg	N				Armill.			cornu; B. l.728
+bookXI_moon_1587_pp141-165.md	706	1587-02-05	18:32:30	6 32½	clock	moon		center	diameter	0 33	deg					Armill.			
+bookXI_moon_1587_pp141-165.md	712	1587-02-05	18:45	6 45	clock	moon		west	hour_angle	4 25	deg	W				Armill.			
+bookXI_moon_1587_pp141-165.md	712	1587-02-05	18:45	6 45	clock	star	Aldebor.	center	hour_angle	4 7½	deg	E				Armill.			
+bookXI_moon_1587_pp141-165.md	712	1587-02-05	18:45	6 45	clock	moon		west	ra_diff	8 32½	deg	W	star	Aldebor.	center	Armill.			Diſt. æquat.; ☾ occ., Aldebor. or.
+bookXI_moon_1587_pp141-165.md	712	1587-02-05	18:45	6 45	clock	moon		upper	alt	49 20	deg								Altit. ſuper. cornu
+bookXI_moon_1587_pp141-165.md	714	1587-02-05	18:46	6 46	clock	moon		west	hour_angle	4 52	deg	W				Armill.			
+bookXI_moon_1587_pp141-165.md	714	1587-02-05	18:46	6 46	clock	star	Aldebor.	center	hour_angle	3 39½	deg	E				Armill.			
+bookXI_moon_1587_pp141-165.md	714	1587-02-05	18:46	6 46	clock	moon		west	ra_diff	8 31½	deg	W	star	Aldebor.	center	Armill.			Diſt. æquat.; ☾ occ., Aldebor. or.
+bookXI_moon_1587_pp141-165.md	714	1587-02-05	18:46	6 46	clock	moon		upper	alt	49 15	deg								Altit. ſuper. cornu
+bookXI_moon_1587_pp141-165.md	716	1587-02-05	18:51:40	6 51⅔	clock	moon		west	hour_angle	5 59½	deg	W				Armill.		melior priore	
+bookXI_moon_1587_pp141-165.md	716	1587-02-05	18:51:40	6 51⅔	clock	star	Aldebor.	center	hour_angle	2 30½	deg	E				Armill.		melior priore	
+bookXI_moon_1587_pp141-165.md	716	1587-02-05	18:51:40	6 51⅔	clock	moon		west	ra_diff	8 30	deg	W	star	Aldebor.	center	Armill.		melior priore	Diſt. æquat.; ☾ occ., Aldebor. or.
+bookXI_moon_1587_pp141-165.md	716	1587-02-05	18:51:40	6 51⅔	clock	moon		upper	alt	49 0	deg								Altit. ſuper. cornu
+bookXI_moon_1587_pp141-165.md	718	1587-02-05	18:53:15	6 53¼	clock	moon		west	hour_angle	6 22⅓	deg	W				Armill.			
+bookXI_moon_1587_pp141-165.md	718	1587-02-05	18:53:15	6 53¼	clock	star	Aldebor.	center	hour_angle	2 5	deg	E				Armill.			
+bookXI_moon_1587_pp141-165.md	718	1587-02-05	18:53:15	6 53¼	clock	moon		west	ra_diff	8 27⅓	deg	W	star	Aldebor.	center	Armill.			Diſt. æquat.; ☾ occ., Aldebor. or.
+bookXI_moon_1587_pp141-165.md	718	1587-02-05	18:53:15	6 53¼	clock	moon		upper	alt	48⅚	deg								Altit. ſuper. cornu (48⅚ = 48 50)
+bookXI_moon_1587_pp141-165.md	728	1587-02-05	18:56:30	6ᴴ56½'	clock	moon		upper	decl	15 20	deg	N				Armill.			time on l.727; B. printed
+bookXI_moon_1587_pp141-165.md	729	1587-02-05	18:56:30	6ᴴ56½'	clock	moon		lower	decl	14 48	deg	N				Armill.			B. l.728
+bookXI_moon_1587_pp141-165.md	730	1587-02-05	18:56:30	6ᴴ56½'	clock	moon		center	diameter	0 32	deg					Armill.			
+bookXI_moon_1587_pp141-165.md	731	1587-02-05	19:02:20	7 2⅓	clock	star	Aldeb.	center	transit_time	7 2⅓	time								Tranſiuit Aldeb. per Merid.; clock not corrected for many days (l.737)
+bookXI_moon_1587_pp141-165.md	733	1587-02-05	19:02:20	7 2⅓	clock	star	Luc. ♈	center	hour_angle	37 9½	deg	W				Armill.			at the Aldebaran transit
+bookXI_moon_1587_pp141-165.md	735	1587-02-05	19:02:20	7 2⅓	clock	star	Aldeb.	center	alt_merid	49 42	deg								
+bookXI_moon_1587_pp141-165.md	832	1587-03-02	20:32	H. 8 M. 32 P. M.	clock	moon		upper	distance	32 M.	min		saturn		center	Radium			ſuperius cornu to ♄
+bookXI_moon_1587_pp141-165.md	832	1587-03-02	20:32	H. 8 M. 32 P. M.	clock	moon		lower	alt	5 Gr. 40 M.	deg								
+bookXI_moon_1587_pp141-165.md	837	1587-03-02	21:02	9 2	clock	moon		upper	distance	0 31	deg		saturn		center	Rad.			'Eadem diſt.' = ſuperius cornu to ♄; time on l.836
+bookXI_moon_1587_pp141-165.md	837	1587-03-02	21:02	9 2	clock	moon		lower	alt	3 0	deg								time on l.836
+bookXI_moon_1587_pp141-165.md	838	1587-03-02	21:05:30	9 5½	clock	moon		upper	distance	0 28	deg		saturn		center	Rad.			ſuperius cornu to ♄
+bookXI_moon_1587_pp141-165.md	838	1587-03-02	21:05:30	9 5½	clock	moon		lower	alt	2 15	deg								
+bookXI_moon_1587_pp141-165.md	846	1587-03-03	17:56	5ᴴ56ᴹ	clock	moon		upper	decl	11 52	deg	N				Armill.			ſuper. cornu; B. printed
+bookXI_moon_1587_pp141-165.md	847	1587-03-03	17:57	5 57	clock	moon		lower	decl	11 27½	deg	N				Armill.			B. l.846
+bookXI_moon_1587_pp141-165.md	848	1587-03-03	17:57	5 57	clock	moon		center	diameter	0 24½	deg					Armill.			
+bookXI_moon_1587_pp141-165.md	849	1587-03-03	17:58:30	5 58½	clock	moon		upper	decl	11 54	deg	N				Armill.			Repetita; B. l.846
+bookXI_moon_1587_pp141-165.md	850	1587-03-03	17:59	5 59	clock	moon		lower	decl	11 26½	deg	N				Armill.			B. l.846
+bookXI_moon_1587_pp141-165.md	851	1587-03-03	17:59	5 59	clock	moon		center	diameter	0 28	deg					Armill.			
+bookXI_moon_1587_pp141-165.md	858	1587-03-03	18:08:14	6 8 14	clock	moon		west	azimuth	57 18	deg	W							azimuth counted from meridian toward west (l.854); 'ſubito capta', quadrant support iron partly in the way (l.861)
+bookXI_moon_1587_pp141-165.md	859	1587-03-03	18:08:14	6 8 14	clock	moon		lower	alt	33 26	deg								'ſubito capta', quadrant support iron partly in the way (l.861)
+bookXI_moon_1587_pp141-165.md	867	1587-03-03	18:13:03	6ᴴ13' 3"	clock	moon		west	azimuth	58 30	deg	W							azimuth counted from meridian toward west (l.854)
+bookXI_moon_1587_pp141-165.md	867	1587-03-03	18:13:03	6ᴴ13' 3"	clock	moon		lower	alt	32 52¾	deg								
+bookXI_moon_1587_pp141-165.md	868	1587-03-03	18:15:04	6 15 4	clock	moon		west	azimuth	59 0	deg	W							azimuth counted from meridian toward west (l.854)
+bookXI_moon_1587_pp141-165.md	868	1587-03-03	18:15:04	6 15 4	clock	moon		lower	alt	32 39¾	deg								
+bookXI_moon_1587_pp141-165.md	869	1587-03-03	18:17:00	6 17 0	clock	moon		west	azimuth	59 30	deg	W							azimuth counted from meridian toward west (l.854)
+bookXI_moon_1587_pp141-165.md	869	1587-03-03	18:17:00	6 17 0	clock	moon		lower	alt	32 20	deg								
+bookXI_moon_1587_pp141-165.md	879	1587-03-03	18:23:00	6 23 0	clock	moon		west	azimuth	61 0	deg	W							azimuth counted from meridian toward west (l.854)
+bookXI_moon_1587_pp141-165.md	879	1587-03-03	18:23:00	6 23 0	clock	moon		lower	alt	31 42⅔	deg								
+bookXI_moon_1587_pp141-165.md	880	1587-03-03	18:25:15	6 25 15	clock	moon		west	azimuth	61 30	deg	W							azimuth counted from meridian toward west (l.854)
+bookXI_moon_1587_pp141-165.md	880	1587-03-03	18:25:15	6 25 15	clock	moon		lower	alt	31 26	deg								
+bookXI_moon_1587_pp141-165.md	881	1587-03-03	18:27:13	6 27 13	clock	moon		west	azimuth	62 0	deg	W							azimuth counted from meridian toward west (l.854)
+bookXI_moon_1587_pp141-165.md	881	1587-03-03	18:27:13	6 27 13	clock	moon		lower	alt	31 12	deg								
+bookXI_moon_1587_pp141-165.md	882	1587-03-03	18:29:10	6 29 10	clock	moon		west	azimuth	62 30	deg	W							azimuth counted from meridian toward west (l.854)
+bookXI_moon_1587_pp141-165.md	882	1587-03-03	18:29:10	6 29 10	clock	moon		lower	alt	30 58½	deg								
+bookXI_moon_1587_pp141-165.md	873	1587-03-03	18:18:27	6 18 27	clock	moon		upper	decl	11 57	deg	N				Armill.			B. l.874
+bookXI_moon_1587_pp141-165.md	874	1587-03-03	18:19:07	6 19 7	clock	moon		lower	decl	11 28¼	deg	N				Armill.			B. printed
+bookXI_moon_1587_pp141-165.md	875	1587-03-03	18:19:07	6 19 7	clock	moon		center	diameter	0 28¾	deg					Armill.			
+bookXI_moon_1587_pp141-165.md	887	1587-03-03	18:30:35	6 30 35	clock	moon		upper	decl	11 58½	deg	N				Armill.			time on l.886; B. l.874
+bookXI_moon_1587_pp141-165.md	888	1587-03-03	18:31:00	6 31 0	clock	moon		lower	decl	11 28½	deg	N				Armill.			B. l.874
+bookXI_moon_1587_pp141-165.md	889	1587-03-03	18:33:34	6 33 34	clock	moon		upper	decl	11 57¾	deg	N				Armill.			Repet.; B. l.874

@@ -1,0 +1,21 @@
+[workspace]
+name = "tycho-earth-sun-distance"
+version = "0.1.0"
+description = "Earth-Sun distance from Tycho Brahe's observation notebooks and star catalogue alone (Method A: Moon-star sextant distances)"
+authors = ["Ondřej Čertík <ondrej@certik.us>"]
+channels = ["conda-forge"]
+platforms = ["osx-arm64", "linux-64"]
+
+[dependencies]
+python = ">=3.12,<3.14"
+gfortran = ">=14"
+
+[tasks]
+export = { cmd = "python src/export_obs.py --out build/obs.dat", description = "Export Sun and Moon readings from data/observations + tycho-notebooks + Tycho's star catalogue" }
+audit = { cmd = "python src/audit_markdown.py build/obs.dat build/audit_flags.tsv --clocks", depends-on = ["export"], description = "Verify every exported reading against its cited line in tycho-notebooks" }
+build = { cmd = "mkdir -p build && gfortran -O3 -march=native -ffp-contract=off -fopenmp -ffree-line-length-none -J build -o build/tycho_fit src/fortran/constants_mod.f90 src/fortran/tycho_fit.f90", description = "Compile the standalone Method A Fortran orbit fitter" }
+build-macos = { cmd = "mkdir -p build && gfortran -O3 -march=native -ffp-contract=off -fopenmp -ffree-line-length-none -Wl,-stack_size,0x20000000 -J build -o build/tycho_fit src/fortran/constants_mod.f90 src/fortran/tycho_fit.f90", description = "Compile on macOS with increased stack size" }
+selftest = { cmd = "build/tycho_fit selftest", depends-on = ["build"], description = "Run internal physics and geometry self-tests" }
+fit-nojack = { cmd = "cd build && OMP_NUM_THREADS=4 OMP_STACKSIZE=64M TYCHO_JACK=0 ./tycho_fit obs.dat 2301976.5 | tee fit_nojack.log", depends-on = ["export", "selftest"], description = "Run Method A from scratch + chi^2 profile (skips 22-year jackknife, ~5-10 min)" }
+fit = { cmd = "cd build && OMP_NUM_THREADS=4 OMP_STACKSIZE=64M ./tycho_fit obs.dat 2301976.5 | tee fit.log", depends-on = ["export", "selftest"], description = "Run full Method A from scratch + chi^2 profile + 22-year jackknife (~2-3 hours)" }
+verify = { cmd = "python results/verify.py", description = "Verify exported data, audit, Fortran self-test, and absence of modern data" }

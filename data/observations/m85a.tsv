@@ -1,0 +1,916 @@
+file	line	date	time	time_raw	time_kind	body	name	point	quantity	value_raw	unit	dir	ref_body	ref_name	ref_point	instrument	pinnule	remark	note
+bookX_moon_1585_pp363-377.md	19	1585-01-02	20:14	H. 8 M. 14	corr	moon		west	distance	39 48	deg		star	meridionale caput ♊	center	Sextans Trigonicus			time status ambiguous ('Omnia hæc tempora obseruationis ☾ per stellas fixas sunt verificata', l.59: the printed times were checked or reduced by the stars, the source does not say which): kept as corr, withheld pending review; alternative raw clock
+bookX_moon_1585_pp363-377.md	20	1585-01-02	20:18	18	corr	moon		west	distance	39 46	deg		star	meridionale caput ♊	center	Sextans Trigonicus			time status ambiguous ('Omnia hæc tempora obseruationis ☾ per stellas fixas sunt verificata', l.59: the printed times were checked or reduced by the stars, the source does not say which): kept as corr, withheld pending review; alternative raw clock
+bookX_moon_1585_pp363-377.md	21	1585-01-02	20:19	19	corr	moon		west	distance	39 43	deg		star	meridionale caput ♊	center	Sextans Trigonicus			time status ambiguous ('Omnia hæc tempora obseruationis ☾ per stellas fixas sunt verificata', l.59: the printed times were checked or reduced by the stars, the source does not say which): kept as corr, withheld pending review; alternative raw clock
+bookX_moon_1585_pp363-377.md	22	1585-01-02	20:21	21	corr	moon		west	distance	39 42	deg		star	meridionale caput ♊	center	Sextans Trigonicus			time status ambiguous ('Omnia hæc tempora obseruationis ☾ per stellas fixas sunt verificata', l.59: the printed times were checked or reduced by the stars, the source does not say which): kept as corr, withheld pending review; alternative raw clock
+bookX_moon_1585_pp363-377.md	23	1585-01-02	20:23	23	corr	moon		west	distance	39 41	deg		star	meridionale caput ♊	center	Sextans Trigonicus			time status ambiguous ('Omnia hæc tempora obseruationis ☾ per stellas fixas sunt verificata', l.59: the printed times were checked or reduced by the stars, the source does not say which): kept as corr, withheld pending review; alternative raw clock
+bookX_moon_1585_pp363-377.md	24	1585-01-02	20:25	25	corr	moon		west	distance	39 40	deg		star	meridionale caput ♊	center	Sextans Trigonicus			time status ambiguous ('Omnia hæc tempora obseruationis ☾ per stellas fixas sunt verificata', l.59: the printed times were checked or reduced by the stars, the source does not say which): kept as corr, withheld pending review; alternative raw clock
+bookX_moon_1585_pp363-377.md	25	1585-01-02	20:27	27	corr	moon		west	distance	39 38½	deg		star	meridionale caput ♊	center	Sextans Trigonicus			time status ambiguous ('Omnia hæc tempora obseruationis ☾ per stellas fixas sunt verificata', l.59: the printed times were checked or reduced by the stars, the source does not say which): kept as corr, withheld pending review; alternative raw clock
+bookX_moon_1585_pp363-377.md	26	1585-01-02	20:29	29	corr	moon		west	distance	39 38	deg		star	meridionale caput ♊	center	Sextans Trigonicus			time status ambiguous ('Omnia hæc tempora obseruationis ☾ per stellas fixas sunt verificata', l.59: the printed times were checked or reduced by the stars, the source does not say which): kept as corr, withheld pending review; alternative raw clock
+bookX_moon_1585_pp363-377.md	27	1585-01-02	20:30	30	corr	moon		west	distance	39 37½	deg		star	meridionale caput ♊	center	Sextans Trigonicus			time status ambiguous ('Omnia hæc tempora obseruationis ☾ per stellas fixas sunt verificata', l.59: the printed times were checked or reduced by the stars, the source does not say which): kept as corr, withheld pending review; alternative raw clock
+bookX_moon_1585_pp363-377.md	28	1585-01-02	20:32	32	corr	moon		west	distance	39 37	deg		star	meridionale caput ♊	center	Sextans Trigonicus			time status ambiguous ('Omnia hæc tempora obseruationis ☾ per stellas fixas sunt verificata', l.59: the printed times were checked or reduced by the stars, the source does not say which): kept as corr, withheld pending review; alternative raw clock
+bookX_moon_1585_pp363-377.md	29	1585-01-02	20:34:30	34½	corr	moon		west	distance	39 36½	deg		star	meridionale caput ♊	center	Sextans Trigonicus			time status ambiguous ('Omnia hæc tempora obseruationis ☾ per stellas fixas sunt verificata', l.59: the printed times were checked or reduced by the stars, the source does not say which): kept as corr, withheld pending review; alternative raw clock
+bookX_moon_1585_pp363-377.md	31	1585-01-02	20:16	H. 8 M. 16	corr	star	lucidum caput ♈	center	hour_angle	32 36	deg	W				Armillæ Boreales			time status ambiguous ('Omnia hæc tempora obseruationis ☾ per stellas fixas sunt verificata', l.59: the printed times were checked or reduced by the stars, the source does not say which): kept as corr, withheld pending review; alternative raw clock
+bookX_moon_1585_pp363-377.md	33	1585-01-02	20:16	H. 8 M. 16	corr	moon		west	hour_angle	8 35	deg	E				Armillæ Boreales			time status ambiguous ('Omnia hæc tempora obseruationis ☾ per stellas fixas sunt verificata', l.59: the printed times were checked or reduced by the stars, the source does not say which): kept as corr, withheld pending review; alternative raw clock; time of l.31 (the pair 'Has duas obseruationes', l.39)
+bookX_moon_1585_pp363-377.md	35	1585-01-02	20:22	H. 8 M. 22	corr	star	Luc. cap. ♈	center	hour_angle	33 57½	deg					Armillæ Boreales			time status ambiguous ('Omnia hæc tempora obseruationis ☾ per stellas fixas sunt verificata', l.59: the printed times were checked or reduced by the stars, the source does not say which): kept as corr, withheld pending review; alternative raw clock; dir not printed on this line (W on l.31)
+bookX_moon_1585_pp363-377.md	37	1585-01-02	20:22	H. 8 M. 22	corr	moon		west	hour_angle	7 16	deg					Armillæ Boreales			time status ambiguous ('Omnia hæc tempora obseruationis ☾ per stellas fixas sunt verificata', l.59: the printed times were checked or reduced by the stars, the source does not say which): kept as corr, withheld pending review; alternative raw clock; time of l.35; dir not printed (E on l.33)
+bookX_moon_1585_pp363-377.md	43	1585-01-02	20:34	H. 8 M. 34	corr	star	Canis Minor	center	hour_angle	46°20′	deg	E				Armillæ Australes			[given time: 'resp.' time printed from the star's hour angle]
+bookX_moon_1585_pp363-377.md	43	1585-01-02	20:34	H. 8 M. 34	corr	moon		upper	decl	20 5	deg					Armillæ Australes			[given time: 'resp.' time printed from the star's hour angle]
+bookX_moon_1585_pp363-377.md	45	1585-01-02	20:46	H. 8 M. 46	corr	star	Canis Minor	center	hour_angle	43 20	deg	E				Armillæ Australes			[given time: 'resp.' time printed from the star's hour angle]
+bookX_moon_1585_pp363-377.md	45	1585-01-02	20:46	H. 8 M. 46	corr	moon		upper	decl	20 7	deg	N				Armillæ Australes			[given time: 'resp.' time printed from the star's hour angle]
+bookX_moon_1585_pp363-377.md	49	1585-01-02				star	Canis Minor	center	hour_angle	42°	deg	E						quasi	at the Moon's transit by its west limb ('Unde prouenit H. 8.51½': a time derived from this hour angle, not a clock reading)
+bookX_moon_1585_pp363-377.md	49	1585-01-02				moon		upper	alt_merid	54 13	deg					Q. Tichon.			meridian; time only as derived from the star ('Unde prouenit H. 8.51½')
+bookX_moon_1585_pp363-377.md	51	1585-01-02				moon		lower	alt_merid	53 40½	deg					Q. Tichon.			
+bookX_moon_1585_pp363-377.md	63	1585-01-07				star	Spica ♍	center	hour_angle	20 51	deg								at the Moon's transit by its west limb; dir not printed
+bookX_moon_1585_pp363-377.md	63	1585-01-07				moon		upper	alt_merid	41 3½	deg					Q. Tichon.			
+bookX_moon_1585_pp363-377.md	65	1585-01-07				moon		lower	alt_merid	40 31	deg					Q. Tichon.			
+bookX_moon_1585_pp363-377.md	73	1585-01-07				star	Canis minor	center	hour_angle	68°0′	deg	W				Armillæ Boreales			'versus occasum' (l.69)
+bookX_moon_1585_pp363-377.md	73	1585-01-07				moon		east	hour_angle	27°44′	deg	W				Armillæ Boreales			'versus occasum' (l.69); untimed
+bookX_moon_1585_pp363-377.md	74	1585-01-07				star	Canis minor	center	hour_angle	69 30	deg	W				Armillæ Boreales			'versus occasum' (l.69)
+bookX_moon_1585_pp363-377.md	74	1585-01-07				moon		east	hour_angle	29 11	deg	W				Armillæ Boreales			'versus occasum' (l.69); untimed
+bookX_moon_1585_pp363-377.md	75	1585-01-07				star	Canis minor	center	hour_angle	73 30	deg	W				Armillæ Boreales			'versus occasum' (l.69)
+bookX_moon_1585_pp363-377.md	75	1585-01-07				moon		east	hour_angle	33 2	deg	W				Armillæ Boreales			'versus occasum' (l.69); untimed
+bookX_moon_1585_pp363-377.md	76	1585-01-07				star	Canis minor	center	hour_angle	73 44	deg	W				Armillæ Boreales			'versus occasum' (l.69)
+bookX_moon_1585_pp363-377.md	76	1585-01-07				moon		east	hour_angle	33 15	deg	W				Armillæ Boreales			'versus occasum' (l.69); untimed
+bookX_moon_1585_pp363-377.md	77	1585-01-07				star	Canis minor	center	hour_angle	74 1	deg	W				Armillæ Boreales			'versus occasum' (l.69)
+bookX_moon_1585_pp363-377.md	77	1585-01-07				moon		east	hour_angle	33 30	deg	W				Armillæ Boreales			'versus occasum' (l.69); untimed
+bookX_moon_1585_pp363-377.md	83	1585-01-07				star	Inferius caput ♊	center	hour_angle	4ᴴ33′	time								hour angle printed in hours and minutes of time (unit time, read at 15° per hour by the reviewed reader)
+bookX_moon_1585_pp363-377.md	83	1585-01-07				moon		east	distance	48 26	deg		star	Spica ♍	center	Sextans Trigonicus			untimed (only the star's hour angle printed)
+bookX_moon_1585_pp363-377.md	84	1585-01-07				star	Inferius caput ♊	center	hour_angle	4 44	time								hour angle printed in hours and minutes of time (unit time, read at 15° per hour by the reviewed reader); hours carried from l.83 (4ᴴ)
+bookX_moon_1585_pp363-377.md	84	1585-01-07				moon		east	distance	48 21	deg		star	Spica ♍	center	Sextans Trigonicus			untimed (only the star's hour angle printed)
+bookX_moon_1585_pp363-377.md	85	1585-01-07				star	Inferius caput ♊	center	hour_angle	4 45	time								hour angle printed in hours and minutes of time (unit time, read at 15° per hour by the reviewed reader); hours carried from l.83 (4ᴴ)
+bookX_moon_1585_pp363-377.md	85	1585-01-07				moon		east	distance	48 20½	deg		star	Spica ♍	center	Sextans Trigonicus			untimed (only the star's hour angle printed)
+bookX_moon_1585_pp363-377.md	86	1585-01-07				star	Inferius caput ♊	center	hour_angle	4 47	time								hour angle printed in hours and minutes of time (unit time, read at 15° per hour by the reviewed reader); hours carried from l.83 (4ᴴ)
+bookX_moon_1585_pp363-377.md	86	1585-01-07				moon		east	distance	48 20	deg		star	Spica ♍	center	Sextans Trigonicus			untimed (only the star's hour angle printed)
+bookX_moon_1585_pp363-377.md	88	1585-01-07				moon		lower	decl	5°58′	deg					Arm. Aust.			untimed
+bookX_moon_1585_pp363-377.md	92	1585-01-07				star	Spica ♍	center	hour_angle	4 50									[unsupported: unit of the hour angle not printed (hours or degrees)]; not for clock; column 'Spica ♍ a meridie' carries no unit marker
+bookX_moon_1585_pp363-377.md	92	1585-01-07				moon		east	distance	44 0	deg		star	mer. cap. ♊	center				untimed (only the star's hour angle printed)
+bookX_moon_1585_pp363-377.md	93	1585-01-07				star	Spica ♍	center	hour_angle	4 51½									[unsupported: unit of the hour angle not printed (hours or degrees)]; not for clock; column 'Spica ♍ a meridie' carries no unit marker
+bookX_moon_1585_pp363-377.md	93	1585-01-07				moon		east	distance	44 0½	deg		star	mer. cap. ♊	center				untimed (only the star's hour angle printed)
+bookX_moon_1585_pp363-377.md	94	1585-01-07				star	Spica ♍	center	hour_angle	4 53									[unsupported: unit of the hour angle not printed (hours or degrees)]; not for clock; column 'Spica ♍ a meridie' carries no unit marker
+bookX_moon_1585_pp363-377.md	94	1585-01-07				moon		east	distance	44 1⅓	deg		star	mer. cap. ♊	center				untimed (only the star's hour angle printed)
+bookX_moon_1585_pp363-377.md	104	1585-01-09	04:38	4ᴴ38′	corr	star	Merid. caput ♊	center	hour_angle	5ᴴ23ᴹ	time	W							hour angle printed in hours and minutes of time (unit time, read at 15° per hour by the reviewed reader); [given time: 'Resp. tempus' collected from the star's hour angle (l.110)]
+bookX_moon_1585_pp363-377.md	104	1585-01-09	04:38	4ᴴ38′	corr	moon		east	distance	33°11¾′	deg		star	Spica ♍	center				[given time: 'Resp. tempus' collected from the star's hour angle (l.110)]
+bookX_moon_1585_pp363-377.md	105	1585-01-09	04:39	4 39	corr	star	Merid. caput ♊	center	hour_angle	24	time	W							hour angle printed in hours and minutes of time (unit time, read at 15° per hour by the reviewed reader); [given time: 'Resp. tempus' collected from the star's hour angle (l.110)]; hours carried from l.104 (5ᴴ); hour printed once in the column: '5ᴴ23ᴹ' on l.104 under the heading 'Merid. caput ♊ a mer.' (l.102); full 5 24
+bookX_moon_1585_pp363-377.md	105	1585-01-09	04:39	4 39	corr	moon		east	distance	33 11½	deg		star	Spica ♍	center				[given time: 'Resp. tempus' collected from the star's hour angle (l.110)]
+bookX_moon_1585_pp363-377.md	106	1585-01-09	04:41	4 41	corr	star	Merid. caput ♊	center	hour_angle	26	time	W							hour angle printed in hours and minutes of time (unit time, read at 15° per hour by the reviewed reader); [given time: 'Resp. tempus' collected from the star's hour angle (l.110)]; hours carried from l.104 (5ᴴ); hour printed once in the column: '5ᴴ23ᴹ' on l.104 under the heading 'Merid. caput ♊ a mer.' (l.102); full 5 26
+bookX_moon_1585_pp363-377.md	106	1585-01-09	04:41	4 41	corr	moon		east	distance	33 11	deg		star	Spica ♍	center				[given time: 'Resp. tempus' collected from the star's hour angle (l.110)]
+bookX_moon_1585_pp363-377.md	107	1585-01-09	04:44	4 44	corr	star	Merid. caput ♊	center	hour_angle	29	time	W							hour angle printed in hours and minutes of time (unit time, read at 15° per hour by the reviewed reader); [given time: 'Resp. tempus' collected from the star's hour angle (l.110)]; hours carried from l.104 (5ᴴ); hour printed once in the column: '5ᴴ23ᴹ' on l.104 under the heading 'Merid. caput ♊ a mer.' (l.102); full 5 29
+bookX_moon_1585_pp363-377.md	107	1585-01-09	04:44	4 44	corr	moon		east	distance	33 9	deg		star	Spica ♍	center				[given time: 'Resp. tempus' collected from the star's hour angle (l.110)]
+bookX_moon_1585_pp363-377.md	108	1585-01-09	04:47	4 47	corr	star	Merid. caput ♊	center	hour_angle	32	time	W							hour angle printed in hours and minutes of time (unit time, read at 15° per hour by the reviewed reader); [given time: 'Resp. tempus' collected from the star's hour angle (l.110)]; hours carried from l.104 (5ᴴ); hour printed once in the column: '5ᴴ23ᴹ' on l.104 under the heading 'Merid. caput ♊ a mer.' (l.102); full 5 32
+bookX_moon_1585_pp363-377.md	108	1585-01-09	04:47	4 47	corr	moon		east	distance	33 7	deg		star	Spica ♍	center				[given time: 'Resp. tempus' collected from the star's hour angle (l.110)]
+bookX_moon_1585_pp363-377.md	116	1585-01-09	05:02	5ᴴ2ᴹ	corr	star	Merid. cap. ♊	center	hour_angle	5ᴴ47ᴹ	time	W							hour angle printed in hours and minutes of time (unit time, read at 15° per hour by the reviewed reader); [given time: 'Resp. tempus' collected from the star's hour angle (l.110)]
+bookX_moon_1585_pp363-377.md	116	1585-01-09	05:02	5ᴴ2ᴹ	corr	moon		east	azimuth	38°20′	deg					Q. minor			[given time: 'Resp. tempus' collected from the star's hour angle (l.110)]; dir not printed
+bookX_moon_1585_pp363-377.md	116	1585-01-09	05:02	5ᴴ2ᴹ	corr	moon		upper	alt	29°3′	deg					Q. minor			[given time: 'Resp. tempus' collected from the star's hour angle (l.110)]
+bookX_moon_1585_pp363-377.md	117	1585-01-09	05:08	8	corr	star	Merid. cap. ♊	center	hour_angle	53	time	W							hour angle printed in hours and minutes of time (unit time, read at 15° per hour by the reviewed reader); [given time: 'Resp. tempus' collected from the star's hour angle (l.110)]; hours carried from l.116; hour printed once in the column: '5ᴴ47ᴹ' on l.116 under the heading 'Merid. cap. ♊ a mer.' (l.114); full 5 53
+bookX_moon_1585_pp363-377.md	117	1585-01-09	05:08	8	corr	moon		east	azimuth	39 20	deg					Q. minor			[given time: 'Resp. tempus' collected from the star's hour angle (l.110)]; dir not printed
+bookX_moon_1585_pp363-377.md	117	1585-01-09	05:08	8	corr	moon		upper	alt	28 41	deg					Q. minor			[given time: 'Resp. tempus' collected from the star's hour angle (l.110)]
+bookX_moon_1585_pp363-377.md	118	1585-01-09	05:11	11	corr	star	Merid. cap. ♊	center	hour_angle	56	time	W							hour angle printed in hours and minutes of time (unit time, read at 15° per hour by the reviewed reader); [given time: 'Resp. tempus' collected from the star's hour angle (l.110)]; hours carried from l.116; hour printed once in the column: '5ᴴ47ᴹ' on l.116 under the heading 'Merid. cap. ♊ a mer.' (l.114); full 5 56
+bookX_moon_1585_pp363-377.md	118	1585-01-09	05:11	11	corr	moon		east	azimuth	39 50	deg					Q. minor			[given time: 'Resp. tempus' collected from the star's hour angle (l.110)]; dir not printed
+bookX_moon_1585_pp363-377.md	118	1585-01-09	05:11	11	corr	moon		upper	alt	28 30	deg					Q. minor			[given time: 'Resp. tempus' collected from the star's hour angle (l.110)]
+bookX_moon_1585_pp363-377.md	124	1585-01-09	05:31	5ᴴ31ᴹ	corr	star	Mer. cap. ♊	center	hour_angle	6ᴴ16ᴹ	time	W							hour angle printed in hours and minutes of time (unit time, read at 15° per hour by the reviewed reader); [given time: 'Resp. tempus' collected from the star's hour angle (l.110)]
+bookX_moon_1585_pp363-377.md	124	1585-01-09	05:31	5ᴴ31ᴹ	corr	moon		east	distance	21 28	deg		star	Cor ♌	center				[given time: 'Resp. tempus' collected from the star's hour angle (l.110)]
+bookX_moon_1585_pp363-377.md	125	1585-01-09	05:34	34	corr	star	Mer. cap. ♊	center	hour_angle	19	time	W							hour angle printed in hours and minutes of time (unit time, read at 15° per hour by the reviewed reader); [given time: 'Resp. tempus' collected from the star's hour angle (l.110)]; hours carried from l.124; hour printed once in the column: '6ᴴ16ᴹ' on l.124 under the heading 'Mer. cap. ♊ a merid.' (l.122); full 6 19
+bookX_moon_1585_pp363-377.md	125	1585-01-09	05:34	34	corr	moon		east	distance	21 30	deg		star	Cor ♌	center				[given time: 'Resp. tempus' collected from the star's hour angle (l.110)]
+bookX_moon_1585_pp363-377.md	126	1585-01-09	05:36	36	corr	star	Mer. cap. ♊	center	hour_angle	21	time	W							hour angle printed in hours and minutes of time (unit time, read at 15° per hour by the reviewed reader); [given time: 'Resp. tempus' collected from the star's hour angle (l.110)]; hours carried from l.124; hour printed once in the column: '6ᴴ16ᴹ' on l.124 under the heading 'Mer. cap. ♊ a merid.' (l.122); full 6 21
+bookX_moon_1585_pp363-377.md	126	1585-01-09	05:36	36	corr	moon		east	distance	21 32	deg		star	Cor ♌	center				[given time: 'Resp. tempus' collected from the star's hour angle (l.110)]
+bookX_moon_1585_pp363-377.md	132	1585-01-09				star	Mer. cap. ♊	center	hour_angle	6ᴴ45ᴹ	time	W							hour angle printed in hours and minutes of time (unit time, read at 15° per hour by the reviewed reader)
+bookX_moon_1585_pp363-377.md	132	1585-01-09				moon		lower	distance	22 20	deg		star	coxa ♌	center				untimed (only the star's hour angle printed)
+bookX_moon_1585_pp363-377.md	133	1585-01-09				star	Mer. cap. ♊	center	hour_angle	52	time	W							hour angle printed in hours and minutes of time (unit time, read at 15° per hour by the reviewed reader); hours carried from l.132; hour printed once in the column: '6ᴴ45ᴹ' on l.132 under the heading 'Mer. cap. ♊ a merid.' (l.130); full 6 52
+bookX_moon_1585_pp363-377.md	133	1585-01-09				moon		lower	distance	22 22	deg		star	coxa ♌	center				untimed (only the star's hour angle printed)
+bookX_moon_1585_pp363-377.md	134	1585-01-09				star	Mer. cap. ♊	center	hour_angle	57	time	W							hour angle printed in hours and minutes of time (unit time, read at 15° per hour by the reviewed reader); hours carried from l.132; hour printed once in the column: '6ᴴ45ᴹ' on l.132 under the heading 'Mer. cap. ♊ a merid.' (l.130); full 6 57
+bookX_moon_1585_pp363-377.md	134	1585-01-09				moon		lower	distance	22 21	deg		star	coxa ♌	center				untimed (only the star's hour angle printed)
+bookX_moon_1585_pp363-377.md	135	1585-01-09				star	Mer. cap. ♊	center	hour_angle	59½	time	W							hour angle printed in hours and minutes of time (unit time, read at 15° per hour by the reviewed reader); hours carried from l.132; hour printed once in the column: '6ᴴ45ᴹ' on l.132 under the heading 'Mer. cap. ♊ a merid.' (l.130); full 6 59½
+bookX_moon_1585_pp363-377.md	135	1585-01-09				moon		lower	distance	22 25	deg		star	coxa ♌	center				untimed (only the star's hour angle printed)
+bookX_moon_1585_pp363-377.md	137	1585-01-09	05:41	H. 5 M. 41	corr	moon		upper	decl	1°2½′	deg	N				Armillæ versus Austrum			[given time: 'id est H. 5 M. 41' (l.139), from the star's hour angle]
+bookX_moon_1585_pp363-377.md	139	1585-01-09	05:41	H. 5 M. 41	corr	star	meridionale caput ♊	center	hour_angle	H. 6 26′	time	W							hour angle printed in hours and minutes of time (unit time, read at 15° per hour by the reviewed reader); [given time: 'id est H. 5 M. 41', from this hour angle]
+bookX_moon_1585_pp363-377.md	141	1585-01-09				star	merid. caput ♊	center	hour_angle	H. 6 37′	time								hour angle printed in hours and minutes of time (unit time, read at 15° per hour by the reviewed reader)
+bookX_moon_1585_pp363-377.md	141	1585-01-09				moon		upper	decl	1°0′	deg	N							untimed (only the star's hour angle printed)
+bookX_moon_1585_pp363-377.md	147	1585-01-09	04:52:30	4 52½	corr	moon		east	hour_angle	30°11½	deg	W				Armillæ Boreales			[given time: 'Resp. tempus' collected from the star's hour angle (l.110)]
+bookX_moon_1585_pp363-377.md	147	1585-01-09	04:52:30	4 52½	corr	star	Mer. cap. ♊	center	hour_angle	84°28′	deg	W				Armillæ Boreales			[given time: 'Resp. tempus' collected from the star's hour angle (l.110)]
+bookX_moon_1585_pp363-377.md	148	1585-01-09	04:54:20	4 54⅓	corr	moon		east	hour_angle	30 42	deg	W				Armillæ Boreales			[given time: 'Resp. tempus' collected from the star's hour angle (l.110)]
+bookX_moon_1585_pp363-377.md	148	1585-01-09	04:54:20	4 54⅓	corr	star	Mer. cap. ♊	center	hour_angle	84 57	deg	W				Armillæ Boreales			[given time: 'Resp. tempus' collected from the star's hour angle (l.110)]
+bookX_moon_1585_pp363-377.md	149	1585-01-09	04:56	4 56	corr	moon		east	hour_angle	31 15	deg	W				Armillæ Boreales			[given time: 'Resp. tempus' collected from the star's hour angle (l.110)]
+bookX_moon_1585_pp363-377.md	149	1585-01-09	04:56	4 56	corr	star	Mer. cap. ♊	center	hour_angle	85 33	deg	W				Armillæ Boreales			[given time: 'Resp. tempus' collected from the star's hour angle (l.110)]
+bookX_moon_1585_pp363-377.md	150	1585-01-09	04:57:40	4 57⅔	corr	moon		east	hour_angle	31 27	deg	W				Armillæ Boreales			[given time: 'Resp. tempus' collected from the star's hour angle (l.110)]
+bookX_moon_1585_pp363-377.md	150	1585-01-09	04:57:40	4 57⅔	corr	star	Mer. cap. ♊	center	hour_angle	85 47	deg	W				Armillæ Boreales			[given time: 'Resp. tempus' collected from the star's hour angle (l.110)]
+bookX_moon_1585_pp363-377.md	151	1585-01-09	05:00	5 0	corr	moon		east	hour_angle	32 1	deg	W				Armillæ Boreales			[given time: 'Resp. tempus' collected from the star's hour angle (l.110)]
+bookX_moon_1585_pp363-377.md	151	1585-01-09	05:00	5 0	corr	star	Mer. cap. ♊	center	hour_angle	86 22	deg	W				Armillæ Boreales			[given time: 'Resp. tempus' collected from the star's hour angle (l.110)]
+bookX_moon_1585_pp363-377.md	152	1585-01-09	05:03	5 3	corr	moon		east	hour_angle	32 47	deg	W				Armillæ Boreales			[given time: 'Resp. tempus' collected from the star's hour angle (l.110)]
+bookX_moon_1585_pp363-377.md	152	1585-01-09	05:03	5 3	corr	star	Mer. cap. ♊	center	hour_angle	87 9	deg	W				Armillæ Boreales			[given time: 'Resp. tempus' collected from the star's hour angle (l.110)]
+bookX_moon_1585_pp363-377.md	156	1585-01-09	05:13:44	5 13 44	corr	moon		east	hour_angle	35 21	deg	W				Armillæ Boreales			[given time: 'Resp. tempus' collected from the star's hour angle (l.110)]
+bookX_moon_1585_pp363-377.md	156	1585-01-09	05:13:44	5 13 44	corr	star	Cap. super. ♊	center	hour_angle	92 46	deg	W				Armillæ Boreales			[given time: 'Resp. tempus' collected from the star's hour angle (l.110)]
+bookX_moon_1585_pp363-377.md	157	1585-01-09	05:15	5 15	corr	moon		east	hour_angle	35 39	deg	W				Armillæ Boreales			[given time: 'Resp. tempus' collected from the star's hour angle (l.110)]
+bookX_moon_1585_pp363-377.md	157	1585-01-09	05:15	5 15	corr	star	Cap. super. ♊	center	hour_angle	93 4¼	deg	W				Armillæ Boreales			[given time: 'Resp. tempus' collected from the star's hour angle (l.110)]
+bookX_moon_1585_pp363-377.md	158	1585-01-09	05:16:15	5 16¼	corr	moon		east	hour_angle	35 57	deg	W				Armillæ Boreales			[given time: 'Resp. tempus' collected from the star's hour angle (l.110)]
+bookX_moon_1585_pp363-377.md	158	1585-01-09	05:16:15	5 16¼	corr	star	Cap. super. ♊	center	hour_angle	93 23¼	deg	W				Armillæ Boreales			[given time: 'Resp. tempus' collected from the star's hour angle (l.110)]
+bookX_moon_1585_pp363-377.md	159	1585-01-09	05:17:40	5 17 40	corr	moon		east	hour_angle	36 18	deg	W				Armillæ Boreales			[given time: 'Resp. tempus' collected from the star's hour angle (l.110)]
+bookX_moon_1585_pp363-377.md	159	1585-01-09	05:17:40	5 17 40	corr	star	Cap. super. ♊	center	hour_angle	93 45	deg	W				Armillæ Boreales			[given time: 'Resp. tempus' collected from the star's hour angle (l.110)]
+bookX_moon_1585_pp363-377.md	175	1585-01-10				star	Cor ♌	center	hour_angle	H. 2 2½′	time								hour angle printed in hours and minutes of time (unit time, read at 15° per hour by the reviewed reader); at the Moon's transit by its east limb
+bookX_moon_1585_pp363-377.md	179	1585-01-10				moon		upper	alt_merid	30 25¼	deg								
+bookX_moon_1585_pp363-377.md	180	1585-01-10				moon		lower	alt_merid	29 55	deg								
+bookX_moon_1585_pp363-377.md	184	1585-01-10				star	Spica ♍	center	hour_angle	H. 0 59′	time	W							hour angle printed in hours and minutes of time (unit time, read at 15° per hour by the reviewed reader)
+bookX_moon_1585_pp363-377.md	184	1585-01-10				moon		east	distance	36°20′	deg		star	cor ♌	center	Sext. △			untimed (only the star's hour angle printed)
+bookX_moon_1585_pp363-377.md	185	1585-01-10				star	Spica ♍	center	hour_angle	1 20	time	W							hour angle printed in hours and minutes of time (unit time, read at 15° per hour by the reviewed reader); hours carried from l.184 (H. 0 59′)
+bookX_moon_1585_pp363-377.md	185	1585-01-10				moon		east	distance	36 29⅓	deg		star	cor ♌	center	Sext. △			untimed (only the star's hour angle printed)
+bookX_moon_1585_pp363-377.md	189	1585-01-10				moon		east	hour_angle	35°32′	deg	W				Armillæ septentrionales			untimed
+bookX_moon_1585_pp363-377.md	189	1585-01-10				star	Cor ♌	center	hour_angle	67°13′	deg	W				Armillæ septentrionales			
+bookX_moon_1585_pp363-377.md	190	1585-01-10				moon		east	hour_angle	36 10	deg	W				Armillæ septentrionales			untimed
+bookX_moon_1585_pp363-377.md	190	1585-01-10				star	Cor ♌	center	hour_angle	67 53	deg	W				Armillæ septentrionales			
+bookX_moon_1585_pp363-377.md	191	1585-01-10				moon		east	hour_angle	37 13	deg	W				Armillæ septentrionales			untimed
+bookX_moon_1585_pp363-377.md	191	1585-01-10				star	Cor ♌	center	hour_angle	68 57	deg	W				Armillæ septentrionales			
+bookX_moon_1585_pp363-377.md	192	1585-01-10				moon		east	hour_angle	37 34½	deg	W				Armillæ septentrionales			untimed
+bookX_moon_1585_pp363-377.md	192	1585-01-10				star	Cor ♌	center	hour_angle	69 19½	deg	W				Armillæ septentrionales			
+bookX_moon_1585_pp363-377.md	193	1585-01-10				moon		east	hour_angle	37 50½	deg	W				Armillæ septentrionales			untimed
+bookX_moon_1585_pp363-377.md	193	1585-01-10				star	Cor ♌	center	hour_angle	69 37	deg	W				Armillæ septentrionales			
+bookX_moon_1585_pp363-377.md	201	1585-01-14	06:35	6 35	clock	moon		east	distance	42 35	deg		star	caput Ophiuchi	center				
+bookX_moon_1585_pp363-377.md	202	1585-01-14	06:36:40	6 36⅔	clock	moon		east	distance	42 33⅔	deg		star	caput Ophiuchi	center				
+bookX_moon_1585_pp363-377.md	203	1585-01-14	06:38:30	6 38½	clock	moon		east	distance	42 32	deg		star	caput Ophiuchi	center				
+bookX_moon_1585_pp363-377.md	204	1585-01-14	06:41	6 41	clock	moon		east	distance	35 8⅔	deg		star	Spicam ♍	center				
+bookX_moon_1585_pp363-377.md	205	1585-01-14	06:42	6 42	clock	moon		east	distance	35 8½	deg		star	Spicam ♍	center				
+bookX_moon_1585_pp363-377.md	206	1585-01-14	06:45:30	6 45½	clock	moon		east	distance	35 8	deg		star	Spicam ♍	center				
+bookX_moon_1585_pp363-377.md	208	1585-01-14				star	Caput Ophiuchi	center	hour_angle	21°28½′	deg								dir not printed
+bookX_moon_1585_pp363-377.md	208	1585-01-14				moon		upper	decl	18 56	deg					Armillæ Australes			untimed (only the star's hour angle printed)
+bookX_moon_1585_pp363-377.md	216	1585-01-14				star	Caput Ophiuchi	center	hour_angle	21ᴴ43ᴹ									[unsupported: unit of the hour angle not printed (hours or degrees)]; not for clock; unit conflicting in the source: the first entry is printed '21ᴴ43ᴹ' (hours), while l.208 gives the same star 21°28½′ in degrees minutes earlier
+bookX_moon_1585_pp363-377.md	216	1585-01-14				moon		east	ra_diff	28 19	deg		star	cap. Ophiuchi	center	Armillæ Australes			'Diff. Asc. R.' read on the armillae (no Moon hour angle printed); untimed
+bookX_moon_1585_pp363-377.md	217	1585-01-14				star	Caput Ophiuchi	center	hour_angle	21 46½									[unsupported: unit of the hour angle not printed (hours or degrees)]; not for clock; unit conflicting in the source: the first entry is printed '21ᴴ43ᴹ' (hours), while l.208 gives the same star 21°28½′ in degrees minutes earlier
+bookX_moon_1585_pp363-377.md	217	1585-01-14				moon		east	ra_diff	28 22⅓	deg		star	cap. Ophiuchi	center	Armillæ Australes			'Diff. Asc. R.' read on the armillae (no Moon hour angle printed); untimed
+bookX_moon_1585_pp363-377.md	218	1585-01-14				star	Caput Ophiuchi	center	hour_angle	21 49									[unsupported: unit of the hour angle not printed (hours or degrees)]; not for clock; unit conflicting in the source: the first entry is printed '21ᴴ43ᴹ' (hours), while l.208 gives the same star 21°28½′ in degrees minutes earlier
+bookX_moon_1585_pp363-377.md	218	1585-01-14				moon		east	ra_diff	28 23	deg		star	cap. Ophiuchi	center	Armillæ Australes			'Diff. Asc. R.' read on the armillae (no Moon hour angle printed); untimed
+bookX_moon_1585_pp363-377.md	219	1585-01-14				star	Caput Ophiuchi	center	hour_angle	21 52									[unsupported: unit of the hour angle not printed (hours or degrees)]; not for clock; unit conflicting in the source: the first entry is printed '21ᴴ43ᴹ' (hours), while l.208 gives the same star 21°28½′ in degrees minutes earlier
+bookX_moon_1585_pp363-377.md	219	1585-01-14				moon		east	ra_diff	28 24	deg		star	cap. Ophiuchi	center	Armillæ Australes			'Diff. Asc. R.' read on the armillae (no Moon hour angle printed); untimed
+bookX_moon_1585_pp363-377.md	223	1585-01-14	06:40:30	H. 6 40½′	clock	moon		upper	alt_merid	15 6	deg					Q. Tichon.			east limb in the meridian (l.227)
+bookX_moon_1585_pp363-377.md	225	1585-01-14	06:40:30		approx	moon		lower	alt_merid	14 36⅔	deg					Q. Tichon.			time of l.223
+bookX_moon_1585_pp363-377.md	233	1585-01-14	09:06	9 6′	clock	moon		east	ra_diff	75°10½′	deg		sun		center	Armillæ Meridionales			
+bookX_moon_1585_pp363-377.md	234	1585-01-14	09:12:20	12⅓	clock	moon		east	ra_diff	75 6½	deg		sun		center	Armillæ Meridionales			
+bookX_moon_1585_pp363-377.md	235	1585-01-14	09:17	17	clock	moon		east	ra_diff	75 5	deg		sun		center	Armillæ Meridionales			
+bookX_moon_1585_pp363-377.md	236	1585-01-14	09:19	19	clock	moon		east	ra_diff	75 3	deg		sun		center	Armillæ Meridionales			
+bookX_moon_1585_pp363-377.md	237	1585-01-14	09:21	21	clock	moon		east	ra_diff	75 2½	deg		sun		center	Armillæ Meridionales			
+bookX_moon_1585_pp363-377.md	238	1585-01-14	09:24:15	24¼	clock	moon		east	ra_diff	75 1½	deg		sun		center	Armillæ Meridionales			
+bookX_moon_1585_pp363-377.md	239	1585-01-14	09:25	9 25	clock	moon		east	ra_diff	75 0	deg		sun		center	Armillæ Meridionales			
+bookX_moon_1585_pp363-377.md	243	1585-01-14	09:20	9 20	clock	moon		upper	decl	19°9′	deg								
+bookX_moon_1585_pp363-377.md	244	1585-01-14	09:29	9 29	clock	moon		upper	decl	19 10	deg								
+bookX_moon_1585_pp363-377.md	252	1585-02-22	18:36	6 36	clock	moon		east	alt	20 38	deg					Q. Minor			P. M.: the evening of the supplement's 'Ad Vesperas' (X 392)
+bookX_moon_1585_pp363-377.md	252	1585-02-22	18:36	6 36	clock	moon		east	azimuth	74 55	deg	W				Q. Minor			
+bookX_moon_1585_pp363-377.md	253	1585-02-22	18:41	6 41	clock	moon		east	alt	19 59½	deg					Q. Minor			P. M.: the evening of the supplement's 'Ad Vesperas' (X 392)
+bookX_moon_1585_pp363-377.md	253	1585-02-22	18:41	6 41	clock	moon		east	azimuth	76 0	deg	W				Q. Minor			
+bookX_moon_1585_pp363-377.md	254	1585-02-22	18:45	6 45	clock	moon		east	alt	19 27½	deg					Q. Minor			P. M.: the evening of the supplement's 'Ad Vesperas' (X 392)
+bookX_moon_1585_pp363-377.md	254	1585-02-22	18:45	6 45	clock	moon		east	azimuth	76 48	deg	W				Q. Minor			
+bookX_moon_1585_pp363-377.md	268	1585-02-27		6ᴴ37		star	Aldeboram	center	hour_angle	1ᴴ36ᴹ	time	W				Horol. Maius (clock)			hour angle printed in hours and minutes of time (unit time, read at 15° per hour by the reviewed reader); [given time: A. M./P. M. not printed for 27 Feb and not established by a same-event statement or linked record; the printed time is kept in time_raw, no 24 h time assigned]; raw clock 'Per Horol. Maius'; 'Tempus inde proueniens' 6ᴴ28ᴹ (derived from this hour angle; l.271 'Ergo Horologium 9 scrupulis iusto citius mouebatur')
+bookX_moon_1585_pp363-377.md	269	1585-02-27		6 38½		star	Aldeboram	center	hour_angle	1 37½	time	W				Horol. Maius (clock)			hour angle printed in hours and minutes of time (unit time, read at 15° per hour by the reviewed reader); [given time: A. M./P. M. not printed for 27 Feb and not established by a same-event statement or linked record; the printed time is kept in time_raw, no 24 h time assigned]; raw clock 'Per Horol. Maius'; hours carried from l.268 (1ᴴ36ᴹ); 'Tempus inde proueniens' 6 29½ (derived from this hour angle; l.271 'Ergo Horologium 9 scrupulis iusto citius mouebatur')
+bookX_moon_1585_pp363-377.md	277	1585-02-27		6ᴴ21ᴹ		moon		west	distance	22°12′	deg		star	Aldeb.	center	Sext. veterem			[given time: A. M./P. M. not printed for 27 Feb and not established by a same-event statement or linked record; the printed time is kept in time_raw, no 24 h time assigned]; 'Tempus correctum' only (no raw clock printed)
+bookX_moon_1585_pp363-377.md	278	1585-02-27		6 23		moon		west	distance	22 13	deg		star	Aldeb.	center	Sext. veterem			[given time: A. M./P. M. not printed for 27 Feb and not established by a same-event statement or linked record; the printed time is kept in time_raw, no 24 h time assigned]; 'Tempus correctum' only (no raw clock printed)
+bookX_moon_1585_pp363-377.md	279	1585-02-27		6 28		moon		west	distance	22 14	deg		star	Aldeb.	center	Sext. veterem			[given time: A. M./P. M. not printed for 27 Feb and not established by a same-event statement or linked record; the printed time is kept in time_raw, no 24 h time assigned]; 'Tempus correctum' only (no raw clock printed)
+bookX_moon_1585_pp363-377.md	280	1585-02-27		6 29½		moon		west	distance	22 15	deg		star	Aldeb.	center	Sext. veterem			[given time: A. M./P. M. not printed for 27 Feb and not established by a same-event statement or linked record; the printed time is kept in time_raw, no 24 h time assigned]; 'Tempus correctum' only (no raw clock printed)
+bookX_moon_1585_pp363-377.md	290	1585-02-27				moon		upper	alt_merid	54°5′	deg							quantum inter rariores nubes videre licuit	'Circa hæc vltima tempora, cum ☾ pertransiret meridianum' (l.284)
+bookX_moon_1585_pp363-377.md	292	1585-02-27				moon		center	azimuth	3	deg	W							untimed; limb not printed
+bookX_moon_1585_pp363-377.md	292	1585-02-27				moon		center	alt	54	deg					Q. Minor		fere	untimed; limb not printed
+bookX_moon_1585_pp363-377.md	294	1585-02-27				moon		west	azimuth	5	deg								untimed; dir not printed ('versus occasum' on l.292)
+bookX_moon_1585_pp363-377.md	294	1585-02-27				moon		upper	alt	53°50′	deg							idque est priori certius	untimed
+bookX_moon_1585_pp363-377.md	296	1585-02-27		H. 6 M. 26		moon		center	transit_time	H. 6 M. 26	time								[unsupported: transit time of the Moon, not in the export model]; [given time: A. M./P. M. not printed for 27 Feb and not established by a same-event statement or linked record; the printed time is kept in time_raw, no 24 h time assigned]; printed among the corrected times of the day (clock 9 min fast, l.271); raw or corrected not stated
+bookX_moon_1585_pp363-377.md	306	1585-02-28	18:48:40	Hora per Horologium 6 M. 48⅔	clock	star	lucidus Humerus Orionis	center	hour_angle	0°36¼′	deg	W							
+bookX_moon_1585_pp363-377.md	306	1585-02-28	18:48:40	Hora per Horologium 6 M. 48⅔	clock	moon		west	distance	36°41′	deg		star	oculo ♉	center				'accipiendo distantiam ab oculo ♉ respiciendo occidentalem limbum ☾' (l.304)
+bookX_moon_1585_pp363-377.md	306	1585-02-28	18:48:40	Hora per Horologium 6 M. 48⅔	clock	moon		upper	alt	52°8′	deg					Q. Minor			upper cusp (l.304)
+bookX_moon_1585_pp363-377.md	306	1585-02-28	18:48:40	Hora per Horologium 6 M. 48⅔	clock	moon		west	azimuth	15°10′	deg	E				Q. Minor			west limb (l.304)
+bookX_moon_1585_pp363-377.md	312	1585-02-28	19:00	7 0	clock	star	Aldeb.	center	hour_angle	2 11⅓		W							[unsupported: unit of the hour angle not printed (hours or degrees)]; not for clock; no unit marker in the column (the Cor ♌ column of the next table is restated in hours on l.344)
+bookX_moon_1585_pp363-377.md	312	1585-02-28	19:00	7 0	clock	moon		west	distance	36 45⅓	deg		star	Aldeb.	center	Sext. veterem			west limb (l.304)
+bookX_moon_1585_pp363-377.md	312	1585-02-28	19:00	7 0	clock	moon		upper	alt	52 28	deg					Q. Minor			upper cusp (l.304)
+bookX_moon_1585_pp363-377.md	312	1585-02-28	19:00	7 0	clock	moon		west	azimuth	9 0	deg					Q. Minor			west limb (l.304); dir not printed
+bookX_moon_1585_pp363-377.md	313	1585-02-28	19:05	7 5	clock	star	Aldeb.	center	hour_angle	2 16½		W							[unsupported: unit of the hour angle not printed (hours or degrees)]; not for clock; no unit marker in the column (the Cor ♌ column of the next table is restated in hours on l.344)
+bookX_moon_1585_pp363-377.md	313	1585-02-28	19:05	7 5	clock	moon		west	distance	36 47¼	deg		star	Aldeb.	center	Sext. veterem			west limb (l.304)
+bookX_moon_1585_pp363-377.md	313	1585-02-28	19:05	7 5	clock	moon		upper	alt	52 33	deg					Q. Minor			upper cusp (l.304)
+bookX_moon_1585_pp363-377.md	313	1585-02-28	19:05	7 5	clock	moon		west	azimuth	7 2	deg					Q. Minor			west limb (l.304); dir not printed
+bookX_moon_1585_pp363-377.md	314	1585-02-28	19:09	7 9	clock	star	Aldeb.	center	hour_angle	2 20½		W							[unsupported: unit of the hour angle not printed (hours or degrees)]; not for clock; no unit marker in the column (the Cor ♌ column of the next table is restated in hours on l.344)
+bookX_moon_1585_pp363-377.md	314	1585-02-28	19:09	7 9	clock	moon		west	distance	36 50	deg		star	Aldeb.	center	Sext. veterem			west limb (l.304)
+bookX_moon_1585_pp363-377.md	314	1585-02-28	19:09	7 9	clock	moon		upper	alt	52 38⅓	deg					Q. Minor			upper cusp (l.304)
+bookX_moon_1585_pp363-377.md	314	1585-02-28	19:09	7 9	clock	moon		west	azimuth	5 3	deg					Q. Minor			west limb (l.304); dir not printed
+bookX_moon_1585_pp363-377.md	315	1585-02-28	19:13	7 13	clock	star	Aldeb.	center	hour_angle	2 24⅔		W							[unsupported: unit of the hour angle not printed (hours or degrees)]; not for clock; no unit marker in the column (the Cor ♌ column of the next table is restated in hours on l.344)
+bookX_moon_1585_pp363-377.md	315	1585-02-28	19:13	7 13	clock	moon		west	distance	36 51½	deg		star	Aldeb.	center	Sext. veterem			west limb (l.304)
+bookX_moon_1585_pp363-377.md	315	1585-02-28	19:13	7 13	clock	moon		upper	alt	52 38	deg					Q. Minor			upper cusp (l.304)
+bookX_moon_1585_pp363-377.md	315	1585-02-28	19:13	7 13	clock	moon		west	azimuth	4 0	deg					Q. Minor			west limb (l.304); dir not printed
+bookX_moon_1585_pp363-377.md	316	1585-02-28	19:19	7 19	clock	star	Aldeb.	center	hour_angle	2 29¾		W							[unsupported: unit of the hour angle not printed (hours or degrees)]; not for clock; no unit marker in the column (the Cor ♌ column of the next table is restated in hours on l.344)
+bookX_moon_1585_pp363-377.md	316	1585-02-28	19:19	7 19	clock	moon		west	distance	36 53	deg		star	Aldeb.	center	Sext. veterem			west limb (l.304)
+bookX_moon_1585_pp363-377.md	316	1585-02-28	19:19	7 19	clock	moon		upper	alt	52 38⅓	deg					Q. Minor			upper cusp (l.304)
+bookX_moon_1585_pp363-377.md	316	1585-02-28	19:19	7 19	clock	moon		west	azimuth	2 0	deg					Q. Minor			west limb (l.304); dir not printed
+bookX_moon_1585_pp363-377.md	318	1585-02-28	19:25:10	7 25⅙	clock	star	Aldeb.	center	hour_angle	2 36⅓		W							[unsupported: unit of the hour angle not printed (hours or degrees)]; not for clock; no unit marker (prose '7 25⅙, 2 36⅓')
+bookX_moon_1585_pp363-377.md	318	1585-02-28	19:25:10	7 25⅙	clock	moon		west	transit_time	7 25⅙	time								[unsupported: transit time of the Moon (west limb), not in the export model]
+bookX_moon_1585_pp363-377.md	322	1585-02-28	19:25:10		approx	moon		upper	alt_merid	52 40	deg					Q. Tichon.			time of l.318 (the transit)
+bookX_moon_1585_pp363-377.md	323	1585-02-28	19:25:10		approx	moon		upper	alt_merid	52 38	deg					Q. Portat.			time of l.318 (the transit)
+bookX_moon_1585_pp363-377.md	324	1585-02-28	19:25:10		approx	moon		upper	alt_merid	52 38½	deg					Q. Min.			time of l.318 (the transit)
+bookX_moon_1585_pp363-377.md	325	1585-02-28	19:25:10		approx	moon		lower	alt_merid	52 2	deg					Q. Tichon.			time of l.318 (the transit)
+bookX_moon_1585_pp363-377.md	331	1585-02-28	19:36:20	7 36⅓	clock	star	Aldeb.	center	hour_angle	2 46		W							[unsupported: unit of the hour angle not printed (hours or degrees)]; not for clock; no unit marker in the column (the Cor ♌ column of the next table is restated in hours on l.344)
+bookX_moon_1585_pp363-377.md	331	1585-02-28	19:36:20	7 36⅓	clock	moon		west	distance	37 0	deg		star	Aldeb.	center	Sext. veterem			west limb (l.304)
+bookX_moon_1585_pp363-377.md	331	1585-02-28	19:36:20	7 36⅓	clock	moon		upper	alt	52 30	deg					Q. Minor			upper cusp (l.304)
+bookX_moon_1585_pp363-377.md	331	1585-02-28	19:36:20	7 36⅓	clock	moon		west	azimuth	4 43	deg					Q. Minor			west limb (l.304); dir not printed
+bookX_moon_1585_pp363-377.md	332	1585-02-28	19:42:20	7 42⅓	clock	star	Aldeb.	center	hour_angle	2 52¾		W							[unsupported: unit of the hour angle not printed (hours or degrees)]; not for clock; no unit marker in the column (the Cor ♌ column of the next table is restated in hours on l.344)
+bookX_moon_1585_pp363-377.md	332	1585-02-28	19:42:20	7 42⅓	clock	moon		west	distance	37 3	deg		star	Aldeb.	center	Sext. veterem			west limb (l.304)
+bookX_moon_1585_pp363-377.md	332	1585-02-28	19:42:20	7 42⅓	clock	moon		upper	alt	52 29⅚	deg					Q. Minor			upper cusp (l.304)
+bookX_moon_1585_pp363-377.md	332	1585-02-28	19:42:20	7 42⅓	clock	moon		west	azimuth	6 32	deg					Q. Minor			west limb (l.304); dir not printed
+bookX_moon_1585_pp363-377.md	338	1585-02-28	19:48:40	7 48⅔	clock	star	Cor ♌	center	hour_angle	2 35	time								hour angle printed in hours and minutes of time (unit time, read at 15° per hour by the reviewed reader); hours by restatement: l.344 'cum cor ♌ abesset a meridiano H. 2 M. 35 & Horologium haberet H. 7 M. 49' restates this reading; footnote ¹ (l.346): 'Adscriptum est: Tempus correctum 7ᴴ47½ M.' (source corrected time, not used)
+bookX_moon_1585_pp363-377.md	338	1585-02-28	19:48:40	7 48⅔	clock	moon		west	distance	43 5¼	deg		star	cor ♌	center				footnote ¹ (l.346): 'Adscriptum est: Tempus correctum 7ᴴ47½ M.' (source corrected time, not used)
+bookX_moon_1585_pp363-377.md	338	1585-02-28	19:48:40	7 48⅔	clock	moon		upper	alt	52 30	deg					Q. Minor			upper cusp (l.304)
+bookX_moon_1585_pp363-377.md	338	1585-02-28	19:48:40	7 48⅔	clock	moon		west	azimuth	9 15	deg					Q. Minor			west limb (l.304); dir not printed
+bookX_moon_1585_pp363-377.md	339	1585-02-28	19:50:10	7 50⅙	clock	star	Cor ♌	center	hour_angle	2 34	time								hour angle printed in hours and minutes of time (unit time, read at 15° per hour by the reviewed reader); hours by restatement of the l.338 entry of this column (l.344 'H. 2 M. 35')
+bookX_moon_1585_pp363-377.md	339	1585-02-28	19:50:10	7 50⅙	clock	moon		west	distance	43 6	deg		star	cor ♌	center				
+bookX_moon_1585_pp363-377.md	340	1585-02-28	19:53	7 53	clock	star	Cor ♌	center	hour_angle	2 31½	time								hour angle printed in hours and minutes of time (unit time, read at 15° per hour by the reviewed reader); hours by restatement of the l.338 entry of this column (l.344 'H. 2 M. 35')
+bookX_moon_1585_pp363-377.md	340	1585-02-28	19:53	7 53	clock	moon		west	distance	43 1	deg		star	cor ♌	center			Sed tunc ☾ fuit in nubibus, vnde minus huic credendum (l.342)	
+bookX_moon_1585_pp363-377.md	340	1585-02-28	19:53	7 53	clock	moon		upper	alt	52 29	deg					Q. Minor		Sed tunc ☾ fuit in nubibus, vnde minus huic credendum (l.342)	upper cusp (l.304)
+bookX_moon_1585_pp363-377.md	340	1585-02-28	19:53	7 53	clock	moon		west	azimuth	10 20	deg					Q. Minor		Sed tunc ☾ fuit in nubibus, vnde minus huic credendum (l.342)	west limb (l.304); dir not printed
+bookX_moon_1585_pp363-377.md	352	1585-03-30	20:10	H. 8⅙	clock	moon		west	transit_time	H. 8⅙	time								[unsupported: transit time of the Moon (west limb), not in the export model]; 'H. 8⅙' read as hour 8⅙
+bookX_moon_1585_pp363-377.md	352	1585-03-30	20:10	H. 8⅙	clock	moon		upper	alt_merid	43 10⅔	deg					Q. Tich.			'H. 8⅙' read as hour 8⅙
+bookX_moon_1585_pp363-377.md	354	1585-03-30	20:10		approx	moon		lower	alt_merid	42 42¼	deg					Q. Tich.			time of l.352
+bookX_moon_1585_pp363-377.md	366	1585-04-26	18:15	H. 6 15′	corr	moon		upper	alt_merid	44 33	deg					Tich.			[given time: 'H. 6 15′ ex obseruatione ☉ per Armillas' (l.362), a time found from the Sun]
+bookX_moon_1585_pp363-377.md	367	1585-04-26	18:15	H. 6 15′	corr	moon		upper	alt_merid	44 32	deg					Portat.			[given time: 'H. 6 15′ ex obseruatione ☉ per Armillas' (l.362), a time found from the Sun]
+bookX_moon_1585_pp363-377.md	369	1585-04-26				moon		lower	decl	9 37⅓	deg					Armillæ Australes			untimed: footnote ² (l.375) 'Tempus notatum non est. Observatio facta est post observationem distantiæ ☾ et ♀ H. 7.59'
+bookX_moon_1585_pp363-377.md	371	1585-04-26	20:56	H. 8 56′	clock	moon		upper	decl	10 14½	deg	N				Armillæ Australes			codex V (editorial companion l.106): 'Circa 7mam Horam Horologium aberrabat 19 Min.' — sign not stated, not applied
+bookX_moon_1585_pp363-377.md	373	1585-04-26	22:25:30	H. 10 25½	clock	star	merid. caput ♊	center	hour_angle	H. 6.0½	time	W							hour angle printed in hours and minutes of time (unit time, read at 15° per hour by the reviewed reader); 'hinc rectifica Horologium'
+bookX_moon_1585_pp363-377.md	389	1585-04-27	21:18	9 18	clock	moon		west	distance	46 12	deg		star	inferius caput ♊	center	Sext. veterem			
+bookX_moon_1585_pp363-377.md	390	1585-04-27	21:22	22	clock	moon		west	distance	46 13½	deg		star	inferius caput ♊	center	Sext. veterem			
+bookX_moon_1585_pp363-377.md	391	1585-04-27	21:23:40	23⅔	clock	moon		west	distance	46 15	deg		star	inferius caput ♊	center	Sext. veterem			
+bookX_moon_1585_pp363-377.md	392	1585-04-27	21:25	25	clock	moon		west	distance	46 16½	deg		star	inferius caput ♊	center	Sext. veterem			
+bookX_moon_1585_pp363-377.md	393	1585-04-27	21:28	9 28	clock	moon		west	distance	10 10	deg		star	cor ♌	center	Sext. veterem		non satis certæ propter vicinæ ☾ splendorem (l.396)	
+bookX_moon_1585_pp363-377.md	394	1585-04-27	21:31	31	clock	moon		west	distance	10 12	deg		star	cor ♌	center	Sext. veterem		non satis certæ propter vicinæ ☾ splendorem (l.396)	
+bookX_moon_1585_pp363-377.md	400	1585-04-27	21:36:30	9 36½	clock	moon		west	distance	45 49	deg		star	Spicam ♍	center	Sext. veterem			
+bookX_moon_1585_pp363-377.md	401	1585-04-27	21:37:30	37½	clock	moon		west	distance	45 48	deg		star	Spicam ♍	center	Sext. veterem			
+bookX_moon_1585_pp363-377.md	402	1585-04-27	21:38:30	38½	clock	moon		west	distance	45 46½	deg		star	Spicam ♍	center	Sext. veterem			
+bookX_moon_1585_pp363-377.md	403	1585-04-27	21:39	39	clock	moon		west	distance	45 46	deg		star	Spicam ♍	center	Sext. veterem			
+bookX_moon_1585_pp363-377.md	405	1585-04-27	21:19	9 19	clock	moon		lower	decl	4 55	deg					Armillæ Australes			
+bookX_moon_1585_pp363-377.md	407	1585-04-27	21:46	9 46	clock	moon		lower	decl	4 50½	deg	N				Armillæ Australes			'eiusdem' = lower cusp (l.405)
+bookX_moon_1585_pp363-377.md	409	1585-04-27	21:51:20	9 51⅓	clock	star	cor ♌	center	hour_angle	H. 3.1½	time	W							hour angle printed in hours and minutes of time (unit time, read at 15° per hour by the reviewed reader); 'pro rectificando horologio'
+bookX_moon_1585_pp363-377.md	421	1585-09-06	08:25	H. 8 M. 25	clock	moon		upper	decl	19 9⅓	deg	N							
+bookX_moon_1585_pp363-377.md	421	1585-09-06	08:25	H. 8 M. 25	clock	sun		center	alt	22 0	deg					paruus Quadrans		quasi	
+bookX_moon_1585_pp363-377.md	423	1585-09-06	08:27	H. 8 M. 27	clock	moon		upper	decl	19 9½	deg	N							
+bookX_moon_1585_pp363-377.md	423	1585-09-06	08:27	H. 8 M. 27	clock	sun		center	alt	22⅓	deg								
+bookX_moon_1585_pp363-377.md	425	1585-09-06	08:36:30	H. 8 M. 36½	clock	moon		east	ra_diff	98 18½	deg		sun		center	Armillæ maiores subterraneæ (æquator)			
+bookX_moon_1585_pp363-377.md	427	1585-09-06	08:44:30	H. 8 M. 44½	clock	moon		east	ra_diff	98 14½	deg		sun		center	Armillæ maiores subterraneæ (æquator)			
+bookX_moon_1585_pp363-377.md	427	1585-09-06	08:44:30	H. 8 M. 44½	clock	sun		center	alt	24⅓	deg							quasi	
+bookX_moon_1585_pp363-377.md	429	1585-09-06	08:48:30	H. 8 M. 48½	clock	moon		upper	decl	19 9	deg								
+bookX_moon_1585_pp363-377.md	429	1585-09-06	08:48:30	H. 8 M. 48½	clock	moon		upper	alt	37½	deg					Q. Minimus		ἐν πλάτει	
+bookX_moon_1585_pp363-377.md	431	1585-09-06	09:08:30	H. 9 M. 8½	clock	moon		upper	decl	19 8¼	deg								
+bookX_moon_1585_pp363-377.md	431	1585-09-06	09:08:30	H. 9 M. 8½	clock	moon		upper	alt	35⅙	deg					Q. Minimus			
+bookX_moon_1585_pp363-377.md	431	1585-09-06	09:10:15	H. 9 M. 10¼	clock	moon		lower	decl	18 34⅙	deg							paulo post	
+bookX_moon_1585_pp363-377.md	435	1585-09-06	09:35	H. 9 M. 35	clock	moon		upper	decl	19 7	deg							quasi	
+bookX_moon_1585_pp363-377.md	435	1585-09-06	09:35	H. 9 M. 35	clock	moon		upper	alt	31⅔	deg								
+bookX_moon_1585_pp363-377.md	437	1585-09-06	09:40:30	H. 9 M. 40½	clock	moon		east	ra_diff	97 48¼	deg		sun		center	Armillæ maiores subterraneæ (æquator)			
+bookX_moon_1585_pp363-377.md	437	1585-09-06	09:40:30	H. 9 M. 40½	clock	moon		upper	alt	30½	deg							ἐν πλάτει	
+bookX_moon_1585_pp363-377.md	445	1585-09-06	09:46:30	H. 9 M. 46½	clock	moon		upper	decl	19 7¼	deg								
+bookX_moon_1585_pp363-377.md	445	1585-09-06	09:46:30	H. 9 M. 46½	clock	moon		upper	alt	30	deg								
+bookX_moon_1585_pp363-377.md	445	1585-09-06	09:50	Hora 9 M. 50	clock	moon		lower	decl	18 37¼	deg							paulo post	
+bookX_moon_1585_pp363-377.md	445	1585-09-06	09:50	Hora 9 M. 50	clock	moon		upper	alt	29⅙	deg								
+bookX_moon_1585_pp363-377.md	449	1585-09-06	09:54:15	H. 9 M. 54¼	clock	moon		east	ra_diff	97 46	deg		sun		center	Armillæ maiores subterraneæ (æquator)		suspicor itaque in hac ipsa obseruatione aliquem subesse errorem	
+bookX_moon_1585_pp363-377.md	449	1585-09-06	09:54:15	H. 9 M. 54¼	clock	moon		upper	alt	29	deg								
+bookX_moon_1585_pp363-377.md	451	1585-09-06	10:25	H. 10 M. 25	clock	moon		east	ra_diff	97 29½	deg		sun		center	Armillæ maiores subterraneæ (æquator)			
+bookX_moon_1585_pp363-377.md	451	1585-09-06	10:25	H. 10 M. 25	clock	moon		upper	alt	24⅔	deg								
+bookX_moon_1585_pp363-377.md	453	1585-09-06	10:28	H. 10 M. 28	clock	moon		east	ra_diff	97 26½	deg		sun		center	Armillæ maiores subterraneæ (æquator)			
+bookX_moon_1585_pp363-377.md	453	1585-09-06	10:28	H. 10 M. 28	clock	moon		upper	alt	24⅓	deg								
+bookX_moon_1585_pp363-377.md	455	1585-09-06	10:34:30	H. 10 M. 34½	clock	moon		east	ra_diff	97 23½	deg		sun		center	Armillæ maiores subterraneæ (æquator)			
+bookX_moon_1585_pp363-377.md	455	1585-09-06	10:34:30	H. 10 M. 34½	clock	moon		upper	alt	23⅓	deg								
+bookX_moon_1585_pp363-377.md	457	1585-09-06	11:09:15	Hora 11 M. 9¼	clock	moon		upper	ra_diff	97 6½	deg		sun		center	Armillæ maiores subterraneæ (æquator)		sed hæc obseruatio est dubia	printed 'Solis & superioris limbi ☾'
+bookX_moon_1585_pp363-377.md	457	1585-09-06	11:09:15	Hora 11 M. 9¼	clock	moon		upper	alt	19	deg								
+bookX_moon_1585_pp363-377.md	459	1585-09-06	11:12	H. 11 M. 12	clock	moon		upper	decl	19 7	deg	N							
+bookX_moon_1585_pp363-377.md	463	1585-09-06	11:13:30	11 13½	clock	moon		east	ra_diff	97 1	deg		sun		center	Armillæ maiores subterraneæ (æquator)			
+bookX_moon_1585_pp363-377.md	464	1585-09-06	11:17	11 17	clock	moon		east	ra_diff	97 0½	deg		sun		center	Armillæ maiores subterraneæ (æquator)			
+bookX_moon_1585_pp363-377.md	465	1585-09-06	11:19	11 19	clock	moon		east	ra_diff	97 0½	deg		sun		center	Armillæ maiores subterraneæ (æquator)			
+bookX_moon_1585_pp363-377.md	466	1585-09-06	11:22	11 22	clock	moon		east	ra_diff	97 1	deg		sun		center	Armillæ maiores subterraneæ (æquator)			
+bookX_moon_1585_pp363-377.md	468	1585-09-06	11:13:30	Hora 11 M. 13½	clock	moon		upper	alt	18½	deg							quasi	
+bookX_moon_1585_pp363-377.md	468	1585-09-06	11:22	Hora 11.22	clock	moon		upper	alt	17	deg							proxime	
+bookX_moon_1585_pp363-377.md	480	1585-09-07	04:52	4 52	clock	moon		center	ra_diff	25 13	deg		star	Aldeboram	center				limb not printed
+bookX_moon_1585_pp363-377.md	482	1585-09-07	04:52		approx	moon		upper	decl	19 6	deg								'circa idem pene tempus' as the 4 52 reading (l.480)
+bookX_moon_1585_pp363-377.md	482	1585-09-07	05:00	Hora vero existente quinta proxime	approx	moon		center	ra_diff	25 6	deg		star	Aldeboram	center			dubium est de hac obseruatione	limb not printed
+bookX_moon_1585_pp363-377.md	490	1585-09-07	05:30	H. 5½	clock	moon		upper	decl	19 5	deg								
+bookX_moon_1585_pp363-377.md	494	1585-09-07	10:10	H. 10 M. 10	corr	moon		east	ra_diff	84 M. 2	deg		sun		center	Armillæ maiores subterraneæ (æquator)			times declared corrected ('tempora assignata sunt ita correcta, vt nullus sensibilis illis insit error', l.516)
+bookX_moon_1585_pp363-377.md	494	1585-09-07	10:13	tribus saltem scrupulis postea	corr	moon		upper	decl	18 55½	deg								times declared corrected ('tempora assignata sunt ita correcta, vt nullus sensibilis illis insit error', l.516); 'in eodem quasi instanti tribus saltem scrupulis postea'
+bookX_moon_1585_pp363-377.md	494	1585-09-07	10:13	tribus saltem scrupulis postea	corr	moon		upper	alt	34 0	deg								times declared corrected ('tempora assignata sunt ita correcta, vt nullus sensibilis illis insit error', l.516)
+bookX_moon_1585_pp363-377.md	496	1585-09-07	10:13	H. 10 M. 13	corr	moon		upper	decl	18 57	deg								times declared corrected ('tempora assignata sunt ita correcta, vt nullus sensibilis illis insit error', l.516)
+bookX_moon_1585_pp363-377.md	496	1585-09-07	10:13	H. 10 M. 13	corr	moon		upper	alt	33 0	deg								times declared corrected ('tempora assignata sunt ita correcta, vt nullus sensibilis illis insit error', l.516)
+bookX_moon_1585_pp363-377.md	498	1585-09-07	10:23	H. 10 M. 23	corr	moon		east	ra_diff	83 54½	deg		sun		center	Armillæ maiores subterraneæ (æquator)			times declared corrected ('tempora assignata sunt ita correcta, vt nullus sensibilis illis insit error', l.516)
+bookX_moon_1585_pp363-377.md	500	1585-09-07	10:24	H. 10 M. 24	corr	moon		upper	decl	18 56	deg								times declared corrected ('tempora assignata sunt ita correcta, vt nullus sensibilis illis insit error', l.516)
+bookX_moon_1585_pp363-377.md	500	1585-09-07	10:24	H. 10 M. 24	corr	moon		upper	alt	32	deg								times declared corrected ('tempora assignata sunt ita correcta, vt nullus sensibilis illis insit error', l.516)
+bookX_moon_1585_pp363-377.md	502	1585-09-07	10:30	H. 10½	corr	moon		east	ra_diff	83 50	deg		sun		center	Armillæ maiores subterraneæ (æquator)		satis bona obseruatione	times declared corrected ('tempora assignata sunt ita correcta, vt nullus sensibilis illis insit error', l.516)
+bookX_moon_1585_pp363-377.md	502	1585-09-07	10:30	H. 10½	corr	moon		upper	alt	31½	deg								times declared corrected ('tempora assignata sunt ita correcta, vt nullus sensibilis illis insit error', l.516)
+bookX_moon_1585_pp363-377.md	504	1585-09-07	10:35	H. 10 M. 35	corr	moon		upper	decl	18 55	deg								times declared corrected ('tempora assignata sunt ita correcta, vt nullus sensibilis illis insit error', l.516)
+bookX_moon_1585_pp363-377.md	504	1585-09-07	10:35	H. 10 M. 35	corr	moon		upper	alt	30⅔	deg								times declared corrected ('tempora assignata sunt ita correcta, vt nullus sensibilis illis insit error', l.516)
+bookX_moon_1585_pp363-377.md	506	1585-09-07	10:38	H. 10 M. 38	corr	moon		east	ra_diff	83 M. 45¼	deg		sun		center	Armillæ maiores subterraneæ (æquator)		estque hæc obseruatio satis bona	times declared corrected ('tempora assignata sunt ita correcta, vt nullus sensibilis illis insit error', l.516)
+bookX_moon_1585_pp363-377.md	506	1585-09-07	10:38	H. 10 M. 38	corr	moon		upper	alt	30⅓	deg								times declared corrected ('tempora assignata sunt ita correcta, vt nullus sensibilis illis insit error', l.516)
+bookX_moon_1585_pp363-377.md	508	1585-09-07	10:57	H. 10 M. 57	corr	moon		east	ra_diff	83 34	deg		sun		center	Armillæ maiores subterraneæ (æquator)		estque hæc obseruatio satis bona	times declared corrected ('tempora assignata sunt ita correcta, vt nullus sensibilis illis insit error', l.516)
+bookX_moon_1585_pp363-377.md	508	1585-09-07	10:57	H. 10 M. 57	corr	moon		upper	alt	28⅓	deg								times declared corrected ('tempora assignata sunt ita correcta, vt nullus sensibilis illis insit error', l.516)
+bookX_moon_1585_pp363-377.md	512	1585-09-07	11:04	11 4	corr	moon		east	ra_diff	83 31½	deg		sun		center	Armillæ maiores subterraneæ (æquator)			times declared corrected ('tempora assignata sunt ita correcta, vt nullus sensibilis illis insit error', l.516)
+bookX_moon_1585_pp363-377.md	513	1585-09-07	11:07	11 7	corr	moon		east	ra_diff	83 30	deg		sun		center	Armillæ maiores subterraneæ (æquator)			times declared corrected ('tempora assignata sunt ita correcta, vt nullus sensibilis illis insit error', l.516)
+bookX_moon_1585_pp363-377.md	514	1585-09-07	11:07		corr	moon		center	alt	26 30	deg								times declared corrected ('tempora assignata sunt ita correcta, vt nullus sensibilis illis insit error', l.516); time of the row above
+bookX_moon_1585_pp363-377.md	526	1585-09-08	06:50	H. 6 M. 50	clock	moon		upper	decl	18 15	deg							non tamen exquisite videbatur supremus limbus	'Antecedentes ☾ Declinationes non sunt veræ' (l.544); kept as printed; time status ambiguous ('Nota. Horologij error, si quis erat in his omnibus antecedentibus, ita restitutus est, vt insensibilis euadat', l.625): a statement about the clock, kept as raw clock pending review; alternative: printed times already reduced
+bookX_moon_1585_pp363-377.md	528	1585-09-08	06:53	H. 6 M. 53	clock	moon		upper	decl	18 15	deg								'idem vt prius'; 'Antecedentes ☾ Declinationes non sunt veræ' (l.544); kept as printed; time status ambiguous ('Nota. Horologij error, si quis erat in his omnibus antecedentibus, ita restitutus est, vt insensibilis euadat', l.625): a statement about the clock, kept as raw clock pending review; alternative: printed times already reduced
+bookX_moon_1585_pp363-377.md	528	1585-09-08	06:53	H. 6 M. 53	clock	moon		upper	alt	52	deg								time status ambiguous ('Nota. Horologij error, si quis erat in his omnibus antecedentibus, ita restitutus est, vt insensibilis euadat', l.625): a statement about the clock, kept as raw clock pending review; alternative: printed times already reduced
+bookX_moon_1585_pp363-377.md	536	1585-09-08	06:57	H. 6 M. 57	clock	moon		east	ra_diff	71 30¼	deg		sun		center	Armillæ maiores subterraneæ (æquator)			time status ambiguous ('Nota. Horologij error, si quis erat in his omnibus antecedentibus, ita restitutus est, vt insensibilis euadat', l.625): a statement about the clock, kept as raw clock pending review; alternative: printed times already reduced
+bookX_moon_1585_pp363-377.md	536	1585-09-08	06:57	H. 6 M. 57	clock	sun		center	alt	9⅔	deg							proxime	time status ambiguous ('Nota. Horologij error, si quis erat in his omnibus antecedentibus, ita restitutus est, vt insensibilis euadat', l.625): a statement about the clock, kept as raw clock pending review; alternative: printed times already reduced
+bookX_moon_1585_pp363-377.md	538	1585-09-08	07:02	H. 7 M. 2	clock	moon		east	ra_diff	71 M. 27	deg		sun		center	Armillæ maiores subterraneæ (æquator)			time status ambiguous ('Nota. Horologij error, si quis erat in his omnibus antecedentibus, ita restitutus est, vt insensibilis euadat', l.625): a statement about the clock, kept as raw clock pending review; alternative: printed times already reduced
+bookX_moon_1585_pp363-377.md	538	1585-09-08	07:02	H. 7 M. 2	clock	sun		center	alt	10⅔	deg							quasi	time status ambiguous ('Nota. Horologij error, si quis erat in his omnibus antecedentibus, ita restitutus est, vt insensibilis euadat', l.625): a statement about the clock, kept as raw clock pending review; alternative: printed times already reduced
+bookX_moon_1585_pp363-377.md	540	1585-09-08	07:07	H. 7 M. 7	clock	moon		upper	decl	18 15	deg								'Antecedentes ☾ Declinationes non sunt veræ' (l.544); kept as printed; time status ambiguous ('Nota. Horologij error, si quis erat in his omnibus antecedentibus, ita restitutus est, vt insensibilis euadat', l.625): a statement about the clock, kept as raw clock pending review; alternative: printed times already reduced
+bookX_moon_1585_pp363-377.md	540	1585-09-08	07:07	H. 7 M. 7	clock	moon		upper	alt	52	deg								time status ambiguous ('Nota. Horologij error, si quis erat in his omnibus antecedentibus, ita restitutus est, vt insensibilis euadat', l.625): a statement about the clock, kept as raw clock pending review; alternative: printed times already reduced
+bookX_moon_1585_pp363-377.md	542	1585-09-08	07:30	H. 7 M. 30	clock	moon		center	decl	17 45½	deg								limb not printed; time status ambiguous ('Nota. Horologij error, si quis erat in his omnibus antecedentibus, ita restitutus est, vt insensibilis euadat', l.625): a statement about the clock, kept as raw clock pending review; alternative: printed times already reduced
+bookX_moon_1585_pp363-377.md	546	1585-09-08	07:34	H. 7 M. 34	clock	moon		upper	decl	17 44½	deg								time status ambiguous ('Nota. Horologij error, si quis erat in his omnibus antecedentibus, ita restitutus est, vt insensibilis euadat', l.625): a statement about the clock, kept as raw clock pending review; alternative: printed times already reduced
+bookX_moon_1585_pp363-377.md	548	1585-09-08	07:50	H. 7 M. 50	clock	moon		lower	decl	17 14	deg								time status ambiguous ('Nota. Horologij error, si quis erat in his omnibus antecedentibus, ita restitutus est, vt insensibilis euadat', l.625): a statement about the clock, kept as raw clock pending review; alternative: printed times already reduced
+bookX_moon_1585_pp363-377.md	550	1585-09-08	07:52	H. 7 M. 52	clock	moon		upper	decl	17 42	deg								time status ambiguous ('Nota. Horologij error, si quis erat in his omnibus antecedentibus, ita restitutus est, vt insensibilis euadat', l.625): a statement about the clock, kept as raw clock pending review; alternative: printed times already reduced
+bookX_moon_1585_pp363-377.md	550	1585-09-08	07:52	H. 7 M. 52	clock	moon		upper	alt	52	deg							quasi	Moon altitudes are of the upper cusp ('Nota: in Alt. ☾ vbique accipitur superius cornu', l.583); time status ambiguous ('Nota. Horologij error, si quis erat in his omnibus antecedentibus, ita restitutus est, vt insensibilis euadat', l.625): a statement about the clock, kept as raw clock pending review; alternative: printed times already reduced
+bookX_moon_1585_pp363-377.md	552	1585-09-08	07:57	H. 7 M. 57	clock	moon		east	ra_diff	71 3	deg		sun		center	Armillæ maiores subterraneæ (æquator)			time status ambiguous ('Nota. Horologij error, si quis erat in his omnibus antecedentibus, ita restitutus est, vt insensibilis euadat', l.625): a statement about the clock, kept as raw clock pending review; alternative: printed times already reduced
+bookX_moon_1585_pp363-377.md	554	1585-09-08	08:04	H. 8 M. 4	clock	moon		east	ra_diff	71 2½	deg		sun		center	Armillæ maiores subterraneæ (æquator)			time status ambiguous ('Nota. Horologij error, si quis erat in his omnibus antecedentibus, ita restitutus est, vt insensibilis euadat', l.625): a statement about the clock, kept as raw clock pending review; alternative: printed times already reduced
+bookX_moon_1585_pp363-377.md	554	1585-09-08	08:04	H. 8 M. 4	clock				alt	18⅔	deg								[unsupported: body not named ('Altitudine ipsius existente 18⅔'): Sun or Moon not stated]; time status ambiguous ('Nota. Horologij error, si quis erat in his omnibus antecedentibus, ita restitutus est, vt insensibilis euadat', l.625): a statement about the clock, kept as raw clock pending review; alternative: printed times already reduced
+bookX_moon_1585_pp363-377.md	558	1585-09-08	08:08	H. 8 M. 8	clock	moon		upper	decl	17 41½	deg								time status ambiguous ('Nota. Horologij error, si quis erat in his omnibus antecedentibus, ita restitutus est, vt insensibilis euadat', l.625): a statement about the clock, kept as raw clock pending review; alternative: printed times already reduced
+bookX_moon_1585_pp363-377.md	560	1585-09-08	08:10	H. 8 M. 10	clock	moon		lower	decl	17 12¼	deg								time status ambiguous ('Nota. Horologij error, si quis erat in his omnibus antecedentibus, ita restitutus est, vt insensibilis euadat', l.625): a statement about the clock, kept as raw clock pending review; alternative: printed times already reduced
+bookX_moon_1585_pp363-377.md	560	1585-09-08	08:10	H. 8 M. 10	approx	moon		upper	alt	51	deg							quasi	'vtrobique' (at 8 8 and 8 10); Moon altitudes are of the upper cusp ('Nota: in Alt. ☾ vbique accipitur superius cornu', l.583); time status ambiguous ('Nota. Horologij error, si quis erat in his omnibus antecedentibus, ita restitutus est, vt insensibilis euadat', l.625): a statement about the clock, kept as raw clock pending review; alternative: printed times already reduced
+bookX_moon_1585_pp363-377.md	562	1585-09-08	08:12	H. 8 M. 12	clock	moon		east	ra_diff	71 M. 0⅓	deg		sun		center	Armillæ maiores subterraneæ (æquator)			time status ambiguous ('Nota. Horologij error, si quis erat in his omnibus antecedentibus, ita restitutus est, vt insensibilis euadat', l.625): a statement about the clock, kept as raw clock pending review; alternative: printed times already reduced
+bookX_moon_1585_pp363-377.md	562	1585-09-08	08:12	H. 8 M. 12	clock	sun		center	alt	19½	deg								time status ambiguous ('Nota. Horologij error, si quis erat in his omnibus antecedentibus, ita restitutus est, vt insensibilis euadat', l.625): a statement about the clock, kept as raw clock pending review; alternative: printed times already reduced
+bookX_moon_1585_pp363-377.md	564	1585-09-08	08:17:30	H. 8 M. 17½	clock	moon		east	ra_diff	70 57⅔	deg		sun		center	Armillæ maiores subterraneæ (æquator)			time status ambiguous ('Nota. Horologij error, si quis erat in his omnibus antecedentibus, ita restitutus est, vt insensibilis euadat', l.625): a statement about the clock, kept as raw clock pending review; alternative: printed times already reduced
+bookX_moon_1585_pp363-377.md	564	1585-09-08	08:17:30	H. 8 M. 17½	clock	moon		upper	alt	49	deg								Moon altitudes are of the upper cusp ('Nota: in Alt. ☾ vbique accipitur superius cornu', l.583); time status ambiguous ('Nota. Horologij error, si quis erat in his omnibus antecedentibus, ita restitutus est, vt insensibilis euadat', l.625): a statement about the clock, kept as raw clock pending review; alternative: printed times already reduced
+bookX_moon_1585_pp363-377.md	566	1585-09-08	08:27	H. 8 M. 27	clock	moon		east	ra_diff	70 54	deg		sun		center	Armillæ maiores subterraneæ (æquator)			time status ambiguous ('Nota. Horologij error, si quis erat in his omnibus antecedentibus, ita restitutus est, vt insensibilis euadat', l.625): a statement about the clock, kept as raw clock pending review; alternative: printed times already reduced
+bookX_moon_1585_pp363-377.md	566	1585-09-08	08:27	H. 8 M. 27	clock	sun		center	alt	22	deg								time status ambiguous ('Nota. Horologij error, si quis erat in his omnibus antecedentibus, ita restitutus est, vt insensibilis euadat', l.625): a statement about the clock, kept as raw clock pending review; alternative: printed times already reduced
+bookX_moon_1585_pp363-377.md	568	1585-09-08	08:34	H. 8 M. 34	clock	moon		east	ra_diff	70 52	deg		sun		center	Armillæ maiores subterraneæ (æquator)			time status ambiguous ('Nota. Horologij error, si quis erat in his omnibus antecedentibus, ita restitutus est, vt insensibilis euadat', l.625): a statement about the clock, kept as raw clock pending review; alternative: printed times already reduced
+bookX_moon_1585_pp363-377.md	568	1585-09-08	08:34	H. 8 M. 34	clock	sun		center	alt	22⅙	deg								time status ambiguous ('Nota. Horologij error, si quis erat in his omnibus antecedentibus, ita restitutus est, vt insensibilis euadat', l.625): a statement about the clock, kept as raw clock pending review; alternative: printed times already reduced
+bookX_moon_1585_pp363-377.md	570	1585-09-08	08:37	H. 8 M. 37	clock	moon		upper	decl	17 40	deg								time status ambiguous ('Nota. Horologij error, si quis erat in his omnibus antecedentibus, ita restitutus est, vt insensibilis euadat', l.625): a statement about the clock, kept as raw clock pending review; alternative: printed times already reduced
+bookX_moon_1585_pp363-377.md	572	1585-09-08	08:39	H. 8 M. 39	clock	moon		lower	decl	17 8	deg								time status ambiguous ('Nota. Horologij error, si quis erat in his omnibus antecedentibus, ita restitutus est, vt insensibilis euadat', l.625): a statement about the clock, kept as raw clock pending review; alternative: printed times already reduced
+bookX_moon_1585_pp363-377.md	572	1585-09-08	08:39	H. 8 M. 39	clock	moon		upper	alt	48⅓	deg							quasi	time status ambiguous ('Nota. Horologij error, si quis erat in his omnibus antecedentibus, ita restitutus est, vt insensibilis euadat', l.625): a statement about the clock, kept as raw clock pending review; alternative: printed times already reduced
+bookX_moon_1585_pp363-377.md	574	1585-09-08	09:27	H. 9 M. 27	clock	moon		upper	decl	17 32¼	deg								time status ambiguous ('Nota. Horologij error, si quis erat in his omnibus antecedentibus, ita restitutus est, vt insensibilis euadat', l.625): a statement about the clock, kept as raw clock pending review; alternative: printed times already reduced
+bookX_moon_1585_pp363-377.md	574	1585-09-08	09:27		approx	moon		lower	decl	17 5¼	deg								'mox' after 9 27; time status ambiguous ('Nota. Horologij error, si quis erat in his omnibus antecedentibus, ita restitutus est, vt insensibilis euadat', l.625): a statement about the clock, kept as raw clock pending review; alternative: printed times already reduced
+bookX_moon_1585_pp363-377.md	574	1585-09-08	09:27	H. 9 M. 27	clock	moon		upper	alt	45	deg								Moon altitudes are of the upper cusp ('Nota: in Alt. ☾ vbique accipitur superius cornu', l.583); time status ambiguous ('Nota. Horologij error, si quis erat in his omnibus antecedentibus, ita restitutus est, vt insensibilis euadat', l.625): a statement about the clock, kept as raw clock pending review; alternative: printed times already reduced
+bookX_moon_1585_pp363-377.md	578	1585-09-08	09:33	9 33	clock	moon		east	ra_diff	70 25	deg		sun		center	Armillæ maiores subterraneæ (æquator)			time status ambiguous ('Nota. Horologij error, si quis erat in his omnibus antecedentibus, ita restitutus est, vt insensibilis euadat', l.625): a statement about the clock, kept as raw clock pending review; alternative: printed times already reduced
+bookX_moon_1585_pp363-377.md	579	1585-09-08	09:35:30	9 35½	clock	moon		east	ra_diff	70 24	deg		sun		center	Armillæ maiores subterraneæ (æquator)			time status ambiguous ('Nota. Horologij error, si quis erat in his omnibus antecedentibus, ita restitutus est, vt insensibilis euadat', l.625): a statement about the clock, kept as raw clock pending review; alternative: printed times already reduced
+bookX_moon_1585_pp363-377.md	581	1585-09-08	09:33		approx	moon		upper	alt	43½	deg							quasi	'vtrobique' (at 9 33 and 9 35½): time of the first; time status ambiguous ('Nota. Horologij error, si quis erat in his omnibus antecedentibus, ita restitutus est, vt insensibilis euadat', l.625): a statement about the clock, kept as raw clock pending review; alternative: printed times already reduced
+bookX_moon_1585_pp363-377.md	581	1585-09-08	09:33		approx	sun		center	alt	29	deg								printed with the Moon's altitude for 9 33 / 9 35½: time of the first; time status ambiguous ('Nota. Horologij error, si quis erat in his omnibus antecedentibus, ita restitutus est, vt insensibilis euadat', l.625): a statement about the clock, kept as raw clock pending review; alternative: printed times already reduced
+bookX_moon_1585_pp363-377.md	583	1585-09-08	09:42	H. 9 M. 42	clock	moon		upper	decl	17 32½	deg								time status ambiguous ('Nota. Horologij error, si quis erat in his omnibus antecedentibus, ita restitutus est, vt insensibilis euadat', l.625): a statement about the clock, kept as raw clock pending review; alternative: printed times already reduced
+bookX_moon_1585_pp363-377.md	583	1585-09-08	09:42	H. 9 M. 42	clock	moon		lower	decl	17 2⅓	deg								time status ambiguous ('Nota. Horologij error, si quis erat in his omnibus antecedentibus, ita restitutus est, vt insensibilis euadat', l.625): a statement about the clock, kept as raw clock pending review; alternative: printed times already reduced
+bookX_moon_1585_pp363-377.md	583	1585-09-08	09:42	H. 9 M. 42	clock	moon		upper	alt	43	deg								Moon altitudes are of the upper cusp ('Nota: in Alt. ☾ vbique accipitur superius cornu', l.583); time status ambiguous ('Nota. Horologij error, si quis erat in his omnibus antecedentibus, ita restitutus est, vt insensibilis euadat', l.625): a statement about the clock, kept as raw clock pending review; alternative: printed times already reduced
+bookX_moon_1585_pp363-377.md	585	1585-09-08	09:54	H. 9 M. 54	clock	moon		east	ra_diff	70 M. 13⅔	deg		sun		center	Armillæ maiores subterraneæ (æquator)			time status ambiguous ('Nota. Horologij error, si quis erat in his omnibus antecedentibus, ita restitutus est, vt insensibilis euadat', l.625): a statement about the clock, kept as raw clock pending review; alternative: printed times already reduced
+bookX_moon_1585_pp363-377.md	585	1585-09-08	09:54	H. 9 M. 54	clock	moon		upper	alt	41½	deg								time status ambiguous ('Nota. Horologij error, si quis erat in his omnibus antecedentibus, ita restitutus est, vt insensibilis euadat', l.625): a statement about the clock, kept as raw clock pending review; alternative: printed times already reduced
+bookX_moon_1585_pp363-377.md	585	1585-09-08	09:54	H. 9 M. 54	clock	sun		center	alt	30½	deg								time status ambiguous ('Nota. Horologij error, si quis erat in his omnibus antecedentibus, ita restitutus est, vt insensibilis euadat', l.625): a statement about the clock, kept as raw clock pending review; alternative: printed times already reduced
+bookX_moon_1585_pp363-377.md	587	1585-09-08	09:58	H. 9 M. 58	clock	moon		upper	decl	17 31	deg								time status ambiguous ('Nota. Horologij error, si quis erat in his omnibus antecedentibus, ita restitutus est, vt insensibilis euadat', l.625): a statement about the clock, kept as raw clock pending review; alternative: printed times already reduced
+bookX_moon_1585_pp363-377.md	587	1585-09-08	10:00	H. 10	clock	moon		lower	decl	17 2	deg							exquisite	time status ambiguous ('Nota. Horologij error, si quis erat in his omnibus antecedentibus, ita restitutus est, vt insensibilis euadat', l.625): a statement about the clock, kept as raw clock pending review; alternative: printed times already reduced
+bookX_moon_1585_pp363-377.md	587	1585-09-08	10:00	H. 10	clock	moon		upper	alt	41⅓	deg							quasi	Moon altitudes are of the upper cusp ('Nota: in Alt. ☾ vbique accipitur superius cornu', l.583); time status ambiguous ('Nota. Horologij error, si quis erat in his omnibus antecedentibus, ita restitutus est, vt insensibilis euadat', l.625): a statement about the clock, kept as raw clock pending review; alternative: printed times already reduced
+bookX_moon_1585_pp363-377.md	589	1585-09-08	10:05	H. 10 M. 5	clock	moon		east	ra_diff	70 9	deg		sun		center	Armillæ maiores subterraneæ (æquator)			time status ambiguous ('Nota. Horologij error, si quis erat in his omnibus antecedentibus, ita restitutus est, vt insensibilis euadat', l.625): a statement about the clock, kept as raw clock pending review; alternative: printed times already reduced
+bookX_moon_1585_pp363-377.md	589	1585-09-08	10:05	H. 10 M. 5	clock	moon		upper	alt	41	deg								Moon altitudes are of the upper cusp ('Nota: in Alt. ☾ vbique accipitur superius cornu', l.583); time status ambiguous ('Nota. Horologij error, si quis erat in his omnibus antecedentibus, ita restitutus est, vt insensibilis euadat', l.625): a statement about the clock, kept as raw clock pending review; alternative: printed times already reduced
+bookX_moon_1585_pp363-377.md	589	1585-09-08	10:05	H. 10 M. 5	clock	sun		center	alt	31½	deg								time status ambiguous ('Nota. Horologij error, si quis erat in his omnibus antecedentibus, ita restitutus est, vt insensibilis euadat', l.625): a statement about the clock, kept as raw clock pending review; alternative: printed times already reduced
+bookX_moon_1585_pp363-377.md	591	1585-09-08	10:08	H. 10 M. 8	clock	moon		upper	decl	17 29½	deg								time status ambiguous ('Nota. Horologij error, si quis erat in his omnibus antecedentibus, ita restitutus est, vt insensibilis euadat', l.625): a statement about the clock, kept as raw clock pending review; alternative: printed times already reduced
+bookX_moon_1585_pp363-377.md	593	1585-09-08	10:10	H. 10 M. 10	clock	moon		lower	decl	17 0	deg								time status ambiguous ('Nota. Horologij error, si quis erat in his omnibus antecedentibus, ita restitutus est, vt insensibilis euadat', l.625): a statement about the clock, kept as raw clock pending review; alternative: printed times already reduced
+bookX_moon_1585_pp363-377.md	593	1585-09-08	10:10	H. 10 M. 10	clock	moon		upper	alt	39⅔	deg								time status ambiguous ('Nota. Horologij error, si quis erat in his omnibus antecedentibus, ita restitutus est, vt insensibilis euadat', l.625): a statement about the clock, kept as raw clock pending review; alternative: printed times already reduced
+bookX_moon_1585_pp363-377.md	595	1585-09-08	10:16	H. 10 M. 16	clock	moon		east	ra_diff	70 4	deg		sun		center	Armillæ maiores subterraneæ (æquator)			time status ambiguous ('Nota. Horologij error, si quis erat in his omnibus antecedentibus, ita restitutus est, vt insensibilis euadat', l.625): a statement about the clock, kept as raw clock pending review; alternative: printed times already reduced
+bookX_moon_1585_pp363-377.md	595	1585-09-08	10:16	H. 10 M. 16	clock	moon		upper	alt	39	deg								Moon altitudes are of the upper cusp ('Nota: in Alt. ☾ vbique accipitur superius cornu', l.583); time status ambiguous ('Nota. Horologij error, si quis erat in his omnibus antecedentibus, ita restitutus est, vt insensibilis euadat', l.625): a statement about the clock, kept as raw clock pending review; alternative: printed times already reduced
+bookX_moon_1585_pp363-377.md	595	1585-09-08	10:16	H. 10 M. 16	clock	sun		center	alt	32½	deg								time status ambiguous ('Nota. Horologij error, si quis erat in his omnibus antecedentibus, ita restitutus est, vt insensibilis euadat', l.625): a statement about the clock, kept as raw clock pending review; alternative: printed times already reduced
+bookX_moon_1585_pp363-377.md	603	1585-09-08	10:36	H. 10 M. 36	clock	moon		east	ra_diff	69 55⅓	deg		sun		center	Armillæ maiores subterraneæ (æquator)			time status ambiguous ('Nota. Horologij error, si quis erat in his omnibus antecedentibus, ita restitutus est, vt insensibilis euadat', l.625): a statement about the clock, kept as raw clock pending review; alternative: printed times already reduced
+bookX_moon_1585_pp363-377.md	603	1585-09-08	10:36	H. 10 M. 36	clock	moon		upper	alt	37	deg								Moon altitudes are of the upper cusp ('Nota: in Alt. ☾ vbique accipitur superius cornu', l.583); time status ambiguous ('Nota. Horologij error, si quis erat in his omnibus antecedentibus, ita restitutus est, vt insensibilis euadat', l.625): a statement about the clock, kept as raw clock pending review; alternative: printed times already reduced
+bookX_moon_1585_pp363-377.md	605	1585-09-08	10:40	H. 10 M. 40	clock	moon		upper	decl	17 23½	deg								time status ambiguous ('Nota. Horologij error, si quis erat in his omnibus antecedentibus, ita restitutus est, vt insensibilis euadat', l.625): a statement about the clock, kept as raw clock pending review; alternative: printed times already reduced
+bookX_moon_1585_pp363-377.md	607	1585-09-08	10:41	H. 10 M. 41	clock	moon		lower	decl	16 56	deg								time status ambiguous ('Nota. Horologij error, si quis erat in his omnibus antecedentibus, ita restitutus est, vt insensibilis euadat', l.625): a statement about the clock, kept as raw clock pending review; alternative: printed times already reduced
+bookX_moon_1585_pp363-377.md	609	1585-09-08	10:46	H. 10 M. 46	clock	moon		upper	decl	17 25⅓	deg								time status ambiguous ('Nota. Horologij error, si quis erat in his omnibus antecedentibus, ita restitutus est, vt insensibilis euadat', l.625): a statement about the clock, kept as raw clock pending review; alternative: printed times already reduced
+bookX_moon_1585_pp363-377.md	611	1585-09-08	10:47	H. 10 M. 47	clock	moon		lower	decl	16 56	deg							hæ duæ obseruationes sunt certiores antecedentibus	time status ambiguous ('Nota. Horologij error, si quis erat in his omnibus antecedentibus, ita restitutus est, vt insensibilis euadat', l.625): a statement about the clock, kept as raw clock pending review; alternative: printed times already reduced
+bookX_moon_1585_pp363-377.md	611	1585-09-08	10:47	H. 10 M. 47	approx	moon		upper	alt	35½	deg							quasi	'vtrobique' (10 46 and 10 47); Moon altitudes are of the upper cusp ('Nota: in Alt. ☾ vbique accipitur superius cornu', l.583); time status ambiguous ('Nota. Horologij error, si quis erat in his omnibus antecedentibus, ita restitutus est, vt insensibilis euadat', l.625): a statement about the clock, kept as raw clock pending review; alternative: printed times already reduced
+bookX_moon_1585_pp363-377.md	613	1585-09-08	10:53	H. 10 M. 53	clock	moon		east	ra_diff	69 46½	deg		sun		center	Armillæ maiores subterraneæ (æquator)			time status ambiguous ('Nota. Horologij error, si quis erat in his omnibus antecedentibus, ita restitutus est, vt insensibilis euadat', l.625): a statement about the clock, kept as raw clock pending review; alternative: printed times already reduced
+bookX_moon_1585_pp363-377.md	613	1585-09-08	10:53	H. 10 M. 53	clock	sun		center	alt	34⅔	deg								time status ambiguous ('Nota. Horologij error, si quis erat in his omnibus antecedentibus, ita restitutus est, vt insensibilis euadat', l.625): a statement about the clock, kept as raw clock pending review; alternative: printed times already reduced
+bookX_moon_1585_pp363-377.md	613	1585-09-08	10:53	H. 10 M. 53	clock	moon		upper	alt	34⅔	deg								Moon altitudes are of the upper cusp ('Nota: in Alt. ☾ vbique accipitur superius cornu', l.583); time status ambiguous ('Nota. Horologij error, si quis erat in his omnibus antecedentibus, ita restitutus est, vt insensibilis euadat', l.625): a statement about the clock, kept as raw clock pending review; alternative: printed times already reduced
+bookX_moon_1585_pp363-377.md	615	1585-09-08	10:57	H. 10 M. 57	clock	moon		east	ra_diff	69 44½	deg		sun		center	Armillæ maiores subterraneæ (æquator)			time status ambiguous ('Nota. Horologij error, si quis erat in his omnibus antecedentibus, ita restitutus est, vt insensibilis euadat', l.625): a statement about the clock, kept as raw clock pending review; alternative: printed times already reduced
+bookX_moon_1585_pp363-377.md	615	1585-09-08	10:57	H. 10 M. 57	clock	sun		center	alt	35	deg								time status ambiguous ('Nota. Horologij error, si quis erat in his omnibus antecedentibus, ita restitutus est, vt insensibilis euadat', l.625): a statement about the clock, kept as raw clock pending review; alternative: printed times already reduced
+bookX_moon_1585_pp363-377.md	615	1585-09-08	10:57	H. 10 M. 57	clock	moon		upper	alt	34	deg								Moon altitudes are of the upper cusp ('Nota: in Alt. ☾ vbique accipitur superius cornu', l.583); time status ambiguous ('Nota. Horologij error, si quis erat in his omnibus antecedentibus, ita restitutus est, vt insensibilis euadat', l.625): a statement about the clock, kept as raw clock pending review; alternative: printed times already reduced
+bookX_moon_1585_pp363-377.md	617	1585-09-08	11:01	H. 11 M. 1	clock	moon		east	ra_diff	69 43	deg		sun		center	Armillæ maiores subterraneæ (æquator)			time status ambiguous ('Nota. Horologij error, si quis erat in his omnibus antecedentibus, ita restitutus est, vt insensibilis euadat', l.625): a statement about the clock, kept as raw clock pending review; alternative: printed times already reduced
+bookX_moon_1585_pp363-377.md	617	1585-09-08	11:01	H. 11 M. 1	clock	moon		upper	alt	33⅔	deg								Moon altitudes are of the upper cusp ('Nota: in Alt. ☾ vbique accipitur superius cornu', l.583); time status ambiguous ('Nota. Horologij error, si quis erat in his omnibus antecedentibus, ita restitutus est, vt insensibilis euadat', l.625): a statement about the clock, kept as raw clock pending review; alternative: printed times already reduced
+bookX_moon_1585_pp363-377.md	619	1585-09-08	11:04	H. 11 M. 4	clock	moon		upper	decl	17 24	deg								time status ambiguous ('Nota. Horologij error, si quis erat in his omnibus antecedentibus, ita restitutus est, vt insensibilis euadat', l.625): a statement about the clock, kept as raw clock pending review; alternative: printed times already reduced
+bookX_moon_1585_pp363-377.md	621	1585-09-08	11:06	H. 11 M. 6	clock	moon		lower	decl	16 53½	deg								time status ambiguous ('Nota. Horologij error, si quis erat in his omnibus antecedentibus, ita restitutus est, vt insensibilis euadat', l.625): a statement about the clock, kept as raw clock pending review; alternative: printed times already reduced
+bookX_moon_1585_pp363-377.md	621	1585-09-08	11:06	H. 11 M. 6	clock	moon		upper	alt	32⅔	deg								'visa Alt. ☾ vltimo'; Moon altitudes are of the upper cusp ('Nota: in Alt. ☾ vbique accipitur superius cornu', l.583); time status ambiguous ('Nota. Horologij error, si quis erat in his omnibus antecedentibus, ita restitutus est, vt insensibilis euadat', l.625): a statement about the clock, kept as raw clock pending review; alternative: printed times already reduced
+bookX_moon_1585_pp363-377.md	633	1585-09-10	07:50	7 50	clock	moon		upper	decl	11 42	deg					Armillæ Max.			
+bookX_moon_1585_pp363-377.md	634	1585-09-10	07:51	7 51	clock	moon		lower	decl	11 7	deg								
+bookX_moon_1585_pp363-377.md	635	1585-09-10	07:53:30	7 53½	clock	sun		center	decl	1 11	deg								duplicate of the Sun file's reading (bookX_sun_1585_pp349-362.md l.1086, X 357)
+bookX_moon_1585_pp363-377.md	635	1585-09-10	07:53:30	7 53½	clock	sun		center	alt	16⅓	deg								duplicate of the Sun file's reading (bookX_sun_1585_pp349-362.md l.1086, X 357); printed 'quasi'
+bookX_moon_1585_pp363-377.md	636	1585-09-10	07:58	7 58	clock	moon		east	ra_diff	43 15	deg		sun		center			vel 16′	printed '43 15 vel 16′': 43 15 kept; the in-text alternative is source provenance only
+bookX_moon_1585_pp363-377.md	637	1585-09-10	08:00	8 0	clock	sun		center	decl	1 10½	deg								duplicate of the Sun file's reading (bookX_sun_1585_pp349-362.md l.1087, X 357); time printed 8 0 here, 8 0½ in the Sun file
+bookX_moon_1585_pp363-377.md	637	1585-09-10	08:00	8 0	clock	sun		center	alt	17⅓	deg								duplicate of the Sun file's reading (bookX_sun_1585_pp349-362.md l.1087, X 357); time printed 8 0 here, 8 0½ in the Sun file
+bookX_moon_1585_pp363-377.md	638	1585-09-10	08:03:20	8 3⅓	clock	moon		east	ra_diff	43 14	deg		sun		center				
+bookX_moon_1585_pp363-377.md	639	1585-09-10	08:07:20	8 7⅓	clock	moon		east	ra_diff	43 12	deg		sun		center				
+bookX_moon_1585_pp363-377.md	640	1585-09-10	08:11:40	8 11⅔	clock	moon		east	ra_diff	43 10	deg		sun		center				
+bookX_moon_1585_pp363-377.md	642	1585-09-10				sun		center	alt	18	deg							quasi	[unsupported: untimed Sun altitude off the meridian]; 'circa has obseruationes' (8 3⅓–8 11⅔)
+bookX_moon_1585_pp363-377.md	646	1585-09-10	08:22:40	8 22⅔	clock	moon		lower	decl	11 8	deg								
+bookX_moon_1585_pp363-377.md	647	1585-09-10	08:25	8 25	clock	moon		upper	decl	11 35	deg								
+bookX_moon_1585_pp363-377.md	648	1585-09-10	08:32	8 32	clock	sun		center	decl	1 9½	deg								duplicate of the Sun file's reading (bookX_sun_1585_pp349-362.md l.1089, X 357); time printed 8 32 here, 8 31⅔ in the Sun file
+bookX_moon_1585_pp363-377.md	648	1585-09-10	08:32	8 32	clock	sun		center	alt	21¼	deg								duplicate of the Sun file's reading (bookX_sun_1585_pp349-362.md l.1089, X 357); time printed 8 32 here, 8 31⅔ in the Sun file
+bookX_moon_1585_pp363-377.md	649	1585-09-10	08:41	8 41	clock	moon		east	ra_diff	42 57½	deg		sun		center				
+bookX_moon_1585_pp363-377.md	650	1585-09-10	08:43:30	8 43½	clock	sun		center	decl	1 9	deg								duplicate of the Sun file's reading (bookX_sun_1585_pp349-362.md l.1090, X 357)
+bookX_moon_1585_pp363-377.md	650	1585-09-10	08:43:30	8 43½	clock	sun		center	alt	22½	deg								duplicate of the Sun file's reading (bookX_sun_1585_pp349-362.md l.1090, X 357)
+bookX_moon_1585_pp363-377.md	651	1585-09-10	10:02	10 2	clock	moon		upper	decl	11 18	deg								
+bookX_moon_1585_pp363-377.md	652	1585-09-10	10:04	10 4	clock	moon		lower	decl	10 52	deg								
+bookX_moon_1585_pp363-377.md	658	1585-09-10	10:08	10 8	clock	moon		east	ra_diff	42 23½	deg		sun		center			Circa 90 G.	
+bookX_moon_1585_pp363-377.md	659	1585-09-10	10:40	10 40	clock	moon		east	ra_diff	42 10	deg		sun		center				
+bookX_moon_1585_pp363-377.md	660	1585-09-10	10:42	10 42	clock	moon		east	ra_diff	42 9	deg		sun		center				
+bookX_moon_1585_pp363-377.md	661	1585-09-10	10:44:30	10 44½	clock	moon		east	ra_diff	42 7½	deg		sun		center				
+bookX_moon_1585_pp363-377.md	663	1585-09-10				sun		center	alt	33⅓	deg								[unsupported: untimed Sun altitude off the meridian]; 'circa medium harum obseruationum' (10 8–10 44½)
+bookX_moon_1585_pp363-377.md	665	1585-09-10	10:55	H. 10 M. 55	clock	moon		east	ra_diff	42 4	deg		sun		center			hanc vltimam feci vnico latere pinnacidij (l.667)	
+bookX_moon_1585_pp363-377.md	669	1585-09-10	11:05	H. 11 M. 5	clock	moon		upper	decl	11 10	deg								
+bookX_moon_1585_pp363-377.md	671	1585-09-10	11:08	H. 11 M. 8	clock	moon		lower	decl	10 42	deg								
+bookX_moon_1585_pp363-377.md	675	1585-09-10	11:11	H. 11 M. 11	approx	sun		center	decl	1 7	deg						altero		'altero pinnacidio mox item': the other pinnule's reading soon after 11 11 (the first pinnule's 7 at 11 11 is in the Sun file, l.1092)
+bookX_moon_1585_pp363-377.md	677	1585-09-10	11:40	H. 11 M. 40	clock	sun		center	decl	1 6½	deg								duplicate of the Sun file's 11 39 reading (bookX_sun_1585_pp349-362.md l.1094) as far as the print shows; time printed 11 40 here
+bookX_moon_1585_pp363-377.md	677	1585-09-10	11:40	H. 11 M. 40	approx	sun		center	decl	1 6½	deg						altero		'mox altero pinnacidio item 1 6½'
+bookX_moon_1585_pp363-377.md	693	1585-09-18	18:52:30	6 52½	clock	moon		center	decl	20 22	deg	S							limb not printed
+bookX_moon_1585_pp363-377.md	693	1585-09-18	18:52:30	6 52½	clock	moon		center	ra_diff	40 6	deg		star	lucida Vulturis	center				limb not printed
+bookX_moon_1585_pp363-377.md	694	1585-09-18	19:01	7 1	clock	moon		center	decl	20 21	deg	S							limb not printed; dir S printed once in the column (l.693)
+bookX_moon_1585_pp363-377.md	694	1585-09-18	19:01	7 1	clock	moon		center	ra_diff	40 3	deg		star	lucida Vulturis	center				limb not printed
+bookX_moon_1585_pp363-377.md	695	1585-09-18	19:09	7 9	clock	moon		center	decl	20 20	deg	S							limb not printed; dir S printed once in the column (l.693)
+bookX_moon_1585_pp363-377.md	695	1585-09-18	19:09	7 9	clock	moon		center	ra_diff	40 0	deg		star	lucida Vulturis	center				limb not printed
+bookX_moon_1585_pp363-377.md	697	1585-09-18				moon		center	alt	6	deg								untimed ('Alt. ☾ 6 partium')
+bookX_moon_1585_pp363-377.md	705	1585-09-20	16:42:20	4 42⅓	clock	moon		center	ra_diff	91 31½	deg		sun		center	Armillæ subterraneæ			limb not printed
+bookX_moon_1585_pp363-377.md	705	1585-09-20	16:42:20	4 42⅓	clock	moon		center	decl	19 17	deg								limb not printed
+bookX_moon_1585_pp363-377.md	706	1585-09-20	16:47	4 47	clock	moon		center	ra_diff	91 34⅔	deg		sun		center	Armillæ subterraneæ			limb not printed
+bookX_moon_1585_pp363-377.md	706	1585-09-20	16:47	4 47	clock	moon		center	decl	19 17¼	deg								limb not printed
+bookX_moon_1585_pp363-377.md	708	1585-09-20				sun		center	alt	8 30	deg								[unsupported: untimed Sun altitude off the meridian]; printed after the 4 47 reading
+bookX_moon_1585_pp363-377.md	708	1585-09-20				moon		center	alt	13°	deg							inter nubes exorientes obseruatum ex parte	untimed
+bookX_moon_1585_pp363-377.md	710	1585-09-20	17:45	Hora 5 cum tribus quartis	clock	moon		lower	decl	19 40½	deg					Armillæ subterraneæ maiores			'Declin. in Meridiano'; the time is also the stated moment of the Moon in the 90th degree
+bookX_moon_1585_pp363-377.md	714	1585-09-20	17:45		approx	moon		lower	alt_merid	14 24½	deg					Q. Tichon.			time of l.710; 'Alt. eiusdem cornu' (lower, l.710)
+bookX_moon_1585_pp363-377.md	715	1585-09-20	17:45		approx	moon		lower	alt_merid	14 25	deg					Q. Portat.			time of l.710; 'Alt. eiusdem cornu' (lower, l.710)
+bookX_moon_1585_pp363-377.md	716	1585-09-20	17:45		approx	moon		upper	alt_merid	14 56	deg					Q. Tich.			time of l.710
+bookX_moon_1585_pp363-377.md	722	1585-09-20	19:10	7 10	clock	moon		west	distance	49 29½	deg		star	os Pegasi	center	Sext. △			
+bookX_moon_1585_pp363-377.md	723	1585-09-20	19:16:50	7 16⅚	clock	moon		west	distance	49 28	deg		star	os Pegasi	center	Sext. △			
+bookX_moon_1585_pp363-377.md	724	1585-09-20	19:19:40	7 19⅔	clock	moon		west	distance	49 25¼	deg		star	os Pegasi	center	Sext. △			
+bookX_moon_1585_pp363-377.md	725	1585-09-20	19:23:10	7 23⅙	clock	moon		west	distance	49 22½	deg		star	os Pegasi	center	Sext. △			
+bookX_moon_1585_pp363-377.md	726	1585-09-20	19:27	7 27	clock	moon		west	distance	49 20¾	deg		star	os Pegasi	center	Sext. △			
+bookX_moon_1585_pp363-377.md	727	1585-09-20	19:25	7 25	clock	moon		lower	alt	12⅔	deg								
+bookX_moon_1585_pp363-377.md	728	1585-09-20	19:34	7 34	clock	moon		lower	decl	19 39¼	deg								
+bookX_moon_1585_pp363-377.md	729	1585-09-20	19:38:40	7 38⅔	clock	moon		lower	decl	19 40	deg								'eadem' (lower cusp)
+bookX_moon_1585_pp363-377.md	731	1585-09-20				moon		lower	alt	12 0	deg								untimed
+bookX_moon_1585_pp363-377.md	733	1585-09-20				moon		upper	alt	12½	deg								untimed
+bookX_moon_1585_pp363-377.md	743	1585-09-21	16:04	4 4	clock	moon		center	ra_diff	103 15	deg		sun		center				limb not printed; footnote ¹ (l.761): codex C 85 for 103 (L and V 103, 'recte')
+bookX_moon_1585_pp363-377.md	743	1585-09-21	16:04	4 4	clock	moon		lower	decl	18 0	deg								
+bookX_moon_1585_pp363-377.md	744	1585-09-21	16:08:30	4 8½	clock	moon		center	alt	8 20	deg								limb not printed
+bookX_moon_1585_pp363-377.md	745	1585-09-21	16:11:20	4 11⅓	clock	moon		center	ra_diff	103 20⅓	deg		sun		center				limb not printed
+bookX_moon_1585_pp363-377.md	745	1585-09-21	16:11:20	4 11⅓	clock	moon		lower	decl	18 0	deg								
+bookX_moon_1585_pp363-377.md	746	1585-09-21	16:15:30	4 15½	clock	moon		center	alt	9	deg								limb not printed
+bookX_moon_1585_pp363-377.md	747	1585-09-21	16:50	4 50	clock	moon		center	ra_diff	103 29⅓	deg		sun		center				limb not printed
+bookX_moon_1585_pp363-377.md	747	1585-09-21	16:50	4 50	clock	moon		lower	decl	18 0	deg								
+bookX_moon_1585_pp363-377.md	748	1585-09-21	16:53:30	4 53½	clock	moon		center	ra_diff	103 29½	deg		sun		center				limb not printed; footnote ² (l.763): »Solis vmbra falsa«
+bookX_moon_1585_pp363-377.md	748	1585-09-21	16:53:30	4 53½	clock	moon		center	alt	11 38	deg								limb not printed
+bookX_moon_1585_pp363-377.md	749	1585-09-21	16:55	4 55	clock	moon		lower	decl	18 0	deg								
+bookX_moon_1585_pp363-377.md	749	1585-09-21	16:55	4 55	clock	moon		center	alt	11⅔	deg								limb not printed
+bookX_moon_1585_pp363-377.md	751	1585-09-21	17:58	H. 5 M. 58	clock	moon		lower	decl	17°59′	deg					Armillæ subterraneæ maiores		exacte	'in 90 G.'
+bookX_moon_1585_pp363-377.md	751	1585-09-21	17:58	H. 5 M. 58	clock	moon		center	alt	15	deg					Q. minimus			limb not printed ('Altitudine eiusdem')
+bookX_moon_1585_pp363-377.md	753	1585-09-21	18:55	H. 6 M. 55	clock	moon		lower	decl	18 8½	deg								'in merid.'
+bookX_moon_1585_pp363-377.md	757	1585-09-21	18:55		approx	moon		center	alt_merid	16 0	deg					Q. Portat.			time of l.753 ('Alt. ☾ in merid.'); limb not printed
+bookX_moon_1585_pp363-377.md	758	1585-09-21	18:55		approx	moon		lower	alt_merid	16 5	deg					Q. Tichon.			time of l.753 ('Alt. ☾ in merid.')
+bookX_moon_1585_pp363-377.md	759	1585-09-21	18:55		approx	moon		upper	alt_merid	16 40	deg					Q. Tichon.			time of l.753 ('Alt. ☾ in merid.')
+bookX_moon_1585_pp363-377.md	769	1585-09-22	16:38:40	4 38⅔	clock	moon		lower	decl	15 33	deg	S							
+bookX_moon_1585_pp363-377.md	769	1585-09-22	16:38:40	4 38⅔	clock	moon		center	ra_diff	117 10	deg		sun		center				limb not printed; footnote ³ (l.805): 'Dies 22 & 23 desunt in codice C. L et V habent Δα ☾ et ☉ = 99°' (target of the 99° not stated)
+bookX_moon_1585_pp363-377.md	769	1585-09-22	16:38:40	4 38⅔	clock	sun		center	alt	9	deg								
+bookX_moon_1585_pp363-377.md	770	1585-09-22	16:41:40	4 41⅔	clock	moon		lower	decl	15 33⅙	deg	S							dir S printed once in the column (l.769)
+bookX_moon_1585_pp363-377.md	770	1585-09-22	16:41:40	4 41⅔	clock	moon		center	ra_diff	117 11	deg		sun		center				limb not printed; footnote ³ (l.805): 'Dies 22 & 23 desunt in codice C. L et V habent Δα ☾ et ☉ = 99°' (target of the 99° not stated)
+bookX_moon_1585_pp363-377.md	771	1585-09-22	16:47	4 47	clock	moon		lower	decl	15 34	deg	S							dir S printed once in the column (l.769)
+bookX_moon_1585_pp363-377.md	771	1585-09-22	16:47	4 47	clock	moon		center	ra_diff	117 13½	deg		sun		center				limb not printed; footnote ³ (l.805): 'Dies 22 & 23 desunt in codice C. L et V habent Δα ☾ et ☉ = 99°' (target of the 99° not stated)
+bookX_moon_1585_pp363-377.md	772	1585-09-22	16:52	4 52	clock	moon		lower	decl	15 34½	deg	S							dir S printed once in the column (l.769)
+bookX_moon_1585_pp363-377.md	772	1585-09-22	16:52	4 52	clock	moon		center	ra_diff	117 14½	deg		sun		center				limb not printed; footnote ³ (l.805): 'Dies 22 & 23 desunt in codice C. L et V habent Δα ☾ et ☉ = 99°' (target of the 99° not stated)
+bookX_moon_1585_pp363-377.md	773	1585-09-22	16:55	4 55	clock	moon		center	alt	10 20	deg					Q. Min.			limb not printed
+bookX_moon_1585_pp363-377.md	773	1585-09-22	16:55	4 55	clock	sun		center	alt	6¼	deg								
+bookX_moon_1585_pp363-377.md	779	1585-09-22	16:59:40	4 59⅔	clock	moon		lower	decl	15 35	deg	S							dir S printed once in the column (l.769)
+bookX_moon_1585_pp363-377.md	779	1585-09-22	16:59:40	4 59⅔	clock	moon		center	ra_diff	117 15	deg		sun		center				limb not printed; footnote ³ (l.805): 'Dies 22 & 23 desunt in codice C. L et V habent Δα ☾ et ☉ = 99°' (target of the 99° not stated)
+bookX_moon_1585_pp363-377.md	780	1585-09-22	17:06	5 6	clock	moon		lower	decl	15 35⅓	deg	S							dir S printed once in the column (l.769)
+bookX_moon_1585_pp363-377.md	780	1585-09-22	17:06	5 6	clock	moon		center	ra_diff	117 15	deg		sun		center				limb not printed; footnote ³ (l.805): 'Dies 22 & 23 desunt in codice C. L et V habent Δα ☾ et ☉ = 99°' (target of the 99° not stated)
+bookX_moon_1585_pp363-377.md	782	1585-09-22	17:08:40	5 8⅔	clock	moon		lower	alt	12 32	deg							quasi	
+bookX_moon_1585_pp363-377.md	788	1585-09-22	18:13	6 13	clock	moon		upper	decl	15 2	deg								time '6 13 in 90 G. ab Ascendente' (l.784)
+bookX_moon_1585_pp363-377.md	789	1585-09-22	18:13	6 13	clock	moon		lower	decl	15 32¼	deg								time '6 13 in 90 G. ab Ascendente' (l.784)
+bookX_moon_1585_pp363-377.md	791	1585-09-22	18:13		approx	moon		lower	alt	16°	deg					Q. Minor			'Paulo post' 6 13; 'eiusdem limbi' (lower, l.789)
+bookX_moon_1585_pp363-377.md	793	1585-09-22	18:43:40	6 43⅔	clock	moon		center	ra_diff	11 23½	deg		star	lucida Vulturis	center				limb not printed
+bookX_moon_1585_pp363-377.md	795	1585-09-22	18:45	6 45	clock	moon		center	ra_diff	11 25	deg		star	lucida Vulturis	center			Eadem iterata	limb not printed
+bookX_moon_1585_pp363-377.md	797	1585-09-22	19:42	7 42	clock	moon		lower	decl	15 24	deg								'in merid.'
+bookX_moon_1585_pp363-377.md	799	1585-09-22	19:42		approx	moon		upper	decl	14 52	deg								time of l.797 (both 'in merid.')
+bookX_moon_1585_pp363-377.md	801	1585-09-22				moon		lower	alt_merid	18 38½	deg					Q. Tichon. Muralis			
+bookX_moon_1585_pp363-377.md	803	1585-09-22				moon		upper	alt_merid	19 11½	deg					Q. Tichon. Muralis			
+bookX_moon_1585_pp363-377.md	817	1585-09-23	18:30	H. 6½	clock	moon		lower	decl	12 29½	deg								'H. 6½ extitit ☾ in 90 G. ab ascendente, cum Declin. haberet' (l.813); labels as printed
+bookX_moon_1585_pp363-377.md	818	1585-09-23	18:30	H. 6½	clock	moon		upper	decl	12 59½	deg								time l.813; labels as printed
+bookX_moon_1585_pp363-377.md	826	1585-09-23	19:43	7 43	clock	moon		east	ra_diff	23 32½	deg		star	lucidam Vulturis	center	Armill. mai.			
+bookX_moon_1585_pp363-377.md	826	1585-09-23	19:43	7 43	clock	moon		center	alt	20⅚	deg								limb not printed
+bookX_moon_1585_pp363-377.md	827	1585-09-23	19:47:20	7 47⅓	clock	moon		east	ra_diff	23 35	deg		star	lucidam Vulturis	center	Armill. mai.			
+bookX_moon_1585_pp363-377.md	833	1585-09-23	20:29	8 29	clock	moon		upper	alt_merid	22 19½	deg					Q. Tichonicus			'8 29 in Merid.' (l.829)
+bookX_moon_1585_pp363-377.md	834	1585-09-23	20:29	8 29	clock	moon		lower	alt_merid	21 47½	deg					Q. Tichonicus			'8 29 in Merid.' (l.829)
+bookX_moon_1585_pp363-377.md	846	1585-10-22	17:24	5 24	clock	moon		upper	decl	6 10⅙	deg	S							'M.' printed in the column heading
+bookX_moon_1585_pp363-377.md	847	1585-10-22	17:32	5 32	clock	moon		west	hour_angle	34 39⅙	deg	E				Armillæ magnæ subterr.			
+bookX_moon_1585_pp363-377.md	847	1585-10-22	17:32	5 32	clock	star	Lucid. Vult.	center	hour_angle	7 15	deg	W				Armillæ magnæ subterr.			
+bookX_moon_1585_pp363-377.md	848	1585-10-22	17:33	5 33	clock	moon		west	hour_angle	34 22	deg	E				Armillæ magnæ subterr.			
+bookX_moon_1585_pp363-377.md	848	1585-10-22	17:33	5 33	clock	star	Lucid. Vult.	center	hour_angle	7 33	deg	W				Armillæ magnæ subterr.			
+bookX_moon_1585_pp363-377.md	849	1585-10-22	17:39	5 39	clock	moon		upper	decl	6 9½	deg	S							'M.' printed in the column heading
+bookX_moon_1585_pp363-377.md	850	1585-10-22	17:44	5 44	clock	moon		upper	decl	6 8½	deg	S							'M.' printed in the column heading
+bookX_moon_1585_pp363-377.md	852	1585-10-22				moon		lower	alt	22	deg							fere	untimed
+bookX_moon_1585_pp363-377.md	856	1585-10-22	17:47	5 47	clock	moon		west	hour_angle	30 59¾	deg	E				Armillæ magnæ subterr.			
+bookX_moon_1585_pp363-377.md	856	1585-10-22	17:47	5 47	clock	star	Lucid. Vult.	center	hour_angle	11 0	deg	W				Armillæ magnæ subterr.			
+bookX_moon_1585_pp363-377.md	856	1585-10-22	17:47	5 47	clock	moon		upper	alt	23⅔	deg								
+bookX_moon_1585_pp363-377.md	857	1585-10-22	17:50	5 50	clock	moon		west	hour_angle	30 16½	deg	E				Armillæ magnæ subterr.			
+bookX_moon_1585_pp363-377.md	857	1585-10-22	17:50	5 50	clock	star	Lucid. Vult.	center	hour_angle	11 43½	deg	W				Armillæ magnæ subterr.			
+bookX_moon_1585_pp363-377.md	858	1585-10-22	17:53	5 53	clock	moon		upper	decl	6 6½	deg	S							'M.' printed in the column heading
+bookX_moon_1585_pp363-377.md	858	1585-10-22	17:53	5 53	clock	moon		upper	alt	23⅚	deg								
+bookX_moon_1585_pp363-377.md	859	1585-10-22	18:01	6 1	clock	moon		west	hour_angle	27 35¼	deg	E				Armillæ magnæ subterr.			
+bookX_moon_1585_pp363-377.md	859	1585-10-22	18:01	6 1	clock	star	Lucid. Vult.	center	hour_angle	14 28½	deg	W				Armillæ magnæ subterr.			
+bookX_moon_1585_pp363-377.md	859	1585-10-22	18:01	6 1	clock	moon		upper	alt	24⅙	deg								
+bookX_moon_1585_pp363-377.md	860	1585-10-22	18:06	6 6	clock	moon		west	hour_angle	26 23	deg	E				Armillæ magnæ subterr.			
+bookX_moon_1585_pp363-377.md	860	1585-10-22	18:06	6 6	clock	star	Lucid. Vult.	center	hour_angle	15 44½	deg	W				Armillæ magnæ subterr.			
+bookX_moon_1585_pp363-377.md	861	1585-10-22	18:10	6 10	clock	moon		upper	decl	6 2½	deg	S							'M.' printed in the column heading
+bookX_moon_1585_pp363-377.md	862	1585-10-22	18:20	6 20	clock	moon		west	hour_angle	23 3¼	deg	E				Armillæ magnæ subterr.			
+bookX_moon_1585_pp363-377.md	862	1585-10-22	18:20	6 20	clock	star	Lucid. Vult.	center	hour_angle	19 8¾	deg	W				Armillæ magnæ subterr.			
+bookX_moon_1585_pp363-377.md	862	1585-10-22	18:20	6 20	clock	moon		upper	alt	25⅓	deg								
+bookX_moon_1585_pp363-377.md	863	1585-10-22	18:21:20	6 21⅓	clock	moon		west	hour_angle	22 37⅙	deg	E				Armillæ magnæ subterr.			
+bookX_moon_1585_pp363-377.md	863	1585-10-22	18:21:20	6 21⅓	clock	star	Lucid. Vult.	center	hour_angle	19 36¼	deg	W				Armillæ magnæ subterr.			
+bookX_moon_1585_pp363-377.md	864	1585-10-22	18:24	6 24	clock	moon		upper	decl	6 1½	deg	S							'M.' printed in the column heading
+bookX_moon_1585_pp363-377.md	864	1585-10-22	18:24	6 24	clock	moon		upper	alt	25⅔	deg								
+bookX_moon_1585_pp363-377.md	872	1585-11-06	03:20	3 20	corr	moon		upper	decl	1 43½	deg	N							times declared corrected ('Tempora præcedentium obseruationum sunt correcta', l.888); 'Bor. cornu' (northern cusp = upper in declination)
+bookX_moon_1585_pp363-377.md	872	1585-11-06	03:20	3 20	corr	moon		lower	alt	16¼	deg								times declared corrected ('Tempora præcedentium obseruationum sunt correcta', l.888)
+bookX_moon_1585_pp363-377.md	873	1585-11-06	03:25	3 25	corr	moon		upper	decl	1 42½	deg								times declared corrected ('Tempora præcedentium obseruationum sunt correcta', l.888); 'Bor. cornu'
+bookX_moon_1585_pp363-377.md	873	1585-11-06	03:25	3 25	corr	moon		lower	alt	16½	deg								times declared corrected ('Tempora præcedentium obseruationum sunt correcta', l.888)
+bookX_moon_1585_pp363-377.md	874	1585-11-06	03:28	3 28	corr	moon		upper	decl	1 42½	deg						altero		times declared corrected ('Tempora præcedentium obseruationum sunt correcta', l.888); 'Altero pin.' of the 'Bor. cornu'
+bookX_moon_1585_pp363-377.md	874	1585-11-06	03:28	3 28	corr	moon		center	alt	16¾	deg								times declared corrected ('Tempora præcedentium obseruationum sunt correcta', l.888); limb not printed
+bookX_moon_1585_pp363-377.md	878	1585-11-06	03:34:30	3 34½	corr	moon		east	hour_angle	59 12	deg	E							times declared corrected ('Tempora præcedentium obseruationum sunt correcta', l.888)
+bookX_moon_1585_pp363-377.md	878	1585-11-06	03:34:30	3 34½	corr	star	Cor ♌	center	hour_angle	40 44	deg	E							times declared corrected ('Tempora præcedentium obseruationum sunt correcta', l.888)
+bookX_moon_1585_pp363-377.md	879	1585-11-06	03:40	3 40	corr	moon		east	hour_angle	57 52½	deg	E							times declared corrected ('Tempora præcedentium obseruationum sunt correcta', l.888)
+bookX_moon_1585_pp363-377.md	879	1585-11-06	03:40	3 40	corr	star	Cor ♌	center	hour_angle	39 24	deg	E							times declared corrected ('Tempora præcedentium obseruationum sunt correcta', l.888)
+bookX_moon_1585_pp363-377.md	879	1585-11-06	03:40	3 40	corr	moon		lower	alt	17¾	deg								times declared corrected ('Tempora præcedentium obseruationum sunt correcta', l.888)
+bookX_moon_1585_pp363-377.md	880	1585-11-06	03:43:30	3 43½	corr	moon		east	hour_angle	57 7	deg	E							times declared corrected ('Tempora præcedentium obseruationum sunt correcta', l.888)
+bookX_moon_1585_pp363-377.md	880	1585-11-06	03:43:30	3 43½	corr	star	Cor ♌	center	hour_angle	38 37½	deg	E							times declared corrected ('Tempora præcedentium obseruationum sunt correcta', l.888)
+bookX_moon_1585_pp363-377.md	881	1585-11-06	03:45	3 45	corr	moon		east	hour_angle	56 35	deg	E							times declared corrected ('Tempora præcedentium obseruationum sunt correcta', l.888)
+bookX_moon_1585_pp363-377.md	881	1585-11-06	03:45	3 45	corr	star	Cor ♌	center	hour_angle	38 4	deg	E							times declared corrected ('Tempora præcedentium obseruationum sunt correcta', l.888)
+bookX_moon_1585_pp363-377.md	882	1585-11-06	03:46:30	3 46½	corr	moon		east	hour_angle	56 12	deg	E							times declared corrected ('Tempora præcedentium obseruationum sunt correcta', l.888)
+bookX_moon_1585_pp363-377.md	882	1585-11-06	03:46:30	3 46½	corr	star	Cor ♌	center	hour_angle	37 40	deg	E							times declared corrected ('Tempora præcedentium obseruationum sunt correcta', l.888)
+bookX_moon_1585_pp363-377.md	882	1585-11-06	03:46:30	3 46½	corr	moon		lower	alt	19¼	deg								times declared corrected ('Tempora præcedentium obseruationum sunt correcta', l.888)
+bookX_moon_1585_pp363-377.md	884	1585-11-06	03:52	3 52	corr	moon		upper	decl	1 40	deg	N							times declared corrected ('Tempora præcedentium obseruationum sunt correcta', l.888); 'Bor. cornu'
+bookX_moon_1585_pp363-377.md	884	1585-11-06	03:52	3 52	corr	moon		center	alt	20½	deg								[unsupported: quantity not named: '20½' printed after the declination (an altitude by position only)]; times declared corrected ('Tempora præcedentium obseruationum sunt correcta', l.888)
+bookX_moon_1585_pp363-377.md	886	1585-11-06	03:55	3 55	corr	moon		upper	decl	1 39½	deg						altero		times declared corrected ('Tempora præcedentium obseruationum sunt correcta', l.888); 'Alt. pinnac.' = altero pinnacidio, of the 'Bor. cornu'
+bookX_moon_1585_pp363-377.md	892	1585-11-06	09:37	9 37	clock	sun		center	decl	18 45	deg	S					vno		
+bookX_moon_1585_pp363-377.md	893	1585-11-06	09:37		approx	sun		center	decl	18 45½	deg						altero		time of the row above
+bookX_moon_1585_pp363-377.md	894	1585-11-06	09:37		approx	sun		center	alt	10	deg								time of the row above
+bookX_moon_1585_pp363-377.md	895	1585-11-06	09:50	9 50	clock	moon		upper	decl	0 23	deg	N							
+bookX_moon_1585_pp363-377.md	896	1585-11-06	09:50		approx	moon		upper	alt	28	deg								time of the row above
+bookX_moon_1585_pp363-377.md	897	1585-11-06	10:01:30	10 1½	clock	moon		upper	decl	0 24½	deg	N							
+bookX_moon_1585_pp363-377.md	898	1585-11-06	10:01:30		approx	moon		center	hour_angle	34	deg							quasi	time of the row above; '☾ distabat a merid.'; limb and dir not printed
+bookX_moon_1585_pp363-377.md	899	1585-11-06	10:03	10 3	clock	moon		center	hour_angle	34½	deg								limb and dir not printed
+bookX_moon_1585_pp363-377.md	899	1585-11-06	10:03	10 3	clock	moon		center	decl	0 24	deg								'☾ a merid. 34½, Decl. 0 24': limb and dir not printed; source line corrected 21 Nov 2026 by the original transcriber (600 dpi: undotted italic zero, not ☉; Moon Markdown sha256 966cbffa…, lines 899/906 only)
+bookX_moon_1585_pp363-377.md	900	1585-11-06	10:03		approx	moon		center	alt	27¾	deg								time of the row above
+bookX_moon_1585_pp363-377.md	901	1585-11-06	10:06	10 6	clock	sun		center	hour_angle	28¾	deg								dir not printed
+bookX_moon_1585_pp363-377.md	901	1585-11-06	10:06	10 6	clock	sun		center	decl	18 45	deg								
+bookX_moon_1585_pp363-377.md	902	1585-11-06	10:06		approx	sun		center	decl	18 45½	deg						altero		time of the row above
+bookX_moon_1585_pp363-377.md	903	1585-11-06	10:06		approx	sun		center	alt	11⅔	deg								time of the row above
+bookX_moon_1585_pp363-377.md	904	1585-11-06	10:15	10 15	clock	sun		center	hour_angle	26⅓	deg								dir not printed
+bookX_moon_1585_pp363-377.md	904	1585-11-06	10:15	10 15	clock	sun		center	decl	18 45½	deg								
+bookX_moon_1585_pp363-377.md	910	1585-11-06	10:19:30	10 19½	clock	moon		east	other	63 39	deg	W	sun		center				[unsupported: quantity not stated: Sun–Moon equatorial distance on the armillae or a sextant distance (no 'æquat.'/'per Sext.' on this day)]; '☾ orient. limbus a ☉ vers. occasum'; 'Has Gellius obseruauit' (l.914)
+bookX_moon_1585_pp363-377.md	911	1585-11-06	10:22	10 22	clock	moon		east	other	63 35	deg		sun		center				[unsupported: quantity not stated: Sun–Moon equatorial distance on the armillae or a sextant distance (no 'æquat.'/'per Sext.' on this day)]; 'Has Gellius obseruauit' (l.914)
+bookX_moon_1585_pp363-377.md	912	1585-11-06	10:23:20	10 23⅓	clock	moon		east	other	63 34½	deg		sun		center				[unsupported: quantity not stated: Sun–Moon equatorial distance on the armillae or a sextant distance (no 'æquat.'/'per Sext.' on this day)]; 'Has Gellius obseruauit' (l.914)
+bookX_moon_1585_pp363-377.md	916	1585-11-06				sun		center	decl	18 46	deg								[unsupported: untimed off-meridian Sun declination (only its altitude is printed); the model would place an untimed Sun declination at noon]; printed between the 10 23⅓ and 10 25½ readings
+bookX_moon_1585_pp363-377.md	918	1585-11-06	10:25:30	10 25½	clock	moon		center	other	63 36	deg		sun		center				[unsupported: quantity not stated: Sun–Moon equatorial distance on the armillae or a sextant distance (no 'æquat.'/'per Sext.' on this day)]
+bookX_moon_1585_pp363-377.md	920	1585-11-06				sun		center	decl	18 46¼	deg								[unsupported: untimed off-meridian Sun declination (only its altitude is printed); the model would place an untimed Sun declination at noon]; printed after the 10 25½ reading
+bookX_moon_1585_pp363-377.md	926	1585-11-06	10:27:30	10 27½	clock	moon		center	other	63 44	deg		sun		center			Sequentes sunt meliores (l.922)	[unsupported: quantity not stated: Sun–Moon equatorial distance on the armillae or a sextant distance (no 'æquat.'/'per Sext.' on this day)]; 'Has Ioannes Aurifaber obseruabat' (l.930)
+bookX_moon_1585_pp363-377.md	927	1585-11-06	10:29	10 29	clock	moon		center	other	63 43¾	deg		sun		center			Sequentes sunt meliores (l.922)	[unsupported: quantity not stated: Sun–Moon equatorial distance on the armillae or a sextant distance (no 'æquat.'/'per Sext.' on this day)]; 'Has Ioannes Aurifaber obseruabat' (l.930)
+bookX_moon_1585_pp363-377.md	928	1585-11-06	10:30:40	10 30⅔	clock	moon		center	other	63 42¼	deg		sun		center			Sequentes sunt meliores (l.922)	[unsupported: quantity not stated: Sun–Moon equatorial distance on the armillae or a sextant distance (no 'æquat.'/'per Sext.' on this day)]; 'Has Ioannes Aurifaber obseruabat' (l.930)
+bookX_moon_1585_pp363-377.md	932	1585-11-06				sun		center	decl	18 46½	deg								[unsupported: untimed off-meridian Sun declination (only its altitude is printed); the model would place an untimed Sun declination at noon]; printed after the 10 30⅔ reading
+bookX_moon_1585_pp363-377.md	936	1585-11-06	10:34:40	10 34⅔	clock	sun		center	decl	18 47¼	deg						altero		
+bookX_moon_1585_pp363-377.md	937	1585-11-06	10:34:40		approx	sun		center	alt	13½	deg								time of the row above
+bookX_moon_1585_pp363-377.md	938	1585-11-06	10:38	10 38	clock	moon		center	other	63 38	deg		sun		center			ἐν πλάτει	[unsupported: quantity not stated: Sun–Moon equatorial distance on the armillae or a sextant distance (no 'æquat.'/'per Sext.' on this day)]
+bookX_moon_1585_pp363-377.md	939	1585-11-06	10:45:40	10 45⅔	clock	moon		center	other	63 37½	deg		sun		center				[unsupported: quantity not stated: Sun–Moon equatorial distance on the armillae or a sextant distance (no 'æquat.'/'per Sext.' on this day)]
+bookX_moon_1585_pp363-377.md	940	1585-11-06	10:47:40	10 47⅔	clock	sun		center	decl	18 47	deg								
+bookX_moon_1585_pp363-377.md	941	1585-11-06	10:57:40	10 57⅔	clock	moon		upper	decl	0 11	deg								
+bookX_moon_1585_pp363-377.md	951	1585-11-06	11:03:30	11 3½	clock	moon		upper	decl	0 11	deg								'Eadem Declin.'
+bookX_moon_1585_pp363-377.md	952	1585-11-06	11:03:30		approx	moon		center	alt	21¾	deg								time of the row above
+bookX_moon_1585_pp363-377.md	953	1585-11-06	11:05:30	11 5½	clock	moon		center	other	63 26	deg		sun		center				[unsupported: quantity not stated: Sun–Moon equatorial distance on the armillae or a sextant distance (no 'æquat.'/'per Sext.' on this day)]
+bookX_moon_1585_pp363-377.md	954	1585-11-06	11:06:45	11 6¾	clock	moon		center	other	63 25½	deg		sun		center				[unsupported: quantity not stated: Sun–Moon equatorial distance on the armillae or a sextant distance (no 'æquat.'/'per Sext.' on this day)]
+bookX_moon_1585_pp363-377.md	955	1585-11-06	11:07:45	11 7¾	clock	moon		center	other	63 25½	deg		sun		center			Eadem reiterata	[unsupported: quantity not stated: Sun–Moon equatorial distance on the armillae or a sextant distance (no 'æquat.'/'per Sext.' on this day)]
+bookX_moon_1585_pp363-377.md	956	1585-11-06	11:09	11 9	clock	sun		center	decl	18 47½	deg								
+bookX_moon_1585_pp363-377.md	957	1585-11-06	11:12	11 12	clock	moon		center	other	63 23¼	deg		sun		center				[unsupported: quantity not stated: Sun–Moon equatorial distance on the armillae or a sextant distance (no 'æquat.'/'per Sext.' on this day)]
+bookX_moon_1585_pp363-377.md	958	1585-11-06	11:15	11 15	clock	moon		upper	decl	0 10	deg	N							
+bookX_moon_1585_pp363-377.md	959	1585-11-06	11:15		approx	moon		upper	alt	20⅓	deg								time of the row above
+bookX_moon_1585_pp363-377.md	960	1585-11-06	11:16:30	11 16½	clock	moon		upper	decl	0 10	deg	N							'Decl. vt prius'
+bookX_moon_1585_pp363-377.md	961	1585-11-06	11:16:30		approx	moon		center	alt	20 0	deg								time of the row above
+bookX_moon_1585_pp363-377.md	962	1585-11-06	11:18:30	11 18½	clock	moon		center	other	63 21	deg		sun		center				[unsupported: quantity not stated: Sun–Moon equatorial distance on the armillae or a sextant distance (no 'æquat.'/'per Sext.' on this day)]
+bookX_moon_1585_pp363-377.md	963	1585-11-06	11:20	11 20	clock	moon		center	other	63 20	deg		sun		center				[unsupported: quantity not stated: Sun–Moon equatorial distance on the armillae or a sextant distance (no 'æquat.'/'per Sext.' on this day)]
+bookX_moon_1585_pp363-377.md	964	1585-11-06	11:21:30	11 21½	clock	moon		center	other	63 19½	deg		sun		center			Eadem repetita	[unsupported: quantity not stated: Sun–Moon equatorial distance on the armillae or a sextant distance (no 'æquat.'/'per Sext.' on this day)]
+bookX_moon_1585_pp363-377.md	965	1585-11-06	11:21:30		approx	sun		center	decl	18 48	deg								time of the row above
+bookX_moon_1585_pp363-377.md	966	1585-11-06	11:21:30		approx	sun		center	decl	18 48½	deg						altero		time of the row above
+bookX_moon_1585_pp363-377.md	967	1585-11-06	11:21:30		approx	sun		center	alt	14½	deg								time of the row above
+bookX_moon_1585_pp363-377.md	968	1585-11-06	11:33:45	11 33¾	clock	moon		center	other	63 15	deg		sun		center				[unsupported: quantity not stated: Sun–Moon equatorial distance on the armillae or a sextant distance (no 'æquat.'/'per Sext.' on this day)]
+bookX_moon_1585_pp363-377.md	969	1585-11-06	11:34:40	11 34⅔	clock	moon		center	other	63 15	deg		sun		center				[unsupported: quantity not stated: Sun–Moon equatorial distance on the armillae or a sextant distance (no 'æquat.'/'per Sext.' on this day)]
+bookX_moon_1585_pp363-377.md	970	1585-11-06	11:34:40		approx	moon		upper	alt	17	deg								time of the row above
+bookX_moon_1585_pp363-377.md	971	1585-11-06	11:42:40	11 42⅔	clock	moon		center	other	63 12	deg		sun		center			ἐν πλάτει	[unsupported: quantity not stated: Sun–Moon equatorial distance on the armillae or a sextant distance (no 'æquat.'/'per Sext.' on this day)]
+bookX_moon_1585_pp363-377.md	972	1585-11-06	11:42:40		approx	moon		center	alt	16⅙	deg								time of the row above
+bookX_moon_1585_pp363-377.md	978	1585-11-06	12:03	12 3	clock	sun		center	decl	18 48½	deg						vno		
+bookX_moon_1585_pp363-377.md	979	1585-11-06	12:03		approx	sun		center	decl	18 48⅙	deg						altero		time of the row above
+bookX_moon_1585_pp363-377.md	980	1585-11-06	12:07	12 7	clock	moon		upper	decl	0 2¾	deg								
+bookX_moon_1585_pp363-377.md	981	1585-11-06	12:07		approx	moon		center	alt	13½	deg								time of the row above
+bookX_moon_1585_pp363-377.md	982	1585-11-06	12:10	12 10	clock	moon		upper	other	63 0	deg		sun		center				[unsupported: quantity not stated: Sun–Moon equatorial distance on the armillae or a sextant distance (no 'æquat.'/'per Sext.' on this day)]; '☉ a super. cornu ☾'
+bookX_moon_1585_pp363-377.md	983	1585-11-06	12:12	12 12	clock	moon		center	other	62 58	deg		sun		center				[unsupported: quantity not stated: Sun–Moon equatorial distance on the armillae or a sextant distance (no 'æquat.'/'per Sext.' on this day)]
+bookX_moon_1585_pp363-377.md	984	1585-11-06	12:12		approx	sun		center	alt	12⅙	deg								time of the row above
+bookX_moon_1585_pp363-377.md	985	1585-11-06	12:14	12 14	clock	moon		center	other	62 57¼	deg		sun		center				[unsupported: quantity not stated: Sun–Moon equatorial distance on the armillae or a sextant distance (no 'æquat.'/'per Sext.' on this day)]
+bookX_moon_1585_pp363-377.md	986	1585-11-06	12:14		approx	moon		center	alt	12	deg								time of the row above
+bookX_moon_1585_pp363-377.md	987	1585-11-06	12:16	12 16	clock	moon		center	other	62 56	deg		sun		center				[unsupported: quantity not stated: Sun–Moon equatorial distance on the armillae or a sextant distance (no 'æquat.'/'per Sext.' on this day)]
+bookX_moon_1585_pp363-377.md	988	1585-11-06	12:18:20	12 18⅓	clock	moon		center	alt	11½	deg								
+bookX_moon_1585_pp363-377.md	988	1585-11-06	12:18:20	12 18⅓	clock	moon		center	other	62 55	deg		sun		center				[unsupported: quantity not stated: Sun–Moon equatorial distance on the armillae or a sextant distance (no 'æquat.'/'per Sext.' on this day)]
+bookX_moon_1585_pp363-377.md	989	1585-11-06	12:24:30	12 24½	clock	moon		center	alt	11⅙	deg							bona	
+bookX_moon_1585_pp363-377.md	989	1585-11-06	12:24:30	12 24½	clock	moon		center	other	62 53	deg		sun		center				[unsupported: quantity not stated: Sun–Moon equatorial distance on the armillae or a sextant distance (no 'æquat.'/'per Sext.' on this day)]
+bookX_moon_1585_pp363-377.md	990	1585-11-06	12:27	12 27	clock	moon		center	alt	11	deg								
+bookX_moon_1585_pp363-377.md	990	1585-11-06	12:27	12 27	clock	moon		center	other	62 52½	deg		sun		center				[unsupported: quantity not stated: Sun–Moon equatorial distance on the armillae or a sextant distance (no 'æquat.'/'per Sext.' on this day)]
+bookX_moon_1585_pp363-377.md	991	1585-11-06	12:29	12 29	clock	moon		upper	decl	0 3½	deg	S							
+bookX_moon_1585_pp363-377.md	992	1585-11-06	12:29		approx	moon		center	alt	10⅚	deg								'Tunc'
+bookX_moon_1585_pp363-377.md	993	1585-11-06	12:31	12 31	clock	moon		upper	decl	0 2	deg	S							'repetita Decl.' (of the upper cusp, l.991)
+bookX_moon_1585_pp363-377.md	994	1585-11-06	12:34	12 34	clock	moon		upper	decl	0 6	deg								'eadem repetita'
+bookX_moon_1585_pp363-377.md	995	1585-11-06	12:40	12 40	clock	sun		center	decl	18 49⅓	deg								
+bookX_moon_1585_pp363-377.md	995	1585-11-06	12:40	12 40	clock	sun		center	alt	15°	deg								
+bookX_moon_1585_pp363-377.md	996	1585-11-06	12:40		approx	sun		center	decl	18 49	deg						altero		time of the row above
+bookX_moon_1585_pp363-377.md	1002	1585-11-07	04:02	H. 4 M. 2	corr	moon		upper	decl	3 7½	deg								time status ambiguous ('Tempora autem præcedentia per distantiam cordis ♌ a meridiano sunt verificata', l.1048, after 'Promoui itaque horol. 15 scrupula', l.1044: checked or reduced by Regulus' hour angle, not stated): kept as corr, withheld pending review; alternative raw clock; 'bor. cornu'
+bookX_moon_1585_pp363-377.md	1004	1585-11-07	04:02		corr	moon		lower	alt	10½	deg								time status ambiguous ('Tempora autem præcedentia per distantiam cordis ♌ a meridiano sunt verificata', l.1048, after 'Promoui itaque horol. 15 scrupula', l.1044: checked or reduced by Regulus' hour angle, not stated): kept as corr, withheld pending review; alternative raw clock; time of l.1002
+bookX_moon_1585_pp363-377.md	1006	1585-11-07	04:06	4 6	corr	moon		upper	decl	3 5	deg						altero		time status ambiguous ('Tempora autem præcedentia per distantiam cordis ♌ a meridiano sunt verificata', l.1048, after 'Promoui itaque horol. 15 scrupula', l.1044: checked or reduced by Regulus' hour angle, not stated): kept as corr, withheld pending review; alternative raw clock; 'Altero pinnacidio' of the 'bor. cornu'
+bookX_moon_1585_pp363-377.md	1008	1585-11-07	04:06		corr	moon		lower	alt	11	deg								time status ambiguous ('Tempora autem præcedentia per distantiam cordis ♌ a meridiano sunt verificata', l.1048, after 'Promoui itaque horol. 15 scrupula', l.1044: checked or reduced by Regulus' hour angle, not stated): kept as corr, withheld pending review; alternative raw clock; time of l.1006
+bookX_moon_1585_pp363-377.md	1012	1585-11-07	04:16	4 16	corr	moon		lower	distance	36 23⅓	deg		star	corde ♌	center				time status ambiguous ('Tempora autem præcedentia per distantiam cordis ♌ a meridiano sunt verificata', l.1048, after 'Promoui itaque horol. 15 scrupula', l.1044: checked or reduced by Regulus' hour angle, not stated): kept as corr, withheld pending review; alternative raw clock
+bookX_moon_1585_pp363-377.md	1012	1585-11-07	04:16	4 16	corr	moon		lower	alt	12	deg								time status ambiguous ('Tempora autem præcedentia per distantiam cordis ♌ a meridiano sunt verificata', l.1048, after 'Promoui itaque horol. 15 scrupula', l.1044: checked or reduced by Regulus' hour angle, not stated): kept as corr, withheld pending review; alternative raw clock; printed with a brace spanning this row and the next (l.1024): time of the first
+bookX_moon_1585_pp363-377.md	1013	1585-11-07	04:18	4 18	corr	moon		lower	distance	36 24	deg		star	corde ♌	center				time status ambiguous ('Tempora autem præcedentia per distantiam cordis ♌ a meridiano sunt verificata', l.1048, after 'Promoui itaque horol. 15 scrupula', l.1044: checked or reduced by Regulus' hour angle, not stated): kept as corr, withheld pending review; alternative raw clock
+bookX_moon_1585_pp363-377.md	1014	1585-11-07	04:19	4 19	corr	moon		lower	distance	36 25	deg		star	corde ♌	center				time status ambiguous ('Tempora autem præcedentia per distantiam cordis ♌ a meridiano sunt verificata', l.1048, after 'Promoui itaque horol. 15 scrupula', l.1044: checked or reduced by Regulus' hour angle, not stated): kept as corr, withheld pending review; alternative raw clock
+bookX_moon_1585_pp363-377.md	1014	1585-11-07	04:19	4 19	corr	moon		lower	alt	12⅔	deg								time status ambiguous ('Tempora autem præcedentia per distantiam cordis ♌ a meridiano sunt verificata', l.1048, after 'Promoui itaque horol. 15 scrupula', l.1044: checked or reduced by Regulus' hour angle, not stated): kept as corr, withheld pending review; alternative raw clock; printed with a brace spanning this row and the next (l.1024): time of the first
+bookX_moon_1585_pp363-377.md	1015	1585-11-07	04:21	4 21	corr	moon		lower	distance	36 25¾	deg		star	corde ♌	center				time status ambiguous ('Tempora autem præcedentia per distantiam cordis ♌ a meridiano sunt verificata', l.1048, after 'Promoui itaque horol. 15 scrupula', l.1044: checked or reduced by Regulus' hour angle, not stated): kept as corr, withheld pending review; alternative raw clock
+bookX_moon_1585_pp363-377.md	1016	1585-11-07	04:22	4 22	corr	moon		lower	distance	36 26½	deg		star	corde ♌	center				time status ambiguous ('Tempora autem præcedentia per distantiam cordis ♌ a meridiano sunt verificata', l.1048, after 'Promoui itaque horol. 15 scrupula', l.1044: checked or reduced by Regulus' hour angle, not stated): kept as corr, withheld pending review; alternative raw clock
+bookX_moon_1585_pp363-377.md	1016	1585-11-07	04:22	4 22	corr	moon		lower	alt	13	deg								time status ambiguous ('Tempora autem præcedentia per distantiam cordis ♌ a meridiano sunt verificata', l.1048, after 'Promoui itaque horol. 15 scrupula', l.1044: checked or reduced by Regulus' hour angle, not stated): kept as corr, withheld pending review; alternative raw clock; printed with a brace spanning this row and the next (l.1024): time of the first
+bookX_moon_1585_pp363-377.md	1017	1585-11-07	04:23:30	4 23½	corr	moon		lower	distance	36 27¼	deg		star	corde ♌	center				time status ambiguous ('Tempora autem præcedentia per distantiam cordis ♌ a meridiano sunt verificata', l.1048, after 'Promoui itaque horol. 15 scrupula', l.1044: checked or reduced by Regulus' hour angle, not stated): kept as corr, withheld pending review; alternative raw clock
+bookX_moon_1585_pp363-377.md	1018	1585-11-07	04:25	4 25	corr	moon		lower	distance	36 28½	deg		star	corde ♌	center				time status ambiguous ('Tempora autem præcedentia per distantiam cordis ♌ a meridiano sunt verificata', l.1048, after 'Promoui itaque horol. 15 scrupula', l.1044: checked or reduced by Regulus' hour angle, not stated): kept as corr, withheld pending review; alternative raw clock
+bookX_moon_1585_pp363-377.md	1018	1585-11-07	04:25	4 25	corr	moon		lower	alt	13½	deg								time status ambiguous ('Tempora autem præcedentia per distantiam cordis ♌ a meridiano sunt verificata', l.1048, after 'Promoui itaque horol. 15 scrupula', l.1044: checked or reduced by Regulus' hour angle, not stated): kept as corr, withheld pending review; alternative raw clock; printed with a brace spanning this row and the next (l.1024): time of the first
+bookX_moon_1585_pp363-377.md	1019	1585-11-07	04:27	4 27	corr	moon		lower	distance	36 29½	deg		star	corde ♌	center				time status ambiguous ('Tempora autem præcedentia per distantiam cordis ♌ a meridiano sunt verificata', l.1048, after 'Promoui itaque horol. 15 scrupula', l.1044: checked or reduced by Regulus' hour angle, not stated): kept as corr, withheld pending review; alternative raw clock
+bookX_moon_1585_pp363-377.md	1020	1585-11-07	04:33	4 33	corr	moon		lower	distance	36 31¾	deg		star	corde ♌	center				time status ambiguous ('Tempora autem præcedentia per distantiam cordis ♌ a meridiano sunt verificata', l.1048, after 'Promoui itaque horol. 15 scrupula', l.1044: checked or reduced by Regulus' hour angle, not stated): kept as corr, withheld pending review; alternative raw clock
+bookX_moon_1585_pp363-377.md	1020	1585-11-07	04:33	4 33	corr	moon		lower	alt	14	deg								time status ambiguous ('Tempora autem præcedentia per distantiam cordis ♌ a meridiano sunt verificata', l.1048, after 'Promoui itaque horol. 15 scrupula', l.1044: checked or reduced by Regulus' hour angle, not stated): kept as corr, withheld pending review; alternative raw clock
+bookX_moon_1585_pp363-377.md	1021	1585-11-07	04:34:30	4 34½	corr	moon		lower	distance	36 33	deg		star	corde ♌	center				time status ambiguous ('Tempora autem præcedentia per distantiam cordis ♌ a meridiano sunt verificata', l.1048, after 'Promoui itaque horol. 15 scrupula', l.1044: checked or reduced by Regulus' hour angle, not stated): kept as corr, withheld pending review; alternative raw clock
+bookX_moon_1585_pp363-377.md	1022	1585-11-07	04:35:30	4 35½	corr	moon		lower	distance	36 33¼	deg		star	corde ♌	center				time status ambiguous ('Tempora autem præcedentia per distantiam cordis ♌ a meridiano sunt verificata', l.1048, after 'Promoui itaque horol. 15 scrupula', l.1044: checked or reduced by Regulus' hour angle, not stated): kept as corr, withheld pending review; alternative raw clock
+bookX_moon_1585_pp363-377.md	1022	1585-11-07	04:35:30	4 35½	corr	moon		lower	alt	14¼	deg								time status ambiguous ('Tempora autem præcedentia per distantiam cordis ♌ a meridiano sunt verificata', l.1048, after 'Promoui itaque horol. 15 scrupula', l.1044: checked or reduced by Regulus' hour angle, not stated): kept as corr, withheld pending review; alternative raw clock
+bookX_moon_1585_pp363-377.md	1026	1585-11-07	04:38	4 38	corr	moon		upper	decl	3 12½	deg	S							time status ambiguous ('Tempora autem præcedentia per distantiam cordis ♌ a meridiano sunt verificata', l.1048, after 'Promoui itaque horol. 15 scrupula', l.1044: checked or reduced by Regulus' hour angle, not stated): kept as corr, withheld pending review; alternative raw clock; 'bor. cornu'
+bookX_moon_1585_pp363-377.md	1030	1585-11-07	04:42:30	4 42½	corr	moon		east	hour_angle	56 10	deg	E							time status ambiguous ('Tempora autem præcedentia per distantiam cordis ♌ a meridiano sunt verificata', l.1048, after 'Promoui itaque horol. 15 scrupula', l.1044: checked or reduced by Regulus' hour angle, not stated): kept as corr, withheld pending review; alternative raw clock
+bookX_moon_1585_pp363-377.md	1030	1585-11-07	04:42:30	4 42½	corr	star	Cor ♌	center	hour_angle	23 47	deg								time status ambiguous ('Tempora autem præcedentia per distantiam cordis ♌ a meridiano sunt verificata', l.1048, after 'Promoui itaque horol. 15 scrupula', l.1044: checked or reduced by Regulus' hour angle, not stated): kept as corr, withheld pending review; alternative raw clock; dir not printed
+bookX_moon_1585_pp363-377.md	1030	1585-11-07	04:42:30	4 42½	corr	moon		lower	alt	15	deg								time status ambiguous ('Tempora autem præcedentia per distantiam cordis ♌ a meridiano sunt verificata', l.1048, after 'Promoui itaque horol. 15 scrupula', l.1044: checked or reduced by Regulus' hour angle, not stated): kept as corr, withheld pending review; alternative raw clock
+bookX_moon_1585_pp363-377.md	1031	1585-11-07	04:45	45	corr	moon		east	hour_angle	55 23½	deg	E							time status ambiguous ('Tempora autem præcedentia per distantiam cordis ♌ a meridiano sunt verificata', l.1048, after 'Promoui itaque horol. 15 scrupula', l.1044: checked or reduced by Regulus' hour angle, not stated): kept as corr, withheld pending review; alternative raw clock
+bookX_moon_1585_pp363-377.md	1031	1585-11-07	04:45	45	corr	star	Cor ♌	center	hour_angle	22 59½	deg								time status ambiguous ('Tempora autem præcedentia per distantiam cordis ♌ a meridiano sunt verificata', l.1048, after 'Promoui itaque horol. 15 scrupula', l.1044: checked or reduced by Regulus' hour angle, not stated): kept as corr, withheld pending review; alternative raw clock; dir not printed
+bookX_moon_1585_pp363-377.md	1032	1585-11-07	04:48	48	corr	moon		east	hour_angle	54 46¼	deg	E							time status ambiguous ('Tempora autem præcedentia per distantiam cordis ♌ a meridiano sunt verificata', l.1048, after 'Promoui itaque horol. 15 scrupula', l.1044: checked or reduced by Regulus' hour angle, not stated): kept as corr, withheld pending review; alternative raw clock
+bookX_moon_1585_pp363-377.md	1032	1585-11-07	04:48	48	corr	star	Cor ♌	center	hour_angle	22 21¼	deg								time status ambiguous ('Tempora autem præcedentia per distantiam cordis ♌ a meridiano sunt verificata', l.1048, after 'Promoui itaque horol. 15 scrupula', l.1044: checked or reduced by Regulus' hour angle, not stated): kept as corr, withheld pending review; alternative raw clock; dir not printed
+bookX_moon_1585_pp363-377.md	1032	1585-11-07	04:48	48	corr	moon		lower	alt	15⅔	deg								time status ambiguous ('Tempora autem præcedentia per distantiam cordis ♌ a meridiano sunt verificata', l.1048, after 'Promoui itaque horol. 15 scrupula', l.1044: checked or reduced by Regulus' hour angle, not stated): kept as corr, withheld pending review; alternative raw clock
+bookX_moon_1585_pp363-377.md	1033	1585-11-07	04:49:30	49½	corr	moon		east	hour_angle	54 24½	deg	E							time status ambiguous ('Tempora autem præcedentia per distantiam cordis ♌ a meridiano sunt verificata', l.1048, after 'Promoui itaque horol. 15 scrupula', l.1044: checked or reduced by Regulus' hour angle, not stated): kept as corr, withheld pending review; alternative raw clock
+bookX_moon_1585_pp363-377.md	1033	1585-11-07	04:49:30	49½	corr	star	Cor ♌	center	hour_angle	21 56¼	deg								time status ambiguous ('Tempora autem præcedentia per distantiam cordis ♌ a meridiano sunt verificata', l.1048, after 'Promoui itaque horol. 15 scrupula', l.1044: checked or reduced by Regulus' hour angle, not stated): kept as corr, withheld pending review; alternative raw clock; dir not printed
+bookX_moon_1585_pp363-377.md	1034	1585-11-07	05:22:30	5 22½	corr	moon		east	hour_angle	46 26½	deg	E							time status ambiguous ('Tempora autem præcedentia per distantiam cordis ♌ a meridiano sunt verificata', l.1048, after 'Promoui itaque horol. 15 scrupula', l.1044: checked or reduced by Regulus' hour angle, not stated): kept as corr, withheld pending review; alternative raw clock
+bookX_moon_1585_pp363-377.md	1034	1585-11-07	05:22:30	5 22½	corr	star	Cor ♌	center	hour_angle	13 40½	deg								time status ambiguous ('Tempora autem præcedentia per distantiam cordis ♌ a meridiano sunt verificata', l.1048, after 'Promoui itaque horol. 15 scrupula', l.1044: checked or reduced by Regulus' hour angle, not stated): kept as corr, withheld pending review; alternative raw clock; dir not printed
+bookX_moon_1585_pp363-377.md	1034	1585-11-07	05:22:30	5 22½	corr	moon		lower	alt	19½	deg								time status ambiguous ('Tempora autem præcedentia per distantiam cordis ♌ a meridiano sunt verificata', l.1048, after 'Promoui itaque horol. 15 scrupula', l.1044: checked or reduced by Regulus' hour angle, not stated): kept as corr, withheld pending review; alternative raw clock
+bookX_moon_1585_pp363-377.md	1035	1585-11-07	05:25:30	25½	corr	moon		east	hour_angle	45 46½	deg	E							time status ambiguous ('Tempora autem præcedentia per distantiam cordis ♌ a meridiano sunt verificata', l.1048, after 'Promoui itaque horol. 15 scrupula', l.1044: checked or reduced by Regulus' hour angle, not stated): kept as corr, withheld pending review; alternative raw clock
+bookX_moon_1585_pp363-377.md	1035	1585-11-07	05:25:30	25½	corr	star	Cor ♌	center	hour_angle	13 0	deg								time status ambiguous ('Tempora autem præcedentia per distantiam cordis ♌ a meridiano sunt verificata', l.1048, after 'Promoui itaque horol. 15 scrupula', l.1044: checked or reduced by Regulus' hour angle, not stated): kept as corr, withheld pending review; alternative raw clock; dir not printed
+bookX_moon_1585_pp363-377.md	1036	1585-11-07	05:28	28	corr	moon		east	hour_angle	45 12	deg	E							time status ambiguous ('Tempora autem præcedentia per distantiam cordis ♌ a meridiano sunt verificata', l.1048, after 'Promoui itaque horol. 15 scrupula', l.1044: checked or reduced by Regulus' hour angle, not stated): kept as corr, withheld pending review; alternative raw clock
+bookX_moon_1585_pp363-377.md	1036	1585-11-07	05:28	28	corr	star	Cor ♌	center	hour_angle	12 24	deg								time status ambiguous ('Tempora autem præcedentia per distantiam cordis ♌ a meridiano sunt verificata', l.1048, after 'Promoui itaque horol. 15 scrupula', l.1044: checked or reduced by Regulus' hour angle, not stated): kept as corr, withheld pending review; alternative raw clock; dir not printed
+bookX_moon_1585_pp363-377.md	1036	1585-11-07	05:28	28	corr	moon		lower	alt	20	deg								time status ambiguous ('Tempora autem præcedentia per distantiam cordis ♌ a meridiano sunt verificata', l.1048, after 'Promoui itaque horol. 15 scrupula', l.1044: checked or reduced by Regulus' hour angle, not stated): kept as corr, withheld pending review; alternative raw clock
+bookX_moon_1585_pp363-377.md	1037	1585-11-07	05:31:30	31½	corr	moon		east	hour_angle	44 24	deg	E							time status ambiguous ('Tempora autem præcedentia per distantiam cordis ♌ a meridiano sunt verificata', l.1048, after 'Promoui itaque horol. 15 scrupula', l.1044: checked or reduced by Regulus' hour angle, not stated): kept as corr, withheld pending review; alternative raw clock
+bookX_moon_1585_pp363-377.md	1037	1585-11-07	05:31:30	31½	corr	star	Cor ♌	center	hour_angle	11 33⅔	deg								time status ambiguous ('Tempora autem præcedentia per distantiam cordis ♌ a meridiano sunt verificata', l.1048, after 'Promoui itaque horol. 15 scrupula', l.1044: checked or reduced by Regulus' hour angle, not stated): kept as corr, withheld pending review; alternative raw clock; dir not printed
+bookX_moon_1585_pp363-377.md	1038	1585-11-07	05:36	36	corr	moon		center	decl	3 27	deg								time status ambiguous ('Tempora autem præcedentia per distantiam cordis ♌ a meridiano sunt verificata', l.1048, after 'Promoui itaque horol. 15 scrupula', l.1044: checked or reduced by Regulus' hour angle, not stated): kept as corr, withheld pending review; alternative raw clock; printed 'Decl. ☾' in the hour-angle column; limb not printed
+bookX_moon_1585_pp363-377.md	1038	1585-11-07	05:36	36	corr	moon		lower	alt	21	deg							fere	time status ambiguous ('Tempora autem præcedentia per distantiam cordis ♌ a meridiano sunt verificata', l.1048, after 'Promoui itaque horol. 15 scrupula', l.1044: checked or reduced by Regulus' hour angle, not stated): kept as corr, withheld pending review; alternative raw clock
+bookX_moon_1585_pp363-377.md	1040	1585-11-07	09:02	9 2	clock	sun		center	other	9ᴴ17′	time					armillæ			[unsupported: the Sun's apparent hour shown on the armillae against the clock (a clock check), not in the export model]
+bookX_moon_1585_pp363-377.md	1042	1585-11-07	09:04:30	4½	clock	sun		center	other	9 19	time					armillæ			[unsupported: the Sun's apparent hour shown on the armillae against the clock (a clock check), not in the export model]
+bookX_moon_1585_pp363-377.md	1058	1585-11-07	10:59:30	10 59½	clock	moon		center	decl	4 31	deg	S							limb not printed
+bookX_moon_1585_pp363-377.md	1059	1585-11-07	11:01	11 1	clock	moon		upper	decl	4 30½	deg	S							dir S printed once (l.1058)
+bookX_moon_1585_pp363-377.md	1060	1585-11-07	11:02:30	11 2½	clock	moon		upper	decl	4 31	deg	S							dir S printed once (l.1058); limb of the row above
+bookX_moon_1585_pp363-377.md	1061	1585-11-07	11:04	11 4	clock	moon		lower	decl	4 55½	deg	S							dir S printed once (l.1058)
+bookX_moon_1585_pp363-377.md	1062	1585-11-07	11:05:30	11 5½	clock	moon		lower	decl	4 57½	deg	S						bonæ	dir S printed once (l.1058); limb of the row above
+bookX_moon_1585_pp363-377.md	1063	1585-11-07	11:07	11 7	clock	moon		lower	decl	4 58	deg	S						bonæ	dir S printed once (l.1058); limb of the row above
+bookX_moon_1585_pp363-377.md	1067	1585-11-07	11:10	11 10	clock	moon		east	other	50 58¾	deg		sun		center				[unsupported: quantity not stated: Sun–Moon equatorial distance on the armillae or a sextant distance (no 'æquat.'/'per Sext.' on this day)]; footnote ¹ (l.1090): 'Adscriptum est: »Per Sext. vt puto«'
+bookX_moon_1585_pp363-377.md	1067	1585-11-07	11:10	11 10	clock	sun		center	decl	19 2½	deg								
+bookX_moon_1585_pp363-377.md	1068	1585-11-07	11:12	11 12	clock	moon		east	other	50 56½	deg		sun		center				[unsupported: quantity not stated: Sun–Moon equatorial distance on the armillae or a sextant distance (no 'æquat.'/'per Sext.' on this day)]; footnote ¹ (l.1090): 'Adscriptum est: »Per Sext. vt puto«'
+bookX_moon_1585_pp363-377.md	1069	1585-11-07	11:13	11 13	clock	moon		east	other	50 55	deg		sun		center				[unsupported: quantity not stated: Sun–Moon equatorial distance on the armillae or a sextant distance (no 'æquat.'/'per Sext.' on this day)]; footnote ¹ (l.1090): 'Adscriptum est: »Per Sext. vt puto«'
+bookX_moon_1585_pp363-377.md	1070	1585-11-07	11:15	11 15	clock	moon		east	other	50 53½	deg		sun		center				[unsupported: quantity not stated: Sun–Moon equatorial distance on the armillae or a sextant distance (no 'æquat.'/'per Sext.' on this day)]; footnote ¹ (l.1090): 'Adscriptum est: »Per Sext. vt puto«'
+bookX_moon_1585_pp363-377.md	1070	1585-11-07	11:15	11 15	clock	sun		center	decl	19 2¾	deg								
+bookX_moon_1585_pp363-377.md	1070	1585-11-07	11:15	11 15	clock	moon		upper	alt	21	deg								
+bookX_moon_1585_pp363-377.md	1071	1585-11-07	11:18:30	11 18½	clock	moon		east	other	50 51	deg		sun		center				[unsupported: quantity not stated: Sun–Moon equatorial distance on the armillae or a sextant distance (no 'æquat.'/'per Sext.' on this day)]; footnote ¹ (l.1090): 'Adscriptum est: »Per Sext. vt puto«'
+bookX_moon_1585_pp363-377.md	1071	1585-11-07	11:18:30	11 18½	clock	moon		upper	alt	20½	deg								
+bookX_moon_1585_pp363-377.md	1072	1585-11-07	11:20:30	11 20½	clock	moon		east	other	50 49¼	deg		sun		center				[unsupported: quantity not stated: Sun–Moon equatorial distance on the armillae or a sextant distance (no 'æquat.'/'per Sext.' on this day)]; footnote ¹ (l.1090): 'Adscriptum est: »Per Sext. vt puto«'
+bookX_moon_1585_pp363-377.md	1072	1585-11-07	11:20:30	11 20½	clock	moon		upper	alt	20⅙	deg								
+bookX_moon_1585_pp363-377.md	1073	1585-11-07	11:21:30	11 21½	clock	moon		east	other	50 48½	deg		sun		center				[unsupported: quantity not stated: Sun–Moon equatorial distance on the armillae or a sextant distance (no 'æquat.'/'per Sext.' on this day)]; footnote ¹ (l.1090): 'Adscriptum est: »Per Sext. vt puto«'
+bookX_moon_1585_pp363-377.md	1074	1585-11-07	11:30	11 30	clock	sun		center	decl	19 2¾	deg						vno		
+bookX_moon_1585_pp363-377.md	1074	1585-11-07	11:30	11 30	clock	sun		center	decl	19 2¾	deg						altero		
+bookX_moon_1585_pp363-377.md	1074	1585-11-07	11:30	11 30	clock	sun		center	alt	15	deg								printed '(Alt. ☉ 15)' in the Moon-altitude column
+bookX_moon_1585_pp363-377.md	1075	1585-11-07	11:37	11 37	clock	moon		upper	decl	4 41	deg								
+bookX_moon_1585_pp363-377.md	1075	1585-11-07	11:37	11 37	clock	moon		upper	alt	18½	deg								
+bookX_moon_1585_pp363-377.md	1076	1585-11-07	11:39:30	11 39½	clock	moon		upper	decl	4 39	deg								
+bookX_moon_1585_pp363-377.md	1077	1585-11-07	11:42:30	11 42½	clock	moon		east	other	50 43	deg		sun		center				[unsupported: quantity not stated: Sun–Moon equatorial distance on the armillae or a sextant distance (no 'æquat.'/'per Sext.' on this day)]; footnote ¹ (l.1090): 'Adscriptum est: »Per Sext. vt puto«'
+bookX_moon_1585_pp363-377.md	1077	1585-11-07	11:42:30	11 42½	clock	moon		upper	alt	18⅙	deg								
+bookX_moon_1585_pp363-377.md	1078	1585-11-07	11:50	11 50	clock	moon		east	other	50 41½	deg		sun		center				[unsupported: quantity not stated: Sun–Moon equatorial distance on the armillae or a sextant distance (no 'æquat.'/'per Sext.' on this day)]; footnote ¹ (l.1090): 'Adscriptum est: »Per Sext. vt puto«'
+bookX_moon_1585_pp363-377.md	1079	1585-11-07	11:52:30	11 52½	clock	moon		east	other	50 43	deg		sun		center				[unsupported: quantity not stated: Sun–Moon equatorial distance on the armillae or a sextant distance (no 'æquat.'/'per Sext.' on this day)]; footnote ¹ (l.1090): 'Adscriptum est: »Per Sext. vt puto«'
+bookX_moon_1585_pp363-377.md	1079	1585-11-07	11:52:30	11 52½	clock	moon		upper	alt	17	deg								
+bookX_moon_1585_pp363-377.md	1080	1585-11-07	11:55	11 55	clock	moon		east	other	50 35	deg		sun		center			bonæ	[unsupported: quantity not stated: Sun–Moon equatorial distance on the armillae or a sextant distance (no 'æquat.'/'per Sext.' on this day)]; footnote ¹ (l.1090): 'Adscriptum est: »Per Sext. vt puto«'
+bookX_moon_1585_pp363-377.md	1081	1585-11-07	11:57	11 57	clock	moon		east	other	50 34¼	deg		sun		center			bonæ	[unsupported: quantity not stated: Sun–Moon equatorial distance on the armillae or a sextant distance (no 'æquat.'/'per Sext.' on this day)]; footnote ¹ (l.1090): 'Adscriptum est: »Per Sext. vt puto«'
+bookX_moon_1585_pp363-377.md	1081	1585-11-07	11:57	11 57	clock	moon		upper	alt	16½	deg								
+bookX_moon_1585_pp363-377.md	1082	1585-11-07	11:58	11 58	clock	moon		east	other	50 34	deg		sun		center			bonæ	[unsupported: quantity not stated: Sun–Moon equatorial distance on the armillae or a sextant distance (no 'æquat.'/'per Sext.' on this day)]; footnote ¹ (l.1090): 'Adscriptum est: »Per Sext. vt puto«'
+bookX_moon_1585_pp363-377.md	1083	1585-11-07	11:58		approx	sun		center	decl	19 3⅙	deg						vtroque		time of the row above
+bookX_moon_1585_pp363-377.md	1084	1585-11-07	12:10:30	12 10½	clock	moon		east	other	50 32½	deg		sun		center				[unsupported: quantity not stated: Sun–Moon equatorial distance on the armillae or a sextant distance (no 'æquat.'/'per Sext.' on this day)]; footnote ¹ (l.1090): 'Adscriptum est: »Per Sext. vt puto«'
+bookX_moon_1585_pp363-377.md	1085	1585-11-07	12:13:30	12 13½	clock	moon		east	other	50 30	deg		sun		center				[unsupported: quantity not stated: Sun–Moon equatorial distance on the armillae or a sextant distance (no 'æquat.'/'per Sext.' on this day)]; footnote ¹ (l.1090): 'Adscriptum est: »Per Sext. vt puto«'
+bookX_moon_1585_pp363-377.md	1086	1585-11-07	12:15	12 15	clock	moon		east	other	50 28½	deg		sun		center				[unsupported: quantity not stated: Sun–Moon equatorial distance on the armillae or a sextant distance (no 'æquat.'/'per Sext.' on this day)]; footnote ¹ (l.1090): 'Adscriptum est: »Per Sext. vt puto«'
+bookX_moon_1585_pp363-377.md	1096	1585-11-08	06:43	H. 6 43	corr	moon		east	distance	2 12	deg		star	Spicam	center	Radius		Sed non erat certa propter nubes hæc distantia per Radium (l.1106)	times declared corrected ('N. B. Tempora sunt correcta', l.1134)
+bookX_moon_1585_pp363-377.md	1098	1585-11-08	06:43		corr	moon		lower	alt	18°	deg								times declared corrected ('N. B. Tempora sunt correcta', l.1134); 'tunc'
+bookX_moon_1585_pp363-377.md	1100	1585-11-08	06:44	6 44	corr	moon		east	distance	2 11	deg		star	Spicam	center	Radius		Sed non erat certa propter nubes hæc distantia per Radium (l.1106)	times declared corrected ('N. B. Tempora sunt correcta', l.1134)
+bookX_moon_1585_pp363-377.md	1102	1585-11-08	06:44		corr	moon		lower	alt	18⅙	deg								times declared corrected ('N. B. Tempora sunt correcta', l.1134); time of l.1100
+bookX_moon_1585_pp363-377.md	1104	1585-11-08	06:46	6 46	corr	moon		east	distance	2 13	deg		star	Spicam	center	Radius		Sed non erat certa propter nubes hæc distantia per Radium (l.1106)	times declared corrected ('N. B. Tempora sunt correcta', l.1134)
+bookX_moon_1585_pp363-377.md	1110	1585-11-08	06:49	6 49	corr	moon		upper	decl	8 13¾	deg								times declared corrected ('N. B. Tempora sunt correcta', l.1134); 'borealis cornu'
+bookX_moon_1585_pp363-377.md	1111	1585-11-08	06:51	6 51	corr	moon		upper	decl	8 13½	deg								times declared corrected ('N. B. Tempora sunt correcta', l.1134); limb of the row above
+bookX_moon_1585_pp363-377.md	1112	1585-11-08	06:52	6 52	corr	moon		lower	decl	8 45¼	deg								times declared corrected ('N. B. Tempora sunt correcta', l.1134)
+bookX_moon_1585_pp363-377.md	1113	1585-11-08	06:54	6 54	corr	moon		lower	decl	8 45¼	deg								times declared corrected ('N. B. Tempora sunt correcta', l.1134); limb of the row above
+bookX_moon_1585_pp363-377.md	1114	1585-11-08	07:23:30	7 23½	corr	moon		upper	decl	8 23	deg								times declared corrected ('N. B. Tempora sunt correcta', l.1134)
+bookX_moon_1585_pp363-377.md	1118	1585-11-08	07:28	7 28	corr	moon		center	decl	8 22½	deg							Eadem melior inferioris	times declared corrected ('N. B. Tempora sunt correcta', l.1134); limb not decided: printed 'Eadem melior inferioris' after an upper-cusp reading (literal, X 375)
+bookX_moon_1585_pp363-377.md	1122	1585-11-08	07:30	7 30	corr	moon		lower	decl	8 51	deg								times declared corrected ('N. B. Tempora sunt correcta', l.1134)
+bookX_moon_1585_pp363-377.md	1124	1585-11-08	07:30		corr	moon		lower	alt	21 35	deg								times declared corrected ('N. B. Tempora sunt correcta', l.1134); time of l.1122
+bookX_moon_1585_pp363-377.md	1126	1585-11-08	07:33	7 33	corr	moon		upper	decl	8 23	deg								times declared corrected ('N. B. Tempora sunt correcta', l.1134)
+bookX_moon_1585_pp363-377.md	1128	1585-11-08	07:35:30	7 35½	corr	moon		lower	decl	8 53	deg							Hæ duæ meliores (l.1130)	times declared corrected ('N. B. Tempora sunt correcta', l.1134)
+bookX_moon_1585_pp363-377.md	1132	1585-11-08	07:35:30		corr	moon		lower	alt	22 0	deg								times declared corrected ('N. B. Tempora sunt correcta', l.1134); printed after the 7 35½ reading
+bookX_moon_1585_pp363-377.md	1142	1585-11-09	07:21	7 21′	corr	moon		east	hour_angle	42 57½	deg								time status ambiguous ('N. B. Tempora assignata sunt verificata', l.1184: checked or reduced, not stated): kept as corr, withheld pending review; alternative raw clock; dir not printed on this line
+bookX_moon_1585_pp363-377.md	1143	1585-11-09	07:21		corr	star	Cor ♌	center	hour_angle	18 9	deg	W							time status ambiguous ('N. B. Tempora assignata sunt verificata', l.1184: checked or reduced, not stated): kept as corr, withheld pending review; alternative raw clock; time of the row above
+bookX_moon_1585_pp363-377.md	1144	1585-11-09	07:21		corr	moon		lower	alt	12	deg								time status ambiguous ('N. B. Tempora assignata sunt verificata', l.1184: checked or reduced, not stated): kept as corr, withheld pending review; alternative raw clock; time of the row above
+bookX_moon_1585_pp363-377.md	1145	1585-11-09	07:23	7 23	corr	moon		upper	decl	12 25	deg							Non satis certa (l.1147)	time status ambiguous ('N. B. Tempora assignata sunt verificata', l.1184: checked or reduced, not stated): kept as corr, withheld pending review; alternative raw clock
+bookX_moon_1585_pp363-377.md	1151	1585-11-09	07:25	7 25	corr	star	Cor ♌	center	hour_angle	19 5½	deg	W							time status ambiguous ('N. B. Tempora assignata sunt verificata', l.1184: checked or reduced, not stated): kept as corr, withheld pending review; alternative raw clock
+bookX_moon_1585_pp363-377.md	1152	1585-11-09	07:25		corr	moon		east	hour_angle	42 1½	deg	E							time status ambiguous ('N. B. Tempora assignata sunt verificata', l.1184: checked or reduced, not stated): kept as corr, withheld pending review; alternative raw clock; time of the row above
+bookX_moon_1585_pp363-377.md	1153	1585-11-09	07:25		corr	moon		lower	alt	13⅓	deg								time status ambiguous ('N. B. Tempora assignata sunt verificata', l.1184: checked or reduced, not stated): kept as corr, withheld pending review; alternative raw clock; time of the row above
+bookX_moon_1585_pp363-377.md	1154	1585-11-09	07:27	7 27	corr	star	Cor ♌	center	hour_angle	19 39	deg	W							time status ambiguous ('N. B. Tempora assignata sunt verificata', l.1184: checked or reduced, not stated): kept as corr, withheld pending review; alternative raw clock
+bookX_moon_1585_pp363-377.md	1155	1585-11-09	07:27		corr	moon		east	hour_angle	41 28½	deg	E							time status ambiguous ('N. B. Tempora assignata sunt verificata', l.1184: checked or reduced, not stated): kept as corr, withheld pending review; alternative raw clock; time of the row above
+bookX_moon_1585_pp363-377.md	1156	1585-11-09	07:27		corr	moon		lower	alt	13⅔	deg								time status ambiguous ('N. B. Tempora assignata sunt verificata', l.1184: checked or reduced, not stated): kept as corr, withheld pending review; alternative raw clock; time of the row above
+bookX_moon_1585_pp363-377.md	1157	1585-11-09	07:31	7 31	corr	moon		upper	decl	12 29	deg	S							time status ambiguous ('N. B. Tempora assignata sunt verificata', l.1184: checked or reduced, not stated): kept as corr, withheld pending review; alternative raw clock
+bookX_moon_1585_pp363-377.md	1158	1585-11-09	07:31		corr	moon		center	alt	14	deg								time status ambiguous ('N. B. Tempora assignata sunt verificata', l.1184: checked or reduced, not stated): kept as corr, withheld pending review; alternative raw clock; time of the row above; limb not printed
+bookX_moon_1585_pp363-377.md	1159	1585-11-09	07:34	7 34	corr	moon		upper	decl	12 29	deg								time status ambiguous ('N. B. Tempora assignata sunt verificata', l.1184: checked or reduced, not stated): kept as corr, withheld pending review; alternative raw clock; 'eiusdem'
+bookX_moon_1585_pp363-377.md	1160	1585-11-09	07:34		corr	moon		center	alt	14⅙	deg								time status ambiguous ('N. B. Tempora assignata sunt verificata', l.1184: checked or reduced, not stated): kept as corr, withheld pending review; alternative raw clock; time of the row above; limb not printed
+bookX_moon_1585_pp363-377.md	1161	1585-11-09	07:37	7 37	corr	moon		lower	decl	12 55	deg								time status ambiguous ('N. B. Tempora assignata sunt verificata', l.1184: checked or reduced, not stated): kept as corr, withheld pending review; alternative raw clock
+bookX_moon_1585_pp363-377.md	1162	1585-11-09	07:37		corr	moon		center	alt	14⅓	deg								time status ambiguous ('N. B. Tempora assignata sunt verificata', l.1184: checked or reduced, not stated): kept as corr, withheld pending review; alternative raw clock; time of the row above; limb not printed
+bookX_moon_1585_pp363-377.md	1163	1585-11-09	07:43	7 43	corr	moon		lower	decl	12 56	deg								time status ambiguous ('N. B. Tempora assignata sunt verificata', l.1184: checked or reduced, not stated): kept as corr, withheld pending review; alternative raw clock; 'eiusdem'
+bookX_moon_1585_pp363-377.md	1164	1585-11-09	07:43		corr	moon		center	alt	14½	deg								time status ambiguous ('N. B. Tempora assignata sunt verificata', l.1184: checked or reduced, not stated): kept as corr, withheld pending review; alternative raw clock; time of the row above; limb not printed
+bookX_moon_1585_pp363-377.md	1165	1585-11-09	07:48	7 48	corr	venus		center	hour_angle	23 30	deg	E							time status ambiguous ('N. B. Tempora assignata sunt verificata', l.1184: checked or reduced, not stated): kept as corr, withheld pending review; alternative raw clock
+bookX_moon_1585_pp363-377.md	1166	1585-11-09	07:48		corr	moon		east	hour_angle	36 34½	deg	E							time status ambiguous ('N. B. Tempora assignata sunt verificata', l.1184: checked or reduced, not stated): kept as corr, withheld pending review; alternative raw clock; time of the row above
+bookX_moon_1585_pp363-377.md	1167	1585-11-09	07:48		corr	venus		center	alt	27½	deg								time status ambiguous ('N. B. Tempora assignata sunt verificata', l.1184: checked or reduced, not stated): kept as corr, withheld pending review; alternative raw clock; time of the row above
+bookX_moon_1585_pp363-377.md	1168	1585-11-09	07:56	7 56	corr	moon		east	hour_angle	34 24½	deg	E							time status ambiguous ('N. B. Tempora assignata sunt verificata', l.1184: checked or reduced, not stated): kept as corr, withheld pending review; alternative raw clock
+bookX_moon_1585_pp363-377.md	1169	1585-11-09	07:56		corr	venus		center	hour_angle	21 15½	deg	E							time status ambiguous ('N. B. Tempora assignata sunt verificata', l.1184: checked or reduced, not stated): kept as corr, withheld pending review; alternative raw clock; time of the row above
+bookX_moon_1585_pp363-377.md	1170	1585-11-09	07:56		corr	moon		center	alt	15⅓	deg								time status ambiguous ('N. B. Tempora assignata sunt verificata', l.1184: checked or reduced, not stated): kept as corr, withheld pending review; alternative raw clock; time of the row above
+bookX_moon_1585_pp363-377.md	1178	1585-11-09	07:59	H. 7 59	corr	moon		center	hour_angle	33 38½	deg	E							time status ambiguous ('N. B. Tempora assignata sunt verificata', l.1184: checked or reduced, not stated): kept as corr, withheld pending review; alternative raw clock; limb not printed
+bookX_moon_1585_pp363-377.md	1180	1585-11-09	07:59		corr	venus		center	hour_angle	20 29⅔	deg	E							time status ambiguous ('N. B. Tempora assignata sunt verificata', l.1184: checked or reduced, not stated): kept as corr, withheld pending review; alternative raw clock; time of l.1178
+bookX_moon_1585_pp363-377.md	1182	1585-11-09	07:59		corr	moon		center	alt	15⅓	deg								time status ambiguous ('N. B. Tempora assignata sunt verificata', l.1184: checked or reduced, not stated): kept as corr, withheld pending review; alternative raw clock; time of l.1178
+bookX_moon_1585_pp363-377.md	1182	1585-11-09	07:59		corr	venus		center	alt	27½	deg								time status ambiguous ('N. B. Tempora assignata sunt verificata', l.1184: checked or reduced, not stated): kept as corr, withheld pending review; alternative raw clock; time of l.1178
+bookX_moon_1585_pp363-377.md	1190	1585-11-21	17:52	5 52	clock	moon		upper	decl	4 22½	deg	N							
+bookX_moon_1585_pp363-377.md	1194	1585-11-21	17:57	5 57	clock	star	Luc. ♈	center	hour_angle	49 12½	deg	E							
+bookX_moon_1585_pp363-377.md	1194	1585-11-21	17:57	5 57	clock	moon		west	hour_angle	27 57¾	deg	E							
+bookX_moon_1585_pp363-377.md	1194	1585-11-21	17:57	5 57	clock	moon		upper	alt	34	deg								
+bookX_moon_1585_pp363-377.md	1195	1585-11-21	18:02:30	6 2½	clock	star	Luc. ♈	center	hour_angle	47 52	deg	E							
+bookX_moon_1585_pp363-377.md	1195	1585-11-21	18:02:30	6 2½	clock	moon		west	hour_angle	26 39½	deg	E							
+bookX_moon_1585_pp363-377.md	1195	1585-11-21	18:02:30	6 2½	clock	moon		upper	alt	34½	deg								
+bookX_moon_1585_pp363-377.md	1196	1585-11-21	18:06	6 6	clock	star	Luc. ♈	center	hour_angle	46 58	deg	E							
+bookX_moon_1585_pp363-377.md	1196	1585-11-21	18:06	6 6	clock	moon		west	hour_angle	25 47	deg	E							
+bookX_moon_1585_pp363-377.md	1197	1585-11-21	18:09	6 9	clock	star	Luc. ♈	center	hour_angle	46 22½	deg	E							
+bookX_moon_1585_pp363-377.md	1197	1585-11-21	18:09	6 9	clock	moon		west	hour_angle	25 11½	deg	E							
+bookX_moon_1585_pp363-377.md	1198	1585-11-21	18:12	6 12	clock	star	Luc. ♈	center	hour_angle	45 36	deg	E							
+bookX_moon_1585_pp363-377.md	1198	1585-11-21	18:12	6 12	clock	moon		west	hour_angle	24 27	deg	E							
+bookX_moon_1585_pp363-377.md	1204	1585-11-22	17:58	H. 5 58	clock	moon		upper	decl	8 13	deg								
+bookX_moon_1585_pp363-377.md	1204	1585-11-22	17:58	H. 5 58	clock	moon		upper	alt	33½	deg								
+bookX_moon_1585_pp363-377.md	1206	1585-11-22	18:03:10	6 3⅙	clock	moon		upper	decl	8 14	deg								'Decl. sup. / cornu ☾' printed over two lines (ll.1204-1206)
+bookX_moon_1585_pp363-377.md	1206	1585-11-22	18:03:10	6 3⅙	clock	moon		upper	alt	34¼	deg								
+bookX_moon_1585_pp363-377.md	1210	1585-11-22	18:08	6 8	clock	moon		west	hour_angle	36 7½	deg	E							
+bookX_moon_1585_pp363-377.md	1210	1585-11-22	18:08	6 8	clock	star	Luc. Vult.	center	hour_angle	47 50	deg	W							
+bookX_moon_1585_pp363-377.md	1210	1585-11-22	18:08	6 8	clock	moon		upper	alt	34⅔	deg								
+bookX_moon_1585_pp363-377.md	1211	1585-11-22	18:11:10	6 11⅙	clock	moon		west	hour_angle	35 9½	deg	E							
+bookX_moon_1585_pp363-377.md	1211	1585-11-22	18:11:10	6 11⅙	clock	star	Luc. Vult.	center	hour_angle	48 49⅓	deg	W							
+bookX_moon_1585_pp363-377.md	1211	1585-11-22	18:11:10	6 11⅙	clock	moon		upper	alt	35⅙	deg								
+bookX_moon_1585_pp363-377.md	1212	1585-11-22	18:13:30	6 13½	clock	moon		west	hour_angle	34 42¾	deg	E							
+bookX_moon_1585_pp363-377.md	1212	1585-11-22	18:13:30	6 13½	clock	star	Luc. Vult.	center	hour_angle	49 15¾	deg	W							
+bookX_moon_1585_pp363-377.md	1212	1585-11-22	18:13:30	6 13½	clock	moon		upper	alt	35	deg								
+bookX_moon_1585_pp363-377.md	1213	1585-11-22	18:15:45	6 15¾	clock	moon		west	hour_angle	34 13	deg	E							
+bookX_moon_1585_pp363-377.md	1213	1585-11-22	18:15:45	6 15¾	clock	star	Luc. Vult.	center	hour_angle	49 45½	deg	W							
+bookX_moon_1585_pp363-377.md	1214	1585-11-22	18:17	6 17	clock	moon		west	hour_angle	33 51	deg	E							
+bookX_moon_1585_pp363-377.md	1214	1585-11-22	18:17	6 17	clock	star	Luc. Vult.	center	hour_angle	50 8	deg	W							
+bookX_moon_1585_pp363-377.md	1215	1585-11-22	18:25	6 25	clock	moon		west	hour_angle	32 2½	deg	E							
+bookX_moon_1585_pp363-377.md	1215	1585-11-22	18:25	6 25	clock	star	Luc. Vult.	center	hour_angle	52 2¾	deg	W							
+bookX_moon_1585_pp363-377.md	1216	1585-11-22	18:27	6 27	clock	moon		west	hour_angle	31 26	deg	E							
+bookX_moon_1585_pp363-377.md	1216	1585-11-22	18:27	6 27	clock	star	Luc. Vult.	center	hour_angle	52 40	deg	W							
+bookX_moon_1585_pp363-377.md	1217	1585-11-22	18:34	6 34	clock	moon		west	hour_angle	29 40	deg	E							
+bookX_moon_1585_pp363-377.md	1217	1585-11-22	18:34	6 34	clock	star	Luc. Vult.	center	hour_angle	54 28	deg	W							
+bookX_moon_1585_pp363-377.md	1218	1585-11-22	18:38:30	6 38½	clock	moon		west	hour_angle	28 37½	deg	E							
+bookX_moon_1585_pp363-377.md	1218	1585-11-22	18:38:30	6 38½	clock	star	Luc. Vult.	center	hour_angle	55 33	deg	W							
+bookX_moon_1585_pp363-377.md	1218	1585-11-22	18:38:30	6 38½	clock	moon		upper	alt	37	deg								
+bookX_moon_1585_pp363-377.md	1222	1585-11-22	18:20:20	6 20⅓	clock	moon		upper	decl	8 17½	deg	N							
+bookX_moon_1585_pp363-377.md	1222	1585-11-22	18:20:20	6 20⅓	clock	moon		upper	alt	36	deg								
+bookX_moon_1585_pp363-377.md	1223	1585-11-22	18:21	6 21	clock	moon		upper	decl	8 17	deg						alt. pin.		
+bookX_moon_1585_pp363-377.md	1224	1585-11-22	18:24:45	6 24¾	clock	moon		west	distance	45 46	deg		star	Aldeb.	center	Sext. △			
+bookX_moon_1585_pp363-377.md	1225	1585-11-22	18:27:30	6 27½	clock	moon		west	distance	45 54½	deg		star	Aldeb.	center	Sext. △			
+bookX_moon_1585_pp363-377.md	1226	1585-11-22	18:31	6 31	clock	moon		west	distance	45 52½	deg		star	Aldeb.	center	Sext. △			
+bookX_moon_1585_pp363-377.md	1227	1585-11-22	18:34	6 34	clock	moon		west	distance	45 51	deg		star	Aldeb.	center	Sext. △			
+bookX_moon_1585_pp363-377.md	1228	1585-11-22	18:37	6 37	clock	moon		west	distance	45 50	deg		star	Aldeb.	center	Sext. △			
+bookX_moon_1585_pp363-377.md	1229	1585-11-22	18:40	6 40	clock	moon		west	distance	45 48½	deg		star	Aldeb.	center	Sext. △			
+bookX_moon_1585_pp363-377.md	1229	1585-11-22	18:40	6 40	clock	star	oculi ♉	center	alt	22	deg								altitude of Aldebaran
+bookX_moon_1585_pp363-377.md	1230	1585-11-22	18:44	6 44	clock	moon		upper	decl	8 20	deg	N							
+bookX_moon_1585_pp363-377.md	1238	1585-11-23	19:01:30	7 1½	clock	moon		upper	decl	11 58½	deg	N							
+bookX_moon_1585_pp363-377.md	1238	1585-11-23	19:01:30	7 1½	clock	moon		upper	alt	38½	deg								
+bookX_moon_1585_pp363-377.md	1239	1585-11-23	19:10	7 10	clock	moon		west	distance	33 1	deg		star	oculum ♉	center	Sext. △			
+bookX_moon_1585_pp363-377.md	1240	1585-11-23	19:13:30	7 13½	clock	moon		west	distance	33 2	deg		star	oculum ♉	center	Sext. △			
+bookX_moon_1585_pp363-377.md	1241	1585-11-23	19:16:30	7 16½	clock	moon		west	distance	32 58	deg		star	oculum ♉	center	Sext. △			
+bookX_moon_1585_pp363-377.md	1242	1585-11-23	19:18	7 18	clock	moon		upper	decl	12 1¾	deg								
+bookX_moon_1585_pp363-377.md	1242	1585-11-23	19:18	7 18	clock	moon		upper	alt	40½	deg								
+bookX_moon_1585_pp363-377.md	1243	1585-11-23	19:18:30	7 18½	clock	moon		west	distance	32 58	deg		star	oculum ♉	center	Sext. △			
+bookX_moon_1585_pp363-377.md	1244	1585-11-23	19:19:10	7 19⅙	clock	moon		west	distance	32 57½	deg		star	oculum ♉	center	Sext. △			
+bookX_moon_1585_pp363-377.md	1245	1585-11-23	19:34:10	7 34⅙	clock	moon		upper	decl	12 4½	deg								
+bookX_moon_1585_pp363-377.md	1246	1585-11-23	19:54:30	7 54½	clock	moon		upper	decl	12 6½	deg								
+bookX_moon_1585_pp363-377.md	1250	1585-11-23	19:07	7 7	clock	star	Luc. Vult.	center	hour_angle	64 10	deg	W							
+bookX_moon_1585_pp363-377.md	1250	1585-11-23	19:07	7 7	clock	moon		west	hour_angle	32 30	deg	E							
+bookX_moon_1585_pp363-377.md	1251	1585-11-23	19:10:10	7 10⅙	clock	star	Luc. Vult.	center	hour_angle	64 53½	deg	W							
+bookX_moon_1585_pp363-377.md	1251	1585-11-23	19:10:10	7 10⅙	clock	moon		west	hour_angle	31 48¼	deg	E							
+bookX_moon_1585_pp363-377.md	1251	1585-11-23	19:10:10	7 10⅙	clock	moon		upper	alt	38¾	deg								
+bookX_moon_1585_pp363-377.md	1252	1585-11-23	19:12	7 12	clock	star	Luc. Vult.	center	hour_angle	65 25½	deg	W							
+bookX_moon_1585_pp363-377.md	1252	1585-11-23	19:12	7 12	clock	moon		west	hour_angle	31 17½	deg	E							
+bookX_moon_1585_pp363-377.md	1253	1585-11-23	19:15	7 15	clock	star	Luc. Vult.	center	hour_angle	66 6¾	deg	W							
+bookX_moon_1585_pp363-377.md	1253	1585-11-23	19:15	7 15	clock	moon		west	hour_angle	30 38	deg	E							
+bookX_moon_1585_pp363-377.md	1257	1585-11-23	19:21	7 21	clock	star	Oculus ♉	center	hour_angle	62 39	deg	E							
+bookX_moon_1585_pp363-377.md	1257	1585-11-23	19:21	7 21	clock	moon		west	hour_angle	29 3	deg	E							
+bookX_moon_1585_pp363-377.md	1257	1585-11-23	19:21	7 21	clock	moon		upper	alt	40	deg								
+bookX_moon_1585_pp363-377.md	1258	1585-11-23	19:23:50	7 23⅚	clock	star	Oculus ♉	center	hour_angle	61 58	deg	E							
+bookX_moon_1585_pp363-377.md	1258	1585-11-23	19:23:50	7 23⅚	clock	moon		west	hour_angle	28 22½	deg	E							
+bookX_moon_1585_pp363-377.md	1259	1585-11-23	19:26:30	7 26½	clock	star	Oculus ♉	center	hour_angle	61 20½	deg	E							
+bookX_moon_1585_pp363-377.md	1259	1585-11-23	19:26:30	7 26½	clock	moon		west	hour_angle	27 46	deg	E							
+bookX_moon_1585_pp363-377.md	1260	1585-11-23	19:30	7 30	clock	star	Oculus ♉	center	hour_angle	60 25¼	deg	E							
+bookX_moon_1585_pp363-377.md	1260	1585-11-23	19:30	7 30	clock	moon		west	hour_angle	26 52½	deg	E							
+bookX_moon_1585_pp363-377.md	1261	1585-11-23	19:32	7 32	clock	star	Oculus ♉	center	hour_angle	59 53	deg	E							
+bookX_moon_1585_pp363-377.md	1261	1585-11-23	19:32	7 32	clock	moon		west	hour_angle	26 21	deg	E							
+bookX_moon_1585_pp363-377.md	1265	1585-11-23	19:37	7 37	clock	star	Luc. Vult.	center	hour_angle	71 44¾	deg	W						Non satis certa propter interuenientes nubes (l.1267)	
+bookX_moon_1585_pp363-377.md	1265	1585-11-23	19:37	7 37	clock	moon		west	hour_angle	25 8	deg	E						Non satis certa propter interuenientes nubes (l.1267)	
+bookX_moon_1585_pp363-377.md	1269	1585-11-23	19:39	7 39	clock	star	Luc. Vult.	center	hour_angle	72 11½	deg	W							printed '7 39, 72 11½, 24 40' in the columns of l.1263
+bookX_moon_1585_pp363-377.md	1269	1585-11-23	19:39	7 39	clock	moon		west	hour_angle	24 40	deg	E							printed '7 39, 72 11½, 24 40' in the columns of l.1263
+bookX_moon_1585_pp363-377.md	1275	1585-11-23	19:40:30	7 40½	clock	star	Luc. Vult.	center	hour_angle	72 37	deg	W							
+bookX_moon_1585_pp363-377.md	1275	1585-11-23	19:40:30	7 40½	clock	moon		west	hour_angle	24 16⅓	deg	E							
+bookX_moon_1585_pp363-377.md	1275	1585-11-23	19:40:30	7 40½	clock	moon		upper	alt	42¼	deg								
+bookX_moon_1585_pp363-377.md	1276	1585-11-23	19:52:30	7 52½	clock	star	Luc. Vult.	center	hour_angle	75 38½	deg	W						bona	
+bookX_moon_1585_pp363-377.md	1276	1585-11-23	19:52:30	7 52½	clock	moon		west	hour_angle	21 17	deg	E							
+bookX_moon_1585_pp363-377.md	1282	1585-11-24	20:21	H. 8 21	clock	moon		upper	decl	15 12	deg								
+bookX_moon_1585_pp363-377.md	1282	1585-11-24	20:21	H. 8 21	clock	moon		upper	alt	45	deg								
+bookX_moon_1585_pp363-377.md	1284	1585-11-24	20:26:40	8 26⅔	clock	star	Oculus ♉	center	hour_angle	45 19	deg	E						pro Horologio	
+bookX_moon_1585_pp363-377.md	1286	1585-11-24	20:47:30	8 47½	clock	moon		upper	decl	15 15⅓	deg								
+bookX_moon_1585_pp363-377.md	1288	1585-11-24	21:04:20	9 4⅓	clock	moon		upper	decl	15 19	deg								printed '9 4⅓, 15 19' after the upper-cusp declinations
+bookX_moon_1585_pp363-377.md	1298	1585-11-24	20:33	8 33	clock	star	Oculus ♉	center	hour_angle	43 39½	deg	E							
+bookX_moon_1585_pp363-377.md	1298	1585-11-24	20:33	8 33	clock	moon		west	hour_angle	23 38	deg	E							
+bookX_moon_1585_pp363-377.md	1298	1585-11-24	20:33	8 33	clock	moon		upper	alt	46	deg								
+bookX_moon_1585_pp363-377.md	1299	1585-11-24	20:36	8 36	clock	star	Oculus ♉	center	hour_angle	42 56½	deg	E							
+bookX_moon_1585_pp363-377.md	1299	1585-11-24	20:36	8 36	clock	moon		west	hour_angle	22 54½	deg	E							
+bookX_moon_1585_pp363-377.md	1300	1585-11-24	20:38	8 38	clock	star	Oculus ♉	center	hour_angle	42 24½	deg	E							
+bookX_moon_1585_pp363-377.md	1300	1585-11-24	20:38	8 38	clock	moon		west	hour_angle	22 22¾	deg	E							
+bookX_moon_1585_pp363-377.md	1301	1585-11-24	20:40:30	8 40½	clock	star	Oculus ♉	center	hour_angle	41 47½	deg	E							
+bookX_moon_1585_pp363-377.md	1301	1585-11-24	20:40:30	8 40½	clock	moon		west	hour_angle	21 47½	deg	E							
+bookX_moon_1585_pp363-377.md	1302	1585-11-24	20:42:40	8 42⅔	clock	star	Oculus ♉	center	hour_angle	41 15	deg	E							
+bookX_moon_1585_pp363-377.md	1302	1585-11-24	20:42:40	8 42⅔	clock	moon		west	hour_angle	21 17½	deg	E							
+bookX_moon_1585_pp363-377.md	1302	1585-11-24	20:42:40	8 42⅔	clock	moon		upper	alt	46½	deg								
+bookX_moon_1585_pp363-377.md	1303	1585-11-24	20:45:15	8 45¼	clock	star	Oculus ♉	center	hour_angle	40 43½	deg	E							
+bookX_moon_1585_pp363-377.md	1303	1585-11-24	20:45:15	8 45¼	clock	moon		west	hour_angle	20 46½	deg	E							
+bookX_moon_1585_pp363-377.md	1304	1585-11-24	20:49:20	8 49⅓	clock	star	Oculus ♉	center	hour_angle	39 30	deg	E							
+bookX_moon_1585_pp363-377.md	1304	1585-11-24	20:49:20	8 49⅓	clock	moon		west	hour_angle	19 38¼	deg	E							
+bookX_moon_1585_pp363-377.md	1305	1585-11-24	20:51:10	8 51⅙	clock	star	Oculus ♉	center	hour_angle	39 4	deg	E							
+bookX_moon_1585_pp363-377.md	1305	1585-11-24	20:51:10	8 51⅙	clock	moon		west	hour_angle	19 38¼	deg	E							
+bookX_moon_1585_pp363-377.md	1306	1585-11-24	20:56:10	8 56⅙	clock	star	Oculus ♉	center	hour_angle	37 55½	deg	E							
+bookX_moon_1585_pp363-377.md	1306	1585-11-24	20:56:10	8 56⅙	clock	moon		west	hour_angle	18 1	deg	E							
+bookX_moon_1585_pp363-377.md	1307	1585-11-24	20:57:40	8 57⅔	clock	star	Oculus ♉	center	hour_angle	37 30	deg	E							
+bookX_moon_1585_pp363-377.md	1307	1585-11-24	20:57:40	8 57⅔	clock	moon		west	hour_angle	17 39	deg	E							
+bookX_moon_1585_pp363-377.md	1308	1585-11-24	21:00	9 0	clock	star	Oculus ♉	center	hour_angle	37 2½	deg	E							
+bookX_moon_1585_pp363-377.md	1308	1585-11-24	21:00	9 0	clock	moon		west	hour_angle	17 9¾	deg	E							
+bookX_moon_1585_pp363-377.md	1309	1585-11-24	21:02:20	9 2⅓	clock	star	Oculus ♉	center	hour_angle	36 21	deg	E							
+bookX_moon_1585_pp363-377.md	1309	1585-11-24	21:02:20	9 2⅓	clock	moon		west	hour_angle	16 30	deg	E							
+bookX_moon_1585_pp363-377.md	1321	1585-12-21	17:31	5 31′	clock	star	Oculus ♉	center	hour_angle	62 19½	deg	E						pro corrigendo Horologio	
+bookX_moon_1585_pp363-377.md	1322	1585-12-21	17:41:40	5 41 40″	clock	star	Oculus ♉	center	hour_angle	59 36	deg	E						pro corrigendo Horologio	
+bookX_moon_1585_pp363-377.md	1326	1585-12-21	17:35	5 35	clock	moon		upper	decl	13 32½	deg	N							
+bookX_moon_1585_pp363-377.md	1327	1585-12-21	17:40	5 40	clock	moon		upper	decl	13 34	deg								
+bookX_moon_1585_pp363-377.md	1327	1585-12-21	17:40	5 40	clock	moon		upper	alt	41	deg								
+bookX_moon_1585_pp363-377.md	1328	1585-12-21	18:03:30	6 3½	clock	moon		upper	decl	13 37	deg								
+bookX_moon_1585_pp363-377.md	1328	1585-12-21	18:03:30	6 3½	clock	moon		upper	alt	42½	deg								
+bookX_moon_1585_pp363-377.md	1334	1585-12-21	17:45:45	5 45¾	clock	moon		west	distance	25 54¼	deg		star	oculum ♉	center	Sext. △			
+bookX_moon_1585_pp363-377.md	1335	1585-12-21	17:48:40	5 48⅔	clock	moon		west	distance	25 55⅔	deg		star	oculum ♉	center	Sext. △			
+bookX_moon_1585_pp363-377.md	1336	1585-12-21	17:49:30	5 49½	clock	moon		west	distance	25 56	deg		star	oculum ♉	center	Sext. △			
+bookX_moon_1585_pp363-377.md	1337	1585-12-21	17:50	5 50	clock	moon		west	distance	25 57	deg		star	oculum ♉	center	Sext. △			
+bookX_moon_1585_pp363-377.md	1338	1585-12-21	17:50:40	5 50⅔	clock	moon		west	distance	25 57½	deg		star	oculum ♉	center	Sext. △			
+bookX_moon_1585_pp363-377.md	1342	1585-12-21	17:52:20	5 52⅓	clock	star	Oculus ♉	center	hour_angle	56 59½	deg	E							
+bookX_moon_1585_pp363-377.md	1342	1585-12-21	17:52:20	5 52⅓	clock	moon		west	hour_angle	30 19	deg	E							
+bookX_moon_1585_pp363-377.md	1343	1585-12-21	17:54:30	5 54½	clock	star	Oculus ♉	center	hour_angle	56 26½	deg	E							
+bookX_moon_1585_pp363-377.md	1343	1585-12-21	17:54:30	5 54½	clock	moon		west	hour_angle	29 48¼	deg	E							
+bookX_moon_1585_pp363-377.md	1343	1585-12-21	17:54:30	5 54½	clock	moon		center	alt	41½	deg								limb not printed
+bookX_moon_1585_pp363-377.md	1344	1585-12-21	17:56:30	5 56½	clock	star	Oculus ♉	center	hour_angle	55 55	deg	E							
+bookX_moon_1585_pp363-377.md	1344	1585-12-21	17:56:30	5 56½	clock	moon		west	hour_angle	29 18	deg	E							
+bookX_moon_1585_pp363-377.md	1345	1585-12-21	17:58:30	5 58½	clock	star	Oculus ♉	center	hour_angle	55 26½	deg	E							
+bookX_moon_1585_pp363-377.md	1345	1585-12-21	17:58:30	5 58½	clock	moon		west	hour_angle	28 51	deg	E							
+bookX_moon_1585_pp363-377.md	1346	1585-12-21	18:00:30	6 0½	clock	star	Oculus ♉	center	hour_angle	54 58	deg	E							
+bookX_moon_1585_pp363-377.md	1346	1585-12-21	18:00:30	6 0½	clock	moon		west	hour_angle	28 24	deg	E							
+bookX_moon_1585_pp363-377.md	1354	1585-12-23	20:28:30	H. 8 28½	clock	moon		center	decl	18 22½	deg	N							limb not printed
+bookX_moon_1585_pp363-377.md	1354	1585-12-23	20:28:30	H. 8 28½	clock	moon		center	alt	51°	deg								limb not printed
+bookX_moon_1585_pp363-377.md	1356	1585-12-23	20:57	8 57	clock	moon		upper	decl	18 23⅔	deg								
+bookX_moon_1585_pp363-377.md	1358	1585-12-23	21:02	9 2	clock	moon		upper	decl	18 24	deg							fere, non satis serenum	upper cusp as on l.1356
+bookX_moon_1585_pp363-377.md	1360	1585-12-23	20:29:30	H. 8 29½	clock	moon		west	distance	36 37½	deg		star	lucidam ♈	center	Sext. △			source corrected time 'corr. 27⅙' printed beside the raw clock (not used)
+bookX_moon_1585_pp363-377.md	1366	1585-12-23	20:46:30	8 46½	clock	moon		west	distance	42 30	deg		star	inferius caput ♊	center			non erat satis serenum	
+bookX_moon_1585_pp363-377.md	1367	1585-12-23	20:49:50	8 49⅚	clock	moon		west	distance	42 23½	deg		star	inferius caput ♊	center			non erat satis serenum	
+bookX_moon_1585_pp363-377.md	1368	1585-12-23	20:51	8 51	clock	moon		west	distance	42 25	deg		star	inferius caput ♊	center			erat serenum	source corrected time 'corr. 48¾' printed beside the raw clock (not used)
+bookX_moon_1585_pp363-377.md	1369	1585-12-23	20:51:30	8 51½	clock	moon		west	distance	42 24¾	deg		star	inferius caput ♊	center			erat serenum	
+bookX_moon_1585_pp363-377.md	1375	1585-12-23	20:39:30	8 39½	clock	moon		west	hour_angle	12 24⅔	deg	E				Armillæ subterraneæ			source corrected time 'corr. 37⅙' printed beside the raw clock (not used)
+bookX_moon_1585_pp363-377.md	1375	1585-12-23	20:39:30	8 39½	clock	star	Lucida ♈	center	hour_angle	26 23½	deg	W				Armillæ subterraneæ			source corrected time 'corr. 37⅙' printed beside the raw clock (not used)
+bookX_moon_1585_pp363-377.md	1376	1585-12-23	21:07:30	9 7½	clock	moon		west	hour_angle	5 38	deg	E				Armillæ subterraneæ			source corrected time 'corr. 4 36' printed beside the raw clock (not used); the scan (X 377) prints 'habita ratione erroris in circulo æquatorio' beside this corrected time (Markdown l.1378); codex V: 'Tempus correctum habita ratione erroris in circulo aequatorio' (editorial l.118); not applied
+bookX_moon_1585_pp363-377.md	1376	1585-12-23	21:07:30	9 7½	clock	star	Lucida ♈	center	hour_angle	32 25⅔	deg	W				Armillæ subterraneæ			source corrected time 'corr. 4 36' printed beside the raw clock (not used); the scan (X 377) prints 'habita ratione erroris in circulo æquatorio' beside this corrected time (Markdown l.1378); codex V: 'Tempus correctum habita ratione erroris in circulo aequatorio' (editorial l.118); not applied
+bookX_moon_1585_pp363-377.md	1382	1585-12-23	21:10	9 10	clock	moon		west	hour_angle	5 4½	deg	E				Armillæ subterraneæ			
+bookX_moon_1585_pp363-377.md	1382	1585-12-23	21:10	9 10	clock	star	Lucida ♈	center	hour_angle	34 2	deg	W				Armillæ subterraneæ			
+bookX_moon_1585_pp363-377.md	1388	1585-12-25	23:09:20	H. 11 9⅓	clock	moon		upper	decl	18 33⅓	deg								
+bookX_moon_1585_pp363-377.md	1392	1585-12-25	23:17:10	11 17⅙	clock	star	Oculus ♉	center	hour_angle	31 19½	deg	W							
+bookX_moon_1585_pp363-377.md	1392	1585-12-25	23:17:10	11 17⅙	clock	moon		west	hour_angle	1 37½	deg	E							
+bookX_moon_1585_pp363-377.md	1393	1585-12-25	23:21	11 21	clock	star	Oculus ♉	center	hour_angle	32 14	deg	W							
+bookX_moon_1585_pp363-377.md	1393	1585-12-25	23:21	11 21	clock	moon		west	hour_angle	0 44½	deg	E							
+bookX_moon_1585_pp363-377.md	1397	1585-12-25	23:27	11 27	clock	star	Oculus ♉	center	hour_angle	33 40¼	deg	W							
+bookX_moon_1585_pp363-377.md	1397	1585-12-25	23:27	11 27	clock	moon		center	hour_angle	0 37	deg	W							limb not printed ('☾ occ.')
+bookX_moon_1585_pp363-377.md	1398	1585-12-25	23:32:20	11 32⅓	clock	star	Oculus ♉	center	hour_angle	34 58¼	deg	W							source corrected time 'corr. 30⅙' printed beside the raw clock (not used)
+bookX_moon_1585_pp363-377.md	1398	1585-12-25	23:32:20	11 32⅓	clock	moon		center	hour_angle	1 52⅔	deg	W							limb not printed ('☾ occ.'); source corrected time 'corr. 30⅙' printed beside the raw clock (not used)
+bookX_moon_1585_pp363-377.md	1399	1585-12-25	23:34:30	11 34½	clock	star	Oculus ♉	center	hour_angle	35 30½	deg	W							
+bookX_moon_1585_pp363-377.md	1399	1585-12-25	23:34:30	11 34½	clock	moon		center	hour_angle	2 24	deg	W							limb not printed ('☾ occ.')
+bookX_moon_1585_pp363-377.md	1400	1585-12-25	23:37	11 37	clock	star	Oculus ♉	center	hour_angle	36 4½	deg	W							
+bookX_moon_1585_pp363-377.md	1400	1585-12-25	23:37	11 37	clock	moon		center	hour_angle	2 58	deg	W							limb not printed ('☾ occ.')
+bookX_moon_1585_pp363-377.md	1404	1585-12-25	23:39:40	11 39⅔	clock	star	Oculus ♉	center	hour_angle	36 47	deg	W						non satis serenum (l.1402)	
+bookX_moon_1585_pp363-377.md	1404	1585-12-25	23:39:40	11 39⅔	clock	moon		center	hour_angle	3 37¼	deg	W						non satis serenum (l.1402)	limb not printed
+bookX_moon_1585_pp363-377.md	1410	1585-12-25	23:15	11 15	clock	moon		west	distance	31 37½	deg		star	oculum ♉	center	Sext. △		Non fuit satis serenum, nam apparuit circa ☾ Halo (l.1419)	
+bookX_moon_1585_pp363-377.md	1411	1585-12-25	23:17	11 17	clock	moon		west	distance	31 38	deg		star	oculum ♉	center	Sext. △		Non fuit satis serenum, nam apparuit circa ☾ Halo (l.1419)	
+bookX_moon_1585_pp363-377.md	1412	1585-12-25	23:28:30	11 28½	clock	moon		west	distance	31 42	deg		star	oculum ♉	center	Sext. △		Non fuit satis serenum, nam apparuit circa ☾ Halo (l.1419)	
+bookX_moon_1585_pp363-377.md	1413	1585-12-25	23:30:10	11 30⅙	clock	moon		west	distance	31 43	deg		star	oculum ♉	center	Sext. △		Non fuit satis serenum, nam apparuit circa ☾ Halo (l.1419)	
+bookX_moon_1585_pp363-377.md	1414	1585-12-25	23:32:30	11 32½	clock	moon		west	distance	31 43¾	deg		star	oculum ♉	center	Sext. △		Non fuit satis serenum, nam apparuit circa ☾ Halo (l.1419)	
+bookX_moon_1585_pp363-377.md	1415	1585-12-25	23:36	11 36	clock	moon		west	distance	31 45	deg		star	oculum ♉	center	Sext. △		Non fuit satis serenum, nam apparuit circa ☾ Halo (l.1419)	
+bookX_moon_1585_pp363-377.md	1416	1585-12-25	23:38	11 38	clock	moon		west	distance	31 46½	deg		star	oculum ♉	center	Sext. △		Non fuit satis serenum, nam apparuit circa ☾ Halo (l.1419)	
+bookX_moon_1585_pp363-377.md	1417	1585-12-25	23:41:10	11 41⅙	clock	moon		west	distance	31 50	deg		star	oculum ♉	center	Sext. △		Non fuit satis serenum, nam apparuit circa ☾ Halo (l.1419)	

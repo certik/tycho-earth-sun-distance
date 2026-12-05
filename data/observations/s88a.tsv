@@ -1,0 +1,312 @@
+file	line	date	time	time_raw	time_kind	body	name	point	quantity	value_raw	unit	dir	ref_body	ref_name	ref_point	instrument	pinnule	remark	note
+bookXI_sun_1588_pp244-253.md	10	1588-01-03				sun		center	alt_merid	12 33	deg					Q. Tych.	vtroque		
+bookXI_sun_1588_pp244-253.md	11	1588-01-03				sun		center	alt_merid	12 32¾	deg					Volub.			
+bookXI_sun_1588_pp244-253.md	18	1588-01-09				sun		center	alt_merid	13 40⅓	deg					Q. Tych.	vtroque		
+bookXI_sun_1588_pp244-253.md	19	1588-01-09				sun		center	alt_merid	13 40½	deg					Q. Volub.			
+bookXI_sun_1588_pp244-253.md	20	1588-01-09				sun		center	decl	20 23	deg					Armill.	vno		
+bookXI_sun_1588_pp244-253.md	21	1588-01-09				sun		center	decl	20 23⅓	deg					Armill.	altero		"Inſtrumento non bene rectificato" (l.23)
+bookXI_sun_1588_pp244-253.md	29	1588-01-10				sun		center	alt_merid	13 53⅓	deg					Q. Tych.	vet.		
+bookXI_sun_1588_pp244-253.md	30	1588-01-10				sun		center	alt_merid	13 53⅔	deg					Q. Tych.	nouo		
+bookXI_sun_1588_pp244-253.md	31	1588-01-10				sun		center	alt_merid	13 54	deg					Q. Volub.			
+bookXI_sun_1588_pp244-253.md	32	1588-01-10				sun		center	alt_merid	13 52	deg					Q. Minim.			
+bookXI_sun_1588_pp244-253.md	33	1588-01-10				sun		center	decl	20 12	deg					Armill. ſubt.			
+bookXI_sun_1588_pp244-253.md	34	1588-01-10				sun		center	decl	20 12¼	deg					Armill. ſubt.			
+bookXI_sun_1588_pp244-253.md	41	1588-01-13				sun		center	alt_merid	14 31	deg					Q. Tych.	nouo		
+bookXI_sun_1588_pp244-253.md	42	1588-01-13				sun		center	alt_merid	14 31⅙	deg					Q. Tych.	vet.		
+bookXI_sun_1588_pp244-253.md	43	1588-01-13				sun		center	alt_merid	14 32¾	deg					Q. Volub.			
+bookXI_sun_1588_pp244-253.md	44	1588-01-13				sun		center	alt_merid	14 31	deg					Q. Minim.			
+bookXI_sun_1588_pp244-253.md	45	1588-01-13				sun		center	decl	19 31¾	deg					Armill. ſubt.			
+bookXI_sun_1588_pp244-253.md	46	1588-01-13				sun		center	decl	19 31⅔	deg					Armill. ſubt.			
+bookXI_sun_1588_pp244-253.md	52	1588-01-19				sun		center	alt_merid	16 2	deg					Volub.		dubia	"dubia" printed on l.53 under the value
+bookXI_sun_1588_pp244-253.md	54	1588-01-19				sun		center	alt_merid	16 3	deg					Q. Tych.	vtroque		
+bookXI_sun_1588_pp244-253.md	55	1588-01-19				sun		center	alt_merid	16 4½	deg					Q. max. Chalyb.			"Chalyb. nondum erat ſatis correctus" (l.56)
+bookXI_sun_1588_pp244-253.md	57	1588-01-19				sun		center	alt_merid	16 4	deg					Sext. nouum			
+bookXI_sun_1588_pp244-253.md	58	1588-01-19				sun		center	decl	18 2½	deg	S				Armill.			printed "18 2½A."
+bookXI_sun_1588_pp244-253.md	59	1588-01-19				sun		center	decl	18 2⅓	deg	S				Armill.			A. printed on l.58
+bookXI_sun_1588_pp244-253.md	60	1588-01-19				sun		center	decl	18 2½	deg	S				Armill.	vtroque		repeated declination; A. printed on l.58
+bookXI_sun_1588_pp244-253.md	66	1588-01-22				sun		center	alt_merid	16 51⅓	deg					Q. Tych.	nouo		
+bookXI_sun_1588_pp244-253.md	67	1588-01-22				sun		center	alt_merid	16 51 35	deg					Q. Tych.	vet.		
+bookXI_sun_1588_pp244-253.md	68	1588-01-22				sun		center	alt_merid	16 51¾	deg					Q. Volub.			
+bookXI_sun_1588_pp244-253.md	69	1588-01-22				sun		center	alt_merid	16 53	deg					Q. Max.		dubia	
+bookXI_sun_1588_pp244-253.md	70	1588-01-22				sun		center	decl	17 14	deg	S				Armill.			Au. printed
+bookXI_sun_1588_pp244-253.md	71	1588-01-22				sun		center	decl	17 13⅚	deg	S				Armill.			Au. printed on l.70
+bookXI_sun_1588_pp244-253.md	77	1588-01-22				sun		center	decl	17 14	deg	S				Armill.			repeated declination; Au. printed on l.70
+bookXI_sun_1588_pp244-253.md	78	1588-01-22				sun		center	decl	17 13¾	deg	S				Armill.			repeated declination; Au. printed on l.70
+bookXI_sun_1588_pp244-253.md	84	1588-01-24				sun		center	alt_merid	17 26½	deg					Q. Volub.			
+bookXI_sun_1588_pp244-253.md	85	1588-01-24				sun		center	alt_merid	17 27½	deg					Max.			"non ſatis erat correctus" (l.86)
+bookXI_sun_1588_pp244-253.md	87	1588-01-24				sun		center	alt_merid	17 26⅙	deg					Q. Tych.	vno		
+bookXI_sun_1588_pp244-253.md	88	1588-01-24				sun		center	alt_merid	17 26⅔	deg					Q. Tych.	altero		
+bookXI_sun_1588_pp244-253.md	89	1588-01-24				sun		center	alt_merid	17 26⅔	deg					Sext. nouum			
+bookXI_sun_1588_pp244-253.md	90	1588-01-24				sun		center	decl	16 39	deg					Armill.	vtroque		
+bookXI_sun_1588_pp244-253.md	96	1588-01-30				sun		center	alt_merid	19 16½	deg					Q. Tych.	nouo		
+bookXI_sun_1588_pp244-253.md	97	1588-01-30				sun		center	alt_merid	19 16⅔	deg					Q. Tych.	vet.		
+bookXI_sun_1588_pp244-253.md	98	1588-01-30				sun		center	alt_merid	19 17½	deg					Chalyb. max.			"non erat ſatis correctus" (l.99)
+bookXI_sun_1588_pp244-253.md	100	1588-01-30				sun		center	alt_merid	19 16¾	deg					Volub.			
+bookXI_sun_1588_pp244-253.md	101	1588-01-30				sun		center	alt_merid	19 16⅔	deg					Sext. nou.			
+bookXI_sun_1588_pp244-253.md	102	1588-01-30				sun		center	decl	14 49	deg					Armill.	vno		
+bookXI_sun_1588_pp244-253.md	103	1588-01-30				sun		center	decl	14 48⅚	deg					Armill.	altero		
+bookXI_sun_1588_pp244-253.md	110	1588-02-04				sun		center	alt_merid	20 55	deg					Q. Tych.	vtroque		
+bookXI_sun_1588_pp244-253.md	111	1588-02-04				sun		center	alt_merid	20 55	deg					Volub.			
+bookXI_sun_1588_pp244-253.md	112	1588-02-04				sun		center	alt_merid	20 55½	deg					Chalyb.			
+bookXI_sun_1588_pp244-253.md	113	1588-02-04				sun		center	alt_merid	20 55⅚	deg					Sext. Trig.			
+bookXI_sun_1588_pp244-253.md	114	1588-02-04				sun		center	decl	13 10½	deg					Armill.	vtroque		
+bookXI_sun_1588_pp244-253.md	122	1588-02-05				sun		center	alt_merid	21 15½	deg					Chalyb.			
+bookXI_sun_1588_pp244-253.md	123	1588-02-05				sun		center	alt_merid	21 15⅙	deg					Volub.			
+bookXI_sun_1588_pp244-253.md	124	1588-02-05				sun		center	alt_merid	21 15½	deg					Q. Tych.	vet.		
+bookXI_sun_1588_pp244-253.md	125	1588-02-05				sun		center	alt_merid	21 15⅓	deg					Q. Tych.	nouo		
+bookXI_sun_1588_pp244-253.md	126	1588-02-05				sun		center	alt_merid	21 15¼	deg					Sext. nou.			
+bookXI_sun_1588_pp244-253.md	127	1588-02-05				sun		center	decl	12 50⅓	deg					Armill.			
+bookXI_sun_1588_pp244-253.md	128	1588-02-05				sun		center	decl	12 50¼	deg					Armill.			
+bookXI_sun_1588_pp244-253.md	134	1588-02-06				sun		center	alt_merid	21 36⅓	deg					Chalyb.			
+bookXI_sun_1588_pp244-253.md	135	1588-02-06				sun		center	alt_merid	21 35½	deg					Volub.			
+bookXI_sun_1588_pp244-253.md	136	1588-02-06				sun		center	alt_merid	21 36	deg					Q. Tych.	nouo		
+bookXI_sun_1588_pp244-253.md	137	1588-02-06				sun		center	alt_merid	21 36⅙	deg					Q. Tych.	vet.		
+bookXI_sun_1588_pp244-253.md	138	1588-02-06				sun		center	alt_merid	21 36	deg					Sext. nouum			
+bookXI_sun_1588_pp244-253.md	139	1588-02-06				sun		center	decl	12 30	deg					Armill.			
+bookXI_sun_1588_pp244-253.md	140	1588-02-06				sun		center	decl	12 30⅛	deg					Armill.			
+bookXI_sun_1588_pp244-253.md	150	1588-02-07				sun		center	alt_merid	21 57¼	deg					Chalyb.			
+bookXI_sun_1588_pp244-253.md	151	1588-02-07				sun		center	alt_merid	21 56⅔	deg					Volub.			
+bookXI_sun_1588_pp244-253.md	152	1588-02-07				sun		center	alt_merid	21 56½	deg					Q. Tych.	nouo		
+bookXI_sun_1588_pp244-253.md	153	1588-02-07				sun		center	alt_merid	21 56⅔	deg					Q. Tych.	vet.		
+bookXI_sun_1588_pp244-253.md	154	1588-02-07				sun		center	alt_merid	21 56½	deg					Sext. nou.			
+bookXI_sun_1588_pp244-253.md	155	1588-02-07				sun		center	decl	12 9½	deg					Armill.	vtroque		
+bookXI_sun_1588_pp244-253.md	162	1588-02-08				sun		center	decl	11 47¼	deg					Armill.	vno		italic; after the armillae were re-aligned to the pole ("poſt aliter ordinatas in polum Armillas")
+bookXI_sun_1588_pp244-253.md	163	1588-02-08				sun		center	decl	11 47⅓	deg					Armill.	altero		italic; after re-alignment of the armillae to the pole
+bookXI_sun_1588_pp244-253.md	165	1588-02-08				sun		center	alt_merid	22 17½	deg					Q. Tych.	vtroque		
+bookXI_sun_1588_pp244-253.md	166	1588-02-08				sun		center	alt_merid	22 17⅙	deg					Mural.			italic in print
+bookXI_sun_1588_pp244-253.md	167	1588-02-08				sun		center	alt_merid	22 18	deg					Chalyb.			italic in print
+bookXI_sun_1588_pp244-253.md	168	1588-02-08				sun		center	alt_merid	22 17⅔	deg					Sext. nou.			
+bookXI_sun_1588_pp244-253.md	169	1588-02-08				sun		center	alt_merid	22 17	deg					Q. min.			
+bookXI_sun_1588_pp244-253.md	170	1588-02-08				sun		center	decl	11 47⅙	deg					Armill.			italic in print
+bookXI_sun_1588_pp244-253.md	171	1588-02-08				sun		center	decl	11 47¼	deg					Armill.			italic in print
+bookXI_sun_1588_pp244-253.md	172	1588-02-08				sun		center	decl	11 47	deg					Armill.			italic in print; repeated
+bookXI_sun_1588_pp244-253.md	173	1588-02-08				sun		center	decl	11 47¼	deg					Armill.			italic in print; repeated
+bookXI_sun_1588_pp244-253.md	179	1588-02-10				sun		center	alt_merid	23 0⅙	deg					Chalyb.			
+bookXI_sun_1588_pp244-253.md	180	1588-02-10				sun		center	alt_merid	22 59⅔	deg					Volub.			
+bookXI_sun_1588_pp244-253.md	181	1588-02-10				sun		center	alt_merid	23 0⅙	deg					Mural.	vtroque		
+bookXI_sun_1588_pp244-253.md	187	1588-02-10				sun		center	decl	11 4⅚	deg					Armill.			
+bookXI_sun_1588_pp244-253.md	188	1588-02-10				sun		center	decl	11 4¾	deg					Armill.			
+bookXI_sun_1588_pp244-253.md	194	1588-02-11				sun		center	alt_merid	23 21¼	deg					Chalyb.			
+bookXI_sun_1588_pp244-253.md	195	1588-02-11				sun		center	alt_merid	23 20⅔	deg					Volub.			
+bookXI_sun_1588_pp244-253.md	196	1588-02-11				sun		center	alt_merid	23 21¹⁄₁₂	deg					Mural.	vtroque		
+bookXI_sun_1588_pp244-253.md	197	1588-02-11				sun		center	alt_merid	23 21	deg					Sext. nouum			
+bookXI_sun_1588_pp244-253.md	198	1588-02-11				sun		center	decl	10 43⅓	deg					Armill.			
+bookXI_sun_1588_pp244-253.md	199	1588-02-11				sun		center	decl	10 43¼	deg					Armill.			
+bookXI_sun_1588_pp244-253.md	205	1588-02-12				sun		center	alt_merid	23 43½	deg					Chalyb.			
+bookXI_sun_1588_pp244-253.md	206	1588-02-12				sun		center	alt_merid	23 43	deg					Volub.			
+bookXI_sun_1588_pp244-253.md	207	1588-02-12				sun		center	alt_merid	23 43½	deg					Q. Mural.	vtroque		
+bookXI_sun_1588_pp244-253.md	208	1588-02-12				sun		center	alt_merid	23 43⅔	deg					Sext. nouum			
+bookXI_sun_1588_pp244-253.md	209	1588-02-12				sun		center	decl	10 21⅚	deg					Armill.			
+bookXI_sun_1588_pp244-253.md	210	1588-02-12				sun		center	decl	10 21¾	deg					Armill.			
+bookXI_sun_1588_pp244-253.md	216	1588-02-15				sun		center	alt_merid	24 49½	deg					Chalyb.			
+bookXI_sun_1588_pp244-253.md	217	1588-02-15				sun		center	alt_merid	24 49⅓	deg					Volub.			
+bookXI_sun_1588_pp244-253.md	218	1588-02-15				sun		center	alt_merid	24 49⅛	deg					Q. Tych.	vno		
+bookXI_sun_1588_pp244-253.md	219	1588-02-15				sun		center	alt_merid	24 49	deg					Q. Tych.	altero		
+bookXI_sun_1588_pp244-253.md	220	1588-02-15				sun		center	alt_merid	24 49	deg					Sext. nouum			
+bookXI_sun_1588_pp244-253.md	221	1588-02-15				sun		center	decl	9 15½	deg					Armill.	vtroque		
+bookXI_sun_1588_pp244-253.md	243	1588-02-16	13:31:30	H. 1 31½	corr	sun		center	azimuth	24 40	deg	W							solar eclipse; times printed are corrected ("Tempora aßignata ſunt correcta", l.283); no instrument printed; "Azim. ☉ occ." (l.239); first contact noticed (l.244)
+bookXI_sun_1588_pp244-253.md	243	1588-02-16	13:31:30	H. 1 31½	corr	sun		center	alt	22 30	deg								solar eclipse; times printed are corrected ("Tempora aßignata ſunt correcta", l.283); no instrument printed; first contact noticed (l.244)
+bookXI_sun_1588_pp244-253.md	245	1588-02-16	13:34:40	1 34⅔	corr	sun		center	azimuth	25 30	deg	W							solar eclipse; times printed are corrected ("Tempora aßignata ſunt correcta", l.283); no instrument printed; "Azim. ☉ occ." (l.239)
+bookXI_sun_1588_pp244-253.md	245	1588-02-16	13:34:40	1 34⅔	corr	sun		center	alt	22 19	deg								solar eclipse; times printed are corrected ("Tempora aßignata ſunt correcta", l.283); no instrument printed
+bookXI_sun_1588_pp244-253.md	246	1588-02-16	13:43	1 43	corr	sun		center	azimuth	27 30	deg	W							solar eclipse; times printed are corrected ("Tempora aßignata ſunt correcta", l.283); no instrument printed; "Azim. ☉ occ." (l.239)
+bookXI_sun_1588_pp244-253.md	246	1588-02-16	13:43	1 43	corr	sun		center	alt	21 50½	deg								solar eclipse; times printed are corrected ("Tempora aßignata ſunt correcta", l.283); no instrument printed
+bookXI_sun_1588_pp244-253.md	255	1588-02-16	13:46	1 46	corr	sun		center	azimuth	28 35	deg	W							solar eclipse; times printed are corrected ("Tempora aßignata ſunt correcta", l.283); no instrument printed; "Azim. ☉ occ." (l.239)
+bookXI_sun_1588_pp244-253.md	255	1588-02-16	13:46	1 46	corr	sun		center	alt	21 33	deg								solar eclipse; times printed are corrected ("Tempora aßignata ſunt correcta", l.283); no instrument printed
+bookXI_sun_1588_pp244-253.md	256	1588-02-16	13:51:15	1 51¼	corr	sun		center	azimuth	29 40	deg	W							solar eclipse; times printed are corrected ("Tempora aßignata ſunt correcta", l.283); no instrument printed; "Azim. ☉ occ." (l.239)
+bookXI_sun_1588_pp244-253.md	256	1588-02-16	13:51:15	1 51¼	corr	sun		center	alt	21 17	deg								solar eclipse; times printed are corrected ("Tempora aßignata ſunt correcta", l.283); no instrument printed
+bookXI_sun_1588_pp244-253.md	258	1588-02-16	13:57	1 57	corr	sun		center	azimuth	31 10	deg	W							solar eclipse; times printed are corrected ("Tempora aßignata ſunt correcta", l.283); no instrument printed; "Azim. ☉ occ." (l.239)
+bookXI_sun_1588_pp244-253.md	258	1588-02-16	13:57	1 57	corr	sun		center	alt	20 52	deg								solar eclipse; times printed are corrected ("Tempora aßignata ſunt correcta", l.283); no instrument printed
+bookXI_sun_1588_pp244-253.md	266	1588-02-16	14:02:45	2 2¾	corr	sun		center	azimuth	32 40	deg	W							solar eclipse; times printed are corrected ("Tempora aßignata ſunt correcta", l.283); no instrument printed; "Azim. ☉ occ." (l.239)
+bookXI_sun_1588_pp244-253.md	266	1588-02-16	14:02:45	2 2¾	corr	sun		center	alt	20 25	deg								solar eclipse; times printed are corrected ("Tempora aßignata ſunt correcta", l.283); no instrument printed
+bookXI_sun_1588_pp244-253.md	267	1588-02-16	14:08	2 8	corr	sun		center	azimuth	34 3	deg	W							solar eclipse; times printed are corrected ("Tempora aßignata ſunt correcta", l.283); no instrument printed; "Azim. ☉ occ." (l.239)
+bookXI_sun_1588_pp244-253.md	267	1588-02-16	14:08	2 8	corr	sun		center	alt	19 58½	deg								solar eclipse; times printed are corrected ("Tempora aßignata ſunt correcta", l.283); no instrument printed
+bookXI_sun_1588_pp244-253.md	268	1588-02-16	14:19	2 19	corr	sun		center	azimuth	36 37	deg	W							solar eclipse; times printed are corrected ("Tempora aßignata ſunt correcta", l.283); no instrument printed; "Azim. ☉ occ." (l.239)
+bookXI_sun_1588_pp244-253.md	268	1588-02-16	14:19	2 19	corr	sun		center	alt	19 10	deg								solar eclipse; times printed are corrected ("Tempora aßignata ſunt correcta", l.283); no instrument printed
+bookXI_sun_1588_pp244-253.md	274	1588-02-16	14:26:45	2 26¾	corr	sun		center	azimuth	38 36	deg	W							solar eclipse; times printed are corrected ("Tempora aßignata ſunt correcta", l.283); no instrument printed; "Azim. ☉ occ." (l.239)
+bookXI_sun_1588_pp244-253.md	274	1588-02-16	14:26:45	2 26¾	corr	sun		center	alt	18 31	deg								solar eclipse; times printed are corrected ("Tempora aßignata ſunt correcta", l.283); no instrument printed
+bookXI_sun_1588_pp244-253.md	275	1588-02-16	14:31:30	2 31½	corr	sun		center	azimuth	39 39	deg	W							solar eclipse; times printed are corrected ("Tempora aßignata ſunt correcta", l.283); no instrument printed; "Azim. ☉ occ." (l.239)
+bookXI_sun_1588_pp244-253.md	275	1588-02-16	14:31:30	2 31½	corr	sun		center	alt	18 5	deg								solar eclipse; times printed are corrected ("Tempora aßignata ſunt correcta", l.283); no instrument printed
+bookXI_sun_1588_pp244-253.md	276	1588-02-16	14:41:15	2 41¼	corr	sun		center	azimuth	42 4	deg	W							solar eclipse; times printed are corrected ("Tempora aßignata ſunt correcta", l.283); no instrument printed; "Azim. ☉ occ." (l.239)
+bookXI_sun_1588_pp244-253.md	276	1588-02-16	14:41:15	2 41¼	corr	sun		center	alt	17 10	deg								solar eclipse; times printed are corrected ("Tempora aßignata ſunt correcta", l.283); no instrument printed
+bookXI_sun_1588_pp244-253.md	281	1588-02-16	14:51	2 51	corr	sun		center	azimuth	44 18	deg	W						inter nubes	solar eclipse; times printed are corrected ("Tempora aßignata ſunt correcta", l.283); no instrument printed; "Azim. ☉ occ." (l.239); Sun seen whole again (end); alt 16⅓ = 16°20'
+bookXI_sun_1588_pp244-253.md	281	1588-02-16	14:51	2 51	corr	sun		center	alt	16⅓	deg							inter nubes	solar eclipse; times printed are corrected ("Tempora aßignata ſunt correcta", l.283); no instrument printed; Sun seen whole again (end); alt 16⅓ = 16°20'
+bookXI_sun_1588_pp244-253.md	290	1588-02-16	13:35	1ᴴ35ᴹ	corr	sun		center	other	1ᴴ35ᴹ	time					Armill. auſtr.			solar eclipse phase drawing at the southern armillae; time taken from the Sun at the armillae (apparent solar time, "per ipſas Armillas a ☉ accepta", l.285)
+bookXI_sun_1588_pp244-253.md	290	1588-02-16	13:42	1.42	corr	sun		center	other	1.42	time					Armill. auſtr.			solar eclipse phase drawing at the southern armillae; time taken from the Sun at the armillae (apparent solar time, "per ipſas Armillas a ☉ accepta", l.285)
+bookXI_sun_1588_pp244-253.md	290	1588-02-16	13:45	1.45	corr	sun		center	other	1.45	time					Armill. auſtr.			solar eclipse phase drawing at the southern armillae; time taken from the Sun at the armillae (apparent solar time, "per ipſas Armillas a ☉ accepta", l.285)
+bookXI_sun_1588_pp244-253.md	290	1588-02-16	13:48:30	1.48½	corr	sun		center	other	1.48½	time					Armill. auſtr.			solar eclipse phase drawing at the southern armillae; time taken from the Sun at the armillae (apparent solar time, "per ipſas Armillas a ☉ accepta", l.285)
+bookXI_sun_1588_pp244-253.md	290	1588-02-16	13:56	1.56	corr	sun		center	other	1.56	time					Armill. auſtr.			solar eclipse phase drawing at the southern armillae; time taken from the Sun at the armillae (apparent solar time, "per ipſas Armillas a ☉ accepta", l.285); eclipſata ſixta pars ☉, ſc. digiti 2 (l.291)
+bookXI_sun_1588_pp244-253.md	290	1588-02-16	14:02	2.2	corr	sun		center	other	2.2	time					Armill. auſtr.			solar eclipse phase drawing at the southern armillae; time taken from the Sun at the armillae (apparent solar time, "per ipſas Armillas a ☉ accepta", l.285)
+bookXI_sun_1588_pp244-253.md	293	1588-02-16	14:12	2.12	corr	sun		center	other	2.12	time					Armill. auſtr.			solar eclipse phase drawing at the southern armillae; time taken from the Sun at the armillae (apparent solar time, "per ipſas Armillas a ☉ accepta", l.285)
+bookXI_sun_1588_pp244-253.md	293	1588-02-16	14:16	2.16	corr	sun		center	other	2.16	time					Armill. auſtr.			solar eclipse phase drawing at the southern armillae; time taken from the Sun at the armillae (apparent solar time, "per ipſas Armillas a ☉ accepta", l.285)
+bookXI_sun_1588_pp244-253.md	293	1588-02-16	14:26	2.26	corr	sun		center	other	2.26	time					Armill. auſtr.			solar eclipse phase drawing at the southern armillae; time taken from the Sun at the armillae (apparent solar time, "per ipſas Armillas a ☉ accepta", l.285)
+bookXI_sun_1588_pp244-253.md	293	1588-02-16	14:37	2.37	corr	sun		center	other	2.37	time					Armill. auſtr.			solar eclipse phase drawing at the southern armillae; time taken from the Sun at the armillae (apparent solar time, "per ipſas Armillas a ☉ accepta", l.285)
+bookXI_sun_1588_pp244-253.md	293	1588-02-16	14:40	2.40	corr	sun		center	other	2.40	time					Armill. auſtr.			solar eclipse phase drawing at the southern armillae; time taken from the Sun at the armillae (apparent solar time, "per ipſas Armillas a ☉ accepta", l.285)
+bookXI_sun_1588_pp244-253.md	293	1588-02-16	14:43	2ᴴ43ᴹ	approx	sun		center	other	2ᴴ43ᴹ	time					Armill. auſtr.		quaſi	[given time: taken from the Sun at the armillae, not a clock reading] solar eclipse phase drawing at the southern armillae; time taken from the Sun at the armillae (apparent solar time, "per ipſas Armillas a ☉ accepta", l.285); printed "quaſi 2ᴴ43ᴹ"; last drawing, eclipse nearly over
+bookXI_sun_1588_pp244-253.md	311	1588-02-17				sun		center	alt_merid	25 34	deg					Q. Chalyb.			
+bookXI_sun_1588_pp244-253.md	312	1588-02-17				sun		center	alt_merid	25 33½	deg					Q. Volub.			
+bookXI_sun_1588_pp244-253.md	313	1588-02-17				sun		center	alt_merid	25 34	deg					Q. Tych.	vno		
+bookXI_sun_1588_pp244-253.md	314	1588-02-17				sun		center	alt_merid	25 34⅙	deg					Q. Tych.	altero		
+bookXI_sun_1588_pp244-253.md	315	1588-02-17				sun		center	decl	8 31	deg					Armill.			
+bookXI_sun_1588_pp244-253.md	316	1588-02-17				sun		center	decl	8 31¼	deg					Armill.			
+bookXI_sun_1588_pp244-253.md	324	1588-02-19				sun		center	alt_merid	26 19 5	deg					Q. Chalyb.			
+bookXI_sun_1588_pp244-253.md	325	1588-02-19				sun		center	alt_merid	26 18 55	deg					Q. Volub.			
+bookXI_sun_1588_pp244-253.md	326	1588-02-19				sun		center	alt_merid	26 18 50	deg					Q. Mural.	vtroque		
+bookXI_sun_1588_pp244-253.md	327	1588-02-19				sun		center	decl	7 46	deg	S				Armill.	vno		auſt. printed on l.329 (repetition)
+bookXI_sun_1588_pp244-253.md	328	1588-02-19				sun		center	decl	7 46¼	deg	S				Armill.	altero		auſt. printed on l.329 (repetition)
+bookXI_sun_1588_pp244-253.md	329	1588-02-19				sun		center	decl	7 46	deg	S				Armill.	vno		repeated; printed "Repetita, auſt."
+bookXI_sun_1588_pp244-253.md	330	1588-02-19				sun		center	decl	7 45¾	deg	S				Armill.	altero		repeated; auſt. printed on l.329
+bookXI_sun_1588_pp244-253.md	331	1588-02-19				sun		center	decl	7 46	deg	S				Armill.	vno		repeated again ("Repetita denuo"); auſt. printed on l.329
+bookXI_sun_1588_pp244-253.md	332	1588-02-19				sun		center	decl	7 45¾	deg	S				Armill.	altero		repeated again; auſt. printed on l.329
+bookXI_sun_1588_pp244-253.md	355	1588-02-22				sun		center	alt_merid	27 27½	deg					Chalyb.			
+bookXI_sun_1588_pp244-253.md	356	1588-02-22				sun		center	alt_merid	27 27½	deg					Volub.			
+bookXI_sun_1588_pp244-253.md	357	1588-02-22				sun		center	alt_merid	27 28	deg					Sext. nouum			
+bookXI_sun_1588_pp244-253.md	358	1588-02-22				sun		center	decl	6 36½	deg					Armill.	vno		"Vmbra per canalem non ſatis exquiſita fuit" (l.363)
+bookXI_sun_1588_pp244-253.md	359	1588-02-22				sun		center	decl	6 37	deg					Armill.	altero		"Vmbra per canalem non ſatis exquiſita fuit" (l.363)
+bookXI_sun_1588_pp244-253.md	360	1588-02-22				sun		center	decl	6 37⅓	deg					Armill.			repeated; "Vmbra per canalem non ſatis exquiſita fuit" (l.363)
+bookXI_sun_1588_pp244-253.md	361	1588-02-22				sun		center	decl	6 36¾	deg					Armill.			repeated; "Vmbra per canalem non ſatis exquiſita fuit" (l.363)
+bookXI_sun_1588_pp244-253.md	371	1588-02-23				sun		center	alt_merid	27 50⅔	deg					Q. Chalyb.			
+bookXI_sun_1588_pp244-253.md	372	1588-02-23				sun		center	alt_merid	27 50 35	deg					Q. Volub.			
+bookXI_sun_1588_pp244-253.md	373	1588-02-23				sun		center	alt_merid	27 50¼	deg					Mural.	vtroque		
+bookXI_sun_1588_pp244-253.md	374	1588-02-23				sun		center	alt_merid	27 51	deg					Sext. nouum			
+bookXI_sun_1588_pp244-253.md	375	1588-02-23				sun		center	decl	6 15¼	deg					Armill.			
+bookXI_sun_1588_pp244-253.md	376	1588-02-23				sun		center	decl	6 15¾	deg					Armill.			
+bookXI_sun_1588_pp244-253.md	386	1588-02-25				sun		center	alt_merid	28 37	deg					Q. Volub.			
+bookXI_sun_1588_pp244-253.md	387	1588-02-25				sun		center	alt_merid	28 37	deg					Q. Chalyb.			
+bookXI_sun_1588_pp244-253.md	388	1588-02-25				sun		center	alt_merid	28 37	deg					Q. Mural.	vtroque		
+bookXI_sun_1588_pp244-253.md	389	1588-02-25				sun		center	alt_merid	28 36⅔	deg					Sext. nouum			
+bookXI_sun_1588_pp244-253.md	390	1588-02-25				sun		center	decl	5 28¾	deg					Armill.			
+bookXI_sun_1588_pp244-253.md	391	1588-02-25				sun		center	decl	5 28	deg					Armill.			
+bookXI_sun_1588_pp244-253.md	397	1588-02-27				sun		center	alt_merid	29 23	deg					Chalyb.			
+bookXI_sun_1588_pp244-253.md	398	1588-02-27				sun		center	alt_merid	29 23⅙	deg					Volub.			
+bookXI_sun_1588_pp244-253.md	399	1588-02-27				sun		center	alt_merid	29 23½	deg					Mural.	nouo		
+bookXI_sun_1588_pp244-253.md	400	1588-02-27				sun		center	alt_merid	29 23⅔	deg					Mural.	altero		
+bookXI_sun_1588_pp244-253.md	401	1588-02-27				sun		center	alt_merid	29 24	deg					Sext. nouum			
+bookXI_sun_1588_pp244-253.md	402	1588-02-27				sun		center	decl	4 41½	deg					Armill.			
+bookXI_sun_1588_pp244-253.md	403	1588-02-27				sun		center	decl	4 41	deg					Armill.			
+bookXI_sun_1588_pp244-253.md	404	1588-02-27				sun		center	decl	4 41⅔	deg					Armill.			repeated
+bookXI_sun_1588_pp244-253.md	405	1588-02-27				sun		center	decl	4 41	deg					Armill.			repeated
+bookXI_sun_1588_pp244-253.md	413	1588-02-28				sun		center	alt_merid	29 46⅚	deg					Q. Tych.			
+bookXI_sun_1588_pp244-253.md	414	1588-02-28				sun		center	alt_merid	29 46⅔	deg					Chalyb.			
+bookXI_sun_1588_pp244-253.md	415	1588-02-28				sun		center	alt_merid	29 46 35	deg					Volub.			
+bookXI_sun_1588_pp244-253.md	416	1588-02-28				sun		center	alt_merid	29 46½	deg					Sext. nou.			
+bookXI_sun_1588_pp244-253.md	417	1588-02-28				sun		center	decl	4 17	deg					Armill.			
+bookXI_sun_1588_pp244-253.md	418	1588-02-28				sun		center	decl	4 17¼	deg					Armill.			
+bookXI_sun_1588_pp244-253.md	419	1588-02-28				sun		center	decl	4 17	deg					Armill.			repeated; "dubiæ" (plural) printed on l.420, may cover both repetitions
+bookXI_sun_1588_pp244-253.md	420	1588-02-28				sun		center	decl	4 17½	deg					Armill.		dubiæ	repeated
+bookXI_sun_1588_pp244-253.md	421	1588-02-28	12:40:30	H. 12 40½	clock	sun		center	decl	4 17	deg					Armill.			repeated declination after noon; clock 10'30" fast at noon (l.409), time not corrected
+bookXI_sun_1588_pp244-253.md	428	1588-02-29				sun		center	alt_merid	30 10½	deg					Q. Tych.	vtroque		
+bookXI_sun_1588_pp244-253.md	429	1588-02-29				sun		center	alt_merid	30 10¾	deg					Sext. nou.			
+bookXI_sun_1588_pp244-253.md	430	1588-02-29				sun		center	alt_merid	30 10⅙	deg					Chalyb.			
+bookXI_sun_1588_pp244-253.md	431	1588-02-29				sun		center	alt_merid	30 10⅙	deg					Volub.			
+bookXI_sun_1588_pp244-253.md	432	1588-02-29				sun		center	decl	3 54⅔	deg					Armill.			
+bookXI_sun_1588_pp244-253.md	433	1588-02-29				sun		center	decl	3 54⅓	deg					Armill.			
+bookXI_sun_1588_pp244-253.md	441	1588-03-01				sun		center	alt_merid	30 33⅚	deg					Q. Tych.	vet.		
+bookXI_sun_1588_pp244-253.md	442	1588-03-01				sun		center	alt_merid	30 33⅔	deg					Q. Tych.	nouo		
+bookXI_sun_1588_pp244-253.md	443	1588-03-01				sun		center	alt_merid	30 34	deg					Sext. nou.			
+bookXI_sun_1588_pp244-253.md	444	1588-03-01				sun		center	alt_merid	30 33⅓	deg					Q. Chalyb.			
+bookXI_sun_1588_pp244-253.md	445	1588-03-01				sun		center	alt_merid	30 33	deg					Q. Volub.			
+bookXI_sun_1588_pp244-253.md	446	1588-03-01				sun		center	decl	3 31	deg					Armill.			
+bookXI_sun_1588_pp244-253.md	447	1588-03-01				sun		center	decl	3 31⅓	deg					Armill.			
+bookXI_sun_1588_pp244-253.md	459	1588-03-02				sun		center	alt_merid	30 57 25	deg					Q. Chalyb.			
+bookXI_sun_1588_pp244-253.md	460	1588-03-02				sun		center	alt_merid	30 57 30	deg					Volub.			
+bookXI_sun_1588_pp244-253.md	461	1588-03-02				sun		center	alt_merid	30 57¾	deg					Q. Tych.	nouo		
+bookXI_sun_1588_pp244-253.md	462	1588-03-02				sun		center	alt_merid	30 57⅚	deg					Q. Tych.	vet.		
+bookXI_sun_1588_pp244-253.md	463	1588-03-02	12:08	H. 12. 8	clock	sun		center	decl	3 7¼	deg					Armill.			
+bookXI_sun_1588_pp244-253.md	464	1588-03-02	12:08		clock	sun		center	decl	3 7⅔	deg					Armill.	altero		time from l.463
+bookXI_sun_1588_pp244-253.md	465	1588-03-02	12:12	H. 12. 12	clock	sun		center	decl	3 7¾	deg					Armill.			repeated
+bookXI_sun_1588_pp244-253.md	466	1588-03-02	12:12		clock	sun		center	decl	3 7½	deg					Armill.			repeated; time from l.465
+bookXI_sun_1588_pp244-253.md	474	1588-03-08				sun		center	alt_merid	33 19	deg					Q. Chalyb.			
+bookXI_sun_1588_pp244-253.md	475	1588-03-08				sun		center	alt_merid	33 19¹⁄₁₂	deg					Q. Volub.			
+bookXI_sun_1588_pp244-253.md	476	1588-03-08				sun		center	alt_merid	33 19	deg					Q. Tych.	nouo		
+bookXI_sun_1588_pp244-253.md	477	1588-03-08				sun		center	alt_merid	33 19⅙	deg					Q. Tych.	vet.		
+bookXI_sun_1588_pp244-253.md	478	1588-03-08				sun		center	alt_merid	33 18½	deg					Sext. nou.			
+bookXI_sun_1588_pp244-253.md	479	1588-03-08				sun		center	decl	0 46	deg	S				Armill.			Auſtr. printed
+bookXI_sun_1588_pp244-253.md	480	1588-03-08				sun		center	decl	0 46⅓	deg	S				Armill.			Auſtr. printed on l.479
+bookXI_sun_1588_pp244-253.md	481	1588-03-08	12:06	H. 12. 6	clock	sun		center	decl	0 46	deg	S				Armill.			repeated; Auſtr. printed on l.479
+bookXI_sun_1588_pp244-253.md	482	1588-03-08	12:06		clock	sun		center	decl	0 45⅚	deg	S				Armill.			repeated; time from l.481; Auſtr. printed on l.479
+bookXI_sun_1588_pp244-253.md	488	1588-03-12				sun		center	alt_merid	34 53¼	deg					Chalyb.			
+bookXI_sun_1588_pp244-253.md	489	1588-03-12				sun		center	alt_merid	34 53⅓	deg					Volub.			
+bookXI_sun_1588_pp244-253.md	490	1588-03-12				sun		center	alt_merid	34 53¾	deg					Sext. nou.			
+bookXI_sun_1588_pp244-253.md	491	1588-03-12				sun		center	decl	0 47½	deg	N				Armill.			B. printed
+bookXI_sun_1588_pp244-253.md	492	1588-03-12				sun		center	decl	0 47¼	deg	N				Armill.			B. printed on l.491
+bookXI_sun_1588_pp244-253.md	498	1588-03-14				sun		center	alt_merid	35 40⅔	deg					Q. Chalyb.			
+bookXI_sun_1588_pp244-253.md	499	1588-03-14				sun		center	alt_merid	35 41	deg					Q. Volub.			
+bookXI_sun_1588_pp244-253.md	500	1588-03-14				sun		center	alt_merid	35 40⅚	deg					Q. Tych.			
+bookXI_sun_1588_pp244-253.md	501	1588-03-14				sun		center	alt_merid	35 41	deg					Sext. nou.			
+bookXI_sun_1588_pp244-253.md	502	1588-03-14				sun		center	decl	1 35⅓	deg	N				Armill.			B. printed
+bookXI_sun_1588_pp244-253.md	503	1588-03-14				sun		center	decl	1 35⅔	deg	N				Armill.			B. printed on l.502
+bookXI_sun_1588_pp244-253.md	509	1588-03-15				sun		center	alt_merid	36 4¼	deg					Q. Chalyb.			
+bookXI_sun_1588_pp244-253.md	510	1588-03-15				sun		center	alt_merid	36 4¼	deg					Q. Volub.			
+bookXI_sun_1588_pp244-253.md	511	1588-03-15				sun		center	alt_merid	36 4⅓	deg					Q. Tych.	vno		
+bookXI_sun_1588_pp244-253.md	512	1588-03-15				sun		center	alt_merid	36 4⅔	deg					Sext. nou.			
+bookXI_sun_1588_pp244-253.md	513	1588-03-15				sun		center	decl	1 59	deg					Armill.			
+bookXI_sun_1588_pp244-253.md	514	1588-03-15				sun		center	decl	1 59¼	deg					Armill.			
+bookXI_sun_1588_pp244-253.md	520	1588-03-27				sun		center	alt_merid	40 41½	deg					Volub.			
+bookXI_sun_1588_pp244-253.md	521	1588-03-27				sun		center	alt_merid	40 41⅓	deg					Q. Tych.			
+bookXI_sun_1588_pp244-253.md	522	1588-03-27				sun		center	alt_merid	40 41⅙	deg					Sext. nou.			
+bookXI_sun_1588_pp244-253.md	523	1588-03-27				sun		center	decl	6 36½	deg					Armill.			
+bookXI_sun_1588_pp244-253.md	524	1588-03-27				sun		center	decl	6 36⅛	deg					Armill.			
+bookXI_sun_1588_pp244-253.md	532	1588-03-29				sun		center	alt_merid	41 25⅚	deg					Q. Tych.	nouo		"Fuit Sol inter nubes" (l.536)
+bookXI_sun_1588_pp244-253.md	533	1588-03-29				sun		center	alt_merid	41 26¼	deg					Q. Tych.	vet.		"Fuit Sol inter nubes" (l.536)
+bookXI_sun_1588_pp244-253.md	534	1588-03-29				sun		center	alt_merid	41 26½	deg					Sext. nou.			"Fuit Sol inter nubes" (l.536)
+bookXI_sun_1588_pp244-253.md	543	1588-04-05				sun		center	alt_merid	43 59 45	deg					Q. Tych.	vtroque		
+bookXI_sun_1588_pp244-253.md	544	1588-04-05				sun		center	alt_merid	43 59 35	deg					Volub.			
+bookXI_sun_1588_pp244-253.md	545	1588-04-05				sun		center	alt_merid	43 59⅔	deg					Chalyb.			
+bookXI_sun_1588_pp244-253.md	546	1588-04-05				sun		center	decl	9 54	deg	N				Armill.			B. printed
+bookXI_sun_1588_pp244-253.md	547	1588-04-05				sun		center	decl	9 53½	deg	N				Armill.			B. printed on l.546
+bookXI_sun_1588_pp244-253.md	553	1588-04-16	15:23:30	3 23½	clock	sun		center	other	140 52	deg								azimuth counted from the east point ("☉ ab ortu"), i.e. 140 52 from E via S; P.M. inferred (azimuth past south); no instrument printed
+bookXI_sun_1588_pp244-253.md	553	1588-04-16	15:23:30	3 23½	clock	sun		center	decl	13 41½	deg					Armill.			afternoon declination; N/S not printed
+bookXI_sun_1588_pp244-253.md	554	1588-04-16	15:25:20	3 25⅓	clock	sun		center	other	141 20	deg								azimuth counted from the east point ("☉ ab ortu"), i.e. 141 20 from E via S; P.M. inferred (azimuth past south); no instrument printed
+bookXI_sun_1588_pp244-253.md	554	1588-04-16	15:25:20	3 25⅓	clock	sun		center	decl	13 41½	deg					Armill.			afternoon declination; N/S not printed
+bookXI_sun_1588_pp244-253.md	555	1588-04-16	16:06	4 6	clock	sun		center	other	151 28	deg								azimuth counted from the east point ("☉ ab ortu"), i.e. 151 28 from E via S; P.M. inferred (azimuth past south); no instrument printed
+bookXI_sun_1588_pp244-253.md	555	1588-04-16	16:06	4 6	clock	sun		center	decl	13 41¼	deg					Armill.			afternoon declination; N/S not printed
+bookXI_sun_1588_pp244-253.md	556	1588-04-16	16:08:40	4 8⅔	clock	sun		center	other	152 10	deg							melius	azimuth counted from the east point ("☉ ab ortu"), i.e. 152 10 from E via S; P.M. inferred (azimuth past south); no instrument printed
+bookXI_sun_1588_pp244-253.md	556	1588-04-16	16:08:40	4 8⅔	clock	sun		center	decl	13 41½	deg					Armill.		melius	afternoon declination; N/S not printed
+bookXI_sun_1588_pp244-253.md	562	1588-04-27				sun		center	alt_merid	51 0¼	deg					Q. Tych.			
+bookXI_sun_1588_pp244-253.md	563	1588-04-27				sun		center	alt_merid	51 0½	deg					Volub.			
+bookXI_sun_1588_pp244-253.md	564	1588-04-27				sun		center	alt_merid	51 0¼	deg					Chalyb.			
+bookXI_sun_1588_pp244-253.md	565	1588-04-27				sun		center	decl	16 54¾	deg					Armill.			
+bookXI_sun_1588_pp244-253.md	572	1588-04-28				sun		center	alt_merid	51 17⅙	deg					Q. Tych.	vtroque		
+bookXI_sun_1588_pp244-253.md	573	1588-04-28				sun		center	alt_merid	51 16½	deg					Chalyb.			
+bookXI_sun_1588_pp244-253.md	574	1588-04-28				sun		center	alt_merid	51 16⅔	deg					Volub.			
+bookXI_sun_1588_pp244-253.md	575	1588-04-28				sun		center	decl	17 11¼	deg					Armill.			
+bookXI_sun_1588_pp244-253.md	576	1588-04-28				sun		center	decl	17 11½	deg					Armill.			
+bookXI_sun_1588_pp244-253.md	582	1588-05-01				sun		center	alt_merid	52 4	deg					Chalyb.			
+bookXI_sun_1588_pp244-253.md	583	1588-05-01				sun		center	alt_merid	52 3⅔	deg					Volub.			
+bookXI_sun_1588_pp244-253.md	584	1588-05-01				sun		center	alt_merid	52 4⅙	deg					Mural.			
+bookXI_sun_1588_pp244-253.md	585	1588-05-01				sun		center	decl	17 58¾	deg					Armill.			
+bookXI_sun_1588_pp244-253.md	586	1588-05-01				sun		center	decl	17 59	deg					Armill.			
+bookXI_sun_1588_pp244-253.md	592	1588-05-03				sun		center	alt_merid	52 33¾	deg					Chalyb.			
+bookXI_sun_1588_pp244-253.md	593	1588-05-03				sun		center	alt_merid	52 33½	deg					Volub.			
+bookXI_sun_1588_pp244-253.md	594	1588-05-03				sun		center	alt_merid	52 33⅚	deg					Q. Tychon.			
+bookXI_sun_1588_pp244-253.md	595	1588-05-03				sun		center	decl	18 29¼	deg					Armill.			
+bookXI_sun_1588_pp244-253.md	596	1588-05-03				sun		center	decl	18 29	deg					Armill.	altero		
+bookXI_sun_1588_pp244-253.md	602	1588-05-05				sun		center	alt_merid	53 3¼	deg					Mural.			
+bookXI_sun_1588_pp244-253.md	603	1588-05-05				sun		center	alt_merid	53 2½	deg					Volub.			
+bookXI_sun_1588_pp244-253.md	604	1588-05-05				sun		center	alt_merid	53 2¾	deg					Chalyb.			
+bookXI_sun_1588_pp244-253.md	605	1588-05-05				sun		center	decl	18 58	deg					Armill.			
+bookXI_sun_1588_pp244-253.md	606	1588-05-05				sun		center	decl	18 58⅓	deg					Armill.			
+bookXI_sun_1588_pp244-253.md	614	1588-05-10				sun		center	alt_merid	54 8½	deg					Chalyb.			
+bookXI_sun_1588_pp244-253.md	615	1588-05-10				sun		center	alt_merid	54 9⅓	deg					Volub.			
+bookXI_sun_1588_pp244-253.md	616	1588-05-10				sun		center	alt_merid	54 9⅔	deg					Q. Tych.	vtroque		
+bookXI_sun_1588_pp244-253.md	617	1588-05-10				sun		center	decl	20 3⅔	deg					Armill.			
+bookXI_sun_1588_pp244-253.md	618	1588-05-10				sun		center	decl	20 3½	deg					Armill.			
+bookXI_sun_1588_pp244-253.md	624	1588-05-17				sun		center	alt_merid	55 27½	deg					Volub.			
+bookXI_sun_1588_pp244-253.md	625	1588-05-17				sun		center	alt_merid	55 27	deg					Chalyb.			
+bookXI_sun_1588_pp244-253.md	626	1588-05-17				sun		center	alt_merid	55 28	deg					Q. Tych.	vtroque		
+bookXI_sun_1588_pp244-253.md	627	1588-05-17				sun		center	decl	21 23	deg					Armill.			
+bookXI_sun_1588_pp244-253.md	628	1588-05-17				sun		center	decl	21 22½	deg					Armill.			
+bookXI_sun_1588_pp244-253.md	636	1588-05-19				sun		center	alt_merid	55 47¼	deg					Q. Tych.			
+bookXI_sun_1588_pp244-253.md	637	1588-05-19				sun		center	alt_merid	55 47⅓	deg					Q. Tych.			second Q. Tych. reading, pinnule not printed
+bookXI_sun_1588_pp244-253.md	638	1588-05-19				sun		center	alt_merid	55 47	deg					Volub.			
+bookXI_sun_1588_pp244-253.md	639	1588-05-19				sun		center	alt_merid	55 46½	deg					Chalyb.			
+bookXI_sun_1588_pp244-253.md	640	1588-05-19				sun		center	decl	21 42	deg					Armill.			
+bookXI_sun_1588_pp244-253.md	641	1588-05-19				sun		center	decl	21 42⅙	deg					Armill.			
+bookXI_sun_1588_pp244-253.md	647	1588-05-23				sun		center	alt_merid	56 21⅙	deg					Q. Tych.			
+bookXI_sun_1588_pp244-253.md	648	1588-05-23				sun		center	alt_merid	56 20½	deg					Volub.			
+bookXI_sun_1588_pp244-253.md	649	1588-05-23				sun		center	alt_merid	56 20¼	deg					Chalyb.			
+bookXI_sun_1588_pp244-253.md	650	1588-05-23				sun		center	decl	22 16½	deg					Armill.			
+bookXI_sun_1588_pp244-253.md	651	1588-05-23				sun		center	decl	22 16⅔	deg					Armill.			
+bookXI_sun_1588_pp244-253.md	657	1588-05-30				sun		center	alt_merid	57 5 50	deg					Mural.	vtroque		
+bookXI_sun_1588_pp244-253.md	658	1588-05-30				sun		center	alt_merid	57 5¼	deg					Volub.			
+bookXI_sun_1588_pp244-253.md	659	1588-05-30				sun		center	alt_merid	57 5	deg					Ferreum			"per Ferreum" (iron quadrant)

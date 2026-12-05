@@ -1,0 +1,183 @@
+file	line	date	time	time_raw	time_kind	body	name	point	quantity	value_raw	unit	dir	ref_body	ref_name	ref_point	instrument	pinnule	remark	note
+bookXII_sun_1592_pp184-187.md	14	1592-01-28				sun		center	alt_merid	18 39⅓	deg					Chalyb.			
+bookXII_sun_1592_pp184-187.md	15	1592-01-28				sun		center	alt_merid	18 38⅔	deg					Volub.			
+bookXII_sun_1592_pp184-187.md	16	1592-01-28				sun		center	decl	15 25	deg					Armill. max.			
+bookXII_sun_1592_pp184-187.md	17	1592-01-28				sun		center	decl	15 25¼	deg					Armill. max.			
+bookXII_sun_1592_pp184-187.md	18	1592-01-28				sun		center	decl	15 25	deg					Armill. max.			"Repetita"
+bookXII_sun_1592_pp184-187.md	19	1592-01-28				sun		center	decl	15 25½	deg					Armill. max.			"Repetita" (second value)
+bookXII_sun_1592_pp184-187.md	26	1592-02-06				sun		center	alt_merid	21 37½	deg					Chalyb.			
+bookXII_sun_1592_pp184-187.md	27	1592-02-06				sun		center	alt_merid	21 38 0	deg					Volub.			
+bookXII_sun_1592_pp184-187.md	28	1592-02-06				sun		center	decl	12 29	deg					Armill. max.			
+bookXII_sun_1592_pp184-187.md	29	1592-02-06				sun		center	decl	12 29½	deg					Armill. max.			
+bookXII_sun_1592_pp184-187.md	30	1592-02-06				sun		center	decl	12 29	deg					Armill. max.			"Repetita"
+bookXII_sun_1592_pp184-187.md	31	1592-02-06				sun		center	decl	12 29⅓	deg					Armill. max.			"Repetita" (second value)
+bookXII_sun_1592_pp184-187.md	33	1592-02-06				sun		center	azimuth	1½	deg					Volub.			"Quando Azimuth ☉ erat in Volub. 1½ g." - azimuth setting at which the altitude was read; side not printed
+bookXII_sun_1592_pp184-187.md	33	1592-02-06				sun		center	alt	21 37½	deg					Volub.			altitude at azimuth 1½ g. (just off meridian); time not printed
+bookXII_sun_1592_pp184-187.md	42	1592-02-09				sun		center	decl	11 26	deg					Armill.	vno		"paulo ante merid."; time not printed
+bookXII_sun_1592_pp184-187.md	43	1592-02-09				sun		center	decl	11 26⅔	deg					Armill.	altero		"paulo ante merid."; time not printed
+bookXII_sun_1592_pp184-187.md	45	1592-02-09				sun		center	alt_merid	22 40⅙	deg					Volub.			
+bookXII_sun_1592_pp184-187.md	46	1592-02-09				sun		center	alt_merid	22 39½	deg					Chalyb.			
+bookXII_sun_1592_pp184-187.md	47	1592-02-09				sun		center	decl	11 26⅙	deg					Armill.			"Declin. paulo poſt merid. repetita"; time not printed
+bookXII_sun_1592_pp184-187.md	48	1592-02-09				sun		center	decl	11 26⅔	deg					Armill.			"Declin. paulo poſt merid. repetita"; time not printed
+bookXII_sun_1592_pp184-187.md	55	1592-02-10				sun		center	decl	11 5	deg					Armill.	vno		"paulo ante meridiem"; time not printed
+bookXII_sun_1592_pp184-187.md	56	1592-02-10				sun		center	decl	11 4¾	deg					Armill.	altero		"paulo ante meridiem"; time not printed
+bookXII_sun_1592_pp184-187.md	58	1592-02-10				sun		center	alt_merid	23 1½	deg					Chalyb.			label "Altitudo ☉" (meridian, between the declinations)
+bookXII_sun_1592_pp184-187.md	59	1592-02-10				sun		center	alt_merid	23 1⅓	deg					Volub.			label "Altitudo ☉" (meridian, between the declinations)
+bookXII_sun_1592_pp184-187.md	60	1592-02-10				sun		center	decl	11 4½	deg					Armill.	vno		"Repetita Declin. paulo poſt merid."; time not printed
+bookXII_sun_1592_pp184-187.md	61	1592-02-10				sun		center	decl	11 4¾	deg					Armill.	altero		"Repetita Declin. paulo poſt merid."; time not printed
+bookXII_sun_1592_pp184-187.md	71	1592-02-13				sun		center	alt_merid	24 6⅙	deg					Chalyb.			
+bookXII_sun_1592_pp184-187.md	72	1592-02-13				sun		center	alt_merid	24 6½	deg					Volub.			
+bookXII_sun_1592_pp184-187.md	73	1592-02-13				sun		center	decl	10 0	deg					Armill.			
+bookXII_sun_1592_pp184-187.md	74	1592-02-13				sun		center	decl	10 0⅙	deg					Armill.			
+bookXII_sun_1592_pp184-187.md	86	1592-02-17				sun		center	alt_merid	25 35¹⁄₁₂	deg					Chalyb.			
+bookXII_sun_1592_pp184-187.md	87	1592-02-17				sun		center	alt_merid	25 35⅙	deg					Volub.			
+bookXII_sun_1592_pp184-187.md	88	1592-02-17				sun		center	decl	8 31⅓	deg					Armillas			
+bookXII_sun_1592_pp184-187.md	89	1592-02-17				sun		center	decl	8 31½	deg					Armillas			
+bookXII_sun_1592_pp184-187.md	97	1592-02-18				sun		center	alt_merid	25 57¾	deg					Chalyb.			
+bookXII_sun_1592_pp184-187.md	98	1592-02-18				sun		center	alt_merid	25 58	deg					Volub.			
+bookXII_sun_1592_pp184-187.md	99	1592-02-18				sun		center	decl	8 9	deg					Armill.			
+bookXII_sun_1592_pp184-187.md	100	1592-02-18				sun		center	decl	8 9¾	deg					Armill.			
+bookXII_sun_1592_pp184-187.md	101	1592-02-18	12:10		approx	sun		center	decl	8 8	deg					Armill.			"Poſtea repetitur declinatio minuto 10"; read as 12:10 (after noon)
+bookXII_sun_1592_pp184-187.md	102	1592-02-18	12:10	minuto 10	approx	sun		center	decl	8 8½	deg					Armill.			"Poſtea repetitur declinatio minuto 10"; read as 12:10 (after noon)
+bookXII_sun_1592_pp184-187.md	116	1592-02-19	07:35:50	7 35⅚	clock	sun		center	hour_angle	63 0	deg	E				Armill.			"☉ orient."
+bookXII_sun_1592_pp184-187.md	117	1592-02-19	07:40:20	7 40⅓	clock	sun		center	decl	7 46	deg					Armill.			
+bookXII_sun_1592_pp184-187.md	117	1592-02-19	07:40:20	7 40⅓	clock	sun		center	alt	8 33¾	deg								
+bookXII_sun_1592_pp184-187.md	117	1592-02-19	07:40:20	7 40⅓	clock	sun		center	azimuth	62 7	deg	E							dir E from MANE (header "Azim." without side)
+bookXII_sun_1592_pp184-187.md	117	1592-02-19	07:40:20	7 40⅓	clock	sun		center	hour_angle	61 54	deg	E				Armill.			"☉ orient."
+bookXII_sun_1592_pp184-187.md	118	1592-02-19	07:40:20		clock	sun		center	decl	7 45	deg					Armill.			second declination value under row 117 (7 40⅓)
+bookXII_sun_1592_pp184-187.md	119	1592-02-19	07:44	7 44	clock	sun		center	decl	7 46⅔	deg					Armill.			
+bookXII_sun_1592_pp184-187.md	119	1592-02-19	07:44	7 44	clock	sun		center	alt	9 1	deg								
+bookXII_sun_1592_pp184-187.md	119	1592-02-19	07:44	7 44	clock	sun		center	azimuth	61 16	deg	E							dir E from MANE (header "Azim." without side)
+bookXII_sun_1592_pp184-187.md	119	1592-02-19	07:44	7 44	clock	sun		center	hour_angle	60 53	deg	E				Armill.			"☉ orient."
+bookXII_sun_1592_pp184-187.md	120	1592-02-19	07:44		clock	sun		center	decl	7 47	deg					Armill.			second declination value under row 119 (7 44)
+bookXII_sun_1592_pp184-187.md	121	1592-02-19	07:47	7 47	clock	sun		center	hour_angle	60 10	deg	E				Armill.			"☉ orient."
+bookXII_sun_1592_pp184-187.md	134	1592-02-20				sun		center	alt_merid	26 42½	deg					Chalyb.			
+bookXII_sun_1592_pp184-187.md	135	1592-02-20				sun		center	alt_merid	26 42½	deg					Volub.			
+bookXII_sun_1592_pp184-187.md	136	1592-02-20				sun		center	decl	7 22⅙	deg					Armill.			
+bookXII_sun_1592_pp184-187.md	137	1592-02-20				sun		center	decl	7 22½	deg					Armill.			
+bookXII_sun_1592_pp184-187.md	145	1592-02-21	06:08	H. 6 M. 8	clock	sun		upper	other	6 M. 8	time								sunrise timing: "Incepit ☉ oriri ſupremo limbo" (upper limb on the horizon)
+bookXII_sun_1592_pp184-187.md	147	1592-02-21	06:12:50	6 12⅚	clock	sun		center	other	6 12⅚	time								sunrise timing: "Medius ☉ ortus videbatur"
+bookXII_sun_1592_pp184-187.md	149	1592-02-21	06:15:10	6 15⅙	clock	sun		lower	other	6 15⅙	time								sunrise timing: "Totus ☉ ortus viſus eſt" (lower limb on the horizon)
+bookXII_sun_1592_pp184-187.md	156	1592-02-21				sun		center	alt_merid	27 4¾	deg					Chalyb.			
+bookXII_sun_1592_pp184-187.md	157	1592-02-21				sun		center	alt_merid	27 5½	deg					Volub.			
+bookXII_sun_1592_pp184-187.md	158	1592-02-21				sun		center	decl	6 59⅙	deg					Armill. max.			
+bookXII_sun_1592_pp184-187.md	159	1592-02-21				sun		center	decl	7 0	deg					Armill. max.			
+bookXII_sun_1592_pp184-187.md	167	1592-02-22	06:30:40	6 30⅔ corr.	corr	sun		upper	other	6 30⅔	time								clock 05:50:00 ("H. 5 50'"); sunrise timing: "☉ oriri incipiebat" (upper limb on the horizon)
+bookXII_sun_1592_pp184-187.md	169	1592-02-22	06:37	6 37 corr.	corr	sun		lower	other	6 37	time								clock 05:56:00 ("5 56"); sunrise timing: "☉ totus exortus apparuit" (lower limb on the horizon)
+bookXII_sun_1592_pp184-187.md	176	1592-02-25				sun		center	alt_merid	28 37½	deg					Chalyb.			
+bookXII_sun_1592_pp184-187.md	177	1592-02-25				sun		center	alt_merid	28 38	deg					Volub.			
+bookXII_sun_1592_pp184-187.md	178	1592-02-25				sun		center	decl	5 28⅙	deg					max. Armillas			
+bookXII_sun_1592_pp184-187.md	179	1592-02-25				sun		center	decl	5 27⅚	deg					max. Armillas			
+bookXII_sun_1592_pp184-187.md	188	1592-03-25				sun		center	alt_merid	39 57	deg					Chalyb.			
+bookXII_sun_1592_pp184-187.md	189	1592-03-25				sun		center	alt_merid	39 58⅙	deg					Volub.			
+bookXII_sun_1592_pp184-187.md	190	1592-03-25				sun		center	decl	5 51	deg					Armill.			
+bookXII_sun_1592_pp184-187.md	191	1592-03-25				sun		center	decl	5 51¼	deg					Armill.			
+bookXII_sun_1592_pp184-187.md	202	1592-04-10				sun		center	alt_merid	45 45⅓	deg					Chalyb.			
+bookXII_sun_1592_pp184-187.md	203	1592-04-10				sun		center	alt_merid	45 45½	deg					Volub.			
+bookXII_sun_1592_pp184-187.md	204	1592-04-10				sun		center	decl	11 40⅕	deg					Armillas maiores			
+bookXII_sun_1592_pp184-187.md	205	1592-04-10				sun		center	decl	11 41¼	deg					Armillas maiores			
+bookXII_sun_1592_pp184-187.md	214	1592-04-11				sun		center	alt_merid	46 6⅓	deg					Chalyb.			
+bookXII_sun_1592_pp184-187.md	215	1592-04-11				sun		center	alt_merid	46 5⅚	deg					Volub.			
+bookXII_sun_1592_pp184-187.md	216	1592-04-11				sun		center	decl	12 2⅛	deg					Armill.			
+bookXII_sun_1592_pp184-187.md	217	1592-04-11				sun		center	decl	12 2	deg					Armill.			
+bookXII_sun_1592_pp184-187.md	226	1592-04-13				sun		center	alt_merid	46 46½	deg					Chalyb.			
+bookXII_sun_1592_pp184-187.md	227	1592-04-13				sun		center	alt_merid	46 46	deg					Volub.			
+bookXII_sun_1592_pp184-187.md	228	1592-04-13				sun		center	decl	12 40½	deg					Armill.			
+bookXII_sun_1592_pp184-187.md	229	1592-04-13				sun		center	decl	12 41⅙	deg					Armill.			
+bookXII_sun_1592_pp184-187.md	236	1592-04-19				sun		center	alt_merid	48 40⅔	deg					Chalyb.			
+bookXII_sun_1592_pp184-187.md	237	1592-04-19				sun		center	alt_merid	48 40½	deg					Volub.			
+bookXII_sun_1592_pp184-187.md	238	1592-04-19				sun		center	decl	14 35	deg					Armillas maximas			
+bookXII_sun_1592_pp184-187.md	239	1592-04-19				sun		center	decl	14 35½	deg					Armillas maximas			
+bookXII_sun_1592_pp184-187.md	248	1592-04-20				sun		center	alt_merid	48 59⅓	deg					Chalyb.			
+bookXII_sun_1592_pp184-187.md	249	1592-04-20				sun		center	alt_merid	49 0	deg					Volub.			
+bookXII_sun_1592_pp184-187.md	250	1592-04-20				sun		center	decl	14 54⅓	deg					Armillas			
+bookXII_sun_1592_pp184-187.md	251	1592-04-20				sun		center	decl	14 54½	deg					Armillas			
+bookXII_sun_1592_pp184-187.md	259	1592-05-16				sun		center	alt_merid	55 17⅓	deg					Volub.			
+bookXII_sun_1592_pp184-187.md	260	1592-05-16				sun		center	decl	21 12	deg					Armillas			
+bookXII_sun_1592_pp184-187.md	261	1592-05-16				sun		center	decl	21 12½	deg					Armillas			
+bookXII_sun_1592_pp184-187.md	272	1592-05-17				sun		center	alt_merid	55 28⅙	deg					Chalyb.			
+bookXII_sun_1592_pp184-187.md	273	1592-05-17				sun		center	alt_merid	55 28	deg					Volub.			
+bookXII_sun_1592_pp184-187.md	274	1592-05-17				sun		center	decl	21 23½	deg					Armillas maiores			
+bookXII_sun_1592_pp184-187.md	275	1592-05-17				sun		center	decl	21 24⅓	deg					Armillas maiores			
+bookXII_sun_1592_pp184-187.md	284	1592-05-18				sun		center	alt_merid	55 37½	deg					Chalyb.			
+bookXII_sun_1592_pp184-187.md	285	1592-05-18				sun		center	alt_merid	55 38 0	deg					Volub.			
+bookXII_sun_1592_pp184-187.md	286	1592-05-18				sun		center	decl	21 33⅙	deg					Armill.			
+bookXII_sun_1592_pp184-187.md	287	1592-05-18				sun		center	decl	21 33⅓	deg					Armill.			
+bookXII_sun_1592_pp184-187.md	296	1592-05-23				sun		center	alt_merid	56 20⅚	deg					Chalyb.			
+bookXII_sun_1592_pp184-187.md	297	1592-05-23				sun		center	alt_merid	56 20¾	deg					Volub.			
+bookXII_sun_1592_pp184-187.md	298	1592-05-23				sun		center	decl	22 17	deg					Armill. æquatorias			
+bookXII_sun_1592_pp184-187.md	299	1592-05-23				sun		center	decl	22 17½	deg					Armill. æquatorias			
+bookXII_sun_1592_pp184-187.md	308	1592-05-30				sun		center	alt_merid	57 6	deg					Chalyb.			
+bookXII_sun_1592_pp184-187.md	309	1592-05-30				sun		center	alt_merid	57 6½	deg					Volub.			
+bookXII_sun_1592_pp184-187.md	310	1592-05-30				sun		center	decl	23 2	deg					Armill.			
+bookXII_sun_1592_pp184-187.md	311	1592-05-30				sun		center	decl	23 1¾	deg					Armill.			
+bookXII_sun_1592_pp184-187.md	318	1592-05-31				sun		center	alt_merid	57 10½	deg					Chalyb.			
+bookXII_sun_1592_pp184-187.md	319	1592-05-31				sun		center	alt_merid	57 9¾	deg					Volub.			
+bookXII_sun_1592_pp184-187.md	320	1592-05-31				sun		center	decl	23 7⅙	deg					Armill. max. ſubterr.			
+bookXII_sun_1592_pp184-187.md	321	1592-05-31				sun		center	decl	23 7⅔	deg					Armill. max. ſubterr.			
+bookXII_sun_1592_pp184-187.md	330	1592-06-07				sun		center	alt_merid	57 31⅚	deg					Chalyb.			
+bookXII_sun_1592_pp184-187.md	331	1592-06-07				sun		center	alt_merid	57 31½	deg					Volub.			
+bookXII_sun_1592_pp184-187.md	333	1592-06-07				sun		center	decl	23 27½	deg					Armill. max.	vtroque		"vtroque pinnacidio"
+bookXII_sun_1592_pp184-187.md	342	1592-06-14				sun		center	alt_merid	57 33⅔	deg					Chalyb.			
+bookXII_sun_1592_pp184-187.md	343	1592-06-14				sun		center	alt_merid	57 32¾	deg					Volub.			
+bookXII_sun_1592_pp184-187.md	349	1592-06-14				sun		center	decl	23 29	deg					Armillas			
+bookXII_sun_1592_pp184-187.md	350	1592-06-14				sun		center	decl	23 29⅓	deg					Armillas			
+bookXII_sun_1592_pp184-187.md	359	1592-06-15				sun		center	alt_merid	57 32	deg					Chalyb.			
+bookXII_sun_1592_pp184-187.md	360	1592-06-15				sun		center	alt_merid	57 31⅙	deg					Volub.			
+bookXII_sun_1592_pp184-187.md	362	1592-06-15				sun		center	decl	23 27½	deg					Armill. max. ſubterr.	vtroque		"vtroque pinnacidio"
+bookXII_sun_1592_pp184-187.md	373	1592-06-27				sun		center	alt_merid	56 43	deg					Chalyb.			
+bookXII_sun_1592_pp184-187.md	374	1592-06-27				sun		center	alt_merid	56 42⅙	deg					Volub.			
+bookXII_sun_1592_pp184-187.md	375	1592-06-27				sun		center	decl	22 38	deg					Armill.			
+bookXII_sun_1592_pp184-187.md	376	1592-06-27				sun		center	decl	22 37½	deg					Armill.			
+bookXII_sun_1592_pp184-187.md	385	1592-07-28				sun		center	alt_merid	50 30	deg					Chalyb.			
+bookXII_sun_1592_pp184-187.md	386	1592-07-28				sun		center	alt_merid	50 30	deg					Volub.			
+bookXII_sun_1592_pp184-187.md	387	1592-07-28				sun		center	decl	16 25	deg					Armill.			
+bookXII_sun_1592_pp184-187.md	388	1592-07-28				sun		center	decl	16 25⅓	deg					Armill.			
+bookXII_sun_1592_pp184-187.md	397	1592-07-29				sun		center	alt_merid	50 12⅔	deg					Chalyb.			
+bookXII_sun_1592_pp184-187.md	398	1592-07-29				sun		center	alt_merid	50 12⅓	deg					Volub.			
+bookXII_sun_1592_pp184-187.md	399	1592-07-29				sun		center	decl	16 8	deg					Armill.			
+bookXII_sun_1592_pp184-187.md	400	1592-07-29				sun		center	decl	16 8⅔	deg					Armill.			
+bookXII_sun_1592_pp184-187.md	409	1592-08-01				sun		center	alt_merid	49 20⅙	deg					Chalyb.			
+bookXII_sun_1592_pp184-187.md	410	1592-08-01				sun		center	alt_merid	49 20½	deg					Volub.			
+bookXII_sun_1592_pp184-187.md	411	1592-08-01				sun		center	decl	15 14½	deg					Armill. max. ſubterr.			
+bookXII_sun_1592_pp184-187.md	412	1592-08-01				sun		center	decl	15 14¾	deg					Armill. max. ſubterr.			
+bookXII_sun_1592_pp184-187.md	423	1592-08-08				sun		center	alt_merid	47 9½	deg					Chalyb.			
+bookXII_sun_1592_pp184-187.md	424	1592-08-08				sun		center	alt_merid	47 8⅔	deg					Volub.			
+bookXII_sun_1592_pp184-187.md	425	1592-08-08				sun		center	decl	13 5	deg					Armill.			
+bookXII_sun_1592_pp184-187.md	426	1592-08-08				sun		center	decl	13 4⅔	deg					Armill.			
+bookXII_sun_1592_pp184-187.md	428	1592-08-08	12:06:30	H. 12 M. 6½	clock	sun		center	transit_time	12 M. 6½	time								"Horologium indicabat H. 12 M. 6½" at the Sun's meridian transit (clock check)
+bookXII_sun_1592_pp184-187.md	435	1592-08-11				sun		center	alt_merid	46 10	deg					Chalyb.			
+bookXII_sun_1592_pp184-187.md	436	1592-08-11				sun		center	alt_merid	46 9⅔	deg					Volub.			
+bookXII_sun_1592_pp184-187.md	437	1592-08-11				sun		center	decl	12 4	deg					Armill. max. ſubterr.			
+bookXII_sun_1592_pp184-187.md	438	1592-08-11				sun		center	decl	12 4½	deg					Armill. max. ſubterr.			
+bookXII_sun_1592_pp184-187.md	447	1592-08-12				sun		center	alt_merid	45 49⅓	deg					Chalyb.			
+bookXII_sun_1592_pp184-187.md	448	1592-08-12				sun		center	alt_merid	45 50½	deg					Volub.			
+bookXII_sun_1592_pp184-187.md	449	1592-08-12				sun		center	decl	11 43½	deg					Armill.			
+bookXII_sun_1592_pp184-187.md	450	1592-08-12				sun		center	decl	11 44⅙	deg					Armill.			
+bookXII_sun_1592_pp184-187.md	459	1592-08-15				sun		center	alt_merid	44 48	deg					Chalyb.			
+bookXII_sun_1592_pp184-187.md	460	1592-08-15				sun		center	alt_merid	44 47⅓	deg					Volub.			
+bookXII_sun_1592_pp184-187.md	461	1592-08-15				sun		center	decl	10 43½	deg					Armill.			
+bookXII_sun_1592_pp184-187.md	462	1592-08-15				sun		center	decl	10 44	deg					Armill.			
+bookXII_sun_1592_pp184-187.md	471	1592-08-16				sun		center	alt_merid	44 27⅓	deg					Chalyb.			
+bookXII_sun_1592_pp184-187.md	472	1592-08-16				sun		center	alt_merid	44 26½	deg					Volub.			
+bookXII_sun_1592_pp184-187.md	473	1592-08-16				sun		center	decl	10 22½	deg					Armill. max. ſubterr.			
+bookXII_sun_1592_pp184-187.md	474	1592-08-16				sun		center	decl	10 22	deg					Armill. max. ſubterr.			
+bookXII_sun_1592_pp184-187.md	483	1592-08-17				sun		center	alt_merid	44 5¾	deg					Chalyb.			
+bookXII_sun_1592_pp184-187.md	484	1592-08-17				sun		center	alt_merid	44 5⅔	deg					Volub.			
+bookXII_sun_1592_pp184-187.md	490	1592-08-17				sun		center	decl	10 0½	deg					Armill. max.			
+bookXII_sun_1592_pp184-187.md	491	1592-08-17				sun		center	decl	10 0⅓	deg					Armill. max.			
+bookXII_sun_1592_pp184-187.md	500	1592-08-18				sun		center	alt_merid	43 44⅓	deg					Chalyb.			
+bookXII_sun_1592_pp184-187.md	501	1592-08-18				sun		center	alt_merid	43 44⅔	deg					Volub.			
+bookXII_sun_1592_pp184-187.md	502	1592-08-18				sun		center	decl	9 39⅓	deg					Armill.			
+bookXII_sun_1592_pp184-187.md	503	1592-08-18				sun		center	decl	9 40	deg					Armill.			
+bookXII_sun_1592_pp184-187.md	513	1592-08-21				sun		center	alt_merid	42 40 50	deg					Chalyb.			
+bookXII_sun_1592_pp184-187.md	514	1592-08-21				sun		center	alt_merid	42 40	deg					Volub.			
+bookXII_sun_1592_pp184-187.md	515	1592-08-21				sun		center	decl	8 34	deg					Armill.	vtroque		"Declin. vtroque pinn."; reduction table below (ll. 523-532) excluded
+bookXII_sun_1592_pp184-187.md	543	1592-08-25				sun		center	alt_merid	41 12⅓	deg					Chalyb.			
+bookXII_sun_1592_pp184-187.md	544	1592-08-25				sun		center	alt_merid	41 10⅙	deg					Volub.			Volubilis doubted (new screw fitted two days before), l. 546
+bookXII_sun_1592_pp184-187.md	550	1592-08-25				sun		center	decl	7 7	deg					Armill.			
+bookXII_sun_1592_pp184-187.md	551	1592-08-25				sun		center	decl	7 6¼	deg					Armill.			
+bookXII_sun_1592_pp184-187.md	560	1592-09-01				sun		center	alt_merid	38 33 40	deg					Chalyb.			
+bookXII_sun_1592_pp184-187.md	561	1592-09-01				sun		center	alt_merid	38 32 50	deg					Volub.			
+bookXII_sun_1592_pp184-187.md	562	1592-09-01				sun		center	decl	4 28 10	deg					Armillas maximas			
+bookXII_sun_1592_pp184-187.md	563	1592-09-01				sun		center	decl	4 27 50	deg					Armillas maximas			

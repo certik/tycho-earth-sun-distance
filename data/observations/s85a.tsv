@@ -1,0 +1,1259 @@
+file	line	date	time	time_raw	time_kind	body	name	point	quantity	value_raw	unit	dir	ref_body	ref_name	ref_point	instrument	pinnule	remark	note
+bookX_sun_1585_pp349-362.md	13	1585-01-07				sun		center	alt_merid	13 25 10	deg					Alt. merid. per Quadrantem Tichonicum			
+bookX_sun_1585_pp349-362.md	14	1585-01-07				sun		center	decl	20 38 30	deg					Decl. per Arm. austr.			
+bookX_sun_1585_pp349-362.md	20	1585-01-08				sun		center	alt_merid	13 37 10	deg					Per Q. Tichon.			
+bookX_sun_1585_pp349-362.md	26	1585-01-14				sun		center	alt_merid	14 58 0	deg					Per Q. Tichon.			
+bookX_sun_1585_pp349-362.md	27	1585-01-14				sun		center	decl	19 7	deg					Decl. per Arm. merid.			
+bookX_sun_1585_pp349-362.md	33	1585-01-15				sun		center	alt_merid	15 12 50	deg					Per Q. Tichon.			
+bookX_sun_1585_pp349-362.md	34	1585-01-15				sun		center	decl	28 52⅔	deg					Decl. per Armillas			
+bookX_sun_1585_pp349-362.md	42	1585-01-18				sun		center	alt_merid	15 58⅓	deg					Per Q. Tichon.			
+bookX_sun_1585_pp349-362.md	48	1585-01-21				sun		center	alt_merid	16 47 30	deg					Alt. merid.			
+bookX_sun_1585_pp349-362.md	49	1585-01-21				sun		center	decl	17 16	deg					Decl. per Austr. Arm.			
+bookX_sun_1585_pp349-362.md	57	1585-01-24				sun		center	alt_merid	17 39½	deg					Alt. merid.			
+bookX_sun_1585_pp349-362.md	63	1585-02-01				sun		center	alt_merid	20 9⅙	deg					Per Q. Tichon.			
+bookX_sun_1585_pp349-362.md	64	1585-02-01				sun		center	decl	13 55	deg					Declin. per Arm. austr.			
+bookX_sun_1585_pp349-362.md	70	1585-02-03				sun		center	alt_merid	20 49¼	deg					Per Q. Tichon.			
+bookX_sun_1585_pp349-362.md	71	1585-02-03				sun		center	alt_merid	20 49⅔	deg					Per Q. Minor.			
+bookX_sun_1585_pp349-362.md	72	1585-02-03				sun		center	decl	13 15⅓	deg					Decl. per austr. Arm.			
+bookX_sun_1585_pp349-362.md	78	1585-02-12				sun		center	alt_merid	23 58¾	deg					Per Portatilem			
+bookX_sun_1585_pp349-362.md	79	1585-02-12				sun		center	alt_merid	23 59⅓	deg					Per Tichonicum			
+bookX_sun_1585_pp349-362.md	85	1585-02-19				sun		center	alt_merid	26 36	deg					Per Tich., non satis certa			
+bookX_sun_1585_pp349-362.md	86	1585-02-19				sun		center	alt_merid	26 35	deg					Per Q. Portat.			
+bookX_sun_1585_pp349-362.md	87	1585-02-19				sun		center	alt_merid	26 35⅓	deg					Per Sext. nouum			
+bookX_sun_1585_pp349-362.md	88	1585-02-19				sun		center	alt_merid	26 35	deg					Per Sext. △ veterem			
+bookX_sun_1585_pp349-362.md	89	1585-02-19				sun		center	decl	7 29¼	deg					Decl. per Arm. austr.			
+bookX_sun_1585_pp349-362.md	95	1585-03-03				sun		center	alt_merid	31 14 10	deg					Per Tichon.			
+bookX_sun_1585_pp349-362.md	96	1585-03-03				sun		center	alt_merid	31 14 0	deg					Per Portat.			
+bookX_sun_1585_pp349-362.md	97	1585-03-03				sun		center	alt_merid	31 14 0	deg					Per veterem Sext.			
+bookX_sun_1585_pp349-362.md	103	1585-03-09				sun		center	alt_merid	33 36⅙	deg					Per Q. Tich.			
+bookX_sun_1585_pp349-362.md	104	1585-03-09				sun		center	alt_merid	33 36 0	deg					Per Q. Portat.			
+bookX_sun_1585_pp349-362.md	105	1585-03-09				sun		center	alt_merid	33 35 50	deg					Per Sext. nouum			
+bookX_sun_1585_pp349-362.md	106	1585-03-09				sun		center	alt_merid	33 36⅙	deg					Per Sext. veterem			
+bookX_sun_1585_pp349-362.md	112	1585-03-10				sun		center	alt_merid	33 59	deg					Per Q. Portat.			
+bookX_sun_1585_pp349-362.md	113	1585-03-10				sun		center	alt_merid	33 59½	deg					Per Sext. nouum			
+bookX_sun_1585_pp349-362.md	119	1585-03-11	16:11	H. 4 M. 11	clock	sun		center	other		deg					Armillæ			[unsupported: equator-crossing report without a measured value: the whole Sun seen above the equator 'aliquot minutis' per Armillas australes]
+bookX_sun_1585_pp349-362.md	121	1585-03-11	16:16	4.16 P. M.	clock	sun		center	other		deg					Armillæ			[unsupported: equator-crossing report without a measured value: the Sun seen to have crossed the equator 'aliquot minutis' per Armillas boreales]
+bookX_sun_1585_pp349-362.md	123	1585-03-11	18:04:30	H. 6 M. 4½	clock	sun		center	other		deg					Armillæ			[unsupported: sunset contact (centre on the horizon), not in the model]
+bookX_sun_1585_pp349-362.md	129	1585-03-12				sun		center	alt_merid	34 47	deg					Per Q. Tich.			
+bookX_sun_1585_pp349-362.md	130	1585-03-12				sun		center	alt_merid	34 47	deg					Per Q. Portat.			
+bookX_sun_1585_pp349-362.md	138	1585-03-13				sun		center	alt_merid	35 10 35	deg					Per Q. Tich.			
+bookX_sun_1585_pp349-362.md	139	1585-03-13				sun		center	alt_merid	35 10⅔	deg					Per Q. Portat.			
+bookX_sun_1585_pp349-362.md	140	1585-03-13				sun		center	alt_merid	35 11	deg					Per Sext. nouum			
+bookX_sun_1585_pp349-362.md	141	1585-03-13				sun		center	alt_merid	35 11	deg					Per Sext. veterem			
+bookX_sun_1585_pp349-362.md	143	1585-03-13	18:09:30	6ᴴ9ᴹ30ˢ	clock	sun		center	other		deg					Armillæ			[unsupported: sunset ('visus est ☉ occidere'), not in the model]
+bookX_sun_1585_pp349-362.md	151	1585-03-15				sun		center	alt_merid	35 57⅔	deg					Per Q. Tich.			
+bookX_sun_1585_pp349-362.md	152	1585-03-15				sun		center	alt_merid	35 57⅔	deg					Per Q. Portat.			
+bookX_sun_1585_pp349-362.md	153	1585-03-15				sun		center	alt_merid	35 57⅚	deg					Per Sext. nouum			
+bookX_sun_1585_pp349-362.md	154	1585-03-15				sun		center	alt_merid	35 58	deg					Per Sext. veterem			
+bookX_sun_1585_pp349-362.md	166	1585-03-17				sun		center	alt_merid	36 45	deg					Per Q. Tich.			
+bookX_sun_1585_pp349-362.md	167	1585-03-17				sun		center	alt_merid	36 45	deg					Per Q. Portat.			
+bookX_sun_1585_pp349-362.md	168	1585-03-17				sun		center	alt_merid	36 45⅙	deg					Per Sext. nouum			
+bookX_sun_1585_pp349-362.md	169	1585-03-17				sun		center	alt_merid	36 45	deg					Per Sext. veterem			
+bookX_sun_1585_pp349-362.md	177	1585-03-23				sun		center	alt_merid	39 4	deg					Per Q. Tich.			
+bookX_sun_1585_pp349-362.md	178	1585-03-23				sun		center	alt_merid	39 4⅙	deg					Per Q. Portat.			
+bookX_sun_1585_pp349-362.md	179	1585-03-23				sun		center	alt_merid	39 4⅓	deg					Per Sext. nouum			
+bookX_sun_1585_pp349-362.md	180	1585-03-23				sun		center	alt_merid	39 3⅚	deg					Per Sext. veterem			
+bookX_sun_1585_pp349-362.md	186	1585-03-25				sun		center	alt_merid	39 49 50	deg					Per Q. Tich.			
+bookX_sun_1585_pp349-362.md	187	1585-03-25				sun		center	alt_merid	39 49 40	deg					Per Q. Portat.			
+bookX_sun_1585_pp349-362.md	188	1585-03-25				sun		center	alt_merid	39 49 45	deg					Per Sext. nouum			
+bookX_sun_1585_pp349-362.md	189	1585-03-25				sun		center	alt_merid	39 49 40	deg					Per Sext. veterem			
+bookX_sun_1585_pp349-362.md	197	1585-03-26				sun		center	alt_merid	40 12½	deg					Per Q. Tich.			
+bookX_sun_1585_pp349-362.md	198	1585-03-26				sun		center	alt_merid	40 12⅓	deg					Per Q. Portat.			
+bookX_sun_1585_pp349-362.md	199	1585-03-26				sun		center	alt_merid	40 12⅙	deg					Per Sext. nouum			
+bookX_sun_1585_pp349-362.md	205	1585-03-27				sun		center	alt_merid	40 35⅙	deg					Per Q. Tich.			
+bookX_sun_1585_pp349-362.md	206	1585-03-27				sun		center	alt_merid	40 35⅓	deg					Per Q. Portat.			
+bookX_sun_1585_pp349-362.md	207	1585-03-27				sun		center	alt_merid	40 35⅙	deg					Per Sext. nouum			
+bookX_sun_1585_pp349-362.md	213	1585-03-28				sun		center	alt_merid	40 57⅚	deg					Per Q. Tich.			
+bookX_sun_1585_pp349-362.md	214	1585-03-28				sun		center	alt_merid	40 57⅚	deg					Per Q. Portat.			
+bookX_sun_1585_pp349-362.md	215	1585-03-28				sun		center	alt_merid	40 57¾	deg					Per Sext. nouum			
+bookX_sun_1585_pp349-362.md	221	1585-03-30				sun		center	alt_merid	41 42⅔	deg					Per Q. Tich.			
+bookX_sun_1585_pp349-362.md	222	1585-03-30				sun		center	alt_merid	41 42⅚	deg					Per Q. Portat.			
+bookX_sun_1585_pp349-362.md	223	1585-03-30				sun		center	alt_merid	41 42⅙	deg					Per Sext. nouum			
+bookX_sun_1585_pp349-362.md	231	1585-04-03				sun		center	alt_merid	43 10⅙	deg					Per Q. Tichon.			
+bookX_sun_1585_pp349-362.md	232	1585-04-03				sun		center	alt_merid	43 10¼	deg					Per Q. Portat.			
+bookX_sun_1585_pp349-362.md	238	1585-04-09				sun		center	alt_merid	45 17¼	deg					Per Q. Tichon.			
+bookX_sun_1585_pp349-362.md	239	1585-04-09				sun		center	alt_merid	45 17	deg					Per Q. Portat.			
+bookX_sun_1585_pp349-362.md	247	1585-04-15				sun		center	alt_merid	47 19 10	deg					Per Q. Tichon.			
+bookX_sun_1585_pp349-362.md	248	1585-04-15				sun		center	alt_merid	47 19 0	deg					Per Q. Portat.			
+bookX_sun_1585_pp349-362.md	249	1585-04-15				sun		center	alt_merid	47 19 0	deg					Per Sext. nouum			
+bookX_sun_1585_pp349-362.md	255	1585-04-18				sun		center	alt_merid	48 16	deg					Per Q. Portat.			
+bookX_sun_1585_pp349-362.md	256	1585-04-18				sun		center	alt_merid	48 15½	deg					Per Sext. nouum			
+bookX_sun_1585_pp349-362.md	262	1585-04-19				sun		center	alt_merid	48 35⅙	deg					Per Q. Tichon.			
+bookX_sun_1585_pp349-362.md	263	1585-04-19				sun		center	alt_merid	48 35½	deg					Per Q. Portat.			
+bookX_sun_1585_pp349-362.md	264	1585-04-19				sun		center	alt_merid	48 34½	deg					Per Sext. nouum			
+bookX_sun_1585_pp349-362.md	272	1585-04-26				sun		center	alt_merid	50 39 35	deg					Per Q. Tichon.			
+bookX_sun_1585_pp349-362.md	278	1585-04-26				sun		center	alt_merid	50 39⅓	deg					Per Q. Portat.			
+bookX_sun_1585_pp349-362.md	279	1585-04-26				sun		center	alt_merid	50 39	deg					Per Sext. nouum			
+bookX_sun_1585_pp349-362.md	285	1585-05-17				sun		center	alt_merid	55 25	deg					Per Q. Tichon.			
+bookX_sun_1585_pp349-362.md	286	1585-05-17				sun		center	alt_merid	55 24½	deg					Per Q. Portat.			
+bookX_sun_1585_pp349-362.md	287	1585-05-17				sun		center	decl	21 20	deg					Decl. per Arm. austr.			
+bookX_sun_1585_pp349-362.md	293	1585-05-18				sun		center	alt_merid	55 35	deg					Per Q. Tichon.			
+bookX_sun_1585_pp349-362.md	294	1585-05-18				sun		center	alt_merid	55 34	deg					Per Port., non bona			
+bookX_sun_1585_pp349-362.md	300	1585-05-19				sun		center	alt_merid	55 49⅚	deg					Per Q. Tichon.			
+bookX_sun_1585_pp349-362.md	308	1585-06-07				sun		center	alt_merid	57 31½	deg					Per Q. Tichon.			
+bookX_sun_1585_pp349-362.md	309	1585-06-07				sun		center	alt_merid	57 31⅙	deg					Per Q. Portat.			
+bookX_sun_1585_pp349-362.md	317	1585-06-08				sun		center	alt_merid	57 33⅓	deg					Per Q. Tichon.			
+bookX_sun_1585_pp349-362.md	318	1585-06-08				sun		center	alt_merid	57 33	deg					Per Q. Portat.			
+bookX_sun_1585_pp349-362.md	326	1585-06-09				sun		center	alt_merid	57 34⅙	deg					Per Q. Tichon.			
+bookX_sun_1585_pp349-362.md	327	1585-06-09				sun		center	alt_merid	57 34	deg					Per Q. Portat.			
+bookX_sun_1585_pp349-362.md	337	1585-06-09				sun		center	decl	23 29½	deg					Declinatio ☉ per Armillas Maiores in Vrania subterraneas			
+bookX_sun_1585_pp349-362.md	338	1585-06-09				sun		center	decl	23 28½	deg					Declinatio ☉ per Armillas Maiores in Vrania subterraneas			unlabelled second value under the same label
+bookX_sun_1585_pp349-362.md	344	1585-06-10	16:00	circa Horam 4 P. M.	approx	sun		center	decl	23 29½	deg					Armillas maiores subterraneas			
+bookX_sun_1585_pp349-362.md	348	1585-06-10				sun		center	decl	23 34½	deg								[unsupported: untimed off-meridian Sun declination (only its altitude is printed); the model would place an untimed Sun declination at noon]
+bookX_sun_1585_pp349-362.md	348	1585-06-10				sun		center	alt	8°	deg								[unsupported: untimed Sun altitude off the meridian]
+bookX_sun_1585_pp349-362.md	349	1585-06-10				sun		center	decl	23 35	deg								[unsupported: untimed off-meridian Sun declination (only its altitude is printed); the model would place an untimed Sun declination at noon]
+bookX_sun_1585_pp349-362.md	349	1585-06-10				sun		center	alt	6	deg								[unsupported: untimed Sun altitude off the meridian]
+bookX_sun_1585_pp349-362.md	350	1585-06-10				sun		center	decl	23 35⅓	deg								[unsupported: untimed off-meridian Sun declination (only its altitude is printed); the model would place an untimed Sun declination at noon]
+bookX_sun_1585_pp349-362.md	350	1585-06-10				sun		center	alt	5⅓	deg								[unsupported: untimed Sun altitude off the meridian]
+bookX_sun_1585_pp349-362.md	351	1585-06-10				sun		center	decl	23 36	deg								[unsupported: untimed off-meridian Sun declination (only its altitude is printed); the model would place an untimed Sun declination at noon]
+bookX_sun_1585_pp349-362.md	351	1585-06-10				sun		center	alt	5	deg								[unsupported: untimed Sun altitude off the meridian]
+bookX_sun_1585_pp349-362.md	363	1585-06-11	13:15	Hora quasi 1¼	approx	sun		center	decl	23 29 45	deg					Armillæ Maiores Vraniæ subterraneæ	vnum	Mediocriter bene serenum.	time 'Hora quasi 1¼' printed on l.359
+bookX_sun_1585_pp349-362.md	363	1585-06-11	13:15	Hora quasi 1¼	approx	sun		center	decl	23 29 45	deg					Armillæ Maiores Vraniæ subterraneæ	vnum	melius & bene serenum.	time 'Hora quasi 1¼' printed on l.359
+bookX_sun_1585_pp349-362.md	364	1585-06-11	13:15	Hora quasi 1¼	approx	sun		center	decl	23 29 50	deg					Armillæ Maiores Vraniæ subterraneæ	alterum	Mediocriter bene serenum.	time 'Hora quasi 1¼' printed on l.359
+bookX_sun_1585_pp349-362.md	364	1585-06-11	13:15	Hora quasi 1¼	approx	sun		center	decl	23 30 0	deg					Armillæ Maiores Vraniæ subterraneæ	alterum	melius & bene serenum.	time 'Hora quasi 1¼' printed on l.359
+bookX_sun_1585_pp349-362.md	376	1585-06-11				sun		center	alt	3	deg								[unsupported: untimed Sun altitude off the meridian]; P. M. series
+bookX_sun_1585_pp349-362.md	376	1585-06-11				sun		center	decl	23 43½	deg								[unsupported: untimed off-meridian Sun declination (only its altitude is printed); the model would place an untimed Sun declination at noon]; P. M. series
+bookX_sun_1585_pp349-362.md	377	1585-06-11				sun		center	alt	2⅙	deg								[unsupported: untimed Sun altitude off the meridian]; P. M. series
+bookX_sun_1585_pp349-362.md	377	1585-06-11				sun		center	decl	49	min								[unsupported: untimed off-meridian Sun declination (only its altitude is printed); the model would place an untimed Sun declination at noon]; P. M. series; degrees carried from the column above; full 23 49
+bookX_sun_1585_pp349-362.md	378	1585-06-11				sun		center	alt	2	deg								[unsupported: untimed Sun altitude off the meridian]; P. M. series
+bookX_sun_1585_pp349-362.md	378	1585-06-11				sun		center	decl	49½	min								[unsupported: untimed off-meridian Sun declination (only its altitude is printed); the model would place an untimed Sun declination at noon]; P. M. series; degrees carried from the column above; full 23 49½
+bookX_sun_1585_pp349-362.md	379	1585-06-11				sun		center	alt	1⅓	deg								[unsupported: untimed Sun altitude off the meridian]; P. M. series
+bookX_sun_1585_pp349-362.md	379	1585-06-11				sun		center	decl	50	min								[unsupported: untimed off-meridian Sun declination (only its altitude is printed); the model would place an untimed Sun declination at noon]; P. M. series; degrees carried from the column above; full 23 50
+bookX_sun_1585_pp349-362.md	380	1585-06-11				sun		center	alt	0¾	deg								[unsupported: untimed Sun altitude off the meridian]; P. M. series
+bookX_sun_1585_pp349-362.md	380	1585-06-11				sun		center	decl	51	min								[unsupported: untimed off-meridian Sun declination (only its altitude is printed); the model would place an untimed Sun declination at noon]; P. M. series; degrees carried from the column above; full 23 51
+bookX_sun_1585_pp349-362.md	381	1585-06-11				sun		center	alt	0⅔	deg								[unsupported: untimed Sun altitude off the meridian]; P. M. series
+bookX_sun_1585_pp349-362.md	381	1585-06-11				sun		center	decl	52	min								[unsupported: untimed off-meridian Sun declination (only its altitude is printed); the model would place an untimed Sun declination at noon]; P. M. series; degrees carried from the column above; full 23 52
+bookX_sun_1585_pp349-362.md	382	1585-06-11				sun		center	alt	0½	deg								[unsupported: untimed Sun altitude off the meridian]; P. M. series
+bookX_sun_1585_pp349-362.md	382	1585-06-11				sun		center	decl	52½	min								[unsupported: untimed off-meridian Sun declination (only its altitude is printed); the model would place an untimed Sun declination at noon]; P. M. series; degrees carried from the column above; full 23 52½
+bookX_sun_1585_pp349-362.md	383	1585-06-11				sun		center	alt	0?	deg								[unsupported: untimed Sun altitude off the meridian]; P. M. series
+bookX_sun_1585_pp349-362.md	383	1585-06-11				sun		center	decl	52?	min								[unsupported: untimed off-meridian Sun declination (only its altitude is printed); the model would place an untimed Sun declination at noon]; P. M. series; degrees carried from the column above; full 23 52?
+bookX_sun_1585_pp349-362.md	384	1585-06-11				sun		center	alt	0¼	deg								[unsupported: untimed Sun altitude off the meridian]; P. M. series
+bookX_sun_1585_pp349-362.md	384	1585-06-11				sun		center	decl	54½	min								[unsupported: untimed off-meridian Sun declination (only its altitude is printed); the model would place an untimed Sun declination at noon]; P. M. series; degrees carried from the column above; full 23 54½
+bookX_sun_1585_pp349-362.md	385	1585-06-11				sun		center	decl	23 55	deg							Cum horizontem stringeret	[unsupported: untimed Sun declination at the horizon (touching the horizon); the model would place an untimed Sun declination at noon]
+bookX_sun_1585_pp349-362.md	386	1585-06-11				sun		center	decl	23 56	deg							Cum medius appareret	[unsupported: untimed Sun declination at the horizon (centre on the horizon); the model would place an untimed Sun declination at noon]
+bookX_sun_1585_pp349-362.md	387	1585-06-11				sun		center	decl	24 0	deg							Cum particula tantum conspiceretur	[unsupported: untimed Sun declination at the horizon (only a sliver visible); the model would place an untimed Sun declination at noon]
+bookX_sun_1585_pp349-362.md	395	1585-06-13				sun		center	alt	8⅙	deg								[unsupported: untimed Sun altitude off the meridian]; A. M. series
+bookX_sun_1585_pp349-362.md	395	1585-06-13				sun		center	decl	23 36	deg								[unsupported: untimed off-meridian Sun declination (only its altitude is printed); the model would place an untimed Sun declination at noon]; A. M. series
+bookX_sun_1585_pp349-362.md	396	1585-06-13				sun		center	alt	8½	deg								[unsupported: untimed Sun altitude off the meridian]; A. M. series
+bookX_sun_1585_pp349-362.md	396	1585-06-13				sun		center	decl	35⅔	min								[unsupported: untimed off-meridian Sun declination (only its altitude is printed); the model would place an untimed Sun declination at noon]; A. M. series; degrees carried from the column above; full 23 35⅔
+bookX_sun_1585_pp349-362.md	397	1585-06-13				sun		center	alt	10	deg								[unsupported: untimed Sun altitude off the meridian]; A. M. series
+bookX_sun_1585_pp349-362.md	397	1585-06-13				sun		center	decl	35⅙	min								[unsupported: untimed off-meridian Sun declination (only its altitude is printed); the model would place an untimed Sun declination at noon]; A. M. series; degrees carried from the column above; full 23 35⅙
+bookX_sun_1585_pp349-362.md	405	1585-06-13				sun		center	alt	10⅓	deg								[unsupported: untimed Sun altitude off the meridian]; A. M. series
+bookX_sun_1585_pp349-362.md	405	1585-06-13				sun		center	decl	23 35	deg								[unsupported: untimed off-meridian Sun declination (only its altitude is printed); the model would place an untimed Sun declination at noon]; A. M. series
+bookX_sun_1585_pp349-362.md	406	1585-06-13				sun		center	alt	11	deg								[unsupported: untimed Sun altitude off the meridian]; A. M. series
+bookX_sun_1585_pp349-362.md	406	1585-06-13				sun		center	decl	34⅚	min								[unsupported: untimed off-meridian Sun declination (only its altitude is printed); the model would place an untimed Sun declination at noon]; A. M. series; degrees carried from the column above; full 23 34⅚
+bookX_sun_1585_pp349-362.md	407	1585-06-13				sun		center	alt	12½	deg								[unsupported: untimed Sun altitude off the meridian]; A. M. series
+bookX_sun_1585_pp349-362.md	407	1585-06-13				sun		center	decl	34½	min								[unsupported: untimed off-meridian Sun declination (only its altitude is printed); the model would place an untimed Sun declination at noon]; A. M. series; degrees carried from the column above; full 23 34½
+bookX_sun_1585_pp349-362.md	408	1585-06-13				sun		center	alt	13⅔	deg								[unsupported: untimed Sun altitude off the meridian]; A. M. series
+bookX_sun_1585_pp349-362.md	408	1585-06-13				sun		center	decl	34⅓	min								[unsupported: untimed off-meridian Sun declination (only its altitude is printed); the model would place an untimed Sun declination at noon]; A. M. series; degrees carried from the column above; full 23 34⅓
+bookX_sun_1585_pp349-362.md	409	1585-06-13				sun		center	alt	15⅓	deg								[unsupported: untimed Sun altitude off the meridian]; A. M. series
+bookX_sun_1585_pp349-362.md	409	1585-06-13				sun		center	decl	33	min								[unsupported: untimed off-meridian Sun declination (only its altitude is printed); the model would place an untimed Sun declination at noon]; A. M. series; degrees carried from the column above; full 23 33
+bookX_sun_1585_pp349-362.md	410	1585-06-13				sun		center	alt	18	deg								[unsupported: untimed Sun altitude off the meridian]; A. M. series
+bookX_sun_1585_pp349-362.md	410	1585-06-13				sun		center	decl	32	min								[unsupported: untimed off-meridian Sun declination (only its altitude is printed); the model would place an untimed Sun declination at noon]; A. M. series; degrees carried from the column above; full 23 32
+bookX_sun_1585_pp349-362.md	411	1585-06-13				sun		center	alt	37½	deg								[unsupported: untimed Sun altitude off the meridian]; A. M. series
+bookX_sun_1585_pp349-362.md	411	1585-06-13				sun		center	decl	30	min							fere	[unsupported: untimed off-meridian Sun declination (only its altitude is printed); the model would place an untimed Sun declination at noon]; A. M. series; degrees carried from the column above; full 23 30
+bookX_sun_1585_pp349-362.md	417	1585-06-13				sun		center	decl	23°29′45″	deg								untimed, printed 'Circa meridianum cum ☉ esset propemodum in maxima sua altitudine' (l.413); first column
+bookX_sun_1585_pp349-362.md	417	1585-06-13				sun		center	decl	40″	min								untimed, printed 'Circa meridianum cum ☉ esset propemodum in maxima sua altitudine' (l.413); second column; abbreviated to seconds; full 23 29 40
+bookX_sun_1585_pp349-362.md	418	1585-06-13				sun		center	decl	45	min								untimed, printed 'Circa meridianum cum ☉ esset propemodum in maxima sua altitudine' (l.413); first column; abbreviated to seconds; full 23 29 45
+bookX_sun_1585_pp349-362.md	418	1585-06-13				sun		center	decl	35	min								untimed, printed 'Circa meridianum cum ☉ esset propemodum in maxima sua altitudine' (l.413); second column; abbreviated to seconds; full 23 29 35
+bookX_sun_1585_pp349-362.md	419	1585-06-13				sun		center	decl	40	min								untimed, printed 'Circa meridianum cum ☉ esset propemodum in maxima sua altitudine' (l.413); first column; abbreviated to seconds; full 23 29 40
+bookX_sun_1585_pp349-362.md	419	1585-06-13				sun		center	decl	35	min								untimed, printed 'Circa meridianum cum ☉ esset propemodum in maxima sua altitudine' (l.413); second column; abbreviated to seconds; full 23 29 35
+bookX_sun_1585_pp349-362.md	420	1585-06-13				sun		center	decl	50	min								untimed, printed 'Circa meridianum cum ☉ esset propemodum in maxima sua altitudine' (l.413); first column; abbreviated to seconds; full 23 29 50
+bookX_sun_1585_pp349-362.md	420	1585-06-13				sun		center	decl	40	min								untimed, printed 'Circa meridianum cum ☉ esset propemodum in maxima sua altitudine' (l.413); second column; abbreviated to seconds; full 23 29 40
+bookX_sun_1585_pp349-362.md	421	1585-06-13				sun		center	decl	45	min								untimed, printed 'Circa meridianum cum ☉ esset propemodum in maxima sua altitudine' (l.413); first column; abbreviated to seconds; full 23 29 45
+bookX_sun_1585_pp349-362.md	421	1585-06-13				sun		center	decl	35	min								untimed, printed 'Circa meridianum cum ☉ esset propemodum in maxima sua altitudine' (l.413); second column; abbreviated to seconds; full 23 29 35
+bookX_sun_1585_pp349-362.md	429	1585-06-13				sun		center	alt	31⅙	deg							Inter nubes	[unsupported: untimed Sun altitude off the meridian]; P. M. series
+bookX_sun_1585_pp349-362.md	429	1585-06-13				sun		center	decl	23 29⅚	deg							Inter nubes	[unsupported: untimed off-meridian Sun declination (only its altitude is printed); the model would place an untimed Sun declination at noon]; P. M. series
+bookX_sun_1585_pp349-362.md	430	1585-06-13				sun		center	alt	20	deg							Inter nubes	[unsupported: untimed Sun altitude off the meridian]; P. M. series
+bookX_sun_1585_pp349-362.md	430	1585-06-13				sun		center	decl	30	min							Inter nubes	[unsupported: untimed off-meridian Sun declination (only its altitude is printed); the model would place an untimed Sun declination at noon]; P. M. series; degrees carried from the column above; full 23 30
+bookX_sun_1585_pp349-362.md	431	1585-06-13				sun		center	alt	19	deg							Inter nubes	[unsupported: untimed Sun altitude off the meridian]; P. M. series
+bookX_sun_1585_pp349-362.md	431	1585-06-13				sun		center	decl	30⅙	min							Inter nubes	[unsupported: untimed off-meridian Sun declination (only its altitude is printed); the model would place an untimed Sun declination at noon]; P. M. series; degrees carried from the column above; full 23 30⅙
+bookX_sun_1585_pp349-362.md	432	1585-06-13				sun		center	alt	17	deg							Inter nubes	[unsupported: untimed Sun altitude off the meridian]; P. M. series
+bookX_sun_1585_pp349-362.md	432	1585-06-13				sun		center	decl	30½	min							Inter nubes	[unsupported: untimed off-meridian Sun declination (only its altitude is printed); the model would place an untimed Sun declination at noon]; P. M. series; degrees carried from the column above; full 23 30½
+bookX_sun_1585_pp349-362.md	433	1585-06-13				sun		center	decl	23 58¼	deg							In occasu ☉ medio apparente	[unsupported: untimed Sun declination at the horizon (in occasu ☉ medio apparente); the model would place an untimed Sun declination at noon]
+bookX_sun_1585_pp349-362.md	434	1585-06-13				sun		center	decl	24 0½	deg							Demergente iam Sole	[unsupported: untimed Sun declination at the horizon (demergente iam Sole); the model would place an untimed Sun declination at noon]
+bookX_sun_1585_pp349-362.md	440	1585-06-14				sun		center	alt	35	deg							Mediocriter sereno cœlo	[unsupported: untimed Sun altitude off the meridian]; A. M. series
+bookX_sun_1585_pp349-362.md	440	1585-06-14				sun		center	decl	23 30	deg							Mediocriter sereno cœlo	[unsupported: untimed off-meridian Sun declination (only its altitude is printed); the model would place an untimed Sun declination at noon]; A. M. series
+bookX_sun_1585_pp349-362.md	441	1585-06-14				sun		center	alt	36	deg								[unsupported: untimed Sun altitude off the meridian]; A. M. series
+bookX_sun_1585_pp349-362.md	441	1585-06-14				sun		center	decl	29⅚	min								[unsupported: untimed off-meridian Sun declination (only its altitude is printed); the model would place an untimed Sun declination at noon]; A. M. series; degrees carried from the column above; full 23 29⅚
+bookX_sun_1585_pp349-362.md	442	1585-06-14				sun		center	alt	40	deg								[unsupported: untimed Sun altitude off the meridian]; A. M. series
+bookX_sun_1585_pp349-362.md	442	1585-06-14				sun		center	decl	29¾	min								[unsupported: untimed off-meridian Sun declination (only its altitude is printed); the model would place an untimed Sun declination at noon]; A. M. series; degrees carried from the column above; full 23 29¾
+bookX_sun_1585_pp349-362.md	443	1585-06-14				sun		center	alt	41	deg								[unsupported: untimed Sun altitude off the meridian]; A. M. series
+bookX_sun_1585_pp349-362.md	443	1585-06-14				sun		center	decl	30	min								[unsupported: untimed off-meridian Sun declination (only its altitude is printed); the model would place an untimed Sun declination at noon]; A. M. series; degrees carried from the column above; full 23 30
+bookX_sun_1585_pp349-362.md	444	1585-06-14				sun		center	alt	43	deg								[unsupported: untimed Sun altitude off the meridian]; A. M. series
+bookX_sun_1585_pp349-362.md	444	1585-06-14				sun		center	decl	29¾	min								[unsupported: untimed off-meridian Sun declination (only its altitude is printed); the model would place an untimed Sun declination at noon]; A. M. series; degrees carried from the column above; full 23 29¾
+bookX_sun_1585_pp349-362.md	448	1585-06-14				sun		center	alt_merid	57 34 5	deg					Alt. ☉ merid., per Tichon.			
+bookX_sun_1585_pp349-362.md	449	1585-06-14				sun		center	alt_merid	57 34 0	deg					per Portat.			
+bookX_sun_1585_pp349-362.md	450	1585-06-14				sun		center	decl	23 29	deg					Declin. ☉ merid. per arm. subterr.			
+bookX_sun_1585_pp349-362.md	451	1585-06-14				sun		center	decl	23 29½	deg					Declin. ☉ merid. per arm. subterr.	altero		
+bookX_sun_1585_pp349-362.md	461	1585-06-15				sun		center	alt	26	deg								[unsupported: untimed Sun altitude off the meridian]; A. M. series
+bookX_sun_1585_pp349-362.md	461	1585-06-15				sun		center	decl	23 29	deg								[unsupported: untimed off-meridian Sun declination (only its altitude is printed); the model would place an untimed Sun declination at noon]; A. M. series
+bookX_sun_1585_pp349-362.md	462	1585-06-15				sun		center	alt	27	deg								[unsupported: untimed Sun altitude off the meridian]; A. M. series
+bookX_sun_1585_pp349-362.md	462	1585-06-15				sun		center	decl	28⅚	min								[unsupported: untimed off-meridian Sun declination (only its altitude is printed); the model would place an untimed Sun declination at noon]; A. M. series; degrees carried from the column above; full 23 28⅚
+bookX_sun_1585_pp349-362.md	463	1585-06-15				sun		center	alt	28	deg								[unsupported: untimed Sun altitude off the meridian]; A. M. series
+bookX_sun_1585_pp349-362.md	463	1585-06-15				sun		center	decl	28⅚	min								[unsupported: untimed off-meridian Sun declination (only its altitude is printed); the model would place an untimed Sun declination at noon]; A. M. series; degrees carried from the column above; full 23 28⅚
+bookX_sun_1585_pp349-362.md	464	1585-06-15				sun		center	alt	30	deg								[unsupported: untimed Sun altitude off the meridian]; A. M. series
+bookX_sun_1585_pp349-362.md	464	1585-06-15				sun		center	decl	28⅔	min								[unsupported: untimed off-meridian Sun declination (only its altitude is printed); the model would place an untimed Sun declination at noon]; A. M. series; degrees carried from the column above; full 23 28⅔
+bookX_sun_1585_pp349-362.md	465	1585-06-15				sun		center	alt	31	deg							Erat aliquanto obscurius	[unsupported: untimed Sun altitude off the meridian]; A. M. series
+bookX_sun_1585_pp349-362.md	465	1585-06-15				sun		center	decl	28⅓	min							Erat aliquanto obscurius	[unsupported: untimed off-meridian Sun declination (only its altitude is printed); the model would place an untimed Sun declination at noon]; A. M. series; degrees carried from the column above; full 23 28⅓
+bookX_sun_1585_pp349-362.md	466	1585-06-15				sun		center	alt	33	deg							Erat aliquanto obscurius	[unsupported: untimed Sun altitude off the meridian]; A. M. series
+bookX_sun_1585_pp349-362.md	466	1585-06-15				sun		center	decl	28½	min							Erat aliquanto obscurius	[unsupported: untimed off-meridian Sun declination (only its altitude is printed); the model would place an untimed Sun declination at noon]; A. M. series; degrees carried from the column above; full 23 28½
+bookX_sun_1585_pp349-362.md	467	1585-06-15				sun		center	alt	35	deg							Erat aliquanto obscurius	[unsupported: untimed Sun altitude off the meridian]; A. M. series
+bookX_sun_1585_pp349-362.md	467	1585-06-15				sun		center	decl	28½	min							Erat aliquanto obscurius	[unsupported: untimed off-meridian Sun declination (only its altitude is printed); the model would place an untimed Sun declination at noon]; A. M. series; degrees carried from the column above; full 23 28½
+bookX_sun_1585_pp349-362.md	468	1585-06-15				sun		center	alt	36	deg							Erat aliquanto obscurius	[unsupported: untimed Sun altitude off the meridian]; A. M. series
+bookX_sun_1585_pp349-362.md	468	1585-06-15				sun		center	decl	28⅓	min							Erat aliquanto obscurius	[unsupported: untimed off-meridian Sun declination (only its altitude is printed); the model would place an untimed Sun declination at noon]; A. M. series; degrees carried from the column above; full 23 28⅓
+bookX_sun_1585_pp349-362.md	469	1585-06-15				sun		center	alt	40	deg							Erat aliquanto obscurius	[unsupported: untimed Sun altitude off the meridian]; A. M. series
+bookX_sun_1585_pp349-362.md	469	1585-06-15				sun		center	decl	28	min							Erat aliquanto obscurius	[unsupported: untimed off-meridian Sun declination (only its altitude is printed); the model would place an untimed Sun declination at noon]; A. M. series; degrees carried from the column above; full 23 28
+bookX_sun_1585_pp349-362.md	470	1585-06-15				sun		center	alt	41	deg							Erat aliquanto obscurius	[unsupported: untimed Sun altitude off the meridian]; A. M. series
+bookX_sun_1585_pp349-362.md	470	1585-06-15				sun		center	decl	28	min							Erat aliquanto obscurius	[unsupported: untimed off-meridian Sun declination (only its altitude is printed); the model would place an untimed Sun declination at noon]; A. M. series; degrees carried from the column above; full 23 28
+bookX_sun_1585_pp349-362.md	471	1585-06-15				sun		center	alt	42	deg							Erat aliquanto obscurius	[unsupported: untimed Sun altitude off the meridian]; A. M. series
+bookX_sun_1585_pp349-362.md	471	1585-06-15				sun		center	decl	28	min							Erat aliquanto obscurius	[unsupported: untimed off-meridian Sun declination (only its altitude is printed); the model would place an untimed Sun declination at noon]; A. M. series; degrees carried from the column above; full 23 28
+bookX_sun_1585_pp349-362.md	472	1585-06-15				sun		center	alt	55	deg								[unsupported: untimed Sun altitude off the meridian]; A. M. series
+bookX_sun_1585_pp349-362.md	472	1585-06-15				sun		center	decl	27⅚	min								[unsupported: untimed off-meridian Sun declination (only its altitude is printed); the model would place an untimed Sun declination at noon]; A. M. series; degrees carried from the column above; full 23 27⅚
+bookX_sun_1585_pp349-362.md	473	1585-06-15				sun		center	alt	55½	deg								[unsupported: untimed Sun altitude off the meridian]; A. M. series
+bookX_sun_1585_pp349-362.md	473	1585-06-15				sun		center	decl	27¾	min								[unsupported: untimed off-meridian Sun declination (only its altitude is printed); the model would place an untimed Sun declination at noon]; A. M. series; degrees carried from the column above; full 23 27¾
+bookX_sun_1585_pp349-362.md	474	1585-06-15				sun		center	alt	56⅙	deg								[unsupported: untimed Sun altitude off the meridian]; A. M. series
+bookX_sun_1585_pp349-362.md	474	1585-06-15				sun		center	decl	27⅚	min								[unsupported: untimed off-meridian Sun declination (only its altitude is printed); the model would place an untimed Sun declination at noon]; A. M. series; degrees carried from the column above; full 23 27⅚
+bookX_sun_1585_pp349-362.md	478	1585-06-15				sun		center	alt_merid	57 32 15	deg					Alt. ☉ merid. per Q. Tich.			
+bookX_sun_1585_pp349-362.md	479	1585-06-15				sun		center	alt_merid	57 32 15	deg					per Q. Port.			
+bookX_sun_1585_pp349-362.md	480	1585-06-15				sun		center	decl	23 27 10	deg					Declin. per Arm. M.			
+bookX_sun_1585_pp349-362.md	481	1585-06-15				sun		center	decl	23 27 20	deg					Declin. per Arm. M.	alterum		
+bookX_sun_1585_pp349-362.md	487	1585-06-15				sun		center	alt	42⅙	deg								[unsupported: untimed Sun altitude off the meridian]; P. M. series
+bookX_sun_1585_pp349-362.md	487	1585-06-15				sun		center	decl	23 27½	deg								[unsupported: untimed off-meridian Sun declination (only its altitude is printed); the model would place an untimed Sun declination at noon]; P. M. series
+bookX_sun_1585_pp349-362.md	488	1585-06-15				sun		center	alt	40	deg								[unsupported: untimed Sun altitude off the meridian]; P. M. series
+bookX_sun_1585_pp349-362.md	488	1585-06-15				sun		center	decl	28	min								[unsupported: untimed off-meridian Sun declination (only its altitude is printed); the model would place an untimed Sun declination at noon]; P. M. series; degrees carried from the column above; full 23 28
+bookX_sun_1585_pp349-362.md	489	1585-06-15				sun		center	alt	39	deg								[unsupported: untimed Sun altitude off the meridian]; P. M. series
+bookX_sun_1585_pp349-362.md	489	1585-06-15				sun		center	decl	27¾	min								[unsupported: untimed off-meridian Sun declination (only its altitude is printed); the model would place an untimed Sun declination at noon]; P. M. series; degrees carried from the column above; full 23 27¾
+bookX_sun_1585_pp349-362.md	490	1585-06-15				sun		center	alt	31	deg								[unsupported: untimed Sun altitude off the meridian]; P. M. series
+bookX_sun_1585_pp349-362.md	490	1585-06-15				sun		center	decl	28	min								[unsupported: untimed off-meridian Sun declination (only its altitude is printed); the model would place an untimed Sun declination at noon]; P. M. series; degrees carried from the column above; full 23 28
+bookX_sun_1585_pp349-362.md	491	1585-06-15				sun		center	alt	30½	deg								[unsupported: untimed Sun altitude off the meridian]; P. M. series
+bookX_sun_1585_pp349-362.md	491	1585-06-15				sun		center	decl	28⅙	min								[unsupported: untimed off-meridian Sun declination (only its altitude is printed); the model would place an untimed Sun declination at noon]; P. M. series; degrees carried from the column above; full 23 28⅙
+bookX_sun_1585_pp349-362.md	492	1585-06-15				sun		center	alt	26¾	deg								[unsupported: untimed Sun altitude off the meridian]; P. M. series
+bookX_sun_1585_pp349-362.md	492	1585-06-15				sun		center	decl	28¾	min								[unsupported: untimed off-meridian Sun declination (only its altitude is printed); the model would place an untimed Sun declination at noon]; P. M. series; degrees carried from the column above; full 23 28¾
+bookX_sun_1585_pp349-362.md	493	1585-06-15				sun		center	alt	21⅓	deg								[unsupported: untimed Sun altitude off the meridian]; P. M. series
+bookX_sun_1585_pp349-362.md	493	1585-06-15				sun		center	decl	29	min								[unsupported: untimed off-meridian Sun declination (only its altitude is printed); the model would place an untimed Sun declination at noon]; P. M. series; degrees carried from the column above; full 23 29
+bookX_sun_1585_pp349-362.md	494	1585-06-15				sun		center	alt	18½	deg								[unsupported: untimed Sun altitude off the meridian]; P. M. series
+bookX_sun_1585_pp349-362.md	494	1585-06-15				sun		center	decl	29½	min								[unsupported: untimed off-meridian Sun declination (only its altitude is printed); the model would place an untimed Sun declination at noon]; P. M. series; degrees carried from the column above; full 23 29½
+bookX_sun_1585_pp349-362.md	500	1585-06-15				sun		center	alt	5	deg								[unsupported: untimed Sun altitude off the meridian]; P. M. series
+bookX_sun_1585_pp349-362.md	500	1585-06-15				sun		center	decl	23 35	deg								[unsupported: untimed off-meridian Sun declination (only its altitude is printed); the model would place an untimed Sun declination at noon]; P. M. series
+bookX_sun_1585_pp349-362.md	501	1585-06-15				sun		center	alt	4	deg								[unsupported: untimed Sun altitude off the meridian]; P. M. series
+bookX_sun_1585_pp349-362.md	501	1585-06-15				sun		center	decl	36	min								[unsupported: untimed off-meridian Sun declination (only its altitude is printed); the model would place an untimed Sun declination at noon]; P. M. series; degrees carried from the column above; full 23 36
+bookX_sun_1585_pp349-362.md	502	1585-06-15				sun		center	alt	3⅔	deg								[unsupported: untimed Sun altitude off the meridian]; P. M. series
+bookX_sun_1585_pp349-362.md	502	1585-06-15				sun		center	decl	36⅓	min								[unsupported: untimed off-meridian Sun declination (only its altitude is printed); the model would place an untimed Sun declination at noon]; P. M. series; degrees carried from the column above; full 23 36⅓
+bookX_sun_1585_pp349-362.md	503	1585-06-15				sun		center	alt	3½	deg								[unsupported: untimed Sun altitude off the meridian]; P. M. series
+bookX_sun_1585_pp349-362.md	503	1585-06-15				sun		center	decl	37	min								[unsupported: untimed off-meridian Sun declination (only its altitude is printed); the model would place an untimed Sun declination at noon]; P. M. series; degrees carried from the column above; full 23 37
+bookX_sun_1585_pp349-362.md	504	1585-06-15				sun		center	alt	3	deg								[unsupported: untimed Sun altitude off the meridian]; P. M. series
+bookX_sun_1585_pp349-362.md	504	1585-06-15				sun		center	decl	38	min								[unsupported: untimed off-meridian Sun declination (only its altitude is printed); the model would place an untimed Sun declination at noon]; P. M. series; degrees carried from the column above; full 23 38
+bookX_sun_1585_pp349-362.md	505	1585-06-15				sun		center	alt	2⅚	deg								[unsupported: untimed Sun altitude off the meridian]; P. M. series
+bookX_sun_1585_pp349-362.md	505	1585-06-15				sun		center	decl	39	min								[unsupported: untimed off-meridian Sun declination (only its altitude is printed); the model would place an untimed Sun declination at noon]; P. M. series; degrees carried from the column above; full 23 39
+bookX_sun_1585_pp349-362.md	506	1585-06-15				sun		center	alt	2¾	deg								[unsupported: untimed Sun altitude off the meridian]; P. M. series
+bookX_sun_1585_pp349-362.md	506	1585-06-15				sun		center	decl	39⅓	min								[unsupported: untimed off-meridian Sun declination (only its altitude is printed); the model would place an untimed Sun declination at noon]; P. M. series; degrees carried from the column above; full 23 39⅓
+bookX_sun_1585_pp349-362.md	507	1585-06-15				sun		center	alt	2½	deg								[unsupported: untimed Sun altitude off the meridian]; P. M. series
+bookX_sun_1585_pp349-362.md	507	1585-06-15				sun		center	decl	39⅔	min								[unsupported: untimed off-meridian Sun declination (only its altitude is printed); the model would place an untimed Sun declination at noon]; P. M. series; degrees carried from the column above; full 23 39⅔
+bookX_sun_1585_pp349-362.md	508	1585-06-15				sun		center	alt	2⅙	deg								[unsupported: untimed Sun altitude off the meridian]; P. M. series
+bookX_sun_1585_pp349-362.md	508	1585-06-15				sun		center	decl	43	min								[unsupported: untimed off-meridian Sun declination (only its altitude is printed); the model would place an untimed Sun declination at noon]; P. M. series; degrees carried from the column above; full 23 43
+bookX_sun_1585_pp349-362.md	509	1585-06-15				sun		center	alt	2	deg								[unsupported: untimed Sun altitude off the meridian]; P. M. series
+bookX_sun_1585_pp349-362.md	509	1585-06-15				sun		center	decl	43¼	min								[unsupported: untimed off-meridian Sun declination (only its altitude is printed); the model would place an untimed Sun declination at noon]; P. M. series; degrees carried from the column above; full 23 43¼
+bookX_sun_1585_pp349-362.md	510	1585-06-15				sun		center	alt	1⅚	deg								[unsupported: untimed Sun altitude off the meridian]; P. M. series
+bookX_sun_1585_pp349-362.md	510	1585-06-15				sun		center	decl	45	min								[unsupported: untimed off-meridian Sun declination (only its altitude is printed); the model would place an untimed Sun declination at noon]; P. M. series; degrees carried from the column above; full 23 45
+bookX_sun_1585_pp349-362.md	511	1585-06-15				sun		center	alt	1½	deg								[unsupported: untimed Sun altitude off the meridian]; P. M. series
+bookX_sun_1585_pp349-362.md	511	1585-06-15				sun		center	decl	46½	min								[unsupported: untimed off-meridian Sun declination (only its altitude is printed); the model would place an untimed Sun declination at noon]; P. M. series; degrees carried from the column above; full 23 46½
+bookX_sun_1585_pp349-362.md	512	1585-06-15				sun		center	alt	1⅓	deg								[unsupported: untimed Sun altitude off the meridian]; P. M. series
+bookX_sun_1585_pp349-362.md	512	1585-06-15				sun		center	decl	47	min								[unsupported: untimed off-meridian Sun declination (only its altitude is printed); the model would place an untimed Sun declination at noon]; P. M. series; degrees carried from the column above; full 23 47
+bookX_sun_1585_pp349-362.md	513	1585-06-15				sun		center	alt	1	deg								[unsupported: untimed Sun altitude off the meridian]; P. M. series
+bookX_sun_1585_pp349-362.md	513	1585-06-15				sun		center	decl	49½	min								[unsupported: untimed off-meridian Sun declination (only its altitude is printed); the model would place an untimed Sun declination at noon]; P. M. series; degrees carried from the column above; full 23 49½
+bookX_sun_1585_pp349-362.md	514	1585-06-15				sun		center	alt	0⅚	deg								[unsupported: untimed Sun altitude off the meridian]; P. M. series
+bookX_sun_1585_pp349-362.md	514	1585-06-15				sun		center	decl	50	min								[unsupported: untimed off-meridian Sun declination (only its altitude is printed); the model would place an untimed Sun declination at noon]; P. M. series; degrees carried from the column above; full 23 50
+bookX_sun_1585_pp349-362.md	526	1585-06-16				sun		center	alt	8½	deg								[unsupported: untimed Sun altitude off the meridian]; P. M. series
+bookX_sun_1585_pp349-362.md	526	1585-06-16				sun		center	decl	23 30⅔	deg								[unsupported: untimed off-meridian Sun declination (only its altitude is printed); the model would place an untimed Sun declination at noon]; P. M. series
+bookX_sun_1585_pp349-362.md	527	1585-06-16				sun		center	alt	8⅓	deg								[unsupported: untimed Sun altitude off the meridian]; P. M. series
+bookX_sun_1585_pp349-362.md	527	1585-06-16				sun		center	decl	31	min								[unsupported: untimed off-meridian Sun declination (only its altitude is printed); the model would place an untimed Sun declination at noon]; P. M. series; degrees carried from the column above; full 23 31
+bookX_sun_1585_pp349-362.md	528	1585-06-16				sun		center	alt	8⅙	deg								[unsupported: untimed Sun altitude off the meridian]; P. M. series
+bookX_sun_1585_pp349-362.md	528	1585-06-16				sun		center	decl	31⅓	min								[unsupported: untimed off-meridian Sun declination (only its altitude is printed); the model would place an untimed Sun declination at noon]; P. M. series; degrees carried from the column above; full 23 31⅓
+bookX_sun_1585_pp349-362.md	529	1585-06-16				sun		center	alt	7⅚	deg								[unsupported: untimed Sun altitude off the meridian]; P. M. series
+bookX_sun_1585_pp349-362.md	529	1585-06-16				sun		center	decl	31⅓	min								[unsupported: untimed off-meridian Sun declination (only its altitude is printed); the model would place an untimed Sun declination at noon]; P. M. series; degrees carried from the column above; full 23 31⅓
+bookX_sun_1585_pp349-362.md	530	1585-06-16				sun		center	alt	7½	deg								[unsupported: untimed Sun altitude off the meridian]; P. M. series
+bookX_sun_1585_pp349-362.md	530	1585-06-16				sun		center	decl	31¾	min								[unsupported: untimed off-meridian Sun declination (only its altitude is printed); the model would place an untimed Sun declination at noon]; P. M. series; degrees carried from the column above; full 23 31¾
+bookX_sun_1585_pp349-362.md	531	1585-06-16				sun		center	alt	7⅙	deg								[unsupported: untimed Sun altitude off the meridian]; P. M. series
+bookX_sun_1585_pp349-362.md	531	1585-06-16				sun		center	decl	32⅙	min								[unsupported: untimed off-meridian Sun declination (only its altitude is printed); the model would place an untimed Sun declination at noon]; P. M. series; degrees carried from the column above; full 23 32⅙
+bookX_sun_1585_pp349-362.md	532	1585-06-16				sun		center	alt	6⅚	deg								[unsupported: untimed Sun altitude off the meridian]; P. M. series
+bookX_sun_1585_pp349-362.md	532	1585-06-16				sun		center	decl	33	min								[unsupported: untimed off-meridian Sun declination (only its altitude is printed); the model would place an untimed Sun declination at noon]; P. M. series; degrees carried from the column above; full 23 33
+bookX_sun_1585_pp349-362.md	538	1585-06-18				sun		center	alt	43	deg								[unsupported: untimed Sun altitude off the meridian]; A. M. series
+bookX_sun_1585_pp349-362.md	538	1585-06-18				sun		center	decl	23 20½	deg								[unsupported: untimed off-meridian Sun declination (only its altitude is printed); the model would place an untimed Sun declination at noon]; A. M. series
+bookX_sun_1585_pp349-362.md	539	1585-06-18				sun		center	alt	44	deg						altero		[unsupported: untimed Sun altitude off the meridian]; A. M. series
+bookX_sun_1585_pp349-362.md	539	1585-06-18				sun		center	decl	20¾	min						altero		[unsupported: untimed off-meridian Sun declination (only its altitude is printed); the model would place an untimed Sun declination at noon]; A. M. series; degrees carried from the column above; full 23 20¾
+bookX_sun_1585_pp349-362.md	540	1585-06-18				sun		center	alt	44½	deg						altero		[unsupported: untimed Sun altitude off the meridian]; A. M. series
+bookX_sun_1585_pp349-362.md	540	1585-06-18				sun		center	decl	20⅔	min						altero		[unsupported: untimed off-meridian Sun declination (only its altitude is printed); the model would place an untimed Sun declination at noon]; A. M. series; degrees carried from the column above; full 23 20⅔
+bookX_sun_1585_pp349-362.md	541	1585-06-18				sun		center	alt	45	deg								[unsupported: untimed Sun altitude off the meridian]; A. M. series
+bookX_sun_1585_pp349-362.md	541	1585-06-18				sun		center	decl	20⅔	min								[unsupported: untimed off-meridian Sun declination (only its altitude is printed); the model would place an untimed Sun declination at noon]; A. M. series; degrees carried from the column above; full 23 20⅔
+bookX_sun_1585_pp349-362.md	542	1585-06-18				sun		center	alt	46	deg								[unsupported: untimed Sun altitude off the meridian]; A. M. series
+bookX_sun_1585_pp349-362.md	542	1585-06-18				sun		center	decl	20¾	min								[unsupported: untimed off-meridian Sun declination (only its altitude is printed); the model would place an untimed Sun declination at noon]; A. M. series; degrees carried from the column above; full 23 20¾
+bookX_sun_1585_pp349-362.md	543	1585-06-18				sun		center	decl	20⅓	min								[unsupported: untimed off-meridian Sun declination (only its altitude is printed); the model would place an untimed Sun declination at noon]; A. M. series; degrees carried from the column above; full 23 20⅓
+bookX_sun_1585_pp349-362.md	544	1585-06-18				sun		center	decl	20½	min								[unsupported: untimed off-meridian Sun declination (only its altitude is printed); the model would place an untimed Sun declination at noon]; A. M. series; degrees carried from the column above; full 23 20½
+bookX_sun_1585_pp349-362.md	545	1585-06-18				sun		center	decl	20½	min								[unsupported: untimed off-meridian Sun declination (only its altitude is printed); the model would place an untimed Sun declination at noon]; A. M. series; degrees carried from the column above; full 23 20½
+bookX_sun_1585_pp349-362.md	549	1585-06-18				sun		center	alt_merid	57 26 0	deg					Altitudo ☉ meridiana per Q. Tichon.			
+bookX_sun_1585_pp349-362.md	550	1585-06-18				sun		center	alt_merid	57 26 0	deg					per Q. Portat.			
+bookX_sun_1585_pp349-362.md	551	1585-06-18				sun		center	decl	23 20½	deg					Declinatio per Armillas subt.			
+bookX_sun_1585_pp349-362.md	552	1585-06-18				sun		center	decl	23 20⅚	deg					Declinatio per Armillas subt.	alterum		
+bookX_sun_1585_pp349-362.md	560	1585-06-18	14:32	2 32	clock	sun		center	alt	47½	deg								
+bookX_sun_1585_pp349-362.md	560	1585-06-18	14:32	2 32	clock	sun		center	decl	23 21	deg								
+bookX_sun_1585_pp349-362.md	561	1585-06-18	14:37	2 37	clock	sun		center	alt	46⅔	deg								
+bookX_sun_1585_pp349-362.md	561	1585-06-18	14:37	2 37	clock	sun		center	decl	21⅓	min								degrees carried from the column above; full 23 21⅓
+bookX_sun_1585_pp349-362.md	562	1585-06-18	14:40	2 40	clock	sun		center	alt	46⅓	deg								
+bookX_sun_1585_pp349-362.md	562	1585-06-18	14:40	2 40	clock	sun		center	decl	21	min								degrees carried from the column above; full 23 21
+bookX_sun_1585_pp349-362.md	563	1585-06-18	15:32	3 32	clock	sun		center	alt	39½	deg								
+bookX_sun_1585_pp349-362.md	563	1585-06-18	15:32	3 32	clock	sun		center	decl	21⅔	min								degrees carried from the column above; full 23 21⅔
+bookX_sun_1585_pp349-362.md	564	1585-06-18	15:36	3 36	clock	sun		center	alt	38⅚	deg								
+bookX_sun_1585_pp349-362.md	564	1585-06-18	15:36	3 36	clock	sun		center	decl	21½	min								degrees carried from the column above; full 23 21½
+bookX_sun_1585_pp349-362.md	565	1585-06-18	15:40	3 40	clock	sun		center	alt	38¼	deg								
+bookX_sun_1585_pp349-362.md	565	1585-06-18	15:40	3 40	clock	sun		center	decl	21⅔	min								degrees carried from the column above; full 23 21⅔
+bookX_sun_1585_pp349-362.md	566	1585-06-18	16:15	4 15	clock	sun		center	alt	32½	deg								
+bookX_sun_1585_pp349-362.md	566	1585-06-18	16:15	4 15	clock	sun		center	decl	21¾	min								degrees carried from the column above; full 23 21¾
+bookX_sun_1585_pp349-362.md	567	1585-06-18	16:20	4 20	clock	sun		center	alt	31⅔	deg								
+bookX_sun_1585_pp349-362.md	567	1585-06-18	16:20	4 20	clock	sun		center	decl	21¾	min								degrees carried from the column above; full 23 21¾
+bookX_sun_1585_pp349-362.md	568	1585-06-18	16:30	4 30	clock	sun		center	alt	31	deg								
+bookX_sun_1585_pp349-362.md	568	1585-06-18	16:30	4 30	clock	sun		center	decl	22	min								degrees carried from the column above; full 23 22
+bookX_sun_1585_pp349-362.md	574	1585-06-21	12:45	0 45	clock	sun		center	decl	23 10½	deg					Arm. max.			
+bookX_sun_1585_pp349-362.md	575	1585-06-21	12:45		approx	sun		center	decl	10⅓	min					Arm. max.			degrees carried from the column above; time not printed on this row: the row above; full 23 10⅓
+bookX_sun_1585_pp349-362.md	576	1585-06-21	12:45		approx	sun		center	decl	10½	min					Arm. max.			degrees carried from the column above; time not printed on this row: the row above; full 23 10½
+bookX_sun_1585_pp349-362.md	577	1585-06-21	15:10	3 10	clock	sun		center	alt	42⅔	deg							Inter nubes	
+bookX_sun_1585_pp349-362.md	577	1585-06-21	15:10	3 10	clock	sun		center	decl	11½	min					Arm. max.		Inter nubes	degrees carried from the column above; full 23 11½
+bookX_sun_1585_pp349-362.md	578	1585-06-21	15:15	15	clock	sun		center	alt	42.0	deg							Inter nubes	
+bookX_sun_1585_pp349-362.md	578	1585-06-21	15:15	15	clock	sun		center	decl	11⅓	min					Arm. max.		Inter nubes	degrees carried from the column above; full 23 11⅓
+bookX_sun_1585_pp349-362.md	579	1585-06-21	15:20	20	clock	sun		center	alt	41⅓	deg							Inter nubes	
+bookX_sun_1585_pp349-362.md	579	1585-06-21	15:20	20	clock	sun		center	decl	11½	min					Arm. max.		Inter nubes	degrees carried from the column above; full 23 11½
+bookX_sun_1585_pp349-362.md	580	1585-06-21	15:30	30	clock	sun		center	alt	40.0	deg							Inter nubes	
+bookX_sun_1585_pp349-362.md	580	1585-06-21	15:30	30	clock	sun		center	decl	11½	min					Arm. max.		Inter nubes	degrees carried from the column above; full 23 11½
+bookX_sun_1585_pp349-362.md	581	1585-06-21	16:35	4 35	clock	sun		center	alt	31	deg							Inter nubes	
+bookX_sun_1585_pp349-362.md	581	1585-06-21	16:35	4 35	clock	sun		center	decl	12	min					Arm. max.		Inter nubes	degrees carried from the column above; full 23 12
+bookX_sun_1585_pp349-362.md	582	1585-06-21	17:05	5 5	clock	sun		center	alt	26⅓	deg							Inter nubes	
+bookX_sun_1585_pp349-362.md	582	1585-06-21	17:05	5 5	clock	sun		center	decl	12⅙	min					Arm. max.		Inter nubes	degrees carried from the column above; full 23 12⅙
+bookX_sun_1585_pp349-362.md	583	1585-06-21	18:40	6 40	clock	sun		center	alt	13½	deg							Erat bene serenum	
+bookX_sun_1585_pp349-362.md	583	1585-06-21	18:40	6 40	clock	sun		center	decl	13¾	min					Arm. max.		Erat bene serenum	degrees carried from the column above; full 23 13¾
+bookX_sun_1585_pp349-362.md	584	1585-06-21	18:45	45	clock	sun		center	alt	12 50	deg							Erat bene serenum	
+bookX_sun_1585_pp349-362.md	584	1585-06-21	18:45	45	clock	sun		center	decl	14	min					Arm. max.		Erat bene serenum	degrees carried from the column above; full 23 14
+bookX_sun_1585_pp349-362.md	585	1585-06-21	18:48	48	clock	sun		center	alt	12 20	deg							Erat bene serenum	
+bookX_sun_1585_pp349-362.md	585	1585-06-21	18:48	48	clock	sun		center	decl	13⅚	min					Arm. max.		Erat bene serenum	degrees carried from the column above; full 23 13⅚
+bookX_sun_1585_pp349-362.md	586	1585-06-21	19:00	7 0	clock	sun		center	alt	10 40	deg							Erat bene serenum	
+bookX_sun_1585_pp349-362.md	586	1585-06-21	19:00	7 0	clock	sun		center	decl	14⅔	min					Arm. max.		Erat bene serenum	degrees carried from the column above; full 23 14⅔
+bookX_sun_1585_pp349-362.md	587	1585-06-21	19:00		approx	sun		center	decl	14¾	min					Arm. max.	alterum	Erat bene serenum	degrees carried from the column above; time not printed on this row: the row above; printed marker '¹' (see the footnote); full 23 14¾; footnote ¹: 'Id est, per alterum pinnacidium' (l.595)
+bookX_sun_1585_pp349-362.md	588	1585-06-21	19:05	5	clock	sun		center	alt	10 0	deg							Erat bene serenum	
+bookX_sun_1585_pp349-362.md	588	1585-06-21	19:05	5	clock	sun		center	decl	15	min					Arm. max.		Erat bene serenum	degrees carried from the column above; full 23 15
+bookX_sun_1585_pp349-362.md	589	1585-06-21	19:10	10	clock	sun		center	alt	9½	deg							Erat bene serenum	
+bookX_sun_1585_pp349-362.md	589	1585-06-21	19:10	10	clock	sun		center	decl	15¼	min					Arm. max.		Erat bene serenum	degrees carried from the column above; full 23 15¼
+bookX_sun_1585_pp349-362.md	590	1585-06-21	19:15	15	clock	sun		center	alt	8 50	deg							Erat bene serenum	
+bookX_sun_1585_pp349-362.md	590	1585-06-21	19:15	15	clock	sun		center	decl	15⅔	min					Arm. max.		Erat bene serenum	degrees carried from the column above; full 23 15⅔
+bookX_sun_1585_pp349-362.md	591	1585-06-21	19:15		approx	sun		center	decl	16	min					Arm. max.	alterum	Erat bene serenum	degrees carried from the column above; time not printed on this row: the row above; printed marker '¹' (see the footnote); full 23 16; footnote ¹: 'Id est, per alterum pinnacidium' (l.595)
+bookX_sun_1585_pp349-362.md	592	1585-06-21	19:20	20	clock	sun		center	alt	8 0	deg							Erat bene serenum	
+bookX_sun_1585_pp349-362.md	592	1585-06-21	19:20	20	clock	sun		center	decl	16½	min					Arm. max.		Erat bene serenum	degrees carried from the column above; full 23 16½
+bookX_sun_1585_pp349-362.md	593	1585-06-21	19:33	33	clock	sun		center	alt	6 40	deg							non erat satis serenum.	
+bookX_sun_1585_pp349-362.md	593	1585-06-21	19:33	33	clock	sun		center	decl	18	min					Arm. max.		non erat satis serenum.	degrees carried from the column above; full 23 18
+bookX_sun_1585_pp349-362.md	603	1585-06-22	07:00	7 0	clock	sun		center	alt	28	deg								
+bookX_sun_1585_pp349-362.md	603	1585-06-22	07:00	7 0	clock	sun		center	decl	23 7⅓	deg								
+bookX_sun_1585_pp349-362.md	604	1585-06-22	07:05	5	clock	sun		center	alt	28	deg								
+bookX_sun_1585_pp349-362.md	604	1585-06-22	07:05	5	clock	sun		center	decl	7½	min								degrees carried from the column above; full 23 7½
+bookX_sun_1585_pp349-362.md	605	1585-06-22	07:15	15	clock	sun		center	alt	29	deg								
+bookX_sun_1585_pp349-362.md	605	1585-06-22	07:15	15	clock	sun		center	decl	7	min								degrees carried from the column above; full 23 7
+bookX_sun_1585_pp349-362.md	606	1585-06-22	07:20	20	clock	sun		center	alt	29½	deg								
+bookX_sun_1585_pp349-362.md	606	1585-06-22	07:20	20	clock	sun		center	decl	7	min								degrees carried from the column above; full 23 7
+bookX_sun_1585_pp349-362.md	607	1585-06-22	07:26	26	clock	sun		center	alt	30	deg								
+bookX_sun_1585_pp349-362.md	607	1585-06-22	07:26	26	clock	sun		center	decl	7	min								degrees carried from the column above; full 23 7
+bookX_sun_1585_pp349-362.md	608	1585-06-22	07:32	32	clock	sun		center	alt	33	deg								
+bookX_sun_1585_pp349-362.md	608	1585-06-22	07:32	32	clock	sun		center	decl	7	min								degrees carried from the column above; full 23 7
+bookX_sun_1585_pp349-362.md	609	1585-06-22	07:40	40	clock	sun		center	alt	34	deg								
+bookX_sun_1585_pp349-362.md	609	1585-06-22	07:40	40	clock	sun		center	decl	6¾	min								degrees carried from the column above; full 23 6¾
+bookX_sun_1585_pp349-362.md	610	1585-06-22	08:15	8 15	clock	sun		center	alt	39⅓	deg								
+bookX_sun_1585_pp349-362.md	610	1585-06-22	08:15	8 15	clock	sun		center	decl	6½	min								degrees carried from the column above; full 23 6½
+bookX_sun_1585_pp349-362.md	611	1585-06-22	08:20	20	clock	sun		center	alt	40	deg								
+bookX_sun_1585_pp349-362.md	611	1585-06-22	08:20	20	clock	sun		center	decl	6⅓	min								degrees carried from the column above; full 23 6⅓
+bookX_sun_1585_pp349-362.md	612	1585-06-22	08:30	30	clock	sun		center	alt	41½	deg								
+bookX_sun_1585_pp349-362.md	612	1585-06-22	08:30	30	clock	sun		center	decl	6½	min								degrees carried from the column above; full 23 6½
+bookX_sun_1585_pp349-362.md	613	1585-06-22	08:45	45	clock	sun		center	alt	43	deg								
+bookX_sun_1585_pp349-362.md	613	1585-06-22	08:45	45	clock	sun		center	decl	6½	min								degrees carried from the column above; full 23 6½
+bookX_sun_1585_pp349-362.md	614	1585-06-22	08:50	50	clock	sun		center	alt	44⅚	deg								
+bookX_sun_1585_pp349-362.md	614	1585-06-22	08:50	50	clock	sun		center	decl	6½	min								degrees carried from the column above; full 23 6½
+bookX_sun_1585_pp349-362.md	615	1585-06-22	09:11	9 11	clock	sun		center	alt	47½	deg								
+bookX_sun_1585_pp349-362.md	615	1585-06-22	09:11	9 11	clock	sun		center	decl	6½	min								degrees carried from the column above; full 23 6½
+bookX_sun_1585_pp349-362.md	623	1585-06-22	09:30	9 30	clock	sun		center	alt	50	deg								
+bookX_sun_1585_pp349-362.md	623	1585-06-22	09:30	9 30	clock	sun		center	decl	23 6½	deg								
+bookX_sun_1585_pp349-362.md	624	1585-06-22	10:46	10 46	clock	sun		center	alt	56	deg								
+bookX_sun_1585_pp349-362.md	624	1585-06-22	10:46	10 46	clock	sun		center	decl	6¼	min								degrees carried from the column above; full 23 6¼
+bookX_sun_1585_pp349-362.md	625	1585-06-22	10:50	10 50	clock	sun		center	alt	56¼	deg								
+bookX_sun_1585_pp349-362.md	625	1585-06-22	10:50	10 50	clock	sun		center	decl	6¼	min								degrees carried from the column above; full 23 6¼
+bookX_sun_1585_pp349-362.md	626	1585-06-22	11:15	11 15	clock	sun		center	alt	57	deg								
+bookX_sun_1585_pp349-362.md	626	1585-06-22	11:15	11 15	clock	sun		center	decl	6⅙	min								degrees carried from the column above; full 23 6⅙
+bookX_sun_1585_pp349-362.md	632	1585-06-22	13:50	1 50	clock	sun		center	alt	50⅓	deg								
+bookX_sun_1585_pp349-362.md	632	1585-06-22	13:50	1 50	clock	sun		center	decl	23 6⅓	deg								
+bookX_sun_1585_pp349-362.md	633	1585-06-22	13:53	1 53	clock	sun		center	alt	50	deg								
+bookX_sun_1585_pp349-362.md	633	1585-06-22	13:53	1 53	clock	sun		center	decl	6½	min								degrees carried from the column above; full 23 6½
+bookX_sun_1585_pp349-362.md	634	1585-06-22	13:56	1 56	clock	sun		center	alt	49½	deg								
+bookX_sun_1585_pp349-362.md	634	1585-06-22	13:56	1 56	clock	sun		center	decl	6⅓	min								degrees carried from the column above; full 23 6⅓
+bookX_sun_1585_pp349-362.md	638	1585-06-26				sun		center	alt_merid	56 51	deg					Q. Tichon.			
+bookX_sun_1585_pp349-362.md	644	1585-06-29	15:22	3 22	clock	sun		center	alt	41	deg								daypart P. M. by source-internal geometric inference, not a printed P. M. label: within this one table (no clock reset stated, rows printed in time order) the solar altitudes fall 41 → 9 as the times advance 3 22 → 7 13
+bookX_sun_1585_pp349-362.md	644	1585-06-29	15:22	3 22	clock	sun		center	decl	22 26	deg								daypart P. M. by source-internal geometric inference, not a printed P. M. label: within this one table (no clock reset stated, rows printed in time order) the solar altitudes fall 41 → 9 as the times advance 3 22 → 7 13
+bookX_sun_1585_pp349-362.md	645	1585-06-29	15:40	3 40	clock	sun		center	alt	38½	deg								daypart P. M. by source-internal geometric inference, not a printed P. M. label: within this one table (no clock reset stated, rows printed in time order) the solar altitudes fall 41 → 9 as the times advance 3 22 → 7 13
+bookX_sun_1585_pp349-362.md	645	1585-06-29	15:40	3 40	clock	sun		center	decl	26	min								daypart P. M. by source-internal geometric inference, not a printed P. M. label: within this one table (no clock reset stated, rows printed in time order) the solar altitudes fall 41 → 9 as the times advance 3 22 → 7 13; degrees carried from the column above; full 22 26
+bookX_sun_1585_pp349-362.md	646	1585-06-29	16:25	4 25	clock	sun		center	alt	32	deg								daypart P. M. by source-internal geometric inference, not a printed P. M. label: within this one table (no clock reset stated, rows printed in time order) the solar altitudes fall 41 → 9 as the times advance 3 22 → 7 13
+bookX_sun_1585_pp349-362.md	646	1585-06-29	16:25	4 25	clock	sun		center	decl	25⅓	min								daypart P. M. by source-internal geometric inference, not a printed P. M. label: within this one table (no clock reset stated, rows printed in time order) the solar altitudes fall 41 → 9 as the times advance 3 22 → 7 13; degrees carried from the column above; full 22 25⅓
+bookX_sun_1585_pp349-362.md	647	1585-06-29	16:35	4 35	clock	sun		center	alt	31⅙	deg								daypart P. M. by source-internal geometric inference, not a printed P. M. label: within this one table (no clock reset stated, rows printed in time order) the solar altitudes fall 41 → 9 as the times advance 3 22 → 7 13
+bookX_sun_1585_pp349-362.md	647	1585-06-29	16:35	4 35	clock	sun		center	decl	25½	min								daypart P. M. by source-internal geometric inference, not a printed P. M. label: within this one table (no clock reset stated, rows printed in time order) the solar altitudes fall 41 → 9 as the times advance 3 22 → 7 13; degrees carried from the column above; full 22 25½
+bookX_sun_1585_pp349-362.md	648	1585-06-29	19:10	7 10	clock	sun		center	alt	10⅙	deg								daypart P. M. by source-internal geometric inference, not a printed P. M. label: within this one table (no clock reset stated, rows printed in time order) the solar altitudes fall 41 → 9 as the times advance 3 22 → 7 13
+bookX_sun_1585_pp349-362.md	648	1585-06-29	19:10	7 10	clock	sun		center	decl	28	min								daypart P. M. by source-internal geometric inference, not a printed P. M. label: within this one table (no clock reset stated, rows printed in time order) the solar altitudes fall 41 → 9 as the times advance 3 22 → 7 13; degrees carried from the column above; full 22 28
+bookX_sun_1585_pp349-362.md	649	1585-06-29	19:13	7 13	clock	sun		center	alt	9	deg								daypart P. M. by source-internal geometric inference, not a printed P. M. label: within this one table (no clock reset stated, rows printed in time order) the solar altitudes fall 41 → 9 as the times advance 3 22 → 7 13
+bookX_sun_1585_pp349-362.md	649	1585-06-29	19:13	7 13	clock	sun		center	decl	28⅛	min								daypart P. M. by source-internal geometric inference, not a printed P. M. label: within this one table (no clock reset stated, rows printed in time order) the solar altitudes fall 41 → 9 as the times advance 3 22 → 7 13; degrees carried from the column above; full 22 28⅛
+bookX_sun_1585_pp349-362.md	655	1585-06-30				sun		center	alt_merid	56 23½	deg					Alt. merid. per Portat.			
+bookX_sun_1585_pp349-362.md	656	1585-06-30				sun		center	alt_merid	56 23⅔	deg					per Tichon.			
+bookX_sun_1585_pp349-362.md	657	1585-06-30				sun		center	decl	22 18½	deg					Decl. per Armillas subt. max.			
+bookX_sun_1585_pp349-362.md	658	1585-06-30				sun		center	decl	22 17¾	deg					per Arm. australes			
+bookX_sun_1585_pp349-362.md	664	1585-06-30	13:10	1 10	clock	sun		center	alt	54⅛	deg								
+bookX_sun_1585_pp349-362.md	664	1585-06-30	13:10	1 10	clock	sun		center	decl	22 18	deg								
+bookX_sun_1585_pp349-362.md	665	1585-06-30	14:00	2 0	clock	sun		center	alt	50½	deg								printed '22 18 vel potius 17′50″': the printed 22 18 kept, the in-text alternative 22 17 50 is source provenance only
+bookX_sun_1585_pp349-362.md	665	1585-06-30	14:00	2 0	clock	sun		center	decl	22 18	deg							vel potius 17′50″	printed '22 18 vel potius 17′50″': the printed 22 18 kept, the in-text alternative 22 17 50 is source provenance only
+bookX_sun_1585_pp349-362.md	666	1585-06-30	16:15	4¼	clock	sun		center	alt	34	deg								'4¼' read as an hour with its fraction; layout: '4¼' is printed in the H. column, aligned under the hour figures '1' and '2' of the rows above, with the M. column blank (scan X 354, PDF 396, 400 dpi)
+bookX_sun_1585_pp349-362.md	666	1585-06-30	16:15	4¼	clock	sun		center	decl	22 17½	deg								'4¼' read as an hour with its fraction; layout: '4¼' is printed in the H. column, aligned under the hour figures '1' and '2' of the rows above, with the M. column blank (scan X 354, PDF 396, 400 dpi)
+bookX_sun_1585_pp349-362.md	670	1585-07-01	10:10	10ᴴ10ᴹ A. M.	clock	sun		center	alt	50°	deg								
+bookX_sun_1585_pp349-362.md	670	1585-07-01	10:10	10ᴴ10ᴹ A. M.	clock	sun		center	decl	22 11	deg					Armillas subt.			
+bookX_sun_1585_pp349-362.md	674	1585-07-01				sun		center	alt_merid	56 16	deg					Alt. merid. per Tichon.			
+bookX_sun_1585_pp349-362.md	675	1585-07-01				sun		center	alt_merid	56 16½	deg					per Portat.			
+bookX_sun_1585_pp349-362.md	683	1585-07-03	13:40	1 40	clock	sun		center	alt	52	deg								
+bookX_sun_1585_pp349-362.md	683	1585-07-03	13:40	1 40	clock	sun		center	decl	21 54	deg								
+bookX_sun_1585_pp349-362.md	684	1585-07-03	14:05	2 5	clock	sun		center	alt	50	deg								
+bookX_sun_1585_pp349-362.md	684	1585-07-03	14:05	2 5	clock	sun		center	decl	54	min								degrees carried from the column above; full 21 54
+bookX_sun_1585_pp349-362.md	685	1585-07-03	15:35	3 35	clock	sun		center	alt	40	deg								
+bookX_sun_1585_pp349-362.md	685	1585-07-03	15:35	3 35	clock	sun		center	decl	53⅔	min								degrees carried from the column above; full 21 53⅔
+bookX_sun_1585_pp349-362.md	686	1585-07-03	16:05	4 5	clock	sun		center	alt	37	deg								
+bookX_sun_1585_pp349-362.md	686	1585-07-03	16:05	4 5	clock	sun		center	decl	53½	min								degrees carried from the column above; full 21 53½
+bookX_sun_1585_pp349-362.md	692	1585-07-04	08:25	8 25	clock	sun		center	alt	38	deg								
+bookX_sun_1585_pp349-362.md	692	1585-07-04	08:25	8 25	clock	sun		center	decl	21 48	deg								
+bookX_sun_1585_pp349-362.md	693	1585-07-04	08:25		approx	sun		center	decl	21 47⅔	deg								time not printed on this row: the row above
+bookX_sun_1585_pp349-362.md	694	1585-07-04	08:35	8 35	clock	sun		center	alt	38⅔	deg								
+bookX_sun_1585_pp349-362.md	694	1585-07-04	08:35	8 35	clock	sun		center	decl	21 48	deg								
+bookX_sun_1585_pp349-362.md	695	1585-07-04	08:35		approx	sun		center	decl	21 47⅔	deg								time not printed on this row: the row above
+bookX_sun_1585_pp349-362.md	696	1585-07-04	08:55	8 55	clock	sun		center	alt	42⅓	deg								
+bookX_sun_1585_pp349-362.md	696	1585-07-04	08:55	8 55	clock	sun		center	decl	21 47¾	deg								
+bookX_sun_1585_pp349-362.md	697	1585-07-04	09:15	9 15	clock	sun		center	alt	45	deg								
+bookX_sun_1585_pp349-362.md	697	1585-07-04	09:15	9 15	clock	sun		center	decl	21 47½	deg								
+bookX_sun_1585_pp349-362.md	698	1585-07-04	13:35	1 35 p. m.	clock	sun		center	alt	52⅓	deg								
+bookX_sun_1585_pp349-362.md	698	1585-07-04	13:35	1 35 p. m.	clock	sun		center	decl	21 45½	deg								
+bookX_sun_1585_pp349-362.md	704	1585-07-05	07:00	7 0	clock	sun		center	alt	28	deg								
+bookX_sun_1585_pp349-362.md	704	1585-07-05	07:00	7 0	clock	sun		center	decl	21 40	deg								
+bookX_sun_1585_pp349-362.md	705	1585-07-05	10:45	10 45	clock	sun		center	alt	53½	deg								
+bookX_sun_1585_pp349-362.md	705	1585-07-05	10:45	10 45	clock	sun		center	decl	37½	min								degrees carried from the column above; full 21 37½
+bookX_sun_1585_pp349-362.md	706	1585-07-05	11:00	11 0	clock	sun		center	alt	54⅓	deg								
+bookX_sun_1585_pp349-362.md	706	1585-07-05	11:00	11 0	clock	sun		center	decl	37	min								degrees carried from the column above; full 21 37
+bookX_sun_1585_pp349-362.md	712	1585-07-06	09:45	9 45 a. m.	clock	sun		center	alt	48	deg								
+bookX_sun_1585_pp349-362.md	712	1585-07-06	09:45	9 45 a. m.	clock	sun		center	decl	21 28⅚	deg								
+bookX_sun_1585_pp349-362.md	713	1585-07-06	10:30	10 30	clock	sun		center	alt	53¾	deg								
+bookX_sun_1585_pp349-362.md	713	1585-07-06	10:30	10 30	clock	sun		center	decl	21 28	deg								
+bookX_sun_1585_pp349-362.md	719	1585-07-06				sun		center	alt_merid	55 32½	deg					Alt. merid. per Tich.			
+bookX_sun_1585_pp349-362.md	720	1585-07-06				sun		center	alt_merid	55 31⅙	deg					per Portat. (non bona)			
+bookX_sun_1585_pp349-362.md	721	1585-07-06				sun		center	decl	21 27 0	deg					Decl. per Armillas subter. max.			
+bookX_sun_1585_pp349-362.md	727	1585-07-08	06:35	6 35	clock	sun		center	alt	23½	deg								
+bookX_sun_1585_pp349-362.md	727	1585-07-08	06:35	6 35	clock	sun		center	decl	21 11½	deg						vno		
+bookX_sun_1585_pp349-362.md	727	1585-07-08	06:35	6 35	clock	sun		center	decl	21 10	deg						altero		
+bookX_sun_1585_pp349-362.md	728	1585-07-08	06:37	37	clock	sun		center	alt	23¾	deg								
+bookX_sun_1585_pp349-362.md	728	1585-07-08	06:37	37	clock	sun		center	decl	11⅓	min						vno		degrees carried from the column above; full 21 11⅓
+bookX_sun_1585_pp349-362.md	728	1585-07-08	06:37	37	clock	sun		center	decl	10	min						altero		degrees carried from the column above; full 21 10
+bookX_sun_1585_pp349-362.md	729	1585-07-08	06:40	40	clock	sun		center	alt	24⅙	deg								
+bookX_sun_1585_pp349-362.md	729	1585-07-08	06:40	40	clock	sun		center	decl	11⅓	min						vno		degrees carried from the column above; full 21 11⅓
+bookX_sun_1585_pp349-362.md	729	1585-07-08	06:40	40	clock	sun		center	decl	10	min						altero		degrees carried from the column above; full 21 10
+bookX_sun_1585_pp349-362.md	730	1585-07-08	06:45	45	clock	sun		center	alt	25	deg								
+bookX_sun_1585_pp349-362.md	730	1585-07-08	06:45	45	clock	sun		center	decl	11⅙	min						vno		degrees carried from the column above; full 21 11⅙
+bookX_sun_1585_pp349-362.md	730	1585-07-08	06:45	45	clock	sun		center	decl	9⅚	min						altero		degrees carried from the column above; full 21 9⅚
+bookX_sun_1585_pp349-362.md	731	1585-07-08	08:00	8 0	clock	sun		center	alt	35	deg								
+bookX_sun_1585_pp349-362.md	731	1585-07-08	08:00	8 0	clock	sun		center	decl	9¾	min						vno		degrees carried from the column above; full 21 9¾
+bookX_sun_1585_pp349-362.md	731	1585-07-08	08:00	8 0	clock	sun		center	decl	8½	min						altero		degrees carried from the column above; full 21 8½
+bookX_sun_1585_pp349-362.md	732	1585-07-08	08:05	5	clock	sun		center	alt	35⅔	deg								
+bookX_sun_1585_pp349-362.md	732	1585-07-08	08:05	5	clock	sun		center	decl	9¾	min						vno		degrees carried from the column above; full 21 9¾
+bookX_sun_1585_pp349-362.md	732	1585-07-08	08:05	5	clock	sun		center	decl	8¾	min						altero		degrees carried from the column above; full 21 8¾
+bookX_sun_1585_pp349-362.md	733	1585-07-08	08:08	8	clock	sun		center	alt	36	deg								
+bookX_sun_1585_pp349-362.md	733	1585-07-08	08:08	8	clock	sun		center	decl	9⅔	min						vno		degrees carried from the column above; full 21 9⅔
+bookX_sun_1585_pp349-362.md	733	1585-07-08	08:08	8	clock	sun		center	decl	8½	min						altero		degrees carried from the column above; full 21 8½
+bookX_sun_1585_pp349-362.md	734	1585-07-08	10:30	10 30	clock	sun		center	alt	51	deg								; footnote *: 'Unico pinnacidio, nam propter trabem obseruare vtroque non licuit' (l.743)
+bookX_sun_1585_pp349-362.md	734	1585-07-08	10:30	10 30	clock	sun		center	decl	7¼	min						vno		degrees carried from the column above; printed marker '*' (see the footnote); full 21 7¼; footnote *: 'Unico pinnacidio, nam propter trabem obseruare vtroque non licuit' (l.743)
+bookX_sun_1585_pp349-362.md	735	1585-07-08	10:35	35	clock	sun		center	alt	51⅔	deg								; footnote *: 'Unico pinnacidio, nam propter trabem obseruare vtroque non licuit' (l.743)
+bookX_sun_1585_pp349-362.md	735	1585-07-08	10:35	35	clock	sun		center	decl	7¼	min						vno		degrees carried from the column above; printed marker '*' (see the footnote); full 21 7¼; footnote *: 'Unico pinnacidio, nam propter trabem obseruare vtroque non licuit' (l.743)
+bookX_sun_1585_pp349-362.md	736	1585-07-08	10:38	38	clock	sun		center	alt	52	deg								; footnote *: 'Unico pinnacidio, nam propter trabem obseruare vtroque non licuit' (l.743)
+bookX_sun_1585_pp349-362.md	736	1585-07-08	10:38	38	clock	sun		center	decl	7¼	min						vno		degrees carried from the column above; printed marker '*' (see the footnote); full 21 7¼; footnote *: 'Unico pinnacidio, nam propter trabem obseruare vtroque non licuit' (l.743)
+bookX_sun_1585_pp349-362.md	737	1585-07-08	10:43	43	clock	sun		center	alt	52½	deg								
+bookX_sun_1585_pp349-362.md	737	1585-07-08	10:43	43	clock	sun		center	decl	7⅙	min						vno		degrees carried from the column above; full 21 7⅙
+bookX_sun_1585_pp349-362.md	737	1585-07-08	10:43	43	clock	sun		center	decl	6½	min						altero		degrees carried from the column above; full 21 6½
+bookX_sun_1585_pp349-362.md	738	1585-07-08	10:45	45	clock	sun		center	alt	52⅔	deg								
+bookX_sun_1585_pp349-362.md	738	1585-07-08	10:45	45	clock	sun		center	decl	7	min						vno		degrees carried from the column above; full 21 7
+bookX_sun_1585_pp349-362.md	738	1585-07-08	10:45	45	clock	sun		center	decl	6½	min						altero		degrees carried from the column above; full 21 6½
+bookX_sun_1585_pp349-362.md	739	1585-07-08	10:47	47	clock	sun		center	alt	53	deg								
+bookX_sun_1585_pp349-362.md	739	1585-07-08	10:47	47	clock	sun		center	decl	7	min						vno		degrees carried from the column above; full 21 7
+bookX_sun_1585_pp349-362.md	739	1585-07-08	10:47	47	clock	sun		center	decl	6½	min						altero		degrees carried from the column above; full 21 6½
+bookX_sun_1585_pp349-362.md	740	1585-07-08	10:50	50	clock	sun		center	alt	53½	deg								
+bookX_sun_1585_pp349-362.md	740	1585-07-08	10:50	50	clock	sun		center	decl	7	min						vno		degrees carried from the column above; full 21 7
+bookX_sun_1585_pp349-362.md	740	1585-07-08	10:50	50	clock	sun		center	decl	6⅓	min						altero		degrees carried from the column above; full 21 6⅓
+bookX_sun_1585_pp349-362.md	741	1585-07-08	10:55	55	clock	sun		center	alt	53¾	deg								
+bookX_sun_1585_pp349-362.md	741	1585-07-08	10:55	55	clock	sun		center	decl	6⅚	min						vno		degrees carried from the column above; full 21 6⅚
+bookX_sun_1585_pp349-362.md	741	1585-07-08	10:55	55	clock	sun		center	decl	6¼	min						altero		degrees carried from the column above; full 21 6¼
+bookX_sun_1585_pp349-362.md	747	1585-07-08				sun		center	alt_merid	55 11½	deg					Alt. merid. per Tichon.			
+bookX_sun_1585_pp349-362.md	748	1585-07-08				sun		center	alt_merid	55 11½	deg					per Portat.			
+bookX_sun_1585_pp349-362.md	749	1585-07-08				sun		center	decl	21 6½	deg					Decl. per Armill. subt.			
+bookX_sun_1585_pp349-362.md	750	1585-07-08				sun		center	decl	21 6⅓	deg					Decl. per Armill. subt.	alterum		
+bookX_sun_1585_pp349-362.md	760	1585-07-11	15:55	3 55	clock	sun		center	decl	20 33	deg						vnum		
+bookX_sun_1585_pp349-362.md	760	1585-07-11	15:55	3 55	clock	sun		center	decl	20 32⅚	deg						alt. pinn.		
+bookX_sun_1585_pp349-362.md	761	1585-07-11	15:58	3 58	clock	sun		center	decl	33	min						vnum		degrees carried from the column above; full 20 33
+bookX_sun_1585_pp349-362.md	761	1585-07-11	15:58	3 58	clock	sun		center	decl	33	min						alt. pinn.		degrees carried from the column above; full 20 33
+bookX_sun_1585_pp349-362.md	762	1585-07-11	16:00	4 0	clock	sun		center	alt	34½	deg								
+bookX_sun_1585_pp349-362.md	762	1585-07-11	16:00	4 0	clock	sun		center	decl	33	min						vnum		degrees carried from the column above; full 20 33
+bookX_sun_1585_pp349-362.md	762	1585-07-11	16:00	4 0	clock	sun		center	decl	32¾	min						alt. pinn.		degrees carried from the column above; full 20 32¾
+bookX_sun_1585_pp349-362.md	763	1585-07-11	16:05	4 5	clock	sun		center	alt	34	deg								
+bookX_sun_1585_pp349-362.md	763	1585-07-11	16:05	4 5	clock	sun		center	decl	32⅚	min						vnum		degrees carried from the column above; full 20 32⅚
+bookX_sun_1585_pp349-362.md	763	1585-07-11	16:05	4 5	clock	sun		center	decl	32⅔	min						alt. pinn.		degrees carried from the column above; full 20 32⅔
+bookX_sun_1585_pp349-362.md	764	1585-07-11	17:20	5 20	clock	sun		center	alt	20⅔	deg								
+bookX_sun_1585_pp349-362.md	764	1585-07-11	17:20	5 20	clock	sun		center	decl	33	min						vnum		degrees carried from the column above; full 20 33
+bookX_sun_1585_pp349-362.md	764	1585-07-11	17:20	5 20	clock	sun		center	decl	32½	min						alt. pinn.		degrees carried from the column above; full 20 32½
+bookX_sun_1585_pp349-362.md	765	1585-07-11	17:25	5 25	clock	sun		center	alt	20	deg								
+bookX_sun_1585_pp349-362.md	765	1585-07-11	17:25	5 25	clock	sun		center	decl	33⅙	min						vnum		degrees carried from the column above; full 20 33⅙
+bookX_sun_1585_pp349-362.md	765	1585-07-11	17:25	5 25	clock	sun		center	decl	32⅔	min						alt. pinn.		degrees carried from the column above; full 20 32⅔
+bookX_sun_1585_pp349-362.md	766	1585-07-11	17:28	5 28	clock	sun		center	alt	19⅔	deg								
+bookX_sun_1585_pp349-362.md	766	1585-07-11	17:28	5 28	clock	sun		center	decl	33⅙	min						vnum		degrees carried from the column above; full 20 33⅙
+bookX_sun_1585_pp349-362.md	766	1585-07-11	17:28	5 28	clock	sun		center	decl	32⅔	min						alt. pinn.		degrees carried from the column above; full 20 32⅔
+bookX_sun_1585_pp349-362.md	767	1585-07-11	19:00	7 0	clock	sun		center	alt	10⅓	deg								
+bookX_sun_1585_pp349-362.md	767	1585-07-11	19:00	7 0	clock	sun		center	decl	35	min						vnum		degrees carried from the column above; full 20 35
+bookX_sun_1585_pp349-362.md	767	1585-07-11	19:00	7 0	clock	sun		center	decl	34½	min						alt. pinn.		degrees carried from the column above; full 20 34½
+bookX_sun_1585_pp349-362.md	768	1585-07-11	19:05	7 5	clock	sun		center	alt	10	deg								
+bookX_sun_1585_pp349-362.md	768	1585-07-11	19:05	7 5	clock	sun		center	decl	35⅙	min						vnum		degrees carried from the column above; full 20 35⅙
+bookX_sun_1585_pp349-362.md	768	1585-07-11	19:05	7 5	clock	sun		center	decl	34⅚	min						alt. pinn.		degrees carried from the column above; full 20 34⅚
+bookX_sun_1585_pp349-362.md	774	1585-07-13				sun		center	alt_merid	54 14⅔	deg					Alt. mer. per Q. Tichon.			
+bookX_sun_1585_pp349-362.md	775	1585-07-13				sun		center	alt_merid	54 14½	deg					per Q. Portat.			
+bookX_sun_1585_pp349-362.md	776	1585-07-13				sun		center	other	6136½						per Regulas nouas			[unsupported: Regulae (linear scale) reading, no unit printed; the model reads angles]
+bookX_sun_1585_pp349-362.md	784	1585-07-14				sun		center	alt_merid	54 2⅙	deg					Per Q. Tichon.			
+bookX_sun_1585_pp349-362.md	785	1585-07-14				sun		center	alt_merid	54 1⅔	deg					Per Portat.			
+bookX_sun_1585_pp349-362.md	786	1585-07-14				sun		center	other	6174						Per Reg. nou.			[unsupported: Regulae (linear scale) reading, no unit printed; the model reads angles]
+bookX_sun_1585_pp349-362.md	787	1585-07-14				sun		center	decl	19 57½	deg					Decl. per Arm. subt.			
+bookX_sun_1585_pp349-362.md	793	1585-07-15				sun		center	alt_merid	53 50	deg					Per Q. Tich. cum nouo pinnacidio			
+bookX_sun_1585_pp349-362.md	794	1585-07-15				sun		center	alt_merid	53 49½	deg					Per Q. Tich. cum nouo pinnacidio	veteri		
+bookX_sun_1585_pp349-362.md	795	1585-07-15				sun		center	alt_merid	53 49⅚	deg					Per Q. Portat.			
+bookX_sun_1585_pp349-362.md	796	1585-07-15				sun		center	other	6207						Per Reg. nou.			[unsupported: Regulae (linear scale) reading, no unit printed; the model reads angles]
+bookX_sun_1585_pp349-362.md	797	1585-07-15				sun		center	decl	19 44½	deg					Decl. per Arm. subter.			
+bookX_sun_1585_pp349-362.md	803	1585-07-18				sun		center	alt_merid	53 9⅓	deg					Per Q. Tich., nou. pinn.			
+bookX_sun_1585_pp349-362.md	804	1585-07-18				sun		center	alt_merid	53 8⅚	deg					Per Q. Tich., nou. pinn.	veteri		
+bookX_sun_1585_pp349-362.md	805	1585-07-18				sun		center	alt_merid	53 8⅔	deg					Per Q. Portat.			
+bookX_sun_1585_pp349-362.md	806	1585-07-18				sun		center	other	6320						Per Reg. nouas			[unsupported: Regulae (linear scale) reading, no unit printed; the model reads angles]
+bookX_sun_1585_pp349-362.md	807	1585-07-18				sun		center	decl	19 3½	deg					Decl. per Arm. max. subt.			
+bookX_sun_1585_pp349-362.md	813	1585-07-20				sun		center	alt_merid	52 40⅓	deg					Per Q. Tichon.			
+bookX_sun_1585_pp349-362.md	814	1585-07-20				sun		center	alt_merid	52 40⅓	deg					Per Q. Portat.			
+bookX_sun_1585_pp349-362.md	815	1585-07-20				sun		center	other	6397½						Per Reg. minores			[unsupported: Regulae (linear scale) reading, no unit printed; the model reads angles]
+bookX_sun_1585_pp349-362.md	821	1585-07-23				sun		center	alt_merid	51 55½	deg					Per Q. Tichon.			
+bookX_sun_1585_pp349-362.md	822	1585-07-23				sun		center	alt_merid	51 55⅓	deg					Per Q. Portat.			
+bookX_sun_1585_pp349-362.md	828	1585-07-24				sun		center	alt_merid	51 40⅓	deg					Per Q. Tichon.			
+bookX_sun_1585_pp349-362.md	829	1585-07-24				sun		center	alt_merid	51 40⅔	deg					Per Q. Portat.			
+bookX_sun_1585_pp349-362.md	830	1585-07-24				sun		center	decl	17 35	deg					Decl. per Arm. subt.			
+bookX_sun_1585_pp349-362.md	831	1585-07-24				sun		center	decl	17 36	deg					Decl. per Arm. subt.	altero		
+bookX_sun_1585_pp349-362.md	837	1585-07-25				sun		center	alt_merid	51 24⅔	deg					Per Q. Tichon.			
+bookX_sun_1585_pp349-362.md	838	1585-07-25				sun		center	alt_merid	51 24⅓	deg					Per Q. Portat.			
+bookX_sun_1585_pp349-362.md	839	1585-07-25				sun		center	other	6610						Per Regulas			[unsupported: Regulae (linear scale) reading, no unit printed; the model reads angles]
+bookX_sun_1585_pp349-362.md	840	1585-07-25				sun		center	decl	17 20	deg					Decl. per Arm. subt.			
+bookX_sun_1585_pp349-362.md	846	1585-07-30				sun		center	alt_merid	50 1	deg					Per Q. Tichon.			
+bookX_sun_1585_pp349-362.md	847	1585-07-30				sun		center	alt_merid	50 0⅙	deg					Per Q. Portat.			
+bookX_sun_1585_pp349-362.md	848	1585-07-30				sun		center	other	6840						Per Reg.			[unsupported: Regulae (linear scale) reading, no unit printed; the model reads angles]
+bookX_sun_1585_pp349-362.md	856	1585-08-02				sun		center	alt_merid	49 8	deg					Per Q. Tichon.			
+bookX_sun_1585_pp349-362.md	857	1585-08-02				sun		center	alt_merid	49 7¼	deg					Per Q. Portat.			
+bookX_sun_1585_pp349-362.md	858	1585-08-02				sun		center	other	6980						Per Reg. minores			[unsupported: Regulae (linear scale) reading, no unit printed; the model reads angles]
+bookX_sun_1585_pp349-362.md	859	1585-08-02				sun		center	decl	15 2	deg					Decl. per Arm. subterr.			
+bookX_sun_1585_pp349-362.md	860	1585-08-02				sun		center	decl	15 2½	deg					Decl. per Arm. subterr.	altero		
+bookX_sun_1585_pp349-362.md	866	1585-08-05				sun		center	alt_merid	48 12⅔	deg					Per Q. Tich.			
+bookX_sun_1585_pp349-362.md	867	1585-08-05				sun		center	alt_merid	48 12⅓	deg					Per Q. Portat.			
+bookX_sun_1585_pp349-362.md	873	1585-08-09				sun		center	alt_merid	46 36	deg					Per Q. Tichon.			
+bookX_sun_1585_pp349-362.md	874	1585-08-09				sun		center	alt_merid	46 35⅔	deg					Per Q. Tichon.	altero		
+bookX_sun_1585_pp349-362.md	875	1585-08-09				sun		center	alt_merid	46 36	deg					Per Q. Portat.			
+bookX_sun_1585_pp349-362.md	876	1585-08-09				sun		center	other	7396						Per Reg. minores			[unsupported: Regulae (linear scale) reading, no unit printed; the model reads angles]
+bookX_sun_1585_pp349-362.md	877	1585-08-09				sun		center	decl	12 30	deg					Decl. per Arm. subterr.			
+bookX_sun_1585_pp349-362.md	878	1585-08-09				sun		center	decl	12 30¼	deg					Decl. per Arm. subterr.	altero		
+bookX_sun_1585_pp349-362.md	884	1585-08-11				sun		center	alt_merid	46 15⅔	deg					Per Q. Tichon.			
+bookX_sun_1585_pp349-362.md	885	1585-08-11				sun		center	alt_merid	46 16	deg					Per Q. Portat.			
+bookX_sun_1585_pp349-362.md	886	1585-08-11				sun		center	other	7450						Per Reg. nou.			[unsupported: Regulae (linear scale) reading, no unit printed; the model reads angles]
+bookX_sun_1585_pp349-362.md	892	1585-08-13				sun		center	alt_merid	45 35½	deg					Per Q. Tichon.			
+bookX_sun_1585_pp349-362.md	893	1585-08-13				sun		center	alt_merid	45 35⅚	deg					Per Q. Tichon.	veteri		
+bookX_sun_1585_pp349-362.md	901	1585-08-13				sun		center	alt_merid	45 35⅔	deg					Per Q. Portat.			
+bookX_sun_1585_pp349-362.md	902	1585-08-13				sun		center	other	7559						Per Reg. nou.			[unsupported: Regulae (linear scale) reading, no unit printed; the model reads angles]
+bookX_sun_1585_pp349-362.md	912	1585-08-18				sun		center	alt_merid	43 50⅔	deg					Per Q. Tichon.			
+bookX_sun_1585_pp349-362.md	913	1585-08-18				sun		center	alt_merid	43 50⅚	deg					Per Q. Portat.			
+bookX_sun_1585_pp349-362.md	919	1585-08-25				sun		center	alt_merid	41 18⅔	deg					Per Q. Tichon.			
+bookX_sun_1585_pp349-362.md	920	1585-08-25				sun		center	alt_merid	41 18¼	deg					Per Q. Portat.			
+bookX_sun_1585_pp349-362.md	921	1585-08-25				sun		center	decl	7 13½	deg					Decl. per Arm. subterr.			
+bookX_sun_1585_pp349-362.md	927	1585-08-26				sun		center	alt_merid	40 56⅙	deg					Per Q. Tichon.			
+bookX_sun_1585_pp349-362.md	928	1585-08-26				sun		center	alt_merid	40 56	deg					Per Portat.		fere	
+bookX_sun_1585_pp349-362.md	929	1585-08-26				sun		center	other	8302						Per Reg. nouas			[unsupported: Regulae (linear scale) reading, no unit printed; the model reads angles]
+bookX_sun_1585_pp349-362.md	935	1585-09-01				sun		center	alt_merid	38 42	deg					Per Q. Tichon.			
+bookX_sun_1585_pp349-362.md	936	1585-09-01				sun		center	alt_merid	38 42¼	deg					Per Q. Portat.			
+bookX_sun_1585_pp349-362.md	942	1585-09-03				sun		center	alt_merid	37 54	deg					Per Q. Tichon.			
+bookX_sun_1585_pp349-362.md	943	1585-09-03				sun		center	alt_merid	37 54½	deg					Per Q. Portat.			
+bookX_sun_1585_pp349-362.md	949	1585-09-05				sun		center	alt_merid	37 8⅙	deg					Per Q. Tichon.			
+bookX_sun_1585_pp349-362.md	950	1585-09-05				sun		center	alt_merid	37 8⅔	deg					Per Q. Portat.			
+bookX_sun_1585_pp349-362.md	951	1585-09-05				sun		center	other	8900						Per Reg. min.			[unsupported: Regulae (linear scale) reading, no unit printed; the model reads angles]
+bookX_sun_1585_pp349-362.md	952	1585-09-05				sun		center	decl	3 3	deg					Decl. per Arm.			
+bookX_sun_1585_pp349-362.md	953	1585-09-05				sun		center	decl	3 3½	deg					Decl. per Arm.	altero		
+bookX_sun_1585_pp349-362.md	959	1585-09-06	08:20	8 20	clock	sun		center	decl	2 43½	deg	N				Arm. subt.			
+bookX_sun_1585_pp349-362.md	959	1585-09-06	08:20	8 20	clock	sun		center	alt	21⅓	deg					Q. min.			
+bookX_sun_1585_pp349-362.md	960	1585-09-06	08:56	8 56	clock	sun		center	decl	42¾	min	N				Arm. subt.			degrees carried from the column above; dir N printed once in the column (l.959); full 2 42¾
+bookX_sun_1585_pp349-362.md	960	1585-09-06	08:56	8 56	clock	sun		center	alt	25⅔	deg					Q. min.			
+bookX_sun_1585_pp349-362.md	961	1585-09-06	09:16:20	9 16⅓	clock	sun		center	decl	43	min	N				Arm. subt.			degrees carried from the column above; dir N printed once in the column (l.959); full 2 43
+bookX_sun_1585_pp349-362.md	961	1585-09-06	09:16:20	9 16⅓	clock	sun		center	alt	27⅔	deg					Q. min.			
+bookX_sun_1585_pp349-362.md	962	1585-09-06	09:44	9 44	clock	sun		center	decl	42	min	N				Arm. subt.			degrees carried from the column above; dir N printed once in the column (l.959); full 2 42
+bookX_sun_1585_pp349-362.md	962	1585-09-06	09:44	9 44	clock	sun		center	alt	30⅙	deg					Q. min.			
+bookX_sun_1585_pp349-362.md	963	1585-09-06	10:38	10 38	clock	sun		center	decl	41½	min	N				Arm. subt.			degrees carried from the column above; dir N printed once in the column (l.959); full 2 41½
+bookX_sun_1585_pp349-362.md	963	1585-09-06	10:38	10 38	clock	sun		center	alt	34½	deg					Q. min.			
+bookX_sun_1585_pp349-362.md	964	1585-09-06	11:27	11 27	clock	sun		center	decl	40¼	min	N				Arm. subt.		vtroque	degrees carried from the column above; dir N printed once in the column (l.959); full 2 40¼
+bookX_sun_1585_pp349-362.md	965	1585-09-06	11:48	11 48	clock	sun		center	decl	40¼	min	N				Arm. subt.		vtroque	degrees carried from the column above; dir N printed once in the column (l.959); full 2 40¼
+bookX_sun_1585_pp349-362.md	969	1585-09-06				sun		center	alt_merid	36 45¼	deg					Alt. mer. per Q. Tichon.			
+bookX_sun_1585_pp349-362.md	970	1585-09-06				sun		center	alt_merid	36 45⅔	deg					per Q. Portat.			printed marker '²' (see the footnote)
+bookX_sun_1585_pp349-362.md	971	1585-09-06				sun		center	alt_merid	36 45⅙	deg					per Sext. vet.			
+bookX_sun_1585_pp349-362.md	972	1585-09-06				sun		center	other	8960						Per Reg. min.			[unsupported: Regulae (linear scale) reading, no unit printed; the model reads angles]
+bookX_sun_1585_pp349-362.md	973	1585-09-06				sun		center	decl	2 40 15	deg					Decl. per Armillas subt. maiores exquisite			
+bookX_sun_1585_pp349-362.md	987	1585-09-07	10:05	10 5	clock	sun		center	decl	2 17⅔	deg								
+bookX_sun_1585_pp349-362.md	988	1585-09-07	10:20	10 20	clock	sun		center	decl	2 18	deg								
+bookX_sun_1585_pp349-362.md	988	1585-09-07	10:20	10 20	clock	sun		center	alt	33	deg							proxime	
+bookX_sun_1585_pp349-362.md	989	1585-09-07	10:32	10 32	clock	sun		center	decl	2 17½	deg								
+bookX_sun_1585_pp349-362.md	989	1585-09-07	10:32	10 32	clock	sun		center	alt	34	deg								
+bookX_sun_1585_pp349-362.md	990	1585-09-07	10:40	10 40	clock	sun		center	decl	2 17½	deg								
+bookX_sun_1585_pp349-362.md	990	1585-09-07	10:40	10 40	clock	sun		center	alt	34½	deg							ἐν πλάτει	
+bookX_sun_1585_pp349-362.md	991	1585-09-07	11:00	11 0	clock	sun		center	decl	2 17	deg								
+bookX_sun_1585_pp349-362.md	991	1585-09-07	11:00	11 0	clock	sun		center	alt	35⅙	deg								
+bookX_sun_1585_pp349-362.md	992	1585-09-07	11:10	11 10	clock	sun		center	decl	2 17	deg								
+bookX_sun_1585_pp349-362.md	993	1585-09-07	11:41	11 41	clock	sun		center	decl	2 16½	deg								
+bookX_sun_1585_pp349-362.md	997	1585-09-07				sun		center	alt_merid	36 21½	deg					Alt. mer. per Q. Tichon.			
+bookX_sun_1585_pp349-362.md	998	1585-09-07				sun		center	alt_merid	36 21⅚	deg					per Q. Portat.			
+bookX_sun_1585_pp349-362.md	999	1585-09-07				sun		center	alt_merid	36 21⅔	deg					per Sext. vet. △			
+bookX_sun_1585_pp349-362.md	1000	1585-09-07				sun		center	other	9021						Per Reg. min.			[unsupported: Regulae (linear scale) reading, no unit printed; the model reads angles]
+bookX_sun_1585_pp349-362.md	1001	1585-09-07				sun		center	decl	2 16 30	deg					Decl. in meridie per Arm. subter. vtroque pinnacidio			
+bookX_sun_1585_pp349-362.md	1005	1585-09-08	06:10	Mane Hora 6 M. 10	clock	sun		center	decl	2°10′	deg							cum admodum esset Horizonti propinquus	
+bookX_sun_1585_pp349-362.md	1009	1585-09-08	06:45	6¾	clock	sun		center	decl	2 1½	deg								'6¾' read as an hour with its fraction
+bookX_sun_1585_pp349-362.md	1009	1585-09-08	06:45	6¾	clock	sun		center	alt	8½	deg								'6¾' read as an hour with its fraction
+bookX_sun_1585_pp349-362.md	1010	1585-09-08	07:00	7 0	clock	sun		center	decl	2 0	deg								
+bookX_sun_1585_pp349-362.md	1010	1585-09-08	07:00	7 0	clock	sun		center	alt	10 0	deg								
+bookX_sun_1585_pp349-362.md	1011	1585-09-08	07:04	7 4	clock	sun		center	decl	1 59½	deg								
+bookX_sun_1585_pp349-362.md	1012	1585-09-08	07:16	7 16	clock	sun		center	decl	1 59	deg								
+bookX_sun_1585_pp349-362.md	1012	1585-09-08	07:16	7 16	clock	sun		center	alt	12⅓	deg								
+bookX_sun_1585_pp349-362.md	1013	1585-09-08	07:33	7 33	clock	sun		center	decl	1 58	deg								
+bookX_sun_1585_pp349-362.md	1013	1585-09-08	07:33	7 33	clock	sun		center	alt	14⅔	deg								
+bookX_sun_1585_pp349-362.md	1014	1585-09-08	07:42	7 42	clock	sun		center	decl	1 58	deg								
+bookX_sun_1585_pp349-362.md	1014	1585-09-08	07:42	7 42	clock	sun		center	alt	16	deg								
+bookX_sun_1585_pp349-362.md	1015	1585-09-08	07:57	7 57	clock	sun		center	decl	1 57	deg								
+bookX_sun_1585_pp349-362.md	1015	1585-09-08	07:57	7 57	clock	sun		center	alt	18	deg								
+bookX_sun_1585_pp349-362.md	1016	1585-09-08	08:14	8 14	clock	sun		center	decl	1 56½	deg								
+bookX_sun_1585_pp349-362.md	1016	1585-09-08	08:14	8 14	clock	sun		center	alt	20	deg								
+bookX_sun_1585_pp349-362.md	1017	1585-09-08	08:30	8 30	clock	sun		center	decl	1 56	deg								
+bookX_sun_1585_pp349-362.md	1018	1585-09-08	08:42	8 42	clock	sun		center	decl	1 56	deg								
+bookX_sun_1585_pp349-362.md	1019	1585-09-08	09:20	9 20	clock	sun		center	decl	1 55⅚	deg								
+bookX_sun_1585_pp349-362.md	1019	1585-09-08	09:20	9 20	clock	sun		center	alt	27½	deg								
+bookX_sun_1585_pp349-362.md	1020	1585-09-08	09:50	9 50	clock	sun		center	decl	1 55	deg								
+bookX_sun_1585_pp349-362.md	1021	1585-09-08	10:02	10 2	clock	sun		center	decl	1 54¾	deg								
+bookX_sun_1585_pp349-362.md	1029	1585-09-08	10:18	10 18	clock	sun		center	decl	1 54½	deg								
+bookX_sun_1585_pp349-362.md	1029	1585-09-08	10:18	10 18	clock	sun		center	alt	32¾	deg								
+bookX_sun_1585_pp349-362.md	1030	1585-09-08	10:32	10 32	clock	sun		center	decl	1 54½	deg								
+bookX_sun_1585_pp349-362.md	1031	1585-09-08	10:50	10 50	clock	sun		center	decl	1 54¼	deg								
+bookX_sun_1585_pp349-362.md	1031	1585-09-08	10:50	10 50	clock	sun		center	alt	34¼	deg								
+bookX_sun_1585_pp349-362.md	1032	1585-09-08	11:26	11 26	clock	sun		center	decl	1 53	deg								
+bookX_sun_1585_pp349-362.md	1033	1585-09-08	11:28	11 28	clock	sun		center	decl	1 53	deg								
+bookX_sun_1585_pp349-362.md	1037	1585-09-08				sun		center	alt_merid	35 58⅙	deg					Alt. mer. per Q. Tichon.			
+bookX_sun_1585_pp349-362.md	1038	1585-09-08				sun		center	alt_merid	35 58⅙	deg					per Q. Portat.			
+bookX_sun_1585_pp349-362.md	1039	1585-09-08				sun		center	alt_merid	35 57⅙	deg					per Sext. vet.			
+bookX_sun_1585_pp349-362.md	1040	1585-09-08				sun		center	other	9084						Per Reg. min.			[unsupported: Regulae (linear scale) reading, no unit printed; the model reads angles]
+bookX_sun_1585_pp349-362.md	1041	1585-09-08				sun		center	decl	1 53 0	deg					Decl. in Meridie per Arm. subterraneas maiores			
+bookX_sun_1585_pp349-362.md	1047	1585-09-08	14:03	2 3	clock	sun		center	decl	1°52¾′	deg					Armillas subterraneas maiores			
+bookX_sun_1585_pp349-362.md	1048	1585-09-08	14:05	2 5	clock	sun		center	decl	52⅓	min					Armillas subterraneas maiores			degrees carried from the column above; full 1 52⅓
+bookX_sun_1585_pp349-362.md	1049	1585-09-08	15:20	3 20	clock	sun		center	decl	51¾	min					Armillas subterraneas maiores		bis	degrees carried from the column above; full 1 51¾
+bookX_sun_1585_pp349-362.md	1050	1585-09-08	16:22	4 22	clock	sun		center	decl	51½	min					Armillas subterraneas maiores			degrees carried from the column above; full 1 51½
+bookX_sun_1585_pp349-362.md	1050	1585-09-08	16:22	4 22	clock	sun		center	alt	15°10′	deg								
+bookX_sun_1585_pp349-362.md	1051	1585-09-08	16:35	4 35	clock	sun		center	decl	51⅔	min					Armillas subterraneas maiores			degrees carried from the column above; full 1 51⅔
+bookX_sun_1585_pp349-362.md	1051	1585-09-08	16:35	4 35	clock	sun		center	alt	13 10	deg								
+bookX_sun_1585_pp349-362.md	1052	1585-09-08	16:50	4 50	clock	sun		center	decl	52⅓	min					Armillas subterraneas maiores			degrees carried from the column above; full 1 52⅓
+bookX_sun_1585_pp349-362.md	1052	1585-09-08	16:50	4 50	clock	sun		center	alt	11 10	deg								
+bookX_sun_1585_pp349-362.md	1053	1585-09-08	16:57:30	4 57½	clock	sun		center	decl	52½	min					Armillas subterraneas maiores			degrees carried from the column above; full 1 52½
+bookX_sun_1585_pp349-362.md	1053	1585-09-08	16:57:30	4 57½	clock	sun		center	alt	10 10	deg								
+bookX_sun_1585_pp349-362.md	1054	1585-09-08	17:07	5 7	clock	sun		center	decl	53	min					Armillas subterraneas maiores			degrees carried from the column above; full 1 53
+bookX_sun_1585_pp349-362.md	1054	1585-09-08	17:07	5 7	clock	sun		center	alt	9	deg								
+bookX_sun_1585_pp349-362.md	1055	1585-09-08	17:16:40	5 16⅔	clock	sun		center	decl	53½	min					Armillas subterraneas maiores			degrees carried from the column above; full 1 53½
+bookX_sun_1585_pp349-362.md	1055	1585-09-08	17:16:40	5 16⅔	clock	sun		center	alt	7⅚	deg								
+bookX_sun_1585_pp349-362.md	1056	1585-09-08	17:20:40	5 20⅔	clock	sun		center	decl	54	min					Armillas subterraneas maiores			degrees carried from the column above; full 1 54
+bookX_sun_1585_pp349-362.md	1056	1585-09-08	17:20:40	5 20⅔	clock	sun		center	alt	7	deg								
+bookX_sun_1585_pp349-362.md	1057	1585-09-08	17:26	5 26	clock	sun		center	decl	54½	min					Armillas subterraneas maiores			degrees carried from the column above; full 1 54½
+bookX_sun_1585_pp349-362.md	1057	1585-09-08	17:26	5 26	clock	sun		center	alt	6⅓	deg								
+bookX_sun_1585_pp349-362.md	1058	1585-09-08	17:29:40	5 29⅔	clock	sun		center	decl	55	min					Armillas subterraneas maiores			degrees carried from the column above; full 1 55
+bookX_sun_1585_pp349-362.md	1058	1585-09-08	17:29:40	5 29⅔	clock	sun		center	alt	6	deg								
+bookX_sun_1585_pp349-362.md	1059	1585-09-08	17:33	5 33	clock	sun		center	decl	55½	min					Armillas subterraneas maiores			degrees carried from the column above; full 1 55½
+bookX_sun_1585_pp349-362.md	1059	1585-09-08	17:33	5 33	clock	sun		center	alt	5½	deg								
+bookX_sun_1585_pp349-362.md	1060	1585-09-08	17:42	5 42	clock	sun		center	decl	57½	min					Armillas subterraneas maiores			degrees carried from the column above; full 1 57½
+bookX_sun_1585_pp349-362.md	1060	1585-09-08	17:42	5 42	clock	sun		center	alt	4	deg								
+bookX_sun_1585_pp349-362.md	1068	1585-09-10	06:32:20	6 32⅓	clock	sun		center	decl	1°16′	deg					Armillas maiores subterraneas			
+bookX_sun_1585_pp349-362.md	1068	1585-09-10	06:32:20	6 32⅓	clock	sun		center	alt	5⅚°	deg					Q. minor.		aut circiter	
+bookX_sun_1585_pp349-362.md	1069	1585-09-10	06:35:30	6 35½	clock	sun		center	decl	15½	min					Armillas maiores subterraneas			degrees carried from the column above; full 1 15½
+bookX_sun_1585_pp349-362.md	1069	1585-09-10	06:35:30	6 35½	clock	sun		center	alt	6½	deg					Q. minor.			
+bookX_sun_1585_pp349-362.md	1070	1585-09-10	06:39:20	6 39⅓	clock	sun		center	decl	14⅚	min					Armillas maiores subterraneas			degrees carried from the column above; full 1 14⅚
+bookX_sun_1585_pp349-362.md	1070	1585-09-10	06:39:20	6 39⅓	clock	sun		center	alt	7⅙	deg					Q. minor.			
+bookX_sun_1585_pp349-362.md	1071	1585-09-10	06:41:30	6 41½	clock	sun		center	decl	14½	min					Armillas maiores subterraneas			degrees carried from the column above; full 1 14½
+bookX_sun_1585_pp349-362.md	1071	1585-09-10	06:41:30	6 41½	clock	sun		center	alt	7½	deg					Q. minor.			
+bookX_sun_1585_pp349-362.md	1072	1585-09-10	06:45	6 45	clock	sun		center	decl	14	min					Armillas maiores subterraneas			degrees carried from the column above; full 1 14
+bookX_sun_1585_pp349-362.md	1072	1585-09-10	06:45	6 45	clock	sun		center	alt	8	deg					Q. minor.			
+bookX_sun_1585_pp349-362.md	1073	1585-09-10	06:48:30	6 48½	clock	sun		center	decl	16 35″	min					Armillas maiores subterraneas			printed '16 35″' (minutes and seconds); degrees carried from the column above; full 1 16 35
+bookX_sun_1585_pp349-362.md	1073	1585-09-10	06:48:30	6 48½	clock	sun		center	alt	8½	deg					Q. minor.			
+bookX_sun_1585_pp349-362.md	1074	1585-09-10	06:52	6 52	clock	sun		center	decl	13¼	min					Armillas maiores subterraneas			degrees carried from the column above; full 1 13¼
+bookX_sun_1585_pp349-362.md	1074	1585-09-10	06:52	6 52	clock	sun		center	alt	9	deg					Q. minor.			
+bookX_sun_1585_pp349-362.md	1075	1585-09-10	06:56:30	6 56½	clock	sun		center	decl	1 13	deg					Armillas maiores subterraneas			
+bookX_sun_1585_pp349-362.md	1075	1585-09-10	06:56:30	6 56½	clock	sun		center	alt	9⅔	deg					Q. minor.			
+bookX_sun_1585_pp349-362.md	1076	1585-09-10	07:22:30	7 22½	clock	sun		center	decl	12¼	min					Armillas maiores subterraneas			degrees carried from the column above; full 1 12¼
+bookX_sun_1585_pp349-362.md	1076	1585-09-10	07:22:30	7 22½	clock	sun		center	alt	13	deg					Q. minor.			
+bookX_sun_1585_pp349-362.md	1077	1585-09-10	07:24:30	7 24½	clock	sun		center	decl	12	min					Armillas maiores subterraneas			degrees carried from the column above; full 1 12
+bookX_sun_1585_pp349-362.md	1077	1585-09-10	07:24:30	7 24½	clock	sun		center	alt	13¼	deg					Q. minor.			
+bookX_sun_1585_pp349-362.md	1078	1585-09-10	07:26:30	7 26½	clock	sun		center	decl	11¾	min					Armillas maiores subterraneas			degrees carried from the column above; full 1 11¾
+bookX_sun_1585_pp349-362.md	1078	1585-09-10	07:26:30	7 26½	clock	sun		center	alt	13¾	deg					Q. minor.			
+bookX_sun_1585_pp349-362.md	1086	1585-09-10	07:53:30	7 53½	clock	sun		center	decl	1°11′	deg					Armillas maiores subterraneas			'Correcto Horologio' (raw clock after the 5-min setting, l.1082)
+bookX_sun_1585_pp349-362.md	1086	1585-09-10	07:53:30	7 53½	clock	sun		center	alt	16⅓°	deg					Q. minor.			'Correcto Horologio' (raw clock after the 5-min setting, l.1082)
+bookX_sun_1585_pp349-362.md	1087	1585-09-10	08:00:30	8 0½	clock	sun		center	decl	10½	min					Armillas maiores subterraneas			'Correcto Horologio' (raw clock after the 5-min setting, l.1082); degrees carried from the column above; full 1 10½
+bookX_sun_1585_pp349-362.md	1087	1585-09-10	08:00:30	8 0½	clock	sun		center	alt	17⅓	deg					Q. minor.			'Correcto Horologio' (raw clock after the 5-min setting, l.1082)
+bookX_sun_1585_pp349-362.md	1088	1585-09-10	08:16	8 16	clock	sun		center	decl	10	min					Armillas maiores subterraneas			'Correcto Horologio' (raw clock after the 5-min setting, l.1082); degrees carried from the column above; full 1 10
+bookX_sun_1585_pp349-362.md	1088	1585-09-10	08:16	8 16	clock	sun		center	alt	19½	deg					Q. minor.			'Correcto Horologio' (raw clock after the 5-min setting, l.1082)
+bookX_sun_1585_pp349-362.md	1089	1585-09-10	08:31:40	8 31⅔	clock	sun		center	decl	9½	min					Armillas maiores subterraneas			'Correcto Horologio' (raw clock after the 5-min setting, l.1082); degrees carried from the column above; full 1 9½
+bookX_sun_1585_pp349-362.md	1089	1585-09-10	08:31:40	8 31⅔	clock	sun		center	alt	21¼	deg					Q. minor.			'Correcto Horologio' (raw clock after the 5-min setting, l.1082)
+bookX_sun_1585_pp349-362.md	1090	1585-09-10	08:43:30	8 43½	clock	sun		center	decl	9	min					Armillas maiores subterraneas			'Correcto Horologio' (raw clock after the 5-min setting, l.1082); degrees carried from the column above; full 1 9
+bookX_sun_1585_pp349-362.md	1090	1585-09-10	08:43:30	8 43½	clock	sun		center	alt	22½	deg					Q. minor.			'Correcto Horologio' (raw clock after the 5-min setting, l.1082)
+bookX_sun_1585_pp349-362.md	1091	1585-09-10	09:34	9 34	clock	sun		center	decl	8⅔	min					Armillas maiores subterraneas			'Correcto Horologio' (raw clock after the 5-min setting, l.1082); degrees carried from the column above; full 1 8⅔
+bookX_sun_1585_pp349-362.md	1091	1585-09-10	09:34	9 34	clock	sun		center	alt	28	deg					Q. minor.			'Correcto Horologio' (raw clock after the 5-min setting, l.1082)
+bookX_sun_1585_pp349-362.md	1092	1585-09-10	11:11	11 11	clock	sun		center	decl	7	min					Armillas maiores subterraneas			'Correcto Horologio' (raw clock after the 5-min setting, l.1082); degrees carried from the column above; full 1 7
+bookX_sun_1585_pp349-362.md	1092	1585-09-10	11:11	11 11	clock	sun		center	alt	34⅓	deg					Q. minor.			'Correcto Horologio' (raw clock after the 5-min setting, l.1082)
+bookX_sun_1585_pp349-362.md	1093	1585-09-10	11:29	11 29	clock	sun		center	decl	7	min					Armillas maiores subterraneas		fere	'Correcto Horologio' (raw clock after the 5-min setting, l.1082); degrees carried from the column above; full 1 7
+bookX_sun_1585_pp349-362.md	1094	1585-09-10	11:39	11 39	clock	sun		center	decl	6½	min					Armillas maiores subterraneas			'Correcto Horologio' (raw clock after the 5-min setting, l.1082); degrees carried from the column above; full 1 6½
+bookX_sun_1585_pp349-362.md	1095	1585-09-10	11:49	11 49	clock	sun		center	decl	6½	min					Armillas maiores subterraneas		fere	'Correcto Horologio' (raw clock after the 5-min setting, l.1082); degrees carried from the column above; full 1 6½
+bookX_sun_1585_pp349-362.md	1099	1585-09-10				sun		center	alt_merid	35 11⅔	deg					Alt. mer. per Q. Tichon.			
+bookX_sun_1585_pp349-362.md	1100	1585-09-10				sun		center	alt_merid	35 11½	deg					per Q. Portat.			
+bookX_sun_1585_pp349-362.md	1101	1585-09-10				sun		center	alt_merid	35 12	deg					per Sext. vet.			
+bookX_sun_1585_pp349-362.md	1102	1585-09-10				sun		center	other	9206						Per Reg. min.			[unsupported: Regulae (linear scale) reading, no unit printed; the model reads angles]
+bookX_sun_1585_pp349-362.md	1103	1585-09-10				sun		center	decl	1 6 0	deg					Decl. in merid. per Armillas			
+bookX_sun_1585_pp349-362.md	1104	1585-09-10				sun		center	decl	1 6½	deg					Paulo post meridiem Declin.		vtrinque	untimed, printed 'Paulo post meridiem'
+bookX_sun_1585_pp349-362.md	1110	1585-09-10	13:35	1 35	clock	sun		center	decl	1°5¼′	deg								
+bookX_sun_1585_pp349-362.md	1111	1585-09-10	15:25	3 25	clock	sun		center	decl	4¼	min								degrees carried from the column above; full 1 4¼
+bookX_sun_1585_pp349-362.md	1111	1585-09-10	15:25	3 25	clock	sun		center	alt	21°55′	deg					Q. Min.			
+bookX_sun_1585_pp349-362.md	1112	1585-09-10	15:36	3 36	clock	sun		center	decl	4	min								degrees carried from the column above; full 1 4
+bookX_sun_1585_pp349-362.md	1112	1585-09-10	15:36	3 36	clock	sun		center	alt	20⅓	deg					Q. Min.			
+bookX_sun_1585_pp349-362.md	1113	1585-09-10	15:49	3 49	clock	sun		center	decl	4⅓	min								degrees carried from the column above; full 1 4⅓
+bookX_sun_1585_pp349-362.md	1113	1585-09-10	15:49	3 49	clock	sun		center	alt	18⅔	deg					Q. Min.			
+bookX_sun_1585_pp349-362.md	1114	1585-09-10	16:03	4 3	clock	sun		center	decl	4½	min								degrees carried from the column above; full 1 4½
+bookX_sun_1585_pp349-362.md	1114	1585-09-10	16:03	4 3	clock	sun		center	alt	17	deg					Q. Min.			
+bookX_sun_1585_pp349-362.md	1115	1585-09-10	16:23	4 23	clock	sun		center	decl	4¾	min								degrees carried from the column above; full 1 4¾
+bookX_sun_1585_pp349-362.md	1115	1585-09-10	16:23	4 23	clock	sun		center	alt	14⅓	deg					Q. Min.			
+bookX_sun_1585_pp349-362.md	1116	1585-09-10	16:32	4 32	clock	sun		center	decl	5	min								degrees carried from the column above; full 1 5
+bookX_sun_1585_pp349-362.md	1116	1585-09-10	16:32	4 32	clock	sun		center	alt	13	deg					Q. Min.			
+bookX_sun_1585_pp349-362.md	1117	1585-09-10	16:43:20	4 43⅓	clock	sun		center	decl	5¼	min								degrees carried from the column above; full 1 5¼
+bookX_sun_1585_pp349-362.md	1117	1585-09-10	16:43:20	4 43⅓	clock	sun		center	alt	11⅔	deg					Q. Min.			
+bookX_sun_1585_pp349-362.md	1118	1585-09-10	16:52	4 52	clock	sun		center	decl	5½	min								degrees carried from the column above; full 1 5½
+bookX_sun_1585_pp349-362.md	1118	1585-09-10	16:52	4 52	clock	sun		center	alt	10½	deg					Q. Min.			
+bookX_sun_1585_pp349-362.md	1119	1585-09-10	17:12	5 12	clock	sun		center	decl	6½	min								degrees carried from the column above; full 1 6½
+bookX_sun_1585_pp349-362.md	1119	1585-09-10	17:12	5 12	clock	sun		center	alt	8	deg					Q. Min.			
+bookX_sun_1585_pp349-362.md	1120	1585-09-10	17:16	5 16	clock	sun		center	decl	7	min								degrees carried from the column above; full 1 7
+bookX_sun_1585_pp349-362.md	1120	1585-09-10	17:16	5 16	clock	sun		center	alt	7⅓	deg					Q. Min.			
+bookX_sun_1585_pp349-362.md	1136	1585-09-14	06:34	6 34	clock	sun		center	decl	0°18¼′	deg								
+bookX_sun_1585_pp349-362.md	1136	1585-09-14	06:34	6 34	clock	sun		center	alt	6½°	deg								
+bookX_sun_1585_pp349-362.md	1137	1585-09-14	06:48	6 48	clock	sun		center	decl	20	min								degrees carried from the column above; full 0 20
+bookX_sun_1585_pp349-362.md	1137	1585-09-14	06:48	6 48	clock	sun		center	alt	8½	deg								
+bookX_sun_1585_pp349-362.md	1138	1585-09-14	06:56	6 56	clock	sun		center	decl	20½	min								degrees carried from the column above; full 0 20½
+bookX_sun_1585_pp349-362.md	1138	1585-09-14	06:56	6 56	clock	sun		center	alt	9½	deg								
+bookX_sun_1585_pp349-362.md	1139	1585-09-14	07:01:20	7 1⅓	clock	sun		center	decl	21⅓	min								degrees carried from the column above; full 0 21⅓
+bookX_sun_1585_pp349-362.md	1139	1585-09-14	07:01:20	7 1⅓	clock	sun		center	alt	10⅓	deg								
+bookX_sun_1585_pp349-362.md	1140	1585-09-14	07:22:20	7 22⅓	clock	sun		center	decl	22	min								degrees carried from the column above; full 0 22
+bookX_sun_1585_pp349-362.md	1140	1585-09-14	07:22:20	7 22⅓	clock	sun		center	alt	12¾	deg								
+bookX_sun_1585_pp349-362.md	1141	1585-09-14	07:35	7 35	clock	sun		center	decl	22½	min								degrees carried from the column above; full 0 22½
+bookX_sun_1585_pp349-362.md	1141	1585-09-14	07:35	7 35	clock	sun		center	alt	14⅓	deg								
+bookX_sun_1585_pp349-362.md	1142	1585-09-14	07:47	7 47	clock	sun		center	decl	23	min								degrees carried from the column above; full 0 23
+bookX_sun_1585_pp349-362.md	1142	1585-09-14	07:47	7 47	clock	sun		center	alt	16	deg								
+bookX_sun_1585_pp349-362.md	1143	1585-09-14	08:00	8 0	clock	sun		center	decl	23½	min								degrees carried from the column above; full 0 23½
+bookX_sun_1585_pp349-362.md	1143	1585-09-14	08:00	8 0	clock	sun		center	alt	17⅔	deg								
+bookX_sun_1585_pp349-362.md	1144	1585-09-14	08:07	8 7	clock	sun		center	decl	23¾	min								degrees carried from the column above; full 0 23¾
+bookX_sun_1585_pp349-362.md	1144	1585-09-14	08:07	8 7	clock	sun		center	alt	18½	deg								
+bookX_sun_1585_pp349-362.md	1145	1585-09-14	08:19:30	8 19½	clock	sun		center	decl	24	min								degrees carried from the column above; full 0 24
+bookX_sun_1585_pp349-362.md	1145	1585-09-14	08:19:30	8 19½	clock	sun		center	alt	20	deg								
+bookX_sun_1585_pp349-362.md	1146	1585-09-14	08:36	8 36	clock	sun		center	decl	24¼	min								degrees carried from the column above; full 0 24¼
+bookX_sun_1585_pp349-362.md	1146	1585-09-14	08:36	8 36	clock	sun		center	alt	22	deg								
+bookX_sun_1585_pp349-362.md	1147	1585-09-14	08:53	8 53	clock	sun		center	decl	24½	min								degrees carried from the column above; full 0 24½
+bookX_sun_1585_pp349-362.md	1147	1585-09-14	08:53	8 53	clock	sun		center	alt	23⅚	deg								
+bookX_sun_1585_pp349-362.md	1148	1585-09-14	09:07	9 7	clock	sun		center	decl	25⅓	min								degrees carried from the column above; full 0 25⅓
+bookX_sun_1585_pp349-362.md	1148	1585-09-14	09:07	9 7	clock	sun		center	alt	25⅙	deg								
+bookX_sun_1585_pp349-362.md	1149	1585-09-14	09:22:30	9 22½	clock	sun		center	decl	25½	min								degrees carried from the column above; full 0 25½
+bookX_sun_1585_pp349-362.md	1149	1585-09-14	09:22:30	9 22½	clock	sun		center	alt	26½	deg								
+bookX_sun_1585_pp349-362.md	1150	1585-09-14	09:31	9 31	clock	sun		center	decl	25⅚	min								degrees carried from the column above; full 0 25⅚
+bookX_sun_1585_pp349-362.md	1150	1585-09-14	09:31	9 31	clock	sun		center	alt	27½	deg								
+bookX_sun_1585_pp349-362.md	1151	1585-09-14	09:50	9 50	clock	sun		center	decl	26	min								degrees carried from the column above; full 0 26
+bookX_sun_1585_pp349-362.md	1151	1585-09-14	09:50	9 50	clock	sun		center	alt	29	deg								
+bookX_sun_1585_pp349-362.md	1152	1585-09-14	10:17:20	10 17⅓	clock	sun		center	decl	26½	min								degrees carried from the column above; full 0 26½
+bookX_sun_1585_pp349-362.md	1152	1585-09-14	10:17:20	10 17⅓	clock	sun		center	alt	31	deg								
+bookX_sun_1585_pp349-362.md	1153	1585-09-14	11:16	11 16	clock	sun		center	decl	26¾	min							bis vel ter	degrees carried from the column above; full 0 26¾
+bookX_sun_1585_pp349-362.md	1154	1585-09-14	11:35	11 35	clock	sun		center	decl	26¾	min							bis vel ter	degrees carried from the column above; full 0 26¾
+bookX_sun_1585_pp349-362.md	1164	1585-09-14				sun		center	alt_merid	33 37 35	deg					Per Q. Tichon.			
+bookX_sun_1585_pp349-362.md	1165	1585-09-14				sun		center	alt_merid	33 37½	deg					Per Q. Portat.		fere	
+bookX_sun_1585_pp349-362.md	1166	1585-09-14				sun		center	alt_merid	33 37½	deg					Per Sext. Trig.			
+bookX_sun_1585_pp349-362.md	1167	1585-09-14				sun		center	other	9449						Per Reg. min.			[unsupported: Regulae (linear scale) reading, no unit printed; the model reads angles]
+bookX_sun_1585_pp349-362.md	1168	1585-09-14				sun		center	decl	0 27 0	deg	S				Decl. per Arm. subt.			
+bookX_sun_1585_pp349-362.md	1174	1585-09-14	12:06	0 6	clock	sun		center	decl	0°27′	deg								after the noon setting of the clock (l.1158)
+bookX_sun_1585_pp349-362.md	1175	1585-09-14	12:13	0 13	clock	sun		center	decl	0°27′	deg						altero		after the noon setting of the clock (l.1158)
+bookX_sun_1585_pp349-362.md	1176	1585-09-14	14:48:40	2 48⅔	clock	sun		center	decl	29⅙	min								after the noon setting of the clock (l.1158); degrees carried from the column above; full 0 29⅙
+bookX_sun_1585_pp349-362.md	1176	1585-09-14	14:48:40	2 48⅔	clock	sun		center	decl	28	min						altero		after the noon setting of the clock (l.1158); degrees carried from the column above; full 0 28
+bookX_sun_1585_pp349-362.md	1176	1585-09-14	14:48:40	2 48⅔	clock	sun		center	alt	24⅓°	deg								after the noon setting of the clock (l.1158)
+bookX_sun_1585_pp349-362.md	1177	1585-09-14	15:28	3 28	clock	sun		center	decl	28⅓	min								after the noon setting of the clock (l.1158); degrees carried from the column above; full 0 28⅓
+bookX_sun_1585_pp349-362.md	1177	1585-09-14	15:28	3 28	clock	sun		center	decl	29½	min						altero		after the noon setting of the clock (l.1158); degrees carried from the column above; full 0 29½
+bookX_sun_1585_pp349-362.md	1177	1585-09-14	15:28	3 28	clock	sun		center	alt	20	deg								after the noon setting of the clock (l.1158)
+bookX_sun_1585_pp349-362.md	1178	1585-09-14	15:51	3 51	clock	sun		center	decl	28½	min								after the noon setting of the clock (l.1158); degrees carried from the column above; full 0 28½
+bookX_sun_1585_pp349-362.md	1178	1585-09-14	15:51	3 51	clock	sun		center	decl	29½	min						altero		after the noon setting of the clock (l.1158); degrees carried from the column above; full 0 29½
+bookX_sun_1585_pp349-362.md	1178	1585-09-14	15:51	3 51	clock	sun		center	alt	17⅙	deg								after the noon setting of the clock (l.1158)
+bookX_sun_1585_pp349-362.md	1179	1585-09-14	16:06	4 6	clock	sun		center	decl	28⅓	min								after the noon setting of the clock (l.1158); degrees carried from the column above; full 0 28⅓
+bookX_sun_1585_pp349-362.md	1179	1585-09-14	16:06	4 6	clock	sun		center	decl	29⅓	min						altero		after the noon setting of the clock (l.1158); degrees carried from the column above; full 0 29⅓
+bookX_sun_1585_pp349-362.md	1179	1585-09-14	16:06	4 6	clock	sun		center	alt	15⅓	deg								after the noon setting of the clock (l.1158)
+bookX_sun_1585_pp349-362.md	1180	1585-09-14	16:14:30	4 14½	clock	sun		center	decl	28	min								after the noon setting of the clock (l.1158); degrees carried from the column above; full 0 28
+bookX_sun_1585_pp349-362.md	1180	1585-09-14	16:14:30	4 14½	clock	sun		center	decl	29	min						altero		after the noon setting of the clock (l.1158); degrees carried from the column above; full 0 29
+bookX_sun_1585_pp349-362.md	1180	1585-09-14	16:14:30	4 14½	clock	sun		center	alt	14	deg								after the noon setting of the clock (l.1158)
+bookX_sun_1585_pp349-362.md	1181	1585-09-14	16:24	4 24	clock	sun		center	decl	27½	min								after the noon setting of the clock (l.1158); degrees carried from the column above; full 0 27½
+bookX_sun_1585_pp349-362.md	1181	1585-09-14	16:24	4 24	clock	sun		center	decl	28½	min						altero		after the noon setting of the clock (l.1158); degrees carried from the column above; full 0 28½
+bookX_sun_1585_pp349-362.md	1181	1585-09-14	16:24	4 24	clock	sun		center	alt	13	deg								after the noon setting of the clock (l.1158)
+bookX_sun_1585_pp349-362.md	1182	1585-09-14	16:32	4 32	clock	sun		center	decl	27¼	min								after the noon setting of the clock (l.1158); degrees carried from the column above; full 0 27¼
+bookX_sun_1585_pp349-362.md	1182	1585-09-14	16:32	4 32	clock	sun		center	decl	28¼	min						altero		after the noon setting of the clock (l.1158); degrees carried from the column above; full 0 28¼
+bookX_sun_1585_pp349-362.md	1182	1585-09-14	16:32	4 32	clock	sun		center	alt	12	deg								after the noon setting of the clock (l.1158)
+bookX_sun_1585_pp349-362.md	1183	1585-09-14	16:37:20	4 37⅓	clock	sun		center	decl	27	min								after the noon setting of the clock (l.1158); degrees carried from the column above; full 0 27
+bookX_sun_1585_pp349-362.md	1183	1585-09-14	16:37:20	4 37⅓	clock	sun		center	decl	28	min						altero		after the noon setting of the clock (l.1158); degrees carried from the column above; full 0 28
+bookX_sun_1585_pp349-362.md	1183	1585-09-14	16:37:20	4 37⅓	clock	sun		center	alt	11	deg								after the noon setting of the clock (l.1158)
+bookX_sun_1585_pp349-362.md	1184	1585-09-14	16:45:30	4 45½	clock	sun		center	decl	26½	min								after the noon setting of the clock (l.1158); degrees carried from the column above; full 0 26½
+bookX_sun_1585_pp349-362.md	1184	1585-09-14	16:45:30	4 45½	clock	sun		center	decl	27⅔	min						altero		after the noon setting of the clock (l.1158); degrees carried from the column above; full 0 27⅔
+bookX_sun_1585_pp349-362.md	1184	1585-09-14	16:45:30	4 45½	clock	sun		center	alt	10	deg								after the noon setting of the clock (l.1158)
+bookX_sun_1585_pp349-362.md	1185	1585-09-14	16:54	4 54	clock	sun		center	decl	26	min								after the noon setting of the clock (l.1158); degrees carried from the column above; full 0 26
+bookX_sun_1585_pp349-362.md	1185	1585-09-14	16:54	4 54	clock	sun		center	decl	27	min						altero		after the noon setting of the clock (l.1158); degrees carried from the column above; full 0 27
+bookX_sun_1585_pp349-362.md	1185	1585-09-14	16:54	4 54	clock	sun		center	alt	9	deg								after the noon setting of the clock (l.1158)
+bookX_sun_1585_pp349-362.md	1186	1585-09-14	17:02:30	5 2½	clock	sun		center	decl	25½	min								after the noon setting of the clock (l.1158); degrees carried from the column above; full 0 25½
+bookX_sun_1585_pp349-362.md	1186	1585-09-14	17:02:30	5 2½	clock	sun		center	decl	26½	min						altero		after the noon setting of the clock (l.1158); degrees carried from the column above; full 0 26½
+bookX_sun_1585_pp349-362.md	1186	1585-09-14	17:02:30	5 2½	clock	sun		center	alt	8	deg							fere	after the noon setting of the clock (l.1158)
+bookX_sun_1585_pp349-362.md	1187	1585-09-14	17:09:15	5 9¼	clock	sun		center	decl	25	min								after the noon setting of the clock (l.1158); degrees carried from the column above; full 0 25
+bookX_sun_1585_pp349-362.md	1187	1585-09-14	17:09:15	5 9¼	clock	sun		center	decl	26	min						altero	fere	after the noon setting of the clock (l.1158); degrees carried from the column above; full 0 26
+bookX_sun_1585_pp349-362.md	1187	1585-09-14	17:09:15	5 9¼	clock	sun		center	alt	7	deg								after the noon setting of the clock (l.1158)
+bookX_sun_1585_pp349-362.md	1188	1585-09-14	17:17	5 17	clock	sun		center	decl	24⅔	min								after the noon setting of the clock (l.1158); degrees carried from the column above; full 0 24⅔
+bookX_sun_1585_pp349-362.md	1188	1585-09-14	17:17	5 17	clock	sun		center	decl	25½	min						altero		after the noon setting of the clock (l.1158); degrees carried from the column above; full 0 25½
+bookX_sun_1585_pp349-362.md	1188	1585-09-14	17:17	5 17	clock	sun		center	alt	6	deg								after the noon setting of the clock (l.1158)
+bookX_sun_1585_pp349-362.md	1189	1585-09-14	17:22	5 22	clock	sun		center	decl	24	min								after the noon setting of the clock (l.1158); degrees carried from the column above; full 0 24
+bookX_sun_1585_pp349-362.md	1189	1585-09-14	17:22	5 22	clock	sun		center	decl	25	min						altero	fere	after the noon setting of the clock (l.1158); degrees carried from the column above; full 0 25
+bookX_sun_1585_pp349-362.md	1189	1585-09-14	17:22	5 22	clock	sun		center	alt	5⅙	deg								after the noon setting of the clock (l.1158)
+bookX_sun_1585_pp349-362.md	1190	1585-09-14	17:26:30	5 26½	clock	sun		center	decl	23¼	min								after the noon setting of the clock (l.1158); degrees carried from the column above; full 0 23¼
+bookX_sun_1585_pp349-362.md	1190	1585-09-14	17:26:30	5 26½	clock	sun		center	decl	23⅔	min						altero		after the noon setting of the clock (l.1158); degrees carried from the column above; full 0 23⅔
+bookX_sun_1585_pp349-362.md	1190	1585-09-14	17:26:30	5 26½	clock	sun		center	alt	4½	deg								after the noon setting of the clock (l.1158)
+bookX_sun_1585_pp349-362.md	1191	1585-09-14	17:32	5 32	clock	sun		center	decl	22½	min								after the noon setting of the clock (l.1158); degrees carried from the column above; full 0 22½
+bookX_sun_1585_pp349-362.md	1191	1585-09-14	17:32	5 32	clock	sun		center	decl	22½	min						altero		after the noon setting of the clock (l.1158); degrees carried from the column above; full 0 22½
+bookX_sun_1585_pp349-362.md	1191	1585-09-14	17:32	5 32	clock	sun		center	alt	3⅚	deg								after the noon setting of the clock (l.1158)
+bookX_sun_1585_pp349-362.md	1192	1585-09-14	17:36	5 36	clock	sun		center	decl	21	min								after the noon setting of the clock (l.1158); degrees carried from the column above; full 0 21
+bookX_sun_1585_pp349-362.md	1192	1585-09-14	17:36	5 36	clock	sun		center	decl	21	min						altero		after the noon setting of the clock (l.1158); degrees carried from the column above; full 0 21
+bookX_sun_1585_pp349-362.md	1192	1585-09-14	17:36	5 36	clock	sun		center	alt	3¼	deg								after the noon setting of the clock (l.1158)
+bookX_sun_1585_pp349-362.md	1193	1585-09-14	17:43	5 43	clock	sun		center	decl	21⅚	min								after the noon setting of the clock (l.1158); degrees carried from the column above; full 0 21⅚
+bookX_sun_1585_pp349-362.md	1193	1585-09-14	17:43	5 43	clock	sun		center	decl	22	min						altero		after the noon setting of the clock (l.1158); degrees carried from the column above; full 0 22
+bookX_sun_1585_pp349-362.md	1193	1585-09-14	17:43	5 43	clock	sun		center	alt	2½	deg								after the noon setting of the clock (l.1158)
+bookX_sun_1585_pp349-362.md	1194	1585-09-14	17:46	5 46	clock	sun		center	decl	21	min								after the noon setting of the clock (l.1158); degrees carried from the column above; full 0 21
+bookX_sun_1585_pp349-362.md	1194	1585-09-14	17:46	5 46	clock	sun		center	decl	21	min						altero		after the noon setting of the clock (l.1158); degrees carried from the column above; full 0 21
+bookX_sun_1585_pp349-362.md	1194	1585-09-14	17:46	5 46	clock	sun		center	alt	1⅚	deg								after the noon setting of the clock (l.1158)
+bookX_sun_1585_pp349-362.md	1195	1585-09-14	17:49:30	5 49½	clock	sun		center	decl	20	min								after the noon setting of the clock (l.1158); degrees carried from the column above; full 0 20
+bookX_sun_1585_pp349-362.md	1195	1585-09-14	17:49:30	5 49½	clock	sun		center	decl	20	min						altero		after the noon setting of the clock (l.1158); degrees carried from the column above; full 0 20
+bookX_sun_1585_pp349-362.md	1195	1585-09-14	17:49:30	5 49½	clock	sun		center	alt	1⅓	deg								after the noon setting of the clock (l.1158)
+bookX_sun_1585_pp349-362.md	1205	1585-09-15	06:23	6 23	clock	sun		center	decl	0°34¼′	deg					Armillas subterraneas			
+bookX_sun_1585_pp349-362.md	1205	1585-09-15	06:23	6 23	clock	sun		center	alt	2¾°	deg								
+bookX_sun_1585_pp349-362.md	1206	1585-09-15	06:25:30	6 25½	clock	sun		center	decl	34?	min					Armillas subterraneas			degrees carried from the column above; full 0 34?
+bookX_sun_1585_pp349-362.md	1206	1585-09-15	06:25:30	6 25½	clock	sun		center	alt	3	deg								
+bookX_sun_1585_pp349-362.md	1207	1585-09-15	06:29	6 29	clock	sun		center	decl	35½	min					Armillas subterraneas			degrees carried from the column above; full 0 35½
+bookX_sun_1585_pp349-362.md	1207	1585-09-15	06:29	6 29	clock	sun		center	alt	3½	deg								
+bookX_sun_1585_pp349-362.md	1208	1585-09-15	06:37	6 37	clock	sun		center	decl	37⅔	min					Armillas subterraneas			degrees carried from the column above; full 0 37⅔
+bookX_sun_1585_pp349-362.md	1208	1585-09-15	06:37	6 37	clock	sun		center	alt	4⅚	deg								
+bookX_sun_1585_pp349-362.md	1209	1585-09-15	06:42:30	6 42½	clock	sun		center	decl	39½	min					Armillas subterraneas			degrees carried from the column above; full 0 39½
+bookX_sun_1585_pp349-362.md	1209	1585-09-15	06:42:30	6 42½	clock	sun		center	alt	5½	deg								
+bookX_sun_1585_pp349-362.md	1210	1585-09-15	06:48	6 48	clock	sun		center	decl	40	min					Armillas subterraneas			degrees carried from the column above; full 0 40
+bookX_sun_1585_pp349-362.md	1211	1585-09-15	06:51:30	6 51½	clock	sun		center	decl	40¼	min					Armillas subterraneas			degrees carried from the column above; full 0 40¼
+bookX_sun_1585_pp349-362.md	1211	1585-09-15	06:51:30	6 51½	clock	sun		center	alt	6½	deg								
+bookX_sun_1585_pp349-362.md	1212	1585-09-15	06:57:30	6 57½	clock	sun		center	decl	41	min					Armillas subterraneas			degrees carried from the column above; full 0 41
+bookX_sun_1585_pp349-362.md	1212	1585-09-15	06:57:30	6 57½	clock	sun		center	alt	7½	deg								
+bookX_sun_1585_pp349-362.md	1213	1585-09-15	07:08:30	7 8½	clock	sun		center	decl	42⅓	min					Armillas subterraneas			degrees carried from the column above; full 0 42⅓
+bookX_sun_1585_pp349-362.md	1213	1585-09-15	07:08:30	7 8½	clock	sun		center	decl	0°42′	deg						altero		
+bookX_sun_1585_pp349-362.md	1213	1585-09-15	07:08:30	7 8½	clock	sun		center	alt	9	deg								
+bookX_sun_1585_pp349-362.md	1214	1585-09-15	07:19	7 19	clock	sun		center	decl	43	min					Armillas subterraneas			degrees carried from the column above; full 0 43
+bookX_sun_1585_pp349-362.md	1214	1585-09-15	07:19	7 19	clock	sun		center	decl	42¾	min						altero		degrees carried from the column above; full 0 42¾
+bookX_sun_1585_pp349-362.md	1214	1585-09-15	07:19	7 19	clock	sun		center	alt	10⅓	deg								
+bookX_sun_1585_pp349-362.md	1224	1585-09-15	07:23	7 23	clock	sun		center	decl	0 43½	deg					Armillas subterraneas			
+bookX_sun_1585_pp349-362.md	1224	1585-09-15	07:23	7 23	clock	sun		center	decl	0 43	deg						altero		
+bookX_sun_1585_pp349-362.md	1224	1585-09-15	07:23	7 23	clock	sun		center	alt	11	deg								
+bookX_sun_1585_pp349-362.md	1225	1585-09-15	07:32	7 32	clock	sun		center	decl	44	min					Armillas subterraneas			degrees carried from the column above; full 0 44
+bookX_sun_1585_pp349-362.md	1225	1585-09-15	07:32	7 32	clock	sun		center	decl	43½	min						altero		degrees carried from the column above; full 0 43½
+bookX_sun_1585_pp349-362.md	1225	1585-09-15	07:32	7 32	clock	sun		center	alt	12	deg								
+bookX_sun_1585_pp349-362.md	1226	1585-09-15	07:41	7 41	clock	sun		center	decl	43½	min					Armillas subterraneas			degrees carried from the column above; full 0 43½
+bookX_sun_1585_pp349-362.md	1226	1585-09-15	07:41	7 41	clock	sun		center	decl	43¾	min						altero		degrees carried from the column above; full 0 43¾
+bookX_sun_1585_pp349-362.md	1226	1585-09-15	07:41	7 41	clock	sun		center	alt	13	deg								
+bookX_sun_1585_pp349-362.md	1227	1585-09-15	07:49	7 49	clock	sun		center	decl	44½	min					Armillas subterraneas			degrees carried from the column above; full 0 44½
+bookX_sun_1585_pp349-362.md	1227	1585-09-15	07:49	7 49	clock	sun		center	decl	44	min						altero		degrees carried from the column above; full 0 44
+bookX_sun_1585_pp349-362.md	1227	1585-09-15	07:49	7 49	clock	sun		center	alt	14	deg								
+bookX_sun_1585_pp349-362.md	1228	1585-09-15	08:00:30	8 0½	clock	sun		center	decl	45	min					Armillas subterraneas			degrees carried from the column above; full 0 45
+bookX_sun_1585_pp349-362.md	1228	1585-09-15	08:00:30	8 0½	clock	sun		center	decl	44½	min						altero		degrees carried from the column above; full 0 44½
+bookX_sun_1585_pp349-362.md	1228	1585-09-15	08:00:30	8 0½	clock	sun		center	alt	15⅔	deg								
+bookX_sun_1585_pp349-362.md	1229	1585-09-15	08:13:20	8 13⅓	clock	sun		center	decl	45⅔	min					Armillas subterraneas			degrees carried from the column above; full 0 45⅔
+bookX_sun_1585_pp349-362.md	1229	1585-09-15	08:13:20	8 13⅓	clock	sun		center	decl	45¼	min						altero		degrees carried from the column above; full 0 45¼
+bookX_sun_1585_pp349-362.md	1229	1585-09-15	08:13:20	8 13⅓	clock	sun		center	alt	17⅙	deg								
+bookX_sun_1585_pp349-362.md	1230	1585-09-15	08:29	8 29	clock	sun		center	decl	46	min					Armillas subterraneas			degrees carried from the column above; full 0 46
+bookX_sun_1585_pp349-362.md	1230	1585-09-15	08:29	8 29	clock	sun		center	decl	45½	min						altero		degrees carried from the column above; full 0 45½
+bookX_sun_1585_pp349-362.md	1230	1585-09-15	08:29	8 29	clock	sun		center	alt	18½	deg								
+bookX_sun_1585_pp349-362.md	1231	1585-09-15	08:42:30	8 42½	clock	sun		center	decl	46¾	min					Armillas subterraneas			degrees carried from the column above; full 0 46¾
+bookX_sun_1585_pp349-362.md	1231	1585-09-15	08:42:30	8 42½	clock	sun		center	decl	46½	min						altero		degrees carried from the column above; full 0 46½
+bookX_sun_1585_pp349-362.md	1231	1585-09-15	08:42:30	8 42½	clock	sun		center	alt	21	deg								
+bookX_sun_1585_pp349-362.md	1232	1585-09-15	09:07	9 7	clock	sun		center	decl	47	min					Armillas subterraneas			degrees carried from the column above; full 0 47
+bookX_sun_1585_pp349-362.md	1232	1585-09-15	09:07	9 7	clock	sun		center	alt	23¼	deg								
+bookX_sun_1585_pp349-362.md	1238	1585-09-15	09:21	9 21	clock	sun		center	decl	0°47½′	deg					Armillas subterraneas			
+bookX_sun_1585_pp349-362.md	1238	1585-09-15	09:21	9 21	clock	sun		center	decl	0°47½′	deg						altero		
+bookX_sun_1585_pp349-362.md	1238	1585-09-15	09:21	9 21	clock	sun		center	alt	24⅓°	deg								
+bookX_sun_1585_pp349-362.md	1239	1585-09-15	09:33:30	9 33½	clock	sun		center	decl	48¼	min					Armillas subterraneas			degrees carried from the column above; full 0 48¼
+bookX_sun_1585_pp349-362.md	1239	1585-09-15	09:33:30	9 33½	clock	sun		center	decl	48⅙	min						altero		degrees carried from the column above; full 0 48⅙
+bookX_sun_1585_pp349-362.md	1239	1585-09-15	09:33:30	9 33½	clock	sun		center	alt	26	deg								
+bookX_sun_1585_pp349-362.md	1240	1585-09-15	09:50:30	9 50½	clock	sun		center	decl	48½	min					Armillas subterraneas			degrees carried from the column above; full 0 48½
+bookX_sun_1585_pp349-362.md	1240	1585-09-15	09:50:30	9 50½	clock	sun		center	decl	48½	min						altero		degrees carried from the column above; full 0 48½
+bookX_sun_1585_pp349-362.md	1240	1585-09-15	09:50:30	9 50½	clock	sun		center	alt	27⅔	deg								
+bookX_sun_1585_pp349-362.md	1241	1585-09-15	10:24	10 24	clock	sun		center	decl	49½	min					Armillas subterraneas			degrees carried from the column above; full 0 49½
+bookX_sun_1585_pp349-362.md	1241	1585-09-15	10:24	10 24	clock	sun		center	decl	49½	min						altero		degrees carried from the column above; full 0 49½
+bookX_sun_1585_pp349-362.md	1241	1585-09-15	10:24	10 24	clock	sun		center	alt	30	deg								
+bookX_sun_1585_pp349-362.md	1242	1585-09-15	11:12	11 12	clock	sun		center	decl	50	min					Armillas subterraneas			degrees carried from the column above; full 0 50
+bookX_sun_1585_pp349-362.md	1242	1585-09-15	11:12	11 12	clock	sun		center	decl	50	min						altero		degrees carried from the column above; full 0 50
+bookX_sun_1585_pp349-362.md	1242	1585-09-15	11:12	11 12	clock	sun		center	alt	32½	deg								
+bookX_sun_1585_pp349-362.md	1243	1585-09-15	11:38	11 38	clock	sun		center	decl	50⅓	min								degrees carried from the column above; full 0 50⅓
+bookX_sun_1585_pp349-362.md	1243	1585-09-15	11:38	11 38	clock	sun		center	decl	50⅓	min						altero		printed '*' in the other-pinnule column: 'Ab altera parte plane idem tetigit' (l.1245); value of the first pinnule; full 0 50⅓
+bookX_sun_1585_pp349-362.md	1243	1585-09-15	11:38	11 38	clock	sun		center	alt	33½	deg								
+bookX_sun_1585_pp349-362.md	1249	1585-09-15				sun		center	decl	0°51′	deg					Armillas subterraneas maiores			'Declinatio meridiana' (untimed meridian reading)
+bookX_sun_1585_pp349-362.md	1253	1585-09-15				sun		center	alt_merid	33 14	deg					Per Q. Tichon.		bona	
+bookX_sun_1585_pp349-362.md	1254	1585-09-15				sun		center	alt_merid	33 14	deg					Per Q. Portat.		fere	
+bookX_sun_1585_pp349-362.md	1255	1585-09-15				sun		center	alt_merid	33 13⅔	deg					Per Sext. Trig.			
+bookX_sun_1585_pp349-362.md	1256	1585-09-15				sun		center	other	9510						Per Reg. min.			[unsupported: Regulae (linear scale) reading, no unit printed; the model reads angles]
+bookX_sun_1585_pp349-362.md	1260	1585-09-15	12:06	12 6	clock	sun		center	decl	0°51′	deg								
+bookX_sun_1585_pp349-362.md	1260	1585-09-15	12:06	12 6	clock	sun		center	decl	0°51′	deg						ab altera parte		
+bookX_sun_1585_pp349-362.md	1261	1585-09-15	12:07	12 7	clock	sun		center	decl	51	min								degrees carried from the column above; full 0 51
+bookX_sun_1585_pp349-362.md	1262	1585-09-15	12:10	12 10	clock	sun		center	decl	51	min						ab altera parte		degrees carried from the column above; full 0 51
+bookX_sun_1585_pp349-362.md	1263	1585-09-15	12:16	12 16	clock	sun		center	decl	50½	min								degrees carried from the column above; full 0 50½
+bookX_sun_1585_pp349-362.md	1263	1585-09-15	12:16	12 16	clock	sun		center	decl	51¾	min						ab altera parte		degrees carried from the column above; full 0 51¾
+bookX_sun_1585_pp349-362.md	1264	1585-09-15	12:19	12 19	clock	sun		center	decl	50¼	min								degrees carried from the column above; full 0 50¼
+bookX_sun_1585_pp349-362.md	1265	1585-09-15	12:22	12 22	clock	sun		center	decl	51¾	min						ab altera parte		degrees carried from the column above; full 0 51¾
+bookX_sun_1585_pp349-362.md	1266	1585-09-15	12:30	12½	clock	sun		center	decl	50¾	min								degrees carried from the column above; '12½' read as an hour with its fraction; full 0 50¾
+bookX_sun_1585_pp349-362.md	1266	1585-09-15	12:30	12½	clock	sun		center	decl	51½	min						ab altera parte		degrees carried from the column above; '12½' read as an hour with its fraction; full 0 51½
+bookX_sun_1585_pp349-362.md	1267	1585-09-15	14:54:40	2 54⅔	clock	sun		center	decl	53¾	min								degrees carried from the column above; full 0 53¾
+bookX_sun_1585_pp349-362.md	1267	1585-09-15	14:54:40	2 54⅔	clock	sun		center	decl	53¾	min						ab altera parte		degrees carried from the column above; full 0 53¾
+bookX_sun_1585_pp349-362.md	1267	1585-09-15	14:54:40	2 54⅔	clock	sun		center	alt	23⅓°	deg								
+bookX_sun_1585_pp349-362.md	1268	1585-09-15	15:18:30	3 18½	clock	sun		center	decl	53½	min								degrees carried from the column above; full 0 53½
+bookX_sun_1585_pp349-362.md	1268	1585-09-15	15:18:30	3 18½	clock	sun		center	decl	53½	min						ab altera parte		degrees carried from the column above; full 0 53½
+bookX_sun_1585_pp349-362.md	1268	1585-09-15	15:18:30	3 18½	clock	sun		center	alt	20½	deg								
+bookX_sun_1585_pp349-362.md	1269	1585-09-15	15:38	3 38	clock	sun		center	decl	53	min								degrees carried from the column above; full 0 53
+bookX_sun_1585_pp349-362.md	1269	1585-09-15	15:38	3 38	clock	sun		center	decl	53	min						ab altera parte		degrees carried from the column above; full 0 53
+bookX_sun_1585_pp349-362.md	1269	1585-09-15	15:38	3 38	clock	sun		center	alt	18	deg								
+bookX_sun_1585_pp349-362.md	1270	1585-09-15	15:55:40	3 55⅔	clock	sun		center	decl	52¾	min								degrees carried from the column above; full 0 52¾
+bookX_sun_1585_pp349-362.md	1270	1585-09-15	15:55:40	3 55⅔	clock	sun		center	decl	53	min						ab altera parte		degrees carried from the column above; full 0 53
+bookX_sun_1585_pp349-362.md	1270	1585-09-15	15:55:40	3 55⅔	clock	sun		center	alt	16	deg								
+bookX_sun_1585_pp349-362.md	1276	1585-09-15	16:14	4 14	clock	sun		center	decl	52⅓	min								degrees carried from the column above; full 0 52⅓
+bookX_sun_1585_pp349-362.md	1276	1585-09-15	16:14	4 14	clock	sun		center	decl	52½	min						ab altera parte		degrees carried from the column above; full 0 52½
+bookX_sun_1585_pp349-362.md	1276	1585-09-15	16:14	4 14	clock	sun		center	alt	12½	deg								
+bookX_sun_1585_pp349-362.md	1277	1585-09-15	16:37	4 37	clock	sun		center	decl	52	min								degrees carried from the column above; full 0 52
+bookX_sun_1585_pp349-362.md	1277	1585-09-15	16:37	4 37	clock	sun		center	decl	52	min						ab altera parte		degrees carried from the column above; full 0 52
+bookX_sun_1585_pp349-362.md	1277	1585-09-15	16:37	4 37	clock	sun		center	alt	10½	deg								
+bookX_sun_1585_pp349-362.md	1278	1585-09-15	17:01	5 1	clock	sun		center	decl	51	min								degrees carried from the column above; full 0 51
+bookX_sun_1585_pp349-362.md	1278	1585-09-15	17:01	5 1	clock	sun		center	alt	7¼	deg								
+bookX_sun_1585_pp349-362.md	1279	1585-09-15	17:05	5 5	clock	sun		center	decl	50⅔	min								degrees carried from the column above; full 0 50⅔
+bookX_sun_1585_pp349-362.md	1279	1585-09-15	17:05	5 5	clock	sun		center	alt	6⅔	deg								
+bookX_sun_1585_pp349-362.md	1289	1585-09-17	06:52:20	6 52⅓	clock	sun		center	decl	1°27¼	deg					Armillas subterraneas maiores			time status ambiguous ('Horologium pomeridiano tempore ad horam circiter 3 primum correximus, ... vnde a tempore obseruato tantundem fere subduximus', l.1307, printed after this table): kept as raw clock pending review; alternative: printed times already reduced by about 7 min
+bookX_sun_1585_pp349-362.md	1289	1585-09-17	06:52:20	6 52⅓	clock	sun		center	decl	1°27¼′	deg						altero		time status ambiguous ('Horologium pomeridiano tempore ad horam circiter 3 primum correximus, ... vnde a tempore obseruato tantundem fere subduximus', l.1307, printed after this table): kept as raw clock pending review; alternative: printed times already reduced by about 7 min
+bookX_sun_1585_pp349-362.md	1289	1585-09-17	06:52:20	6 52⅓	clock	sun		center	alt	6°	deg								time status ambiguous ('Horologium pomeridiano tempore ad horam circiter 3 primum correximus, ... vnde a tempore obseruato tantundem fere subduximus', l.1307, printed after this table): kept as raw clock pending review; alternative: printed times already reduced by about 7 min
+bookX_sun_1585_pp349-362.md	1290	1585-09-17	07:01:20	7 1⅓	clock	sun		center	decl	28	min					Armillas subterraneas maiores			degrees carried from the column above; full 1 28; time status ambiguous ('Horologium pomeridiano tempore ad horam circiter 3 primum correximus, ... vnde a tempore obseruato tantundem fere subduximus', l.1307, printed after this table): kept as raw clock pending review; alternative: printed times already reduced by about 7 min
+bookX_sun_1585_pp349-362.md	1290	1585-09-17	07:01:20	7 1⅓	clock	sun		center	decl	28	min						altero		degrees carried from the column above; full 1 28; time status ambiguous ('Horologium pomeridiano tempore ad horam circiter 3 primum correximus, ... vnde a tempore obseruato tantundem fere subduximus', l.1307, printed after this table): kept as raw clock pending review; alternative: printed times already reduced by about 7 min
+bookX_sun_1585_pp349-362.md	1290	1585-09-17	07:01:20	7 1⅓	clock	sun		center	alt	7½	deg								time status ambiguous ('Horologium pomeridiano tempore ad horam circiter 3 primum correximus, ... vnde a tempore obseruato tantundem fere subduximus', l.1307, printed after this table): kept as raw clock pending review; alternative: printed times already reduced by about 7 min
+bookX_sun_1585_pp349-362.md	1291	1585-09-17	07:21:20	7 21⅓	clock	sun		center	decl	29⅓	min					Armillas subterraneas maiores			degrees carried from the column above; full 1 29⅓; time status ambiguous ('Horologium pomeridiano tempore ad horam circiter 3 primum correximus, ... vnde a tempore obseruato tantundem fere subduximus', l.1307, printed after this table): kept as raw clock pending review; alternative: printed times already reduced by about 7 min
+bookX_sun_1585_pp349-362.md	1291	1585-09-17	07:21:20	7 21⅓	clock	sun		center	alt	10¼	deg								time status ambiguous ('Horologium pomeridiano tempore ad horam circiter 3 primum correximus, ... vnde a tempore obseruato tantundem fere subduximus', l.1307, printed after this table): kept as raw clock pending review; alternative: printed times already reduced by about 7 min
+bookX_sun_1585_pp349-362.md	1292	1585-09-17	07:28	7 28	clock	sun		center	decl	30	min					Armillas subterraneas maiores			degrees carried from the column above; full 1 30; time status ambiguous ('Horologium pomeridiano tempore ad horam circiter 3 primum correximus, ... vnde a tempore obseruato tantundem fere subduximus', l.1307, printed after this table): kept as raw clock pending review; alternative: printed times already reduced by about 7 min
+bookX_sun_1585_pp349-362.md	1292	1585-09-17	07:28	7 28	clock	sun		center	alt	11	deg								time status ambiguous ('Horologium pomeridiano tempore ad horam circiter 3 primum correximus, ... vnde a tempore obseruato tantundem fere subduximus', l.1307, printed after this table): kept as raw clock pending review; alternative: printed times already reduced by about 7 min
+bookX_sun_1585_pp349-362.md	1293	1585-09-17	07:33:45	7 33¾	clock	sun		center	decl	30⅔	min					Armillas subterraneas maiores			degrees carried from the column above; full 1 30⅔; time status ambiguous ('Horologium pomeridiano tempore ad horam circiter 3 primum correximus, ... vnde a tempore obseruato tantundem fere subduximus', l.1307, printed after this table): kept as raw clock pending review; alternative: printed times already reduced by about 7 min
+bookX_sun_1585_pp349-362.md	1293	1585-09-17	07:33:45	7 33¾	clock	sun		center	alt	12	deg								time status ambiguous ('Horologium pomeridiano tempore ad horam circiter 3 primum correximus, ... vnde a tempore obseruato tantundem fere subduximus', l.1307, printed after this table): kept as raw clock pending review; alternative: printed times already reduced by about 7 min
+bookX_sun_1585_pp349-362.md	1294	1585-09-17	07:41:40	7 41⅔	clock	sun		center	decl	31	min					Armillas subterraneas maiores			degrees carried from the column above; full 1 31; time status ambiguous ('Horologium pomeridiano tempore ad horam circiter 3 primum correximus, ... vnde a tempore obseruato tantundem fere subduximus', l.1307, printed after this table): kept as raw clock pending review; alternative: printed times already reduced by about 7 min
+bookX_sun_1585_pp349-362.md	1294	1585-09-17	07:41:40	7 41⅔	clock	sun		center	alt	13	deg								time status ambiguous ('Horologium pomeridiano tempore ad horam circiter 3 primum correximus, ... vnde a tempore obseruato tantundem fere subduximus', l.1307, printed after this table): kept as raw clock pending review; alternative: printed times already reduced by about 7 min
+bookX_sun_1585_pp349-362.md	1295	1585-09-17	07:53:40	7 53⅔	clock	sun		center	decl	31½	min					Armillas subterraneas maiores			degrees carried from the column above; full 1 31½; time status ambiguous ('Horologium pomeridiano tempore ad horam circiter 3 primum correximus, ... vnde a tempore obseruato tantundem fere subduximus', l.1307, printed after this table): kept as raw clock pending review; alternative: printed times already reduced by about 7 min
+bookX_sun_1585_pp349-362.md	1295	1585-09-17	07:53:40	7 53⅔	clock	sun		center	alt	14½	deg								time status ambiguous ('Horologium pomeridiano tempore ad horam circiter 3 primum correximus, ... vnde a tempore obseruato tantundem fere subduximus', l.1307, printed after this table): kept as raw clock pending review; alternative: printed times already reduced by about 7 min
+bookX_sun_1585_pp349-362.md	1296	1585-09-17	08:01:40	8 1⅔ fere	clock	sun		center	decl	31⅚	min					Armillas subterraneas maiores			degrees carried from the column above; time printed 'fere'; full 1 31⅚; time status ambiguous ('Horologium pomeridiano tempore ad horam circiter 3 primum correximus, ... vnde a tempore obseruato tantundem fere subduximus', l.1307, printed after this table): kept as raw clock pending review; alternative: printed times already reduced by about 7 min
+bookX_sun_1585_pp349-362.md	1296	1585-09-17	08:01:40	8 1⅔ fere	clock	sun		center	alt	15⅓	deg								time printed 'fere'; time status ambiguous ('Horologium pomeridiano tempore ad horam circiter 3 primum correximus, ... vnde a tempore obseruato tantundem fere subduximus', l.1307, printed after this table): kept as raw clock pending review; alternative: printed times already reduced by about 7 min
+bookX_sun_1585_pp349-362.md	1297	1585-09-17	08:10:30	8 10½	clock	sun		center	decl	32⅙	min					Armillas subterraneas maiores			degrees carried from the column above; full 1 32⅙; time status ambiguous ('Horologium pomeridiano tempore ad horam circiter 3 primum correximus, ... vnde a tempore obseruato tantundem fere subduximus', l.1307, printed after this table): kept as raw clock pending review; alternative: printed times already reduced by about 7 min
+bookX_sun_1585_pp349-362.md	1297	1585-09-17	08:10:30	8 10½	clock	sun		center	alt	17	deg								time status ambiguous ('Horologium pomeridiano tempore ad horam circiter 3 primum correximus, ... vnde a tempore obseruato tantundem fere subduximus', l.1307, printed after this table): kept as raw clock pending review; alternative: printed times already reduced by about 7 min
+bookX_sun_1585_pp349-362.md	1298	1585-09-17	08:23	8 23	clock	sun		center	decl	32½	min					Armillas subterraneas maiores			degrees carried from the column above; full 1 32½; time status ambiguous ('Horologium pomeridiano tempore ad horam circiter 3 primum correximus, ... vnde a tempore obseruato tantundem fere subduximus', l.1307, printed after this table): kept as raw clock pending review; alternative: printed times already reduced by about 7 min
+bookX_sun_1585_pp349-362.md	1298	1585-09-17	08:23	8 23	clock	sun		center	alt	18	deg								time status ambiguous ('Horologium pomeridiano tempore ad horam circiter 3 primum correximus, ... vnde a tempore obseruato tantundem fere subduximus', l.1307, printed after this table): kept as raw clock pending review; alternative: printed times already reduced by about 7 min
+bookX_sun_1585_pp349-362.md	1299	1585-09-17	08:33	8 33	clock	sun		center	decl	33	min					Armillas subterraneas maiores			degrees carried from the column above; full 1 33; time status ambiguous ('Horologium pomeridiano tempore ad horam circiter 3 primum correximus, ... vnde a tempore obseruato tantundem fere subduximus', l.1307, printed after this table): kept as raw clock pending review; alternative: printed times already reduced by about 7 min
+bookX_sun_1585_pp349-362.md	1299	1585-09-17	08:33	8 33	clock	sun		center	alt	19¼	deg								time status ambiguous ('Horologium pomeridiano tempore ad horam circiter 3 primum correximus, ... vnde a tempore obseruato tantundem fere subduximus', l.1307, printed after this table): kept as raw clock pending review; alternative: printed times already reduced by about 7 min
+bookX_sun_1585_pp349-362.md	1300	1585-09-17	08:53:20	8 53⅓	clock	sun		center	decl	33½	min					Armillas subterraneas maiores			degrees carried from the column above; full 1 33½; time status ambiguous ('Horologium pomeridiano tempore ad horam circiter 3 primum correximus, ... vnde a tempore obseruato tantundem fere subduximus', l.1307, printed after this table): kept as raw clock pending review; alternative: printed times already reduced by about 7 min
+bookX_sun_1585_pp349-362.md	1300	1585-09-17	08:53:20	8 53⅓	clock	sun		center	alt	21½	deg								time status ambiguous ('Horologium pomeridiano tempore ad horam circiter 3 primum correximus, ... vnde a tempore obseruato tantundem fere subduximus', l.1307, printed after this table): kept as raw clock pending review; alternative: printed times already reduced by about 7 min
+bookX_sun_1585_pp349-362.md	1301	1585-09-17	09:10	9 10	clock	sun		center	decl	33¾	min					Armillas subterraneas maiores			degrees carried from the column above; full 1 33¾; time status ambiguous ('Horologium pomeridiano tempore ad horam circiter 3 primum correximus, ... vnde a tempore obseruato tantundem fere subduximus', l.1307, printed after this table): kept as raw clock pending review; alternative: printed times already reduced by about 7 min
+bookX_sun_1585_pp349-362.md	1301	1585-09-17	09:10	9 10	clock	sun		center	alt	23	deg								time status ambiguous ('Horologium pomeridiano tempore ad horam circiter 3 primum correximus, ... vnde a tempore obseruato tantundem fere subduximus', l.1307, printed after this table): kept as raw clock pending review; alternative: printed times already reduced by about 7 min
+bookX_sun_1585_pp349-362.md	1302	1585-09-17	10:06:20	10 6⅓	clock	sun		center	decl	35	min					Armillas subterraneas maiores			degrees carried from the column above; full 1 35; time status ambiguous ('Horologium pomeridiano tempore ad horam circiter 3 primum correximus, ... vnde a tempore obseruato tantundem fere subduximus', l.1307, printed after this table): kept as raw clock pending review; alternative: printed times already reduced by about 7 min
+bookX_sun_1585_pp349-362.md	1302	1585-09-17	10:06:20	10 6⅓	clock	sun		center	alt	28	deg								time status ambiguous ('Horologium pomeridiano tempore ad horam circiter 3 primum correximus, ... vnde a tempore obseruato tantundem fere subduximus', l.1307, printed after this table): kept as raw clock pending review; alternative: printed times already reduced by about 7 min
+bookX_sun_1585_pp349-362.md	1303	1585-09-17	10:44:20	10 44⅓	clock	sun		center	decl	35½	min					Armillas subterraneas maiores			degrees carried from the column above; full 1 35½; time status ambiguous ('Horologium pomeridiano tempore ad horam circiter 3 primum correximus, ... vnde a tempore obseruato tantundem fere subduximus', l.1307, printed after this table): kept as raw clock pending review; alternative: printed times already reduced by about 7 min
+bookX_sun_1585_pp349-362.md	1303	1585-09-17	10:44:20	10 44⅓	clock	sun		center	alt	30½	deg								time status ambiguous ('Horologium pomeridiano tempore ad horam circiter 3 primum correximus, ... vnde a tempore obseruato tantundem fere subduximus', l.1307, printed after this table): kept as raw clock pending review; alternative: printed times already reduced by about 7 min
+bookX_sun_1585_pp349-362.md	1304	1585-09-17	11:08:15	11 8¼	clock	sun		center	decl	36	min					Armillas subterraneas maiores			degrees carried from the column above; full 1 36; time status ambiguous ('Horologium pomeridiano tempore ad horam circiter 3 primum correximus, ... vnde a tempore obseruato tantundem fere subduximus', l.1307, printed after this table): kept as raw clock pending review; alternative: printed times already reduced by about 7 min
+bookX_sun_1585_pp349-362.md	1304	1585-09-17	11:08:15	11 8¼	clock	sun		center	alt	31⅔	deg								time status ambiguous ('Horologium pomeridiano tempore ad horam circiter 3 primum correximus, ... vnde a tempore obseruato tantundem fere subduximus', l.1307, printed after this table): kept as raw clock pending review; alternative: printed times already reduced by about 7 min
+bookX_sun_1585_pp349-362.md	1305	1585-09-17	11:23:15	11 23¼	clock	sun		center	decl	36½	min					Armillas subterraneas maiores		fere	degrees carried from the column above; full 1 36½; time status ambiguous ('Horologium pomeridiano tempore ad horam circiter 3 primum correximus, ... vnde a tempore obseruato tantundem fere subduximus', l.1307, printed after this table): kept as raw clock pending review; alternative: printed times already reduced by about 7 min
+bookX_sun_1585_pp349-362.md	1305	1585-09-17	11:23:15	11 23¼	clock	sun		center	alt	32¼	deg								time status ambiguous ('Horologium pomeridiano tempore ad horam circiter 3 primum correximus, ... vnde a tempore obseruato tantundem fere subduximus', l.1307, printed after this table): kept as raw clock pending review; alternative: printed times already reduced by about 7 min
+bookX_sun_1585_pp349-362.md	1313	1585-09-17	15:13	3 13	clock	sun		center	decl	1°39½	deg								'Post correctionem Horologij' (raw clock after the setting about 3 P. M., l.1307)
+bookX_sun_1585_pp349-362.md	1313	1585-09-17	15:13	3 13	clock	sun		center	alt	20½°	deg								'Post correctionem Horologij' (raw clock after the setting about 3 P. M., l.1307)
+bookX_sun_1585_pp349-362.md	1314	1585-09-17	15:31	3 31	clock	sun		center	decl	1 40	deg								'Post correctionem Horologij' (raw clock after the setting about 3 P. M., l.1307)
+bookX_sun_1585_pp349-362.md	1314	1585-09-17	15:31	3 31	clock	sun		center	alt	18½	deg								'Post correctionem Horologij' (raw clock after the setting about 3 P. M., l.1307)
+bookX_sun_1585_pp349-362.md	1315	1585-09-17	15:49:30	3 49½	clock	sun		center	decl	1 40¼	deg								'Post correctionem Horologij' (raw clock after the setting about 3 P. M., l.1307)
+bookX_sun_1585_pp349-362.md	1315	1585-09-17	15:49:30	3 49½	clock	sun		center	alt	16⅓	deg								'Post correctionem Horologij' (raw clock after the setting about 3 P. M., l.1307)
+bookX_sun_1585_pp349-362.md	1316	1585-09-17	16:07:30	4 7½	clock	sun		center	decl	1 40⅙	deg								'Post correctionem Horologij' (raw clock after the setting about 3 P. M., l.1307)
+bookX_sun_1585_pp349-362.md	1316	1585-09-17	16:07:30	4 7½	clock	sun		center	alt	14⅓	deg								'Post correctionem Horologij' (raw clock after the setting about 3 P. M., l.1307)
+bookX_sun_1585_pp349-362.md	1317	1585-09-17	16:24	4 24	clock	sun		center	decl	1 39½	deg								'Post correctionem Horologij' (raw clock after the setting about 3 P. M., l.1307)
+bookX_sun_1585_pp349-362.md	1317	1585-09-17	16:24	4 24	clock	sun		center	alt	12⅙	deg								'Post correctionem Horologij' (raw clock after the setting about 3 P. M., l.1307)
+bookX_sun_1585_pp349-362.md	1318	1585-09-17	16:43	4 43	clock	sun		center	decl	1 39	deg								'Post correctionem Horologij' (raw clock after the setting about 3 P. M., l.1307)
+bookX_sun_1585_pp349-362.md	1318	1585-09-17	16:43	4 43	clock	sun		center	alt	10	deg							fere	'Post correctionem Horologij' (raw clock after the setting about 3 P. M., l.1307)
+bookX_sun_1585_pp349-362.md	1324	1585-09-19				sun		center	alt_merid	31 40	deg					Alt. mer. per Q. Tich.			
+bookX_sun_1585_pp349-362.md	1325	1585-09-19				sun		center	alt_merid	31 40½	deg					per Q. Portat.			
+bookX_sun_1585_pp349-362.md	1335	1585-09-20	06:53:40	6 53⅔	clock	sun		center	decl	2°36′	deg							vtrinque	
+bookX_sun_1585_pp349-362.md	1335	1585-09-20	06:53:40	6 53⅔	clock	sun		center	alt	5°	deg								
+bookX_sun_1585_pp349-362.md	1336	1585-09-20	07:00:15	7 0¼	clock	sun		center	decl	37	min								degrees carried from the column above; full 2 37
+bookX_sun_1585_pp349-362.md	1336	1585-09-20	07:00:15	7 0¼	clock	sun		center	alt	6	deg								
+bookX_sun_1585_pp349-362.md	1337	1585-09-20	07:12:30	7 12½	clock	sun		center	decl	39	min								degrees carried from the column above; full 2 39
+bookX_sun_1585_pp349-362.md	1337	1585-09-20	07:12:30	7 12½	clock	sun		center	alt	7½	deg								
+bookX_sun_1585_pp349-362.md	1338	1585-09-20	07:22	7 22	clock	sun		center	decl	40⅙	min								degrees carried from the column above; full 2 40⅙
+bookX_sun_1585_pp349-362.md	1338	1585-09-20	07:22	7 22	clock	sun		center	alt	9	deg								
+bookX_sun_1585_pp349-362.md	1339	1585-09-20	07:36	7 36	clock	sun		center	decl	41	min								degrees carried from the column above; full 2 41
+bookX_sun_1585_pp349-362.md	1339	1585-09-20	07:36	7 36	clock	sun		center	alt	10¾	deg								
+bookX_sun_1585_pp349-362.md	1340	1585-09-20	07:56	7 56	clock	sun		center	decl	43	min								degrees carried from the column above; full 2 43
+bookX_sun_1585_pp349-362.md	1340	1585-09-20	07:56	7 56	clock	sun		center	alt	13⅓	deg								
+bookX_sun_1585_pp349-362.md	1341	1585-09-20	08:11	8 11	clock	sun		center	decl	43¼	min								degrees carried from the column above; full 2 43¼
+bookX_sun_1585_pp349-362.md	1341	1585-09-20	08:11	8 11	clock	sun		center	alt	15⅙	deg								
+bookX_sun_1585_pp349-362.md	1342	1585-09-20	08:23	8 23	clock	sun		center	decl	44	min								degrees carried from the column above; full 2 44
+bookX_sun_1585_pp349-362.md	1342	1585-09-20	08:23	8 23	clock	sun		center	alt	16½	deg								
+bookX_sun_1585_pp349-362.md	1343	1585-09-20	08:31:50	8 31⅚	clock	sun		center	decl	44¼	min								degrees carried from the column above; full 2 44¼
+bookX_sun_1585_pp349-362.md	1343	1585-09-20	08:31:50	8 31⅚	clock	sun		center	alt	17⅓	deg								
+bookX_sun_1585_pp349-362.md	1344	1585-09-20	08:50	8 50	clock	sun		center	decl	44½	min								degrees carried from the column above; full 2 44½
+bookX_sun_1585_pp349-362.md	1344	1585-09-20	08:50	8 50	clock	sun		center	alt	19⅓	deg								
+bookX_sun_1585_pp349-362.md	1345	1585-09-20	09:03:30	9 3½	clock	sun		center	decl	45	min								degrees carried from the column above; full 2 45
+bookX_sun_1585_pp349-362.md	1345	1585-09-20	09:03:30	9 3½	clock	sun		center	alt	21	deg								
+bookX_sun_1585_pp349-362.md	1346	1585-09-20	09:17	9 17	clock	sun		center	decl	45⅓	min								degrees carried from the column above; full 2 45⅓
+bookX_sun_1585_pp349-362.md	1346	1585-09-20	09:17	9 17	clock	sun		center	alt	22½	deg								
+bookX_sun_1585_pp349-362.md	1347	1585-09-20	10:06	10 6	clock	sun		center	decl	46	min								degrees carried from the column above; full 2 46
+bookX_sun_1585_pp349-362.md	1347	1585-09-20	10:06	10 6	clock	sun		center	alt	26⅔	deg								
+bookX_sun_1585_pp349-362.md	1348	1585-09-20	10:25	10 25	clock	sun		center	decl	47	min							fere	degrees carried from the column above; full 2 47
+bookX_sun_1585_pp349-362.md	1348	1585-09-20	10:25	10 25	clock	sun		center	alt	28⅓	deg								
+bookX_sun_1585_pp349-362.md	1349	1585-09-20	10:53:20	10 53⅓	clock	sun		center	decl	47½	min								degrees carried from the column above; full 2 47½
+bookX_sun_1585_pp349-362.md	1349	1585-09-20	10:53:20	10 53⅓	clock	sun		center	alt	30	deg								
+bookX_sun_1585_pp349-362.md	1350	1585-09-20	11:24	11 24	clock	sun		center	decl	48	min							fere	degrees carried from the column above; full 2 48
+bookX_sun_1585_pp349-362.md	1350	1585-09-20	11:24	11 24	clock	sun		center	alt	31	deg								
+bookX_sun_1585_pp349-362.md	1354	1585-09-20				sun		center	alt_merid	31 15½	deg					Alt. mer. per Q. Tich.			
+bookX_sun_1585_pp349-362.md	1355	1585-09-20				sun		center	alt_merid	31 16½	deg					per Q. Portat.			
+bookX_sun_1585_pp349-362.md	1365	1585-09-20	16:22:20	4 22⅓	clock	sun		center	decl	2°49′	deg								
+bookX_sun_1585_pp349-362.md	1365	1585-09-20	16:22:20	4 22⅓	clock	sun		center	alt	11⅓°	deg								
+bookX_sun_1585_pp349-362.md	1366	1585-09-20	16:34	4 34	clock	sun		center	decl	48⅓	min							vtrinque	degrees carried from the column above; full 2 48⅓
+bookX_sun_1585_pp349-362.md	1367	1585-09-20	16:52	4 52	clock	sun		center	decl	47⅓	min								degrees carried from the column above; full 2 47⅓
+bookX_sun_1585_pp349-362.md	1367	1585-09-20	16:52	4 52	clock	sun		center	alt	7½	deg								
+bookX_sun_1585_pp349-362.md	1368	1585-09-20	17:01	5 1	clock	sun		center	decl	46¾	min								degrees carried from the column above; full 2 46¾
+bookX_sun_1585_pp349-362.md	1368	1585-09-20	17:01	5 1	clock	sun		center	alt	6	deg								
+bookX_sun_1585_pp349-362.md	1369	1585-09-20	17:09	5 9 fere	clock	sun		center	decl	45	min								degrees carried from the column above; time printed 'fere'; full 2 45
+bookX_sun_1585_pp349-362.md	1369	1585-09-20	17:09	5 9 fere	clock	sun		center	alt	5	deg								time printed 'fere'
+bookX_sun_1585_pp349-362.md	1370	1585-09-20	17:13	5 13	clock	sun		center	decl	44⅔	min								degrees carried from the column above; full 2 44⅔
+bookX_sun_1585_pp349-362.md	1370	1585-09-20	17:13	5 13	clock	sun		center	alt	4½	deg								
+bookX_sun_1585_pp349-362.md	1371	1585-09-20	17:16:30	5 16½	clock	sun		center	decl	44	min								degrees carried from the column above; full 2 44
+bookX_sun_1585_pp349-362.md	1371	1585-09-20	17:16:30	5 16½	clock	sun		center	alt	4	deg								
+bookX_sun_1585_pp349-362.md	1372	1585-09-20	17:21:20	5 21⅓	clock	sun		center	decl	43	min							fere	degrees carried from the column above; full 2 43
+bookX_sun_1585_pp349-362.md	1372	1585-09-20	17:21:20	5 21⅓	clock	sun		center	alt	3½	deg								
+bookX_sun_1585_pp349-362.md	1373	1585-09-20	17:25:30	5 25½	clock	sun		center	decl	41	min								degrees carried from the column above; full 2 41
+bookX_sun_1585_pp349-362.md	1373	1585-09-20	17:25:30	5 25½	clock	sun		center	alt	3	deg								
+bookX_sun_1585_pp349-362.md	1374	1585-09-20	17:28:20	5 28⅓	clock	sun		center	decl	39½	min								degrees carried from the column above; full 2 39½
+bookX_sun_1585_pp349-362.md	1374	1585-09-20	17:28:20	5 28⅓	clock	sun		center	alt	2½	deg								
+bookX_sun_1585_pp349-362.md	1375	1585-09-20	17:31	5 31	clock	sun		center	decl	38	min								degrees carried from the column above; full 2 38
+bookX_sun_1585_pp349-362.md	1375	1585-09-20	17:31	5 31	clock	sun		center	alt	2	deg								
+bookX_sun_1585_pp349-362.md	1376	1585-09-20	17:34:20	5 34⅓	clock	sun		center	decl	36½	min								degrees carried from the column above; full 2 36½
+bookX_sun_1585_pp349-362.md	1376	1585-09-20	17:34:20	5 34⅓	clock	sun		center	alt	1½	deg								
+bookX_sun_1585_pp349-362.md	1377	1585-09-20	17:37:20	5 37⅓	clock	sun		center	decl	34½	min								degrees carried from the column above; full 2 34½
+bookX_sun_1585_pp349-362.md	1377	1585-09-20	17:37:20	5 37⅓	clock	sun		center	alt	1¼	deg								
+bookX_sun_1585_pp349-362.md	1378	1585-09-20	17:40:20	5 40⅓	clock	sun		center	decl	32	min								degrees carried from the column above; full 2 32
+bookX_sun_1585_pp349-362.md	1378	1585-09-20	17:40:20	5 40⅓	clock	sun		center	alt	0½	deg								
+bookX_sun_1585_pp349-362.md	1379	1585-09-20				sun		center	decl	2 30	deg							Cum immineret horizonti	[unsupported: untimed Sun declination at the horizon ('Cum immineret horizonti'); the model would place an untimed Sun declination at noon]
+bookX_sun_1585_pp349-362.md	1381	1585-09-20	17:44:20	H. 5 M. 44⅓ cum infimo limbo	clock	sun		center	other		deg								[unsupported: sunset contact ('H. 5 M. 44⅓ cum infimo limbo'), not in the model]
+bookX_sun_1585_pp349-362.md	1381	1585-09-20	17:47	47′ cum hemisphærio	clock	sun		center	other		deg								[unsupported: sunset contact ('47′ cum hemisphærio'), not in the model]
+bookX_sun_1585_pp349-362.md	1381	1585-09-20	17:49	49′ cum supremo limbo	clock	sun		center	other		deg								[unsupported: sunset contact ('49′ cum supremo limbo'), not in the model]
+bookX_sun_1585_pp349-362.md	1389	1585-09-21	06:26	6 26	clock	sun		center	decl	2°49′	deg					Armillas maiores			
+bookX_sun_1585_pp349-362.md	1389	1585-09-21	06:26	6 26	clock	sun		center	alt	1¾°	deg					Q. minor.		quasi	
+bookX_sun_1585_pp349-362.md	1390	1585-09-21	06:37	6 37	clock	sun		center	decl	50½	min					Armillas maiores			degrees carried from the column above; full 2 50½
+bookX_sun_1585_pp349-362.md	1390	1585-09-21	06:37	6 37	clock	sun		center	alt	3	deg					Q. minor.			
+bookX_sun_1585_pp349-362.md	1391	1585-09-21	06:41	6 41	clock	sun		center	decl	56⅓	min					Armillas maiores			degrees carried from the column above; full 2 56⅓
+bookX_sun_1585_pp349-362.md	1391	1585-09-21	06:41	6 41	clock	sun		center	alt	4	deg					Q. minor.			
+bookX_sun_1585_pp349-362.md	1392	1585-09-21	06:55	6 55	clock	sun		center	decl	2 59	deg					Armillas maiores			
+bookX_sun_1585_pp349-362.md	1392	1585-09-21	06:55	6 55	clock	sun		center	alt	5⅓	deg					Q. minor.			
+bookX_sun_1585_pp349-362.md	1393	1585-09-21	07:03:30	7 3½	clock	sun		center	decl	3 0	deg					Armillas maiores			
+bookX_sun_1585_pp349-362.md	1393	1585-09-21	07:03:30	7 3½	clock	sun		center	alt	6	deg					Q. minor.			
+bookX_sun_1585_pp349-362.md	1394	1585-09-21	07:10	7 10	clock	sun		center	decl	1	min					Armillas maiores			degrees carried from the column above; full 3 1
+bookX_sun_1585_pp349-362.md	1394	1585-09-21	07:10	7 10	clock	sun		center	alt	7	deg					Q. minor.			
+bookX_sun_1585_pp349-362.md	1395	1585-09-21	07:20	7 20	clock	sun		center	decl	2	min					Armillas maiores			degrees carried from the column above; full 3 2
+bookX_sun_1585_pp349-362.md	1396	1585-09-21	07:33:30	7 33½	clock	sun		center	decl	3	min					Armillas maiores			degrees carried from the column above; full 3 3
+bookX_sun_1585_pp349-362.md	1396	1585-09-21	07:33:30	7 33½	clock	sun		center	alt	10¼	deg					Q. minor.			
+bookX_sun_1585_pp349-362.md	1397	1585-09-21	07:39	7 39	clock	sun		center	decl	3½	min					Armillas maiores			degrees carried from the column above; full 3 3½
+bookX_sun_1585_pp349-362.md	1397	1585-09-21	07:39	7 39	clock	sun		center	alt	11	deg					Q. minor.			
+bookX_sun_1585_pp349-362.md	1398	1585-09-21	07:52	7 52	clock	sun		center	decl	3⅚	min					Armillas maiores			degrees carried from the column above; full 3 3⅚
+bookX_sun_1585_pp349-362.md	1399	1585-09-21	08:00	8 0	clock	sun		center	decl	5	min					Armillas maiores		fere	degrees carried from the column above; full 3 5
+bookX_sun_1585_pp349-362.md	1399	1585-09-21	08:00	8 0	clock	sun		center	alt	13⅓	deg					Q. minor.			
+bookX_sun_1585_pp349-362.md	1400	1585-09-21	08:09?	8 9?	clock	sun		center	decl	5½	min					Armillas maiores			degrees carried from the column above; full 3 5½
+bookX_sun_1585_pp349-362.md	1400	1585-09-21	08:09?	8 9?	clock	sun		center	alt	14⅔	deg					Q. minor.			
+bookX_sun_1585_pp349-362.md	1401	1585-09-21	08:25	8 25	clock	sun		center	decl	6	min					Armillas maiores			degrees carried from the column above; full 3 6
+bookX_sun_1585_pp349-362.md	1401	1585-09-21	08:25	8 25	clock	sun		center	alt	16¼	deg					Q. minor.			
+bookX_sun_1585_pp349-362.md	1402	1585-09-21	08:36	8 36	clock	sun		center	decl	6⅓	min					Armillas maiores			degrees carried from the column above; full 3 6⅓
+bookX_sun_1585_pp349-362.md	1402	1585-09-21	08:36	8 36	clock	sun		center	alt	18	deg					Q. minor.			
+bookX_sun_1585_pp349-362.md	1403	1585-09-21	08:53	8 53	clock	sun		center	decl	7	min					Armillas maiores			degrees carried from the column above; full 3 7
+bookX_sun_1585_pp349-362.md	1403	1585-09-21	08:53	8 53	clock	sun		center	alt	20	deg					Q. minor.			
+bookX_sun_1585_pp349-362.md	1404	1585-09-21	09:09	9 9	clock	sun		center	decl	7½	min					Armillas maiores			degrees carried from the column above; full 3 7½
+bookX_sun_1585_pp349-362.md	1404	1585-09-21	09:09	9 9	clock	sun		center	alt	22⅙	deg					Q. minor.			
+bookX_sun_1585_pp349-362.md	1405	1585-09-21	09:28	9 28	clock	sun		center	decl	8	min					Armillas maiores			degrees carried from the column above; full 3 8
+bookX_sun_1585_pp349-362.md	1405	1585-09-21	09:28	9 28	clock	sun		center	alt	23?	deg					Q. minor.			
+bookX_sun_1585_pp349-362.md	1406	1585-09-21	09:50	9 50	clock	sun		center	decl	8⅔	min					Armillas maiores			degrees carried from the column above; full 3 8⅔
+bookX_sun_1585_pp349-362.md	1406	1585-09-21	09:50	9 50	clock	sun		center	alt	24¼	deg					Q. minor.			
+bookX_sun_1585_pp349-362.md	1407	1585-09-21	10:00	10 0	clock	sun		center	decl	9	min					Armillas maiores			degrees carried from the column above; full 3 9
+bookX_sun_1585_pp349-362.md	1407	1585-09-21	10:00	10 0	clock	sun		center	alt	26	deg					Q. minor.			
+bookX_sun_1585_pp349-362.md	1408	1585-09-21	10:20	10 20	clock	sun		center	decl	9⅓	min					Armillas maiores			degrees carried from the column above; footnote ¹: 'Pinnacidijs vtrisque conuenientibus' (l.1425); printed marker '¹' (see the footnote); full 3 9⅓
+bookX_sun_1585_pp349-362.md	1408	1585-09-21	10:20	10 20	clock	sun		center	alt	27⅔	deg					Q. minor.			footnote ¹: 'Pinnacidijs vtrisque conuenientibus' (l.1425)
+bookX_sun_1585_pp349-362.md	1409	1585-09-21	10:35	10 35	clock	sun		center	decl	9½	min					Armillas maiores			first of two readings printed in one cell; degrees carried from the column above; full 3 9½
+bookX_sun_1585_pp349-362.md	1409	1585-09-21	10:35	10 35	clock	sun		center	decl	3 9	deg						alt. pin.		second reading in the cell, 'alt. pin.'
+bookX_sun_1585_pp349-362.md	1409	1585-09-21	10:35	10 35	clock	sun		center	alt	28⅔	deg					Q. minor.			
+bookX_sun_1585_pp349-362.md	1410	1585-09-21	11:05	11 5	clock	sun		center	decl	10⅙	min					Armillas maiores			first of two readings printed in one cell; degrees carried from the column above; full 3 10⅙
+bookX_sun_1585_pp349-362.md	1410	1585-09-21	11:05	11 5	clock	sun		center	decl	10	min						alt. pin.		second reading in the cell, 'alt. pin.'; degrees carried from the column above; full 3 10
+bookX_sun_1585_pp349-362.md	1410	1585-09-21	11:05	11 5	clock	sun		center	alt	30⅙	deg					Q. minor.			
+bookX_sun_1585_pp349-362.md	1411	1585-09-21	11:39	11 39	clock	sun		center	decl	10½	min					Armillas maiores			degrees carried from the column above; full 3 10½
+bookX_sun_1585_pp349-362.md	1411	1585-09-21	11:39	11 39	clock	sun		center	alt	30 25′	deg					Q. minor.			
+bookX_sun_1585_pp349-362.md	1415	1585-09-21				sun		center	decl	3°11½′	deg					easdem Armillas			'In puncto meridiei' (untimed meridian reading)
+bookX_sun_1585_pp349-362.md	1419	1585-09-21				sun		center	alt_merid	30 53½	deg					Alt. mer. per Q. Tich.			
+bookX_sun_1585_pp349-362.md	1420	1585-09-21				sun		center	alt_merid	30 53⅓	deg					per Q. Port.			
+bookX_sun_1585_pp349-362.md	1421	1585-09-21				sun		center	other	9867						Per Reg. min.			[unsupported: Regulae (linear scale) reading, no unit printed; the model reads angles]
+bookX_sun_1585_pp349-362.md	1431	1585-09-21	14:58:30	2 58½	clock	sun		center	decl	3°13¼′	deg								
+bookX_sun_1585_pp349-362.md	1431	1585-09-21	14:58:30	2 58½	clock	sun		center	alt	21°	deg								
+bookX_sun_1585_pp349-362.md	1432	1585-09-21	15:14	3 14	clock	sun		center	decl	13½	min								degrees carried from the column above; full 3 13½
+bookX_sun_1585_pp349-362.md	1432	1585-09-21	15:14	3 14	clock	sun		center	alt	19	deg								
+bookX_sun_1585_pp349-362.md	1433	1585-09-21	15:30	3 30	clock	sun		center	decl	14	min							fere	degrees carried from the column above; full 3 14
+bookX_sun_1585_pp349-362.md	1433	1585-09-21	15:30	3 30	clock	sun		center	alt	17	deg								
+bookX_sun_1585_pp349-362.md	1434	1585-09-21	15:47:30	3 47½	clock	sun		center	decl	13⅔	min								degrees carried from the column above; full 3 13⅔
+bookX_sun_1585_pp349-362.md	1434	1585-09-21	15:47:30	3 47½	clock	sun		center	alt	15	deg								
+bookX_sun_1585_pp349-362.md	1435	1585-09-21	15:59	3 59	clock	sun		center	decl	13	min								degrees carried from the column above; full 3 13
+bookX_sun_1585_pp349-362.md	1435	1585-09-21	15:59	3 59	clock	sun		center	alt	13⅓	deg								
+bookX_sun_1585_pp349-362.md	1443	1585-09-21	16:59:40	4 59⅔	clock	sun		center	decl	3 10⅓	deg								
+bookX_sun_1585_pp349-362.md	1444	1585-09-21	17:06:40	5 6⅔	clock	sun		center	decl	9½	min								degrees carried from the column above; full 3 9½
+bookX_sun_1585_pp349-362.md	1444	1585-09-21	17:06:40	5 6⅔	clock	sun		center	alt	5	deg								
+bookX_sun_1585_pp349-362.md	1445	1585-09-21	17:09	5 9	clock	sun		center	decl	9	min								degrees carried from the column above; full 3 9
+bookX_sun_1585_pp349-362.md	1445	1585-09-21	17:09	5 9	clock	sun		center	alt	4½	deg								
+bookX_sun_1585_pp349-362.md	1446	1585-09-21	17:15	5 15	clock	sun		center	decl	7¾	min								degrees carried from the column above; full 3 7¾
+bookX_sun_1585_pp349-362.md	1446	1585-09-21	17:15	5 15	clock	sun		center	alt	3½	deg								
+bookX_sun_1585_pp349-362.md	1447	1585-09-21	17:18:50	5 18⅚	clock	sun		center	decl	6¾	min								degrees carried from the column above; full 3 6¾
+bookX_sun_1585_pp349-362.md	1447	1585-09-21	17:18:50	5 18⅚	clock	sun		center	alt	3¼	deg								
+bookX_sun_1585_pp349-362.md	1448	1585-09-21	17:22:10	5 22⅙	clock	sun		center	decl	5⅙	min								degrees carried from the column above; full 3 5⅙
+bookX_sun_1585_pp349-362.md	1448	1585-09-21	17:22:10	5 22⅙	clock	sun		center	alt	2¾	deg								
+bookX_sun_1585_pp349-362.md	1449	1585-09-21	17:26:20	5 26⅓	clock	sun		center	decl	4	min							fere	degrees carried from the column above; full 3 4
+bookX_sun_1585_pp349-362.md	1449	1585-09-21	17:26:20	5 26⅓	clock	sun		center	alt	2	deg								
+bookX_sun_1585_pp349-362.md	1450	1585-09-21	17:31	5 31	clock	sun		center	decl	3 0½	deg								
+bookX_sun_1585_pp349-362.md	1450	1585-09-21	17:31	5 31	clock	sun		center	alt	1⅔	deg								
+bookX_sun_1585_pp349-362.md	1451	1585-09-21	17:34:30	5 34½	clock	sun		center	decl	2 58½	deg								
+bookX_sun_1585_pp349-362.md	1451	1585-09-21	17:34:30	5 34½	clock	sun		center	alt	1⅓	deg								
+bookX_sun_1585_pp349-362.md	1452	1585-09-21	17:37	5 37	clock	sun		center	decl	56½	min								degrees carried from the column above; full 2 56½
+bookX_sun_1585_pp349-362.md	1452	1585-09-21	17:37	5 37	clock	sun		center	alt	1	deg							quasi	
+bookX_sun_1585_pp349-362.md	1456	1585-09-21	17:40?	5 40?	clock	sun		center	other		deg								[unsupported: sunset contact ('inferior limbus'), not in the model]
+bookX_sun_1585_pp349-362.md	1457	1585-09-21	17:42:10	5 42⅙	clock	sun		center	other		deg								[unsupported: sunset contact ('medium'), not in the model]
+bookX_sun_1585_pp349-362.md	1458	1585-09-21	17:45	5 45	clock	sun		center	other		deg								[unsupported: sunset contact ('superior limbus Solis ad occidentem conspicue disparauit'), not in the model]
+bookX_sun_1585_pp349-362.md	1472	1585-09-22				sun		center	alt_merid	30 29 50	deg					Alt. mer. per Q. Tichon.			
+bookX_sun_1585_pp349-362.md	1473	1585-09-22				sun		center	alt_merid	30 30	deg					per Q. Portat.			
+bookX_sun_1585_pp349-362.md	1474	1585-09-22				sun		center	alt_merid	30 30	deg					per Reg. min.			[unsupported: angle by the Regulae printed without its scale reading; whether a reading or Tycho's conversion of the scale is not stated]
+bookX_sun_1585_pp349-362.md	1475	1585-09-22				sun		center	decl	3 34 15	deg					Decl. merid. per Arm. subt.			
+bookX_sun_1585_pp349-362.md	1483	1585-09-23	06:14:50	H. 6 M. 14⅚	clock	sun		center	other		deg								[unsupported: sunrise contact ('Solis superior limbus ... emersit Horizonti'), not in the model]
+bookX_sun_1585_pp349-362.md	1483	1585-09-23	06:17:40	M. 17⅔	clock	sun		center	other		deg								[unsupported: sunrise contact ('Hæmisphærion'), not in the model]
+bookX_sun_1585_pp349-362.md	1483	1585-09-23	06:21:10	M. 21⅙	clock	sun		center	other		deg								[unsupported: sunrise contact ('inferior limbus emersit Horizonti'), not in the model]
+bookX_sun_1585_pp349-362.md	1483	1585-09-23	06:21:10	M. 21⅙	approx	venus		center	alt	27	deg								'quando ♀ altitudo esset 27 partium' at the inferior limb's emersion
+bookX_sun_1585_pp349-362.md	1487	1585-09-23	06:37	6 37	clock	sun		center	decl	3°39½′	deg								
+bookX_sun_1585_pp349-362.md	1487	1585-09-23	06:37	6 37	clock	sun		center	alt	2½°	deg								
+bookX_sun_1585_pp349-362.md	1488	1585-09-23	06:42:10	6 42⅙	clock	sun		center	decl	41½	min								degrees carried from the column above; full 3 41½
+bookX_sun_1585_pp349-362.md	1488	1585-09-23	06:42:10	6 42⅙	clock	sun		center	alt	3⅙	deg								
+bookX_sun_1585_pp349-362.md	1489	1585-09-23	06:46	6 46	clock	sun		center	decl	42¼	min								degrees carried from the column above; full 3 42¼
+bookX_sun_1585_pp349-362.md	1489	1585-09-23	06:46	6 46	clock	sun		center	alt	3½	deg								
+bookX_sun_1585_pp349-362.md	1490	1585-09-23	06:53:20	6 53⅓	clock	sun		center	decl	44½	min								degrees carried from the column above; full 3 44½
+bookX_sun_1585_pp349-362.md	1490	1585-09-23	06:53:20	6 53⅓	clock	sun		center	alt	4⅔	deg								
+bookX_sun_1585_pp349-362.md	1491	1585-09-23	07:04:30	7 4½	clock	sun		center	decl	46	min								degrees carried from the column above; full 3 46
+bookX_sun_1585_pp349-362.md	1491	1585-09-23	07:04:30	7 4½	clock	sun		center	alt	6	deg								
+bookX_sun_1585_pp349-362.md	1492	1585-09-23	07:11:40	7 11⅔	clock	sun		center	decl	47½	min								degrees carried from the column above; full 3 47½
+bookX_sun_1585_pp349-362.md	1492	1585-09-23	07:11:40	7 11⅔	clock	sun		center	alt	7	deg								
+bookX_sun_1585_pp349-362.md	1493	1585-09-23	07:17:10	7 17⅙	clock	sun		center	decl	3 48	deg								
+bookX_sun_1585_pp349-362.md	1493	1585-09-23	07:17:10	7 17⅙	clock	sun		center	alt	8	deg								
+bookX_sun_1585_pp349-362.md	1494	1585-09-23	07:29:40	7 29⅔	clock	sun		center	decl	49½	min								degrees carried from the column above; full 3 49½
+bookX_sun_1585_pp349-362.md	1494	1585-09-23	07:29:40	7 29⅔	clock	sun		center	alt	9⅓	deg								
+bookX_sun_1585_pp349-362.md	1495	1585-09-23	07:44	7 44	clock	sun		center	decl	50½	min								degrees carried from the column above; full 3 50½
+bookX_sun_1585_pp349-362.md	1495	1585-09-23	07:44	7 44	clock	sun		center	alt	11	deg								
+bookX_sun_1585_pp349-362.md	1496	1585-09-23	07:53	7 53	clock	sun		center	decl	51	min								degrees carried from the column above; full 3 51
+bookX_sun_1585_pp349-362.md	1496	1585-09-23	07:53	7 53	clock	sun		center	alt	12⅓	deg								
+bookX_sun_1585_pp349-362.md	1497	1585-09-23	08:28	8 28	clock	sun		center	decl	53	min								degrees carried from the column above; full 3 53
+bookX_sun_1585_pp349-362.md	1497	1585-09-23	08:28	8 28	clock	sun		center	alt	15	deg								
+bookX_sun_1585_pp349-362.md	1498	1585-09-23	08:54:10	8 54⅙	clock	sun		center	decl	54¼	min								degrees carried from the column above; full 3 54¼
+bookX_sun_1585_pp349-362.md	1498	1585-09-23	08:54:10	8 54⅙	clock	sun		center	alt	19½	deg								
+bookX_sun_1585_pp349-362.md	1499	1585-09-23	09:09:20	9 9⅓	clock	sun		center	decl	54⅓	min								degrees carried from the column above; full 3 54⅓
+bookX_sun_1585_pp349-362.md	1499	1585-09-23	09:09:20	9 9⅓	clock	sun		center	alt	21	deg								
+bookX_sun_1585_pp349-362.md	1500	1585-09-23	09:45	9 45	clock	sun		center	decl	55	min							fere	degrees carried from the column above; full 3 55
+bookX_sun_1585_pp349-362.md	1500	1585-09-23	09:45	9 45	clock	sun		center	alt	24⅙	deg								
+bookX_sun_1585_pp349-362.md	1501	1585-09-23	10:28:20	10 28⅓	clock	sun		center	decl	56	min								degrees carried from the column above; full 3 56
+bookX_sun_1585_pp349-362.md	1501	1585-09-23	10:28:20	10 28⅓	clock	sun		center	alt	27⅓	deg								
+bookX_sun_1585_pp349-362.md	1502	1585-09-23	10:58	10 58	clock	sun		center	decl	56⅓	min								degrees carried from the column above; full 3 56⅓
+bookX_sun_1585_pp349-362.md	1502	1585-09-23	10:58	10 58	clock	sun		center	alt	28⅚	deg								
+bookX_sun_1585_pp349-362.md	1503	1585-09-23	11:16	11 16	clock	sun		center	decl	56⅚	min								degrees carried from the column above; full 3 56⅚
+bookX_sun_1585_pp349-362.md	1503	1585-09-23	11:16	11 16	clock	sun		center	alt	29⅓	deg								
+bookX_sun_1585_pp349-362.md	1505	1585-09-23				sun		center	decl	3°58′	deg					easdem Armillas			'Declinatio autem meridiana' (untimed)
+bookX_sun_1585_pp349-362.md	1505	1585-09-23				sun		center	alt_merid	30 7	deg					Q. Tichon.			
+bookX_sun_1585_pp349-362.md	1515	1585-09-27				sun		center	alt_merid	28 34	deg					Alt. mer. per Q. Tich.			
+bookX_sun_1585_pp349-362.md	1516	1585-09-27				sun		center	alt_merid	28 34½	deg					per Q. Portat.			
+bookX_sun_1585_pp349-362.md	1517	1585-09-27				sun		center	other	10212						Per Reg. Min.			[unsupported: Regulae (linear scale) reading, no unit printed; the model reads angles]
+bookX_sun_1585_pp349-362.md	1518	1585-09-27				sun		center	decl	5 30	deg					Declin. ☉ per Armillas subterraneas Maiores obseruata			
+bookX_sun_1585_pp349-362.md	1526	1585-09-28				sun		center	alt_merid	28 11	deg					Per Q. Tichon.			
+bookX_sun_1585_pp349-362.md	1527	1585-09-28				sun		center	alt_merid	28 11⅙	deg					Per Q. Portat.			
+bookX_sun_1585_pp349-362.md	1528	1585-09-28				sun		center	alt_merid	28 11	deg					Per Sext. nouum			
+bookX_sun_1585_pp349-362.md	1529	1585-09-28				sun		center	other	10276½						Per regulas min.			[unsupported: Regulae (linear scale) reading, no unit printed; the model reads angles]
+bookX_sun_1585_pp349-362.md	1530	1585-09-28				sun		center	decl	5 54	deg					Declin. Merid. per Armillas easdem subterraneas Maiores			
+bookX_sun_1585_pp349-362.md	1538	1585-10-01				sun		center	alt_merid	27 2½	deg					Per Q. Tichon.			
+bookX_sun_1585_pp349-362.md	1539	1585-10-01				sun		center	alt_merid	27 2¼	deg					Per Q. Portat.			
+bookX_sun_1585_pp349-362.md	1540	1585-10-01				sun		center	alt_merid	27 3	deg					Per Sext. nouum			
+bookX_sun_1585_pp349-362.md	1541	1585-10-01				sun		center	decl	7 2½	deg					Decl. Merid. per Arm. subt.			
+bookX_sun_1585_pp349-362.md	1553	1585-10-05				sun		center	alt_merid	25 32	deg					Per Q. Tichon.			
+bookX_sun_1585_pp349-362.md	1554	1585-10-05				sun		center	alt_merid	25 32½	deg					Per Q. Portat.			
+bookX_sun_1585_pp349-362.md	1555	1585-10-05				sun		center	alt_merid	25 31½	deg					Per Sext. nouum			
+bookX_sun_1585_pp349-362.md	1556	1585-10-05				sun		center	other	10670						Per Reg. min.			[unsupported: Regulae (linear scale) reading, no unit printed; the model reads angles]
+bookX_sun_1585_pp349-362.md	1558	1585-10-05				sun		center	decl	8 31¼	deg					Arm. subt.		ad summum, sed error instrumenti mox inuentus est	the source reports an instrument error found soon afterwards (kept: a printed reading; for review)
+bookX_sun_1585_pp349-362.md	1564	1585-10-18				sun		center	alt_merid	20 54⅔	deg					Per Q. Tichon.			
+bookX_sun_1585_pp349-362.md	1565	1585-10-18				sun		center	alt_merid	20 54⅔	deg					Per Q. Portat.			
+bookX_sun_1585_pp349-362.md	1566	1585-10-18				sun		center	decl	13 9¾	deg	S				Decl. per Armillas subt.			
+bookX_sun_1585_pp349-362.md	1572	1585-10-19				sun		center	alt_merid	20 34¾	deg					Per Q. Tichon.			
+bookX_sun_1585_pp349-362.md	1573	1585-10-19				sun		center	alt_merid	20 35	deg					Per Q. Portat.			
+bookX_sun_1585_pp349-362.md	1574	1585-10-19				sun		center	other	11390½						Per Reg. nouas			[unsupported: Regulae (linear scale) reading, no unit printed; the model reads angles]
+bookX_sun_1585_pp349-362.md	1575	1585-10-19				sun		center	decl	13 30	deg	S				Decl. per Arm. subt.			
+bookX_sun_1585_pp349-362.md	1576	1585-10-19				sun		center	decl	13 30⅙	deg					Decl. per Arm. subt.	altero		
+bookX_sun_1585_pp349-362.md	1582	1585-10-22				sun		center	alt_merid	19 35⅔	deg					Per Q. Tich. veteri pinn.			
+bookX_sun_1585_pp349-362.md	1583	1585-10-22				sun		center	alt_merid	19 36	deg					Per Q. Tich. veteri pinn.	altero		
+bookX_sun_1585_pp349-362.md	1584	1585-10-22				sun		center	alt_merid	19 35⅔	deg					Per Q. Portat.			
+bookX_sun_1585_pp349-362.md	1585	1585-10-22				sun		center	other	11529						Per Reg. min.			[unsupported: Regulae (linear scale) reading, no unit printed; the model reads angles]
+bookX_sun_1585_pp349-362.md	1586	1585-10-22				sun		center	decl	14 29½	deg					Decl. per Arm. subt.			
+bookX_sun_1585_pp349-362.md	1592	1585-10-27				sun		center	alt_merid	18 3	deg					Per Q. Tichon.			
+bookX_sun_1585_pp349-362.md	1593	1585-10-27				sun		center	alt_merid	18 3	deg					Per Q. Portat.			
+bookX_sun_1585_pp349-362.md	1594	1585-10-27				sun		center	decl	16 3	deg					Decl. per Arm. subt.			
+bookX_sun_1585_pp349-362.md	1602	1585-11-06				sun		center	alt_merid	15 18	deg					Per Q. Tichon.			
+bookX_sun_1585_pp349-362.md	1603	1585-11-06				sun		center	alt_merid	15 17⅓	deg					Per Q. Portat.			
+bookX_sun_1585_pp349-362.md	1611	1585-11-09				sun		center	alt_merid	14 34	deg					Per Q. Tich., vno pinnac.	vno		
+bookX_sun_1585_pp349-362.md	1612	1585-11-09				sun		center	alt_merid	14 34¾	deg					Per Q. Tich., vno pinnac.	altero		
+bookX_sun_1585_pp349-362.md	1613	1585-11-09				sun		center	alt_merid	14 34¾	deg					Per Q. Portat.			
+bookX_sun_1585_pp349-362.md	1614	1585-11-09				sun		center	other	12235						Per Reg. min.			[unsupported: Regulae (linear scale) reading, no unit printed; the model reads angles]
+bookX_sun_1585_pp349-362.md	1615	1585-11-09				sun		center	decl	19 31¾	deg					Decl. per Arm. subt.			
+bookX_sun_1585_pp349-362.md	1625	1585-11-13				sun		center	alt_merid	13 41 30	deg					Per Q. Tichon.			
+bookX_sun_1585_pp349-362.md	1626	1585-11-13				sun		center	alt_merid	13 41 40	deg					Per Q. Portat.			
+bookX_sun_1585_pp349-362.md	1627	1585-11-13				sun		center	decl	20 25	deg					Decl. per Arm. subt.			
+bookX_sun_1585_pp349-362.md	1633	1585-11-23	08:15	H. 8.15	clock	sun		center	other		deg								[unsupported: sunrise contact ('superior limbus ☉ visus est oriri'), not in the model]
+bookX_sun_1585_pp349-362.md	1635	1585-11-23	08:16:40	8.16⅔	clock	sun		center	other		deg								[unsupported: sunrise contact ('Sol medius oriebatur'), not in the model]
+bookX_sun_1585_pp349-362.md	1637	1585-11-23	08:19	8.19	clock	sun		center	other		deg								[unsupported: sunrise contact ('Plane Sol oriebatur inter nubes, non satis tamen conspicuus'), not in the model]
+bookX_sun_1585_pp349-362.md	1643	1585-11-23				sun		center	alt_merid	11 57¼	deg					Per Q. Tichon.			
+bookX_sun_1585_pp349-362.md	1644	1585-11-23				sun		center	alt_merid	11 57⅓	deg					Per Q. Portat.			
+bookX_sun_1585_pp349-362.md	1645	1585-11-23				sun		center	decl	22 9 0	deg					Decl. per Arm. subt., vno	vno		
+bookX_sun_1585_pp349-362.md	1646	1585-11-23				sun		center	decl	22 8 45	deg					Decl. per Arm. subt., vno	altero		
+bookX_sun_1585_pp349-362.md	1652	1585-11-24				sun		center	alt_merid	11 49	deg					Per Q. Tichon.			
+bookX_sun_1585_pp349-362.md	1653	1585-11-24				sun		center	alt_merid	11 50	deg					Per Q. Portat.			
+bookX_sun_1585_pp349-362.md	1661	1585-11-25				sun		center	alt_merid	11 41⅔	deg					Per Q. Tichon.			
+bookX_sun_1585_pp349-362.md	1662	1585-11-25				sun		center	alt_merid	11 41⅔	deg					Per Q. Portat.			
+bookX_sun_1585_pp349-362.md	1663	1585-11-25				sun		center	decl	22 23½	deg					Decl. merid. per Arm. subt.			
+bookX_sun_1585_pp349-362.md	1664	1585-11-25				sun		center	decl	22 23½	deg					Decl. merid. per Arm. subt.	altero		
+bookX_sun_1585_pp349-362.md	1670	1585-12-17				sun		center	alt_merid	10 45½	deg					Per Q. Tichon.			
+bookX_sun_1585_pp349-362.md	1671	1585-12-17				sun		center	alt_merid	10 46	deg					Per Q. Portat.			
+bookX_sun_1585_pp349-362.md	1679	1585-12-24				sun		center	alt_merid	11 16½	deg					Per Q. Tichon.			
+bookX_sun_1585_pp349-362.md	1680	1585-12-24				sun		center	alt_merid	11 16⅔	deg					Per Q. Tichon.	altero		
+bookX_sun_1585_pp349-362.md	1681	1585-12-24				sun		center	decl	22 48¾	deg					Decl. per Arm. subt.			
+bookX_sun_1585_pp349-362.md	1687	1585-12-29				sun		center	alt_merid	11 51 50	deg					Per Q. Tichon.			
+bookX_sun_1585_pp349-362.md	1688	1585-12-29				sun		center	decl	22 12½	deg					Decl. per Arm. subt.			

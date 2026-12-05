@@ -1,0 +1,141 @@
+file	line	date	time	time_raw	time_kind	body	name	point	quantity	value_raw	unit	dir	ref_body	ref_name	ref_point	instrument	pinnule	remark	note
+bookX_sun_1581_pp92-93.md	15	1581-01-06				sun		center	alt_merid	13ᵍ 10½	deg							bona	
+bookX_sun_1581_pp92-93.md	16	1581-01-07				sun		center	alt_merid	13 24	deg							mediocris	
+bookX_sun_1581_pp92-93.md	17	1581-01-08				sun		center	alt_merid	13 36	deg							bona	
+bookX_sun_1581_pp92-93.md	18	1581-01-09				sun		center	alt_merid	13 46	deg								
+bookX_sun_1581_pp92-93.md	19	1581-01-10				sun		center	alt_merid	14 0	deg								
+bookX_sun_1581_pp92-93.md	20	1581-01-14				sun		center	alt_merid	14 56	deg							mediocris	
+bookX_sun_1581_pp92-93.md	26	1581-02-04				sun		center	alt_merid	21 6½	deg							ἐν πλάτει, propter raras nubes	
+bookX_sun_1581_pp92-93.md	27	1581-02-16				sun		center	alt_merid	25 26	deg							bona	
+bookX_sun_1581_pp92-93.md	28	1581-02-17				sun		center	alt_merid	25 48½	deg								
+bookX_sun_1581_pp92-93.md	29	1581-02-25				sun		center	alt_merid	28 52	deg								
+bookX_sun_1581_pp92-93.md	30	1581-02-26				sun		center	alt_merid	29 14½	deg							non satis serenum	
+bookX_sun_1581_pp92-93.md	31	1581-02-28				sun		center	alt_merid	30 1	deg							ἐν πλάτει propter nubes	
+bookX_sun_1581_pp92-93.md	37	1581-03-09				sun		center	alt_merid	33 35	deg							satis bona	
+bookX_sun_1581_pp92-93.md	38	1581-03-14				sun		center	alt_merid	35 33	deg							mediocris	
+bookX_sun_1581_pp92-93.md	39	1581-03-15				sun		center	alt_merid	35 56⅔	deg							bona	
+bookX_sun_1581_pp92-93.md	40	1581-03-16				sun		center	alt_merid	36 19¼	deg							bona	
+bookX_sun_1581_pp92-93.md	41	1581-03-20				sun		center	alt_merid	37 53½	deg								
+bookX_sun_1581_pp92-93.md	42	1581-03-21				sun		center	alt_merid	38 15	deg					Min.		Erat ventus nimius, nec satis correctum	
+bookX_sun_1581_pp92-93.md	43	1581-03-21				sun		center	alt_merid	38 16 25″	deg								instrument not printed on this line (the five-digit number beside it, as on the 'per maius' rows)
+bookX_sun_1581_pp92-93.md	43	1581-03-21				sun		center	other	78900									[unsupported: unheaded five-digit instrument-scale number ('Numerus sine titulo'); unit and scale not printed; printed beside the altitude of l.43 (one measurement: not an additional datum)]
+bookX_sun_1581_pp92-93.md	44	1581-03-23				sun		center	alt_merid	39 4 35	deg							sed non erat circulus tunc ☉ⁱˢ distinctus.	instrument not printed on this line (the five-digit number beside it, as on the 'per maius' rows)
+bookX_sun_1581_pp92-93.md	44	1581-03-23				sun		center	other	81200									[unsupported: unheaded five-digit instrument-scale number ('Numerus sine titulo'); unit and scale not printed; printed beside the altitude of l.44 (one measurement: not an additional datum)]
+bookX_sun_1581_pp92-93.md	45	1581-03-23				sun		center	alt_merid	39 2¾	deg					min.			
+bookX_sun_1581_pp92-93.md	46	1581-03-24				sun		center	alt_merid	39 24⅔	deg					Minus			
+bookX_sun_1581_pp92-93.md	47	1581-03-24				sun		center	alt_merid	39 25 12	deg					Maius			
+bookX_sun_1581_pp92-93.md	48	1581-03-30				sun		center	alt_merid	41 40¼	deg							ad summum 41 41	Tycho's upper bound 'ad summum 41 41' printed beside: source-only, not applied
+bookX_sun_1581_pp92-93.md	49	1581-03-31				sun		center	alt_merid	42 2	deg							ἐν πλάτει propter nubes	
+bookX_sun_1581_pp92-93.md	55	1581-04-01				sun		center	alt_merid	42 24¾	deg					minus			
+bookX_sun_1581_pp92-93.md	56	1581-04-01				sun		center	alt_merid	42 26½	deg					maius			
+bookX_sun_1581_pp92-93.md	56	1581-04-01				sun		center	other	91445									[unsupported: unheaded five-digit instrument-scale number ('Numerus sine titulo'); unit and scale not printed; printed beside the altitude of l.56 (one measurement: not an additional datum)]
+bookX_sun_1581_pp92-93.md	57	1581-04-05				sun		center	alt_merid	43 51	deg					minus		ἐν πλάτει propter nubes	
+bookX_sun_1581_pp92-93.md	58	1581-04-09				sun		center	alt_merid	45 15½	deg								
+bookX_sun_1581_pp92-93.md	59	1581-04-15				sun		center	alt_merid	47 16	deg								
+bookX_sun_1581_pp92-93.md	60	1581-04-16				sun		center	alt_merid	47 35 30″	deg								
+bookX_sun_1581_pp92-93.md	61	1581-04-22				sun		center	alt_merid	49 27	deg					minus			
+bookX_sun_1581_pp92-93.md	62	1581-04-23				sun		center	alt_merid	49 44½	deg					minus			
+bookX_sun_1581_pp92-93.md	63	1581-04-24				sun		center	alt_merid	50 2 15	deg					minus			
+bookX_sun_1581_pp92-93.md	64	1581-04-24				sun		center	alt_merid	50 1	deg					maius			
+bookX_sun_1581_pp92-93.md	64	1581-04-24				sun		center	other	83870									[unsupported: unheaded five-digit instrument-scale number ('Numerus sine titulo'); unit and scale not printed; printed beside the altitude of l.64 (one measurement: not an additional datum)]
+bookX_sun_1581_pp92-93.md	65	1581-04-25				sun		center	alt_merid	50 19 0	deg					minus		ἐν πλάτει	
+bookX_sun_1581_pp92-93.md	66	1581-04-28				sun		center	alt_merid	51 9 30	deg					minus		propter nubes	
+bookX_sun_1581_pp92-93.md	72	1581-05-01				sun		center	alt_merid	51 57	deg					minus			
+bookX_sun_1581_pp92-93.md	73	1581-05-06				sun		center	alt_merid	53 10½	deg					minus			
+bookX_sun_1581_pp92-93.md	74	1581-05-08				sun		center	alt_merid	53 37¾	deg					minus			
+bookX_sun_1581_pp92-93.md	75	1581-05-12				sun		center	alt_merid	54 27½	deg					minus			
+bookX_sun_1581_pp92-93.md	76	1581-05-13				sun		center	alt_merid	54 39	deg					minus			
+bookX_sun_1581_pp92-93.md	77	1581-05-24				sun		center	alt_merid	56 24	deg					minus			
+bookX_sun_1581_pp92-93.md	83	1581-06-01				sun		center	alt_merid	57 10½	deg								
+bookX_sun_1581_pp92-93.md	84	1581-06-02				sun		center	alt_merid	57 14	deg								
+bookX_sun_1581_pp92-93.md	85	1581-06-11				sun		center	alt_merid	57 32½	deg							Petrus obseruauit	
+bookX_sun_1581_pp92-93.md	86	1581-06-12				sun		center	alt_merid	57 35½	deg					Maius			
+bookX_sun_1581_pp92-93.md	86	1581-06-12				sun		center	other	63480									[unsupported: unheaded five-digit instrument-scale number ('Numerus sine titulo'); unit and scale not printed; printed beside the altitude of l.86 (one measurement: not an additional datum)]
+bookX_sun_1581_pp92-93.md	87	1581-06-14				sun		center	alt_merid	57 33	deg					Minus		ego satis diligenter obseruaui	
+bookX_sun_1581_pp92-93.md	88	1581-06-14				sun		center	alt_merid	57 34⅙	deg					Maius		ego satis diligenter obseruaui	
+bookX_sun_1581_pp92-93.md	88	1581-06-14				sun		center	other	63535									[unsupported: unheaded five-digit instrument-scale number ('Numerus sine titulo'); unit and scale not printed; printed beside the altitude of l.88 (one measurement: not an additional datum)]
+bookX_sun_1581_pp92-93.md	89	1581-06-15				sun		center	alt_merid	57 31	deg					minus		bona	
+bookX_sun_1581_pp92-93.md	90	1581-06-15				sun		center	alt_merid	57 33¼	deg							maxima. Sed videndum quare non concordent cum minoribus.	'maxima.' printed (instrument not named; five-digit number beside, as on the 'Maius' rows)
+bookX_sun_1581_pp92-93.md	90	1581-06-15				sun		center	other	63575									[unsupported: unheaded five-digit instrument-scale number ('Numerus sine titulo'); unit and scale not printed; printed beside the altitude of l.90 (one measurement: not an additional datum)]
+bookX_sun_1581_pp92-93.md	91	1581-06-16				sun		center	alt_merid	57 30	deg					minus			
+bookX_sun_1581_pp92-93.md	92	1581-06-25				sun		center	alt_merid	56 57	deg								
+bookX_sun_1581_pp92-93.md	93	1581-06-29				sun		center	alt_merid	56 30	deg					minus			
+bookX_sun_1581_pp92-93.md	99	1581-07-07				sun		center	alt_merid	55 20	deg					minus			
+bookX_sun_1581_pp92-93.md	100	1581-07-08				sun		center	alt_merid	55 10⅓	deg					minus			
+bookX_sun_1581_pp92-93.md	101	1581-07-10				sun		center	alt_merid	54 47½	deg							ἐν πλάτει propter nubes	
+bookX_sun_1581_pp92-93.md	102	1581-07-11				sun		center	alt_merid	54 38½	deg								
+bookX_sun_1581_pp92-93.md	103	1581-07-13				sun		center	alt_merid	54 15	deg								
+bookX_sun_1581_pp92-93.md	104	1581-07-15				sun		center	alt_merid	53 49⅔	deg								
+bookX_sun_1581_pp92-93.md	105	1581-07-16				sun		center	alt_merid	53 35	deg								
+bookX_sun_1581_pp92-93.md	106	1581-07-17				sun		center	alt_merid	53 22	deg							non fuit satis serenum	
+bookX_sun_1581_pp92-93.md	107	1581-07-18				sun		center	alt_merid	53 8	deg							fuit satis serenum	
+bookX_sun_1581_pp92-93.md	108	1581-07-21				sun		center	alt_merid	52 24	deg								
+bookX_sun_1581_pp92-93.md	109	1581-07-22				sun		center	alt_merid	52 9	deg							fere	
+bookX_sun_1581_pp92-93.md	110	1581-07-23				sun		center	alt_merid	51 54	deg							Non satis exquisita, maius verificatum	'maius verificatum' refers to the reading of l.111; this line's instrument is not printed
+bookX_sun_1581_pp92-93.md	111	1581-07-23				sun		center	alt_merid	51 56⅔	deg							concordante etiam quadrante magno paulo minus 51 57	instrument not printed on this line (l.110 'maius verificatum'); the great quadrant's 'paulo minus 51 57' is a separate bound (its own row, unsupported)
+bookX_sun_1581_pp92-93.md	111	1581-07-23				sun		center	other	78285									[unsupported: unheaded five-digit instrument-scale number ('Numerus sine titulo'); unit and scale not printed; printed beside the altitude of l.111 (one measurement: not an additional datum)]
+bookX_sun_1581_pp92-93.md	111	1581-07-23				sun		center	alt_merid	51 57	deg					quadrante magno		concordante etiam quadrante magno paulo minus 51 57	[unsupported: printed as a bound ('paulo minus 51 57', a little less than), not as a reading]
+bookX_sun_1581_pp92-93.md	112	1581-07-24				sun		center	alt_merid	51 39	deg					minus			
+bookX_sun_1581_pp92-93.md	113	1581-07-24				sun		center	alt_merid	51 41 3″	deg					maius		correspondente quadrante magno	
+bookX_sun_1581_pp92-93.md	113	1581-07-24				sun		center	other	79020									[unsupported: unheaded five-digit instrument-scale number ('Numerus sine titulo'); unit and scale not printed; printed beside the altitude of l.113 (one measurement: not an additional datum)]
+bookX_sun_1581_pp92-93.md	123	1581-07-28				sun		center	alt_merid	50 33½	deg					minus		non satis exquisitæ propter nubes	
+bookX_sun_1581_pp92-93.md	124	1581-07-28				sun		center	alt_merid	50 35 43″	deg					maius		non satis exquisitæ propter nubes	
+bookX_sun_1581_pp92-93.md	124	1581-07-28				sun		center	other	82155									[unsupported: unheaded five-digit instrument-scale number ('Numerus sine titulo'); unit and scale not printed; printed beside the altitude of l.124 (one measurement: not an additional datum)]
+bookX_sun_1581_pp92-93.md	125	1581-07-28				sun		center	alt_merid	50 36	deg					quadr. mag.		non satis exquisitæ propter nubes	
+bookX_sun_1581_pp92-93.md	126	1581-07-30				sun		center	alt_merid	49 59⅓	deg					minus		59½ ad summum, mediocris	Tycho's upper bound '59½ ad summum' printed beside: source-only, not applied
+bookX_sun_1581_pp92-93.md	132	1581-08-01				sun		center	alt_merid	49 23	deg					minus			
+bookX_sun_1581_pp92-93.md	133	1581-08-02				sun		center	alt_merid	49 5⅔	deg					minus			
+bookX_sun_1581_pp92-93.md	134	1581-08-02				sun		center	alt_merid	49 9 10″	deg					maius			
+bookX_sun_1581_pp92-93.md	134	1581-08-02				sun		center	other	86460									[unsupported: unheaded five-digit instrument-scale number ('Numerus sine titulo'); unit and scale not printed; printed beside the altitude of l.134 (one measurement: not an additional datum)]
+bookX_sun_1581_pp92-93.md	135	1581-08-03				sun		center	alt_merid	48 46	deg					minus		ἐν πλάτει propter nubes	
+bookX_sun_1581_pp92-93.md	136	1581-08-05				sun		center	alt_merid	48 11	deg					minus		fere	
+bookX_sun_1581_pp92-93.md	137	1581-08-06				sun		center	alt_merid	47 53	deg					minus			
+bookX_sun_1581_pp92-93.md	138	1581-08-07				sun		center	alt_merid	47 34	deg					minus			
+bookX_sun_1581_pp92-93.md	139	1581-08-13				sun		center	alt_merid	45 34	deg					minus			
+bookX_sun_1581_pp92-93.md	140	1581-08-23				sun		center	alt_merid	42 3	deg							fere, huic non satis potes fidere propter nubes.	
+bookX_sun_1581_pp92-93.md	141	1581-08-24				sun		center	alt_merid	41 40	deg							Non satis fuit serenum.	
+bookX_sun_1581_pp92-93.md	142	1581-08-25				sun		center	alt_merid	41 17	deg								
+bookX_sun_1581_pp92-93.md	143	1581-08-26				sun		center	alt_merid	40 54½	deg							Non satis serenum fuit.	
+bookX_sun_1581_pp92-93.md	153	1581-09-02				sun		center	alt_merid	38 17	deg								quality: 'Hæ sequentes obseruationes altitudinis ☉ non sunt exquisitæ vsque in principium Octobris, eo quod centrum quadrantis ... erat nimis ampliatum et laxum' (Nota, l.145)
+bookX_sun_1581_pp92-93.md	154	1581-09-07				sun		center	alt_merid	36 20	deg							fere	quality: 'Hæ sequentes obseruationes altitudinis ☉ non sunt exquisitæ vsque in principium Octobris, eo quod centrum quadrantis ... erat nimis ampliatum et laxum' (Nota, l.145)
+bookX_sun_1581_pp92-93.md	155	1581-09-08				sun		center	alt_merid	35 56	deg								quality: 'Hæ sequentes obseruationes altitudinis ☉ non sunt exquisitæ vsque in principium Octobris, eo quod centrum quadrantis ... erat nimis ampliatum et laxum' (Nota, l.145)
+bookX_sun_1581_pp92-93.md	156	1581-09-09				sun		center	alt_merid	35 34	deg								quality: 'Hæ sequentes obseruationes altitudinis ☉ non sunt exquisitæ vsque in principium Octobris, eo quod centrum quadrantis ... erat nimis ampliatum et laxum' (Nota, l.145)
+bookX_sun_1581_pp92-93.md	157	1581-09-13				sun		center	alt_merid	34 0	deg								quality: 'Hæ sequentes obseruationes altitudinis ☉ non sunt exquisitæ vsque in principium Octobris, eo quod centrum quadrantis ... erat nimis ampliatum et laxum' (Nota, l.145)
+bookX_sun_1581_pp92-93.md	158	1581-09-14				sun		center	alt_merid	33 37	deg								quality: 'Hæ sequentes obseruationes altitudinis ☉ non sunt exquisitæ vsque in principium Octobris, eo quod centrum quadrantis ... erat nimis ampliatum et laxum' (Nota, l.145)
+bookX_sun_1581_pp92-93.md	159	1581-09-15				sun		center	alt_merid	33 14	deg								quality: 'Hæ sequentes obseruationes altitudinis ☉ non sunt exquisitæ vsque in principium Octobris, eo quod centrum quadrantis ... erat nimis ampliatum et laxum' (Nota, l.145)
+bookX_sun_1581_pp92-93.md	160	1581-09-16				sun		center	alt_merid	32 49⅔	deg							Non fuit satis serenum, cœlum enim obductum erat raris et albis nubibus.	quality: 'Hæ sequentes obseruationes altitudinis ☉ non sunt exquisitæ vsque in principium Octobris, eo quod centrum quadrantis ... erat nimis ampliatum et laxum' (Nota, l.145)
+bookX_sun_1581_pp92-93.md	161	1581-09-17				sun		center	alt_merid	32 26½	deg							Neque hic satis erat serenum, aër enim obscurus fuit nebula et raris nubibus.	quality: 'Hæ sequentes obseruationes altitudinis ☉ non sunt exquisitæ vsque in principium Octobris, eo quod centrum quadrantis ... erat nimis ampliatum et laxum' (Nota, l.145)
+bookX_sun_1581_pp92-93.md	162	1581-09-19				sun		center	alt_merid	31 39 30″	deg								quality: 'Hæ sequentes obseruationes altitudinis ☉ non sunt exquisitæ vsque in principium Octobris, eo quod centrum quadrantis ... erat nimis ampliatum et laxum' (Nota, l.145)
+bookX_sun_1581_pp92-93.md	163	1581-09-21				sun		center	alt_merid	30 50	deg							Hæc obseruatio non est satis bona propter vitium regulæ quadrantis quod commissum est a M. Johanne in eius emendatione.	quality: 'Hæ sequentes obseruationes altitudinis ☉ non sunt exquisitæ vsque in principium Octobris, eo quod centrum quadrantis ... erat nimis ampliatum et laxum' (Nota, l.145)
+bookX_sun_1581_pp92-93.md	164	1581-09-22				sun		center	alt_merid	30 29	deg							ἐν πλάτει propter raras et albas nubes	quality: 'Hæ sequentes obseruationes altitudinis ☉ non sunt exquisitæ vsque in principium Octobris, eo quod centrum quadrantis ... erat nimis ampliatum et laxum' (Nota, l.145)
+bookX_sun_1581_pp92-93.md	165	1581-09-24				sun		center	alt_merid	29 43	deg							Cœlum non fuit serenum, nam ☉ erat obductus albis nubibus.	quality: 'Hæ sequentes obseruationes altitudinis ☉ non sunt exquisitæ vsque in principium Octobris, eo quod centrum quadrantis ... erat nimis ampliatum et laxum' (Nota, l.145)
+bookX_sun_1581_pp92-93.md	166	1581-09-25				sun		center	alt_merid	29 20	deg							Serena dies	quality: 'Hæ sequentes obseruationes altitudinis ☉ non sunt exquisitæ vsque in principium Octobris, eo quod centrum quadrantis ... erat nimis ampliatum et laxum' (Nota, l.145)
+bookX_sun_1581_pp92-93.md	167	1581-09-26				sun		center	alt_merid	28 56 20″	deg							Serenum fuit cœlum	quality: 'Hæ sequentes obseruationes altitudinis ☉ non sunt exquisitæ vsque in principium Octobris, eo quod centrum quadrantis ... erat nimis ampliatum et laxum' (Nota, l.145)
+bookX_sun_1581_pp92-93.md	168	1581-09-27				sun		center	alt_merid	28 33	deg								quality: 'Hæ sequentes obseruationes altitudinis ☉ non sunt exquisitæ vsque in principium Octobris, eo quod centrum quadrantis ... erat nimis ampliatum et laxum' (Nota, l.145)
+bookX_sun_1581_pp92-93.md	169	1581-09-28				sun		center	alt_merid	28 11 20″	deg								quality: 'Hæ sequentes obseruationes altitudinis ☉ non sunt exquisitæ vsque in principium Octobris, eo quod centrum quadrantis ... erat nimis ampliatum et laxum' (Nota, l.145)
+bookX_sun_1581_pp92-93.md	177	1581-10-02				sun		center	alt_merid	26 43 39	deg								'Sequentes obseruationes meliores sunt.' (l.173)
+bookX_sun_1581_pp92-93.md	178	1581-10-03				sun		center	alt_merid	26 18 30	deg								'Sequentes obseruationes meliores sunt.' (l.173)
+bookX_sun_1581_pp92-93.md	179	1581-10-09				sun		center	alt_merid	24 5	deg								'Sequentes obseruationes meliores sunt.' (l.173)
+bookX_sun_1581_pp92-93.md	180	1581-10-10				sun		center	alt_merid	23 43	deg							bona	'Sequentes obseruationes meliores sunt.' (l.173)
+bookX_sun_1581_pp92-93.md	181	1581-10-12				sun		center	alt_merid	23 1	deg							bona	'Sequentes obseruationes meliores sunt.' (l.173)
+bookX_sun_1581_pp92-93.md	182	1581-10-13				sun		center	alt_merid	22 40¼	deg							bona	'Sequentes obseruationes meliores sunt.' (l.173)
+bookX_sun_1581_pp92-93.md	183	1581-10-16				sun		center	alt_merid	21 39	deg								'Sequentes obseruationes meliores sunt.' (l.173)
+bookX_sun_1581_pp92-93.md	184	1581-10-18				sun		center	alt_merid	20 57	deg								'Sequentes obseruationes meliores sunt.' (l.173)
+bookX_sun_1581_pp92-93.md	185	1581-10-20				sun		center	alt_merid	20 16	deg								'Sequentes obseruationes meliores sunt.' (l.173)
+bookX_sun_1581_pp92-93.md	186	1581-10-21				sun		center	alt_merid	19 57	deg								'Sequentes obseruationes meliores sunt.' (l.173)
+bookX_sun_1581_pp92-93.md	187	1581-10-30				sun		center	alt_merid	17 10	deg							post rectificatum quadrantem.	'Sequentes obseruationes meliores sunt.' (l.173)
+bookX_sun_1581_pp92-93.md	193	1581-11-02				sun		center	alt_merid	16 20	deg							Non fuit satis serenum cœlum.	
+bookX_sun_1581_pp92-93.md	194	1581-11-04				sun		center	alt_merid	15 47½	deg							Non satis bona propter nubes quibus ☉ obducebatur in meridie.	
+bookX_sun_1581_pp92-93.md	195	1581-11-09				sun		center	alt_merid	14 35	deg								
+bookX_sun_1581_pp92-93.md	196	1581-11-12				sun		center	alt_merid	13 57	deg								
+bookX_sun_1581_pp92-93.md	202	1581-12-05				sun		center	alt_merid	10 48½	deg							Hæc obseruatio est facta per aërem nebulosam.	
+bookX_sun_1581_pp92-93.md	203	1581-12-14				sun		center	alt_merid	10 40⅔	deg							vel ad summum 41 et est melius. Non fuit satis serenum.	Tycho's alternative 'vel ad summum 41 et est melius' printed beside: primary 10 40⅔ kept, alternative source-only, not applied (variant for review)
+bookX_sun_1581_pp92-93.md	205					sun		center	alt_merid	10.39	deg							Minima altit. 10.39 vel ad summum 39⅓	[unsupported: undated ('Minima altit.' printed without a date; editorial comment l.207: none supplied); whether an observed or a derived minimum is not stated]; alternative 'vel ad summum 39⅓' source-only
+bookX_sun_1581_pp92-93.md	211	1581-12-19				sun		center	alt_merid	10 54	deg							sed non satis certa	
+bookX_sun_1581_pp92-93.md	212	1581-12-23				sun		center	alt_merid	11 13	deg							ἐν πλάτει	
+bookX_sun_1581_pp92-93.md	213	1581-12-24				sun		center	alt_merid	11 17½	deg					minorem			
+bookX_sun_1581_pp92-93.md	214	1581-12-24				sun		center	alt_merid	11 18½	deg					magnum quadrantem			
+bookX_sun_1581_pp92-93.md	215	1581-12-25				sun		center	alt_merid	11 20	deg					minus		non fuit serenum satis	
+bookX_sun_1581_pp92-93.md	216	1581-12-25				sun		center	alt_merid	11 25	deg					maius		non fuit serenum satis	
+bookX_sun_1581_pp92-93.md	217	1581-12-28				sun		center	alt_merid	11 44½	deg					minus		ad summum	'ad summum' printed with the value (an upper bound as printed)
+bookX_sun_1581_pp92-93.md	218	1581-12-30				sun		center	alt_merid	12 0	deg					minus		bona.	

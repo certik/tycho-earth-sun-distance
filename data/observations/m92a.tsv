@@ -1,0 +1,270 @@
+file	line	date	time	time_raw	time_kind	body	name	point	quantity	value_raw	unit	dir	ref_body	ref_name	ref_point	instrument	pinnule	remark	note
+bookXII_moon_1592_pp188-211.md	6	1592-09-04				sun		center	alt_merid	37 24	deg					Chalyb.			
+bookXII_moon_1592_pp188-211.md	7	1592-09-04				sun		center	alt_merid	37 24½	deg					Volub.			
+bookXII_moon_1592_pp188-211.md	8	1592-09-04				sun		center	decl	3 19⅓	deg	N				Armill.			instrument not printed on this line
+bookXII_moon_1592_pp188-211.md	9	1592-09-04				sun		center	decl	3 19½	deg	N				Armill.			B. printed on line above
+bookXII_moon_1592_pp188-211.md	18	1592-09-09				sun		center	alt_merid	35 28⅔	deg					Chalyb.			
+bookXII_moon_1592_pp188-211.md	19	1592-09-09				sun		center	alt_merid	35 28⅚	deg					Volub.			
+bookXII_moon_1592_pp188-211.md	20	1592-09-09				sun		center	decl	1 22½	deg	N				Armill.			instrument not printed on this line
+bookXII_moon_1592_pp188-211.md	21	1592-09-09				sun		center	decl	1 22¾	deg	N				Armill.			B. printed on line above
+bookXII_moon_1592_pp188-211.md	30	1592-09-10				sun		center	alt_merid	35 5¹⁄₁₂	deg					Chalyb.			
+bookXII_moon_1592_pp188-211.md	31	1592-09-10				sun		center	alt_merid	35 5 0	deg					Volub.			
+bookXII_moon_1592_pp188-211.md	32	1592-09-10				sun		center	decl	1 0 0	deg	N				Armill.			instrument not printed
+bookXII_moon_1592_pp188-211.md	33	1592-09-10				sun		center	decl	1 0 15	deg	N				Armill.			instrument not printed; B. printed on line above
+bookXII_moon_1592_pp188-211.md	44	1592-10-29				sun		center	alt_merid	20 30½	deg					Chalyb.			
+bookXII_moon_1592_pp188-211.md	45	1592-10-29				sun		center	alt_merid	20 30⅔	deg					Volub.			
+bookXII_moon_1592_pp188-211.md	46	1592-10-29				sun		center	decl	13 36⅓	deg					Armill.			N/S not printed
+bookXII_moon_1592_pp188-211.md	47	1592-10-29				sun		center	decl	13 36½	deg					Armillas			printed 'per Armillas'; N/S not printed
+bookXII_moon_1592_pp188-211.md	56	1592-11-08				sun		center	alt_merid	14 45⅚	deg					Chalyb.			
+bookXII_moon_1592_pp188-211.md	57	1592-11-08				sun		center	alt_merid	14 47 0	deg					Volub.			
+bookXII_moon_1592_pp188-211.md	58	1592-11-08				sun		center	decl	19 21⅙	deg					Armill.			instrument and N/S not printed
+bookXII_moon_1592_pp188-211.md	59	1592-11-08				sun		center	decl	19 21⅓	deg					Armill.			instrument and N/S not printed
+bookXII_moon_1592_pp188-211.md	68	1592-11-09				sun		center	alt_merid	14 32 0	deg					Chalyb.			
+bookXII_moon_1592_pp188-211.md	69	1592-11-09				sun		center	alt_merid	14 33 0	deg					Volub.			
+bookXII_moon_1592_pp188-211.md	70	1592-11-09				sun		center	decl	19 35	deg					Armill.			N/S not printed
+bookXII_moon_1592_pp188-211.md	71	1592-11-09				sun		center	decl	19 35¼	deg					Armillas			printed 'per Armillas'; N/S not printed
+bookXII_moon_1592_pp188-211.md	86	1592-01-28				venus		center	azimuth	23 46	deg	E							printed 'Azimuth a merid. versus ortum'; no time (clock rope broken, azimuths taken for time)
+bookXII_moon_1592_pp188-211.md	87	1592-01-28				moon		upper	decl	19 44	deg					Armill.			N/S not printed
+bookXII_moon_1592_pp188-211.md	88	1592-01-28				moon		lower	decl	20 14	deg					Armill.			N/S not printed
+bookXII_moon_1592_pp188-211.md	90	1592-01-28				moon		east	distance	7 2½	deg		jupiter		center				limb orientalis ipsi proximus
+bookXII_moon_1592_pp188-211.md	91	1592-01-28				moon		lower	alt	14 20	deg								
+bookXII_moon_1592_pp188-211.md	92	1592-01-28				venus		center	azimuth	23 30	deg	E							dir from line 85-86 (versus ortum)
+bookXII_moon_1592_pp188-211.md	93	1592-01-28				moon		upper	decl	19 46	deg					Armill.			N/S not printed
+bookXII_moon_1592_pp188-211.md	94	1592-01-28				moon		lower	decl	20 10	deg					Armill.			N/S not printed
+bookXII_moon_1592_pp188-211.md	96	1592-01-28				moon		east	distance	6 59	deg		jupiter		center				limbus vt prius (orientalis)
+bookXII_moon_1592_pp188-211.md	110	1592-01-28				venus		center	azimuth	21 20	deg	E							column Azim. ♀; dir from line 85-86 (versus ortum)
+bookXII_moon_1592_pp188-211.md	110	1592-01-28				moon		east	distance	25 54	deg		venus		center				column 'Diſt. ☾ a ♀ quoad or. limb.' (line 106)
+bookXII_moon_1592_pp188-211.md	110	1592-01-28				moon		upper	decl	19 46	deg					Armill.			sup./inf. by order as labelled in lines 87-88; N/S not printed
+bookXII_moon_1592_pp188-211.md	111	1592-01-28				moon		lower	decl	20 12	deg					Armill.			sup./inf. by order as labelled in lines 87-88; N/S not printed
+bookXII_moon_1592_pp188-211.md	110	1592-01-28				moon		lower	alt	11¾	deg								printed 'infer. 11¾²'; editor: degrees hard to read, perhaps 9¾ corrected into 10¾
+bookXII_moon_1592_pp188-211.md	121	1592-01-28				venus		center	azimuth	20 22	deg	E							column Azim. ♀; dir from line 85-86 (versus ortum)
+bookXII_moon_1592_pp188-211.md	121	1592-01-28				moon		east	distance	25 52⅓	deg		venus		center				column 'Diſt. ☾ a ♀ quoad or. limb.' (line 106)
+bookXII_moon_1592_pp188-211.md	121	1592-01-28				moon		upper	decl	19 47	deg					Armill.			sup./inf. by order as labelled in lines 87-88; N/S not printed
+bookXII_moon_1592_pp188-211.md	122	1592-01-28				moon		lower	decl	20 13	deg					Armill.			sup./inf. by order as labelled in lines 87-88; N/S not printed
+bookXII_moon_1592_pp188-211.md	121	1592-01-28				moon		lower	alt	13¾	deg								
+bookXII_moon_1592_pp188-211.md	123	1592-01-28				venus		center	azimuth	19 35	deg	E							column Azim. ♀; dir from line 85-86 (versus ortum)
+bookXII_moon_1592_pp188-211.md	123	1592-01-28				moon		east	distance	25 52	deg		venus		center				column 'Diſt. ☾ a ♀ quoad or. limb.' (line 106)
+bookXII_moon_1592_pp188-211.md	123	1592-01-28				moon		upper	decl	19 48½	deg					Armill.			sup./inf. by order as labelled in lines 87-88; N/S not printed
+bookXII_moon_1592_pp188-211.md	124	1592-01-28				moon		lower	decl	20 14	deg					Armill.			sup./inf. by order as labelled in lines 87-88; N/S not printed
+bookXII_moon_1592_pp188-211.md	123	1592-01-28				moon		upper	alt	15³ 10	deg								printed 'ſup. 15³ 10'; editor: Sic in codice, should be 14° 10'
+bookXII_moon_1592_pp188-211.md	138	1592-01-28				moon		east	azimuth	12 0	deg							quaſi	column 'Azim. or. limb. ☾ quaſi' (line 134); dir not printed (values increase with time)
+bookXII_moon_1592_pp188-211.md	138	1592-01-28				moon		east	distance	25 44⅙	deg		venus		center				column 'Diſt. ☾ a ♀ quoad or. limb.' (line 106)
+bookXII_moon_1592_pp188-211.md	138	1592-01-28				moon		upper	decl	19 49	deg					Armill.			sup./inf. by order as labelled in lines 87-88; N/S not printed
+bookXII_moon_1592_pp188-211.md	139	1592-01-28				moon		lower	decl	20 12½	deg					Armill.			sup./inf. by order as labelled in lines 87-88; N/S not printed
+bookXII_moon_1592_pp188-211.md	138	1592-01-28				moon		lower	alt	14 10	deg								
+bookXII_moon_1592_pp188-211.md	149	1592-01-28				moon		east	azimuth	13 30	deg								column 'Azim. or. limb. ☾ quaſi' (line 134); dir not printed (values increase with time)
+bookXII_moon_1592_pp188-211.md	149	1592-01-28				moon		east	distance	25 43	deg		venus		center				column 'Diſt. ☾ a ♀ quoad or. limb.' (line 106)
+bookXII_moon_1592_pp188-211.md	149	1592-01-28				moon		upper	decl	19 49⅚	deg					Armill.			sup./inf. by order as labelled in lines 87-88; N/S not printed
+bookXII_moon_1592_pp188-211.md	150	1592-01-28				moon		lower	decl	20 12	deg					Armill.			sup./inf. by order as labelled in lines 87-88; N/S not printed
+bookXII_moon_1592_pp188-211.md	149	1592-01-28				moon		lower	alt	13 17	deg								printed 'int.', read as inf.
+bookXII_moon_1592_pp188-211.md	151	1592-01-28				moon		east	azimuth	14 50	deg								column 'Azim. or. limb. ☾ quaſi' (line 134); dir not printed (values increase with time)
+bookXII_moon_1592_pp188-211.md	151	1592-01-28				moon		east	distance	25 40⅔	deg		venus		center				column 'Diſt. ☾ a ♀ quoad or. limb.' (line 106)
+bookXII_moon_1592_pp188-211.md	151	1592-01-28				moon		upper	decl	19 45⅔	deg					Armill.			sup./inf. by order as labelled in lines 87-88; N/S not printed
+bookXII_moon_1592_pp188-211.md	152	1592-01-28				moon		lower	decl	20 12	deg					Armill.			sup./inf. by order as labelled in lines 87-88; N/S not printed
+bookXII_moon_1592_pp188-211.md	151	1592-01-28				moon		upper	alt	13 5	deg								
+bookXII_moon_1592_pp188-211.md	153	1592-01-28				moon		east	azimuth	17 0	deg							bona	column 'Azim. or. limb. ☾ quaſi' (line 134); dir not printed (values increase with time); 'bona' printed below, braced with this row
+bookXII_moon_1592_pp188-211.md	153	1592-01-28				moon		east	distance	25 38⅔	deg		venus		center				column 'Diſt. ☾ a ♀ quoad or. limb.' (line 106)
+bookXII_moon_1592_pp188-211.md	153	1592-01-28				moon		upper	decl	19 49½	deg					Armill.			sup./inf. by order as labelled in lines 87-88; N/S not printed
+bookXII_moon_1592_pp188-211.md	154	1592-01-28				moon		lower	decl	20 13	deg					Armill.			sup./inf. by order as labelled in lines 87-88; N/S not printed
+bookXII_moon_1592_pp188-211.md	153	1592-01-28				moon		upper	alt	13 0	deg								
+bookXII_moon_1592_pp188-211.md	154	1592-01-28				moon		lower	alt	12 20	deg								
+bookXII_moon_1592_pp188-211.md	155	1592-01-28				moon		east	azimuth	18 45	deg								column 'Azim. or. limb. ☾ quaſi' (line 134); dir not printed (values increase with time)
+bookXII_moon_1592_pp188-211.md	155	1592-01-28				moon		east	distance	25 32⅓	deg		venus		center				column 'Diſt. ☾ a ♀ quoad or. limb.' (line 106)
+bookXII_moon_1592_pp188-211.md	155	1592-01-28				moon		upper	decl	19 51	deg					Armill.			sup./inf. by order as labelled in lines 87-88; N/S not printed
+bookXII_moon_1592_pp188-211.md	156	1592-01-28				moon		lower	decl	20 12⅔	deg					Armill.			sup./inf. by order as labelled in lines 87-88; N/S not printed
+bookXII_moon_1592_pp188-211.md	155	1592-01-28				moon		upper	alt	12 40	deg								
+bookXII_moon_1592_pp188-211.md	156	1592-01-28				moon		lower	alt	12 5	deg								
+bookXII_moon_1592_pp188-211.md	168	1592-01-28	08:30	Horas 8½	approx	sun		center	other	20 14	deg	E						quaſi	printed '☉ a meridie orient. quasi 20 14' (azimuth or hour angle not stated); time by sundial at end of last observation
+bookXII_moon_1592_pp188-211.md	188	1592-01-30	06:42:20	6 42⅓	clock	moon		east	distance	16 59⅙	deg		jupiter		center				clock set arbitrarily (line 201)
+bookXII_moon_1592_pp188-211.md	189	1592-01-30	06:44	6 44	clock	moon		east	distance	16 59⅔	deg		jupiter		center				clock set arbitrarily (line 201)
+bookXII_moon_1592_pp188-211.md	190	1592-01-30	06:45:50	6 45⅚	clock	moon		east	distance	17 0	deg		jupiter		center				clock set arbitrarily (line 201)
+bookXII_moon_1592_pp188-211.md	190	1592-01-30	06:45:50	6 45⅚	clock	moon		lower	alt	7 40	deg								Altit. inf. cornu; clock set arbitrarily (line 201)
+bookXII_moon_1592_pp188-211.md	191	1592-01-30	06:47:50	6 47⅚	clock	moon		east	distance	17 2	deg		jupiter		center				clock set arbitrarily (line 201)
+bookXII_moon_1592_pp188-211.md	191	1592-01-30	06:47:50	6 47⅚	clock	moon		upper	decl	23 40	deg					Armill.			Decl. ſup./inf. column; N/S not printed; clock set arbitrarily (line 201)
+bookXII_moon_1592_pp188-211.md	192	1592-01-30	06:47:50	6 47⅚	approx	jupiter		center	azimuth	3½	deg								'Azim. ♃ 3½' on the row under 6 47⅚; dir not printed; clock set arbitrarily (line 201)
+bookXII_moon_1592_pp188-211.md	192	1592-01-30	06:47:50	6 47⅚	approx	jupiter		center	alt	12 5	deg								'Altit. 12 5' after Azim. ♃ on the row under 6 47⅚, read as Jupiter's altitude; clock set arbitrarily (line 201)
+bookXII_moon_1592_pp188-211.md	192	1592-01-30	06:47:50	6 47⅚	clock	moon		lower	decl	24 3	deg					Armill.			N/S not printed; clock set arbitrarily (line 201)
+bookXII_moon_1592_pp188-211.md	193	1592-01-30	06:51:30	6 51½	clock	moon		east	distance	17 3	deg		jupiter		center				clock set arbitrarily (line 201)
+bookXII_moon_1592_pp188-211.md	193	1592-01-30	06:51:30	6 51½	clock	moon		lower	alt	7 56	deg								Altit. inf. cornu; clock set arbitrarily (line 201)
+bookXII_moon_1592_pp188-211.md	193	1592-01-30	06:51:30	6 51½	clock	moon		upper	decl	23 42	deg					Armill.			N/S not printed; clock set arbitrarily (line 201)
+bookXII_moon_1592_pp188-211.md	194	1592-01-30	06:51:30	6 51½	clock	moon		lower	decl	24 1	deg					Armill.			N/S not printed; clock set arbitrarily (line 201)
+bookXII_moon_1592_pp188-211.md	195	1592-01-30	06:56	6 56	clock	moon		upper	decl	23 41½	deg					Armill.			N/S not printed; clock set arbitrarily (line 201)
+bookXII_moon_1592_pp188-211.md	196	1592-01-30	06:56	6 56	clock	moon		lower	decl	24 0⅔	deg					Armill.			N/S not printed; clock set arbitrarily (line 201)
+bookXII_moon_1592_pp188-211.md	197	1592-01-30	06:58	6 58	clock	moon		lower	alt	8 20	deg								Altit. inf. cornu; clock set arbitrarily (line 201)
+bookXII_moon_1592_pp188-211.md	205	1592-01-30	07:00:40	7 0⅔	clock	sun		upper	other	7 0⅔	time								clock time of sunrise: upper limb first seen; clock set arbitrarily (line 201)
+bookXII_moon_1592_pp188-211.md	207	1592-01-30	07:02:40	7 2⅔	clock	sun		center	other	7 2⅔	time								clock time of sunrise: centre rising; clock set arbitrarily (line 201)
+bookXII_moon_1592_pp188-211.md	208	1592-01-30	07:05:20	7 5⅓	clock	sun		lower	other	7 5⅓	time								clock time of sunrise: whole Sun first risen; clock set arbitrarily (line 201)
+bookXII_moon_1592_pp188-211.md	209	1592-01-30	08:40	8 40	clock	moon		center	transit_time	8 40	time								Tranſibant cornua ☾ per meridiem; clock set arbitrarily (line 201)
+bookXII_moon_1592_pp188-211.md	210	1592-01-30	08:40	8 40	clock	moon		upper	alt_merid	10 35	deg							bona	horn not printed; upper per Tycho's reduction (centre 10 19, line 230); clock set arbitrarily (line 201)
+bookXII_moon_1592_pp188-211.md	211	1592-01-30	08:40	8 40	clock	moon		lower	alt_merid	10 3	deg								horn not printed; lower per Tycho's reduction (centre 10 19, line 230); clock set arbitrarily (line 201)
+bookXII_moon_1592_pp188-211.md	213	1592-01-30	08:40	8 40	approx	sun		center	hour_angle	50 0	deg	E				Armill.		præciſe	[given time: from Tycho's reduction (RA MC = RA ☉ − 50, l.227–229), not a clock reading] '☉ verſus ortum'; time from Tycho's reduction (H. 8 40': RA MC = RA ☉ - 50, lines 227-229); clock set arbitrarily (line 201)
+bookXII_moon_1592_pp188-211.md	251	1592-02-09	17:35:30	H. 5 35½	clock	star	Lucidus pes Orionis	center	hour_angle	18 5	deg	E				Armill.			evening (P.M.) from context
+bookXII_moon_1592_pp188-211.md	252	1592-02-09	17:44:55	5 44 55	clock	star	Lucidus pes Orionis	center	hour_angle	15 49	deg	E				Armill.			evening (P.M.) from context
+bookXII_moon_1592_pp188-211.md	263	1592-02-09	18:13:20	6 13⅓	clock	moon		west	distance	9 58½	deg		star	Aldeb.	center	Sext. vet.			
+bookXII_moon_1592_pp188-211.md	264	1592-02-09	18:13:20	6 13⅓	clock	moon		lower	alt	47 50	deg								
+bookXII_moon_1592_pp188-211.md	265	1592-02-09	18:16	6 16	clock	moon		west	distance	9 57½	deg		star	Aldeb.	center	Sext. vet.			Diſt. eadem repetita (occid. limb)
+bookXII_moon_1592_pp188-211.md	266	1592-02-09	18:16	6 16	clock	moon		lower	alt	47 45	deg								
+bookXII_moon_1592_pp188-211.md	267	1592-02-09	18:16	6 16	clock	moon		lower	decl	14 40	deg	N				Armill.		+	
+bookXII_moon_1592_pp188-211.md	269	1592-02-09	18:21:20	6 21⅓	clock	moon		west	distance	9 53	deg		star	Aldeb.	center	Sext. vet.			
+bookXII_moon_1592_pp188-211.md	270	1592-02-09	18:21:20	6 21⅓	clock	moon		upper	decl	15 25	deg	N				Armill.			B. printed at line 267
+bookXII_moon_1592_pp188-211.md	271	1592-02-09	18:21:20	6 21⅓	clock	moon		lower	decl	14 41	deg	N				Armill.		+	B. printed at line 267
+bookXII_moon_1592_pp188-211.md	272	1592-02-09	18:38:45	6 38¾	clock	moon		west	distance	9 49⅓	deg		star	Aldeb.	center	Sext. vet.			limb not printed: 'vt prius' (occid.)
+bookXII_moon_1592_pp188-211.md	273	1592-02-09	18:38:45	6 38¾	clock	moon		center	other	12 56	deg								unlabelled number under the distance; editor: Sic in codice
+bookXII_moon_1592_pp188-211.md	274	1592-02-09	18:43:30	6 43½	clock	moon		west	distance	9 48½	deg		star	Aldeb.	center	Sext. vet.			
+bookXII_moon_1592_pp188-211.md	275	1592-02-09	18:43:30	6 43½	clock	moon		lower	alt	46 25	deg								
+bookXII_moon_1592_pp188-211.md	276	1592-02-09	18:47:50	6 47⅚	clock	moon		west	distance	9 45	deg		star	Aldeb.	center	Sext. vet.			limb not printed; occid. as in the series
+bookXII_moon_1592_pp188-211.md	277	1592-02-09	18:47:50	6 47⅚	clock	moon		lower	alt	46 10	deg								
+bookXII_moon_1592_pp188-211.md	278	1592-02-09	18:51:50	6 51⅚	clock	moon		west	distance	9 42½	deg		star	Aldeb.	center	Sext. vet.			'Diſt. vt prius' (occid.)
+bookXII_moon_1592_pp188-211.md	289	1592-02-09	18:52:10	6 52⅙	clock	star	Lucidus humerus Orionis	center	hour_angle	8 24	deg	E				Armill.			Pro horologio
+bookXII_moon_1592_pp188-211.md	291	1592-02-09	18:56:40	6 56⅔	clock	moon		upper	decl	15 34	deg	N				Armill.		melior obſeruatio pro declin.	B. printed at line 267
+bookXII_moon_1592_pp188-211.md	292	1592-02-09	18:56:40	6 56⅔	clock	moon		lower	decl	15 1	deg	N				Armill.		melior obſeruatio pro declin.	B. printed at line 267
+bookXII_moon_1592_pp188-211.md	294	1592-02-09	18:56:40	6 56⅔	clock	moon		lower	alt	45½	deg								
+bookXII_moon_1592_pp188-211.md	302	1592-02-09	19:03	7 3'	clock	moon		west	distance	26 26	deg		star	lucida ♈	center	Sext. vet.			limb nearest the star = occid. (cf. lines 351, 353); instrument from heading line 258; Tycho: add 16' for centre
+bookXII_moon_1592_pp188-211.md	304	1592-02-09	19:03	7 3'	clock	moon		lower	alt	45 0	deg								
+bookXII_moon_1592_pp188-211.md	306	1592-02-09	19:03	7 3'	clock	moon		upper	decl	15 35	deg	N				Armill.			B. printed at line 267
+bookXII_moon_1592_pp188-211.md	307	1592-02-09	19:03	7 3'	clock	moon		lower	decl	15 2	deg	N				Armill.			B. printed at line 267
+bookXII_moon_1592_pp188-211.md	308	1592-02-09	19:08:30	7 8½	clock	moon		west	distance	26 29	deg		star	luc. ♈	center	Sext. vet.			limb nearest the star = occid. (cf. lines 351, 353); instrument from heading line 258
+bookXII_moon_1592_pp188-211.md	309	1592-02-09	19:08:30	7 8½	clock	moon		lower	alt	44⅔	deg								
+bookXII_moon_1592_pp188-211.md	310	1592-02-09	19:11:40	7 11⅔	clock	moon		west	distance	26 30½	deg		star	luc. ♈	center	Sext. vet.			limb nearest the star = occid. (cf. lines 351, 353); instrument from heading line 258; 'Eadem diſt.'
+bookXII_moon_1592_pp188-211.md	311	1592-02-09	19:11:40	7 11⅔	clock	moon		upper	decl	15 36½	deg	N				Armill.			B. printed at line 267
+bookXII_moon_1592_pp188-211.md	312	1592-02-09	19:11:40	7 11⅔	clock	moon		lower	decl	15 2½	deg	N				Armill.			B. printed at line 267
+bookXII_moon_1592_pp188-211.md	313	1592-02-09	19:11:40	7 11⅔	clock	moon		lower	alt	44 30	deg								
+bookXII_moon_1592_pp188-211.md	321	1592-02-09	19:14	7 14	clock	star	Lucidus humerus Orionis	center	hour_angle	2 57	deg	E				Armill.			verſus ortum; pro verificando horologio
+bookXII_moon_1592_pp188-211.md	328	1592-02-09	19:19:40	7 19⅔	clock	moon		west	distance	9 32	deg		star	Aldebora	center	Sext. vet.			instrument from heading line 258
+bookXII_moon_1592_pp188-211.md	330	1592-02-09	19:19:40	7 19⅔	clock	moon		lower	alt	43 47	deg								
+bookXII_moon_1592_pp188-211.md	331	1592-02-09	19:22	7 22	clock	moon		west	distance	9 30	deg		star	Aldebora	center	Sext. vet.			'Diſtantia' (occid. limb as line 327); instrument from heading line 258
+bookXII_moon_1592_pp188-211.md	332	1592-02-09	19:22	7 22	clock	moon		lower	alt	43 35	deg								
+bookXII_moon_1592_pp188-211.md	333	1592-02-09	19:22	7 22	clock	moon		upper	decl	15 38	deg	N				Armill.			B. printed at line 267
+bookXII_moon_1592_pp188-211.md	334	1592-02-09	19:22	7 22	clock	moon		lower	decl	15 5	deg	N				Armill.			B. printed at line 267
+bookXII_moon_1592_pp188-211.md	335	1592-02-09	19:27:10	7 27⅙	clock	moon		west	distance	9 27½	deg		star	Aldeb.	center	Sext. vet.			limb not printed; occid. as in the series; instrument from heading line 258
+bookXII_moon_1592_pp188-211.md	336	1592-02-09	19:27:10	7 27⅙	clock	moon		lower	alt	43 10	deg								limb not printed; inf. as in the surrounding rows
+bookXII_moon_1592_pp188-211.md	338	1592-02-09	19:29	7 29	clock	star	Luc. hum. Orionis	center	hour_angle	0 50	deg	W				Armill.			pro horologio
+bookXII_moon_1592_pp188-211.md	339	1592-02-09	19:31:20	7 31⅓	clock	moon		west	distance	9 26	deg		star	Aldeb.	center	Sext. vet.			'Repetita diſt. vt prius' (occid.); instrument from heading line 258
+bookXII_moon_1592_pp188-211.md	340	1592-02-09	19:31:20	7 31⅓	clock	moon		lower	alt	42 55	deg								limb not printed; inf. as in the surrounding rows
+bookXII_moon_1592_pp188-211.md	341	1592-02-09	19:31:20	7 31⅓	clock	moon		lower	decl	15 6	deg	N				Armill.			B. printed at line 267
+bookXII_moon_1592_pp188-211.md	342	1592-02-09	19:31:20	7 31⅓	clock	moon		upper	decl	15 40	deg	N				Armill.			B. printed at line 267
+bookXII_moon_1592_pp188-211.md	350	1592-02-09	19:39:40	7 39⅔	clock	moon		lower	alt	42 2	deg								
+bookXII_moon_1592_pp188-211.md	352	1592-02-09	19:39:40	7 39⅔	clock	moon		west	distance	26 36½	deg		star	lucid. ♈	center	Sext. vet.			instrument from heading line 258
+bookXII_moon_1592_pp188-211.md	354	1592-02-09	19:43:45	7 43¾	clock	moon		west	distance	26 37	deg		star	lucida ♈	center	Sext. vet.			printed 'eadem ♈'; instrument from heading line 258
+bookXII_moon_1592_pp188-211.md	355	1592-02-09	19:43:45	7 43¾	clock	moon		lower	alt	41 40	deg								
+bookXII_moon_1592_pp188-211.md	356	1592-02-09	19:43:45	7 43¾	clock	moon		upper	decl	15 43½	deg	N				Armill.			B. printed at line 267
+bookXII_moon_1592_pp188-211.md	357	1592-02-09	19:43:45	7 43¾	clock	moon		lower	decl	15 7	deg	N				Armill.			B. printed at line 267
+bookXII_moon_1592_pp188-211.md	358	1592-02-09	19:55:20	7 55⅓	clock	moon		west	distance	26 43	deg		star	luc. ♈	center	Sext. vet.			instrument from heading line 258
+bookXII_moon_1592_pp188-211.md	359	1592-02-09	19:55:20	7 55⅓	clock	moon		lower	alt	40 27	deg								
+bookXII_moon_1592_pp188-211.md	362	1592-02-09	19:59:50	7 59⅚	clock	star	lucidus humerus Orionis	center	hour_angle	8 35	deg	W				Armill.			pro corrigendo horologio
+bookXII_moon_1592_pp188-211.md	370	1592-02-12	17:33:30	5 33½	clock	star	Lucidus pes Orionis	center	hour_angle	15 40	deg	E				Armill.			pro horologio corrigendo; evening (P.M.) from context
+bookXII_moon_1592_pp188-211.md	371	1592-02-12	17:35:30	5 35½	clock	star	Lucidus pes Orionis	center	hour_angle	15 7	deg	E				Armill.			evening (P.M.) from context
+bookXII_moon_1592_pp188-211.md	372	1592-02-12	17:36:50	5 36⅚	clock	star	Lucidus pes Orionis	center	hour_angle	14 53	deg	E				Armill.			evening (P.M.) from context
+bookXII_moon_1592_pp188-211.md	374	1592-02-12	17:39:40	5 39⅔	clock	star	luc. pes Orion.	center	hour_angle	14 6½	deg	E				Armill.	vtroque	vtraque rima	printed 'vtraque rima, or.'; evening (P.M.) from context
+bookXII_moon_1592_pp188-211.md	387	1592-02-12	18:42	H. 6 42'	clock	moon		west	distance	38	min		saturn		center			quaſi	visual estimate: ♄ from gibbus occid., 'quasi 38 ad summum minutis', assuming diameter 35'
+bookXII_moon_1592_pp188-211.md	394	1592-02-12	18:49:15	6 49¼	clock	moon		west	distance	0 M. 40	deg		saturn		center	Radium			a gibbo ☾ sibi proximo versus occasum
+bookXII_moon_1592_pp188-211.md	396	1592-02-12	18:52:45	6 52¾	clock	moon		west	distance	0 M. 42	deg		saturn		center	Radium			Eadem diſt.
+bookXII_moon_1592_pp188-211.md	397	1592-02-12	18:55:30	6 55½	clock	moon		west	distance	0 44½	deg		saturn		center	Radium			Eadem diſtantia; instrument from lines 394-396
+bookXII_moon_1592_pp188-211.md	413	1592-02-12	17:20	H. 5 M. 20	clock	moon		center	distance	10	min		saturn		center			quaſi	visual estimate, printed '9 vel 10 ad summum min.' (3 digits, scarcely 1/4 diameter) from 'gibbo proximo' (side not printed); time on line 407
+bookXII_moon_1592_pp188-211.md	424	1592-02-12	19:08:15	7 8¼'	clock	star	Lucid. pes Orionis	center	hour_angle	8 13	deg	W				Armill.			pro horologio
+bookXII_moon_1592_pp188-211.md	425	1592-02-12	19:08:10	7 8⅙	corr	star	luc. pes	center	hour_angle	8 52	deg	W				Armill.			clock 19:10:50; '7 8⅙ correcto horologio' (line 426, braced)
+bookXII_moon_1592_pp188-211.md	427	1592-02-12	19:13	7 13	clock	star	lucid. pes	center	hour_angle	9 22	deg	W				Armill.			
+bookXII_moon_1592_pp188-211.md	432	1592-02-12	19:18	7 18	clock	moon		upper	decl	23 15	deg					Armill. max.			declin. cornu ſup.; N/S not printed
+bookXII_moon_1592_pp188-211.md	433	1592-02-12	19:18	7 18	clock	moon		lower	decl	22 43	deg					Armill. max.			N/S not printed
+bookXII_moon_1592_pp188-211.md	437	1592-02-12	19:28:10	7 28⅙	clock	moon		upper	decl	23 17	deg					Armill. max.			repeated; instrument from line 431; N/S not printed
+bookXII_moon_1592_pp188-211.md	438	1592-02-12	19:28:10	7 28⅙	clock	moon		lower	decl	22 41	deg					Armill. max.			instrument from line 431; N/S not printed
+bookXII_moon_1592_pp188-211.md	441	1592-02-12	19:33:45	7 33¾	clock	moon		upper	decl	23 18	deg					Armill. max.			sup./inf. by order as above; instrument from line 431; N/S not printed
+bookXII_moon_1592_pp188-211.md	442	1592-02-12	19:33:45	7 33¾	clock	moon		lower	decl	22 42	deg					Armill. max.			sup./inf. by order as above; instrument from line 431; N/S not printed
+bookXII_moon_1592_pp188-211.md	450	1592-02-12	19:43:50	7 43⅚	clock	star	Luc. pes Orion.	center	hour_angle	17 10	deg	W				Armill.			Pro horol.
+bookXII_moon_1592_pp188-211.md	451	1592-02-12	19:43:50	7 43⅚	clock	moon		west	distance	33 36	deg		star	Aldeb.	center	Sext. vet.			instrument from heading line 446
+bookXII_moon_1592_pp188-211.md	452	1592-02-12	19:47	7 47	clock	star	Luc. pes Orion.	center	hour_angle	17 56	deg	W				Armill.			
+bookXII_moon_1592_pp188-211.md	452	1592-02-12	19:47	7 47	clock	moon		west	distance	33 38½	deg		star	Aldeb.	center	Sext. vet.			Eadem diſt.; instrument from heading line 446
+bookXII_moon_1592_pp188-211.md	458	1592-02-12	19:50:50	7 50⅚	clock	star	Luc. pes Orion.	center	hour_angle	18 45	deg	W				Armill.			
+bookXII_moon_1592_pp188-211.md	459	1592-02-12	19:50:50	7 50⅚	clock	moon		west	distance	33 40⅔	deg		star	Aldeb.	center	Sext. vet.			Eadem tertio repetita; instrument from heading line 446
+bookXII_moon_1592_pp188-211.md	460	1592-02-12	19:51:40	7 51⅔	corr	star	Luc. pes Orion.	center	hour_angle	19 40	deg	W				Armill.			clock 19:53:40
+bookXII_moon_1592_pp188-211.md	461	1592-02-12	19:51:40	7 51⅔	corr	moon		west	distance	33 42⅓	deg		star	Aldeb.	center	Sext. vet.			clock 19:53:40; Eadem quarto repetita; instrument from heading line 446
+bookXII_moon_1592_pp188-211.md	462	1592-02-12	19:59	7 59	clock	moon		upper	decl	23 20	deg					Armill.			N/S not printed
+bookXII_moon_1592_pp188-211.md	463	1592-02-12	19:59	7 59	clock	moon		lower	decl	22 45	deg					Armill.			N/S not printed
+bookXII_moon_1592_pp188-211.md	470	1592-02-12	19:58	7 58	clock	moon		west	distance	46 47⅓	deg		star	Regulo	center				'a corde ♌' (line 465)
+bookXII_moon_1592_pp188-211.md	471	1592-02-12	20:00:50	8 0⅚	clock	star	Can. mai.	center	hour_angle	1 35	deg	E				Armill.			
+bookXII_moon_1592_pp188-211.md	472	1592-02-12	20:00:50	8 0⅚	clock	moon		west	distance	46 47⅓	deg		star	Regulo	center			melior	Ead. diſt.
+bookXII_moon_1592_pp188-211.md	473	1592-02-12	20:02:15	8 2¼	clock	star	Can. mai.	center	hour_angle	1 12	deg	E				Armill.			
+bookXII_moon_1592_pp188-211.md	473	1592-02-12	20:02:15	8 2¼	clock	moon		west	distance	46 45⅔	deg		star	Regulo	center				Ead. repetita
+bookXII_moon_1592_pp188-211.md	474	1592-02-12	20:05	8 5	clock	star	Can. mai.	center	hour_angle	0 40	deg	E				Armill.			
+bookXII_moon_1592_pp188-211.md	474	1592-02-12	20:05	8 5	clock	moon		west	distance	46 43⅓	deg		star	Regulo	center				Ead. repetita
+bookXII_moon_1592_pp188-211.md	476	1592-02-12	20:07:20	8 7⅓	clock	moon		upper	decl	23 21	deg					Armill.			'quoad vtrumque limbum', sup./inf. by order; N/S not printed
+bookXII_moon_1592_pp188-211.md	477	1592-02-12	20:07:20	8 7⅓	clock	moon		lower	decl	22 44	deg					Armill.			'quoad vtrumque limbum', sup./inf. by order; N/S not printed
+bookXII_moon_1592_pp188-211.md	487	1592-02-12	20:12:50	8 12⅚	clock	star	Can. mai.	center	hour_angle	1 27½	deg	W				Armill.			
+bookXII_moon_1592_pp188-211.md	487	1592-02-12	20:12:50	8 12⅚	clock	moon		west	transit_time	8 12⅚	time								Tranſiuit limb. ☾ occid. per merid.
+bookXII_moon_1592_pp188-211.md	489	1592-02-12	20:14:15	8 14¼	clock	star	Can. mai.	center	hour_angle	1 48	deg	W				Armill.			
+bookXII_moon_1592_pp188-211.md	489	1592-02-12	20:14:15	8 14¼	clock	moon		center	transit_time	8 14¼	time							quaſi	Tranſiuit quaſi medium ☾ per merid.
+bookXII_moon_1592_pp188-211.md	493	1592-02-12	20:14:15	8 14¼	clock	moon		upper	alt_merid	57 23¼	deg					Volub.			cornu superius
+bookXII_moon_1592_pp188-211.md	494	1592-02-12	20:14:15	8 14¼	clock	moon		upper	alt_merid	57 22½	deg					Chalyb.			cornu superius
+bookXII_moon_1592_pp188-211.md	496	1592-02-12	20:14:15	8 14¼	clock	moon		lower	alt_merid	56 48½	deg					Volub.			cornu inferius
+bookXII_moon_1592_pp188-211.md	497	1592-02-12	20:14:15	8 14¼	clock	moon		lower	alt_merid	56 49⅓	deg					Chalyb.			cornu inferius
+bookXII_moon_1592_pp188-211.md	501	1592-02-12	20:14:15	8 14¼	clock	moon		upper	other	57 23 15	deg								summary 'Altit. superioris limbi' after lines 493-494; probably adopted value, not independent
+bookXII_moon_1592_pp188-211.md	502	1592-02-12	20:14:15	8 14¼	clock	moon		lower	other	56 48 15	deg								summary 'inferioris limbi' after lines 496-497; probably adopted value, not independent
+bookXII_moon_1592_pp188-211.md	508	1592-02-12	20:23:30	8 23½	corr	star	Can. mai.	center	hour_angle	4 37	deg	W				Armill.			clock 20:25:30; dir not in header; occ. per headers lines 485 and 524
+bookXII_moon_1592_pp188-211.md	509	1592-02-12	20:23:30	8 23½	corr	moon		west	distance	33 54½	deg		star	Ald.	center	Sext. vet.			clock 20:25:30; 'vt prius' (occid.); instrument from heading line 446
+bookXII_moon_1592_pp188-211.md	511	1592-02-12	20:26	8 26	corr	star	Can. mai.	center	hour_angle	5 17	deg	W				Armill.			clock 20:28:00; dir not in header; occ. per headers lines 485 and 524
+bookXII_moon_1592_pp188-211.md	512	1592-02-12	20:26	8 26	corr	moon		west	distance	33 56¼	deg		star	Ald.	center	Sext. vet.			clock 20:28; instrument from heading line 446
+bookXII_moon_1592_pp188-211.md	514	1592-02-12	20:30:50	8 30⅚	clock	star	Can. mai.	center	hour_angle	6 0	deg	W				Armill.			dir not in header; occ. per headers lines 485 and 524
+bookXII_moon_1592_pp188-211.md	514	1592-02-12	20:30:50	8 30⅚	clock	moon		west	distance	33 58½	deg		star	Ald.	center	Sext. vet.			'tertio' (occid.); instrument from heading line 446
+bookXII_moon_1592_pp188-211.md	516	1592-02-12	20:33:50	8 33⅚	clock	moon		west	distance	34 0	deg		star	Ald.	center	Sext. vet.			'quarto vt prius' (occid.); instrument from heading line 446
+bookXII_moon_1592_pp188-211.md	526	1592-02-12	20:37:20	8 37⅓	clock	star	Can. mai.	center	hour_angle	7 40	deg	W				Armill.			
+bookXII_moon_1592_pp188-211.md	526	1592-02-12	20:37:20	8 37⅓	clock	moon		west	distance	46 29	deg		star	Regulo	center				Diſt. occ. limbi a Regulo
+bookXII_moon_1592_pp188-211.md	527	1592-02-12	20:39:40	8 39⅔	clock	star	Can. mai.	center	hour_angle	8 15	deg	W				Armill.			
+bookXII_moon_1592_pp188-211.md	527	1592-02-12	20:39:40	8 39⅔	clock	moon		west	distance	46 27¾	deg		star	Regulo	center				
+bookXII_moon_1592_pp188-211.md	528	1592-02-12	20:44	8 44	clock	star	Can. mai.	center	hour_angle	9 20	deg	W				Armill.			
+bookXII_moon_1592_pp188-211.md	528	1592-02-12	20:44	8 44	clock	moon		west	distance	46 26	deg		star	Regulo	center				Eadem repet.
+bookXII_moon_1592_pp188-211.md	529	1592-02-12	20:46	8 46	clock	star	Can. mai.	center	hour_angle	9 50	deg	W				Armill.			
+bookXII_moon_1592_pp188-211.md	529	1592-02-12	20:46	8 46	clock	moon		west	distance	46 25	deg		star	Regulo	center				
+bookXII_moon_1592_pp188-211.md	530	1592-02-12	20:48	8 48	clock	star	Can. mai.	center	hour_angle	10 19	deg	W				Armill.			
+bookXII_moon_1592_pp188-211.md	530	1592-02-12	20:48	8 48	clock	moon		west	distance	46 24⅙	deg		star	Regulo	center				
+bookXII_moon_1592_pp188-211.md	534	1592-02-12	20:50	H. 8 50'	clock	moon		upper	decl	23 21	deg					Armill.			N/S not printed
+bookXII_moon_1592_pp188-211.md	535	1592-02-12	20:50	H. 8 50'	clock	moon		lower	decl	22 44½	deg					Armill.			N/S not printed
+bookXII_moon_1592_pp188-211.md	536	1592-02-12	20:54	8 54	clock	moon		upper	decl	23 21	deg					Armill.			Repetita declin.; N/S not printed
+bookXII_moon_1592_pp188-211.md	537	1592-02-12	20:54	8 54	clock	moon		lower	decl	23 44½	deg					Armill.			printed 23 44½ ('vt prius'); probably 22 44½ (inf.); N/S not printed
+bookXII_moon_1592_pp188-211.md	545	1592-02-13	09:03	H. 9 3'	clock	sun		center	hour_angle	47 3	deg	E				Armill.			A. M., ante merid.; Tycho: 'fuit igitur H. 8 M. 52⅙' (true time derived from this reading)
+bookXII_moon_1592_pp188-211.md	547	1592-02-13	09:06	9 6	clock	sun		center	hour_angle	46 22	deg	E				Armill.			'a meridiano', A. M. (line 545)
+bookXII_moon_1592_pp188-211.md	596	1592-02-18	02:51:30	2 51½	clock	moon		west	distance	23 48½	deg		star	cor ♌	center				
+bookXII_moon_1592_pp188-211.md	596	1592-02-18	02:51:30	2 51½	clock	moon		upper	decl	8 55	deg					Armill.			N/S not printed
+bookXII_moon_1592_pp188-211.md	597	1592-02-18	02:51:30	2 51½	clock	moon		lower	decl	8 17	deg					Armill.			N/S not printed
+bookXII_moon_1592_pp188-211.md	596	1592-02-18	02:51:30	2 51½	clock	moon		upper	alt	36 36	deg								Altit. ſup. limbi (header line 594)
+bookXII_moon_1592_pp188-211.md	598	1592-02-18	03:04	3 4 corr.	corr	moon		west	distance	23 52½	deg		star	cor ♌	center				clock 02:59:30; Tempora correcta e codice V.
+bookXII_moon_1592_pp188-211.md	598	1592-02-18	03:04	3 4 corr.	corr	moon		upper	decl	8 47	deg					Armill.			clock 02:59:30; N/S not printed
+bookXII_moon_1592_pp188-211.md	599	1592-02-18	03:04	3 4 corr.	corr	moon		lower	decl	8 15	deg					Armill.			clock 02:59:30; N/S not printed
+bookXII_moon_1592_pp188-211.md	598	1592-02-18	03:04	3 4 corr.	corr	moon		upper	alt	35 56	deg								clock 02:59:30; Altit. ſup. limbi (header line 594)
+bookXII_moon_1592_pp188-211.md	600	1592-02-18	03:07:20	3 7⅓	clock	moon		west	distance	23 56	deg		star	cor ♌	center				
+bookXII_moon_1592_pp188-211.md	600	1592-02-18	03:07:20	3 7⅓	clock	moon		upper	alt	35 11	deg								Altit. ſup. limbi (header line 594)
+bookXII_moon_1592_pp188-211.md	606	1592-02-18	03:17	3 17 corr.	corr	moon		west	distance	30 55	deg		star	Spicam	center			bona	clock 03:12:20; Tempora correcta e codice V.
+bookXII_moon_1592_pp188-211.md	606	1592-02-18	03:17	3 17 corr.	corr	moon		upper	decl	8 46½	deg					Armill.			clock 03:12:20; N/S not printed
+bookXII_moon_1592_pp188-211.md	607	1592-02-18	03:17	3 17 corr.	corr	moon		lower	decl	8 10	deg					Armill.			clock 03:12:20; N/S not printed
+bookXII_moon_1592_pp188-211.md	606	1592-02-18	03:17	3 17 corr.	corr	moon		upper	alt	34 42	deg								clock 03:12:20; Altit. ſup. limbi (header line 594)
+bookXII_moon_1592_pp188-211.md	608	1592-02-18	03:25:10	3 25⅙ corr.	corr	moon		west	distance	30 51½	deg		star	Spicam	center				clock 03:20:20; Tempora correcta e codice V.
+bookXII_moon_1592_pp188-211.md	608	1592-02-18	03:25:10	3 25⅙ corr.	corr	star	Spica	center	hour_angle	13 46	deg	W				Armill.			clock 03:20:20; column 'Spica occ.'
+bookXII_moon_1592_pp188-211.md	610	1592-02-18	03:34:45	3 34¾ corr.	corr	moon		west	distance	30 46	deg		star	Spicam	center				clock 03:29:40; Tempora correcta e codice V.
+bookXII_moon_1592_pp188-211.md	610	1592-02-18	03:34:45	3 34¾ corr.	corr	moon		upper	decl	8 43	deg					Armill.			clock 03:29:40; N/S not printed
+bookXII_moon_1592_pp188-211.md	611	1592-02-18	03:34:45	3 34¾ corr.	corr	moon		lower	decl	8 5	deg					Armill.			clock 03:29:40; N/S not printed
+bookXII_moon_1592_pp188-211.md	610	1592-02-18	03:34:45	3 34¾ corr.	corr	moon		upper	alt	32 49	deg								clock 03:29:40; Altit. ſup. limbi (header line 594)
+bookXII_moon_1592_pp188-211.md	610	1592-02-18	03:34:45	3 34¾ corr.	corr	star	Spica	center	hour_angle	16 10	deg	W				Armill.			clock 03:29:40; column 'Spica occ.'
+bookXII_moon_1592_pp188-211.md	623	1592-02-18	03:39:20	horam 3 M. 39⅓	clock	star	Spica ♍	center	hour_angle	18 g. 4'	deg	W				Armill.			pro exacta correctione horologij
+bookXII_moon_1592_pp188-211.md	635	1592-02-21	05:39	5 39	clock	moon		east	distance	50 30⅓	deg		jupiter		center				limb. or. ☾ illi prox.; A.M. not printed; morning as Jupiter near meridian (cf. 30 Jan mane) and next entry 'Mane'
+bookXII_moon_1592_pp188-211.md	636	1592-02-21	05:41	5 41	clock	moon		east	distance	50 32	deg		jupiter		center				limb. or. ☾ illi prox.; A.M. not printed; morning as Jupiter near meridian (cf. 30 Jan mane) and next entry 'Mane'
+bookXII_moon_1592_pp188-211.md	636	1592-02-21	05:41	5 41	clock	moon		upper	decl	6 32½	deg					Armill.			sup./inf. not printed, by order (sup. first as elsewhere); N/S not printed
+bookXII_moon_1592_pp188-211.md	637	1592-02-21	05:41	5 41	clock	moon		lower	decl	7 3	deg					Armill.			sup./inf. not printed, by order (sup. first as elsewhere); N/S not printed
+bookXII_moon_1592_pp188-211.md	638	1592-02-21	05:43:45	5 43¾	clock	moon		east	distance	50 29½	deg		jupiter		center				limb. or. ☾ illi prox.; A.M. not printed; morning as Jupiter near meridian (cf. 30 Jan mane) and next entry 'Mane'
+bookXII_moon_1592_pp188-211.md	638	1592-02-21	05:43:45	5 43¾	clock	moon		upper	decl	6 33	deg					Armill.			sup./inf. not printed, by order (sup. first as elsewhere); N/S not printed
+bookXII_moon_1592_pp188-211.md	639	1592-02-21	05:43:45	5 43¾	clock	moon		lower	decl	7 3½	deg					Armill.			sup./inf. not printed, by order (sup. first as elsewhere); N/S not printed
+bookXII_moon_1592_pp188-211.md	640	1592-02-21	05:46	5 46	clock	moon		east	distance	50 29	deg		jupiter		center				limb. or. ☾ illi prox.; A.M. not printed; morning as Jupiter near meridian (cf. 30 Jan mane) and next entry 'Mane'
+bookXII_moon_1592_pp188-211.md	641	1592-02-21	05:47:30	5 47½	clock	jupiter		center	transit_time	5 47½	time								Ibat ♃ per meridianum; A.M. not printed; morning as Jupiter near meridian (cf. 30 Jan mane) and next entry 'Mane'
+bookXII_moon_1592_pp188-211.md	643	1592-02-21	05:47:30	5 47½	clock	jupiter		center	alt_merid	11 55	deg					Volub.			
+bookXII_moon_1592_pp188-211.md	644	1592-02-21	05:47:30	5 47½	clock	jupiter		center	alt_merid	11 54⅓	deg					Chalyb.			
+bookXII_moon_1592_pp188-211.md	646	1592-02-21	05:48:15	5 48¼	clock	moon		east	distance	50 27½	deg		jupiter		center				limb. or. ☾ illi prox.; A.M. not printed; morning as Jupiter near meridian (cf. 30 Jan mane) and next entry 'Mane'
+bookXII_moon_1592_pp188-211.md	647	1592-02-21	05:50:20	5 50⅓	clock	moon		east	distance	50 27	deg		jupiter		center				limb. or. ☾ illi prox.; A.M. not printed; morning as Jupiter near meridian (cf. 30 Jan mane) and next entry 'Mane'
+bookXII_moon_1592_pp188-211.md	647	1592-02-21	05:50:20	5 50⅓	clock	moon		upper	decl	6 34½	deg					Armill.			sup./inf. not printed, by order (sup. first as elsewhere); N/S not printed
+bookXII_moon_1592_pp188-211.md	648	1592-02-21	05:50:20	5 50⅓	clock	moon		lower	decl	7 3⅔	deg					Armill.			sup./inf. not printed, by order (sup. first as elsewhere); N/S not printed
+bookXII_moon_1592_pp188-211.md	647	1592-02-21	05:50:20	5 50⅓	clock	moon		lower	alt	14 24	deg								Altit. ☾ inf. (header lines 645-646)
+bookXII_moon_1592_pp188-211.md	649	1592-02-21	05:52	5 52	clock	moon		east	distance	50 26½	deg		jupiter		center				limb. or. ☾ illi prox.; A.M. not printed; morning as Jupiter near meridian (cf. 30 Jan mane) and next entry 'Mane'
+bookXII_moon_1592_pp188-211.md	649	1592-02-21	05:52	5 52	clock	moon		upper	decl	6 35	deg					Armill.			sup./inf. not printed, by order (sup. first as elsewhere); N/S not printed
+bookXII_moon_1592_pp188-211.md	650	1592-02-21	05:52	5 52	clock	moon		lower	decl	7 3½	deg					Armill.			sup./inf. not printed, by order (sup. first as elsewhere); N/S not printed
+bookXII_moon_1592_pp188-211.md	649	1592-02-21	05:52	5 52	clock	moon		lower	alt	14 15	deg								Altit. ☾ inf. (header lines 645-646)
+bookXII_moon_1592_pp188-211.md	651	1592-02-21	05:53:30	5 53½	clock	moon		east	distance	50 24⅔	deg		jupiter		center				limb. or. ☾ illi prox.; A.M. not printed; morning as Jupiter near meridian (cf. 30 Jan mane) and next entry 'Mane'
+bookXII_moon_1592_pp188-211.md	651	1592-02-21	05:53:30	5 53½	clock	moon		upper	decl	6 35¼	deg					Armill.			sup./inf. not printed, by order (sup. first as elsewhere); N/S not printed
+bookXII_moon_1592_pp188-211.md	652	1592-02-21	05:53:30	5 53½	clock	moon		lower	decl	7 4	deg					Armill.			sup./inf. not printed, by order (sup. first as elsewhere); N/S not printed
+bookXII_moon_1592_pp188-211.md	651	1592-02-21	05:53:30	5 53½	clock	moon		lower	alt	14 2	deg								Altit. ☾ inf. (header lines 645-646)

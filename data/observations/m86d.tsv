@@ -1,0 +1,676 @@
+file	line	date	time	time_raw	time_kind	body	name	point	quantity	value_raw	unit	dir	ref_body	ref_name	ref_point	instrument	pinnule	remark	note
+bookXI_moon_1586_pp30-47.md	940	1586-11-10	16:26:13	4 26 13"	clock	venus		center	hour_angle	18 41	deg	W				Armill.			time on l.939
+bookXI_moon_1586_pp30-47.md	941	1586-11-10	16:27:48	4 27 48	clock	venus		center	hour_angle	19 15	deg	W				Armill.			
+bookXI_moon_1586_pp30-47.md	943	1586-11-10	16:28:47	4 28 47	clock	venus		center	hour_angle	19 32	deg	W				Armill.			
+bookXI_moon_1586_pp30-47.md	944	1586-11-10	16:30:35	4 30 35	clock	venus		center	hour_angle	19 58	deg	W				Armill.			
+bookXI_moon_1586_pp30-47.md	942	1586-11-10	16:27:48	4 27 48	clock	venus		center	decl	25 24	deg	S				Armill.			
+bookXI_moon_1586_pp30-47.md	951	1586-11-10	16:34	4 34	clock	moon		upper	decl	0 18½	deg	S				Armill.			M. printed only on inferior (l.952); time l.950
+bookXI_moon_1586_pp30-47.md	952	1586-11-10	16:34	4 34	clock	moon		lower	decl	0 51	deg	S				Armill.			
+bookXI_moon_1586_pp30-47.md	953	1586-11-10	16:38:30	4 38½	clock	venus		center	decl	25 25½	deg	S				Armill.			S from M. at l.942 (same entry)
+bookXI_moon_1586_pp30-47.md	955	1586-11-10	16:38:30	4 38½	clock	moon		west	ra_diff	71 52½	deg		venus		center	Armill.			direction not printed
+bookXI_moon_1586_pp30-47.md	956	1586-11-10	16:38:30	4 38½	clock	venus		center	alt	6½	deg					Q. minim.			
+bookXI_moon_1586_pp30-47.md	957	1586-11-10	16:41	4 41	clock	venus		center	decl	25 22½	deg	S				Armill.			S from M. at l.942 (same entry)
+bookXI_moon_1586_pp30-47.md	957	1586-11-10	16:41	4 41	clock	venus		center	alt	6 20	deg					Q. minim.			instrument from l.956
+bookXI_moon_1586_pp30-47.md	958	1586-11-10	16:41	4 41	clock	moon		west	ra_diff	71 53	deg		venus		center	Armill.			direction not printed
+bookXI_moon_1586_pp30-47.md	959	1586-11-10	16:44:30	4 44½	clock	venus		center	decl	25 22½	deg	S				Armill.			S from M. at l.942 (same entry)
+bookXI_moon_1586_pp30-47.md	959	1586-11-10	16:44:30	4 44½	clock	venus		center	alt	6⅙	deg					Q. minim.			instrument from l.956
+bookXI_moon_1586_pp30-47.md	960	1586-11-10	16:44:30	4 44½	clock	moon		west	ra_diff	71 54	deg		venus		center	Armill.			direction not printed
+bookXI_moon_1586_pp30-47.md	970	1586-11-10	17:03	5ᴴ 3ᴹ	clock	star	Lucida Vulturis	center	hour_angle	19 56½	deg	W				Armill.			
+bookXI_moon_1586_pp30-47.md	970	1586-11-10	17:03	5ᴴ 3ᴹ	clock	moon		west	hour_angle	43 25¾	deg	E				Armill.			
+bookXI_moon_1586_pp30-47.md	970	1586-11-10	17:03	5ᴴ 3ᴹ	clock	moon		west	ra_diff	63 22¼	deg	E	star	Lucida Vulturis	center	Armill.			
+bookXI_moon_1586_pp30-47.md	971	1586-11-10	17:05	5 5	clock	star	Lucida Vulturis	center	hour_angle	20 28	deg	W				Armill.			
+bookXI_moon_1586_pp30-47.md	971	1586-11-10	17:05	5 5	clock	moon		west	hour_angle	42 57½	deg	E				Armill.			
+bookXI_moon_1586_pp30-47.md	971	1586-11-10	17:05	5 5	clock	moon		west	ra_diff	63 25½	deg	E	star	Lucida Vulturis	center	Armill.			
+bookXI_moon_1586_pp30-47.md	972	1586-11-10	17:06	5 6	clock	star	Lucida Vulturis	center	hour_angle	20 41½	deg	W				Armill.			
+bookXI_moon_1586_pp30-47.md	972	1586-11-10	17:06	5 6	clock	moon		west	hour_angle	42 42½	deg	E				Armill.			
+bookXI_moon_1586_pp30-47.md	972	1586-11-10	17:06	5 6	clock	moon		west	ra_diff	63 24	deg	E	star	Lucida Vulturis	center	Armill.			
+bookXI_moon_1586_pp30-47.md	973	1586-11-10	17:07:20	5 7⅓	clock	star	Lucida Vulturis	center	hour_angle	21 2½	deg	W				Armill.			
+bookXI_moon_1586_pp30-47.md	973	1586-11-10	17:07:20	5 7⅓	clock	moon		west	hour_angle	42 20½	deg	E				Armill.			
+bookXI_moon_1586_pp30-47.md	973	1586-11-10	17:07:20	5 7⅓	clock	moon		west	ra_diff	63 23	deg	E	star	Lucida Vulturis	center	Armill.			
+bookXI_moon_1586_pp30-47.md	975	1586-11-10	17:05		approx	moon		upper	alt	24	deg								"Circa hæc tempora" (5 3-5 7⅓); rough
+bookXI_moon_1586_pp30-47.md	975	1586-11-10	17:05		approx	star	Vulturis	center	alt	39	deg								"Circa hæc tempora" (5 3-5 7⅓); rough
+bookXI_moon_1586_pp30-47.md	982	1586-11-10	17:15:30	H.5 M.15½	clock	moon		upper	decl	0 13½	deg	S				Armill.			time l.981
+bookXI_moon_1586_pp30-47.md	983	1586-11-10	17:16:40	5 16⅔	clock	moon		lower	decl	0 43¾	deg	S				Armill.			S from M. on superior (l.982)
+bookXI_moon_1586_pp30-47.md	985	1586-11-10	17:16		approx	moon		center	alt	25	deg							quaſi	"tunc" after 5 16⅔; limb not printed; rough
+bookXI_moon_1586_pp30-47.md	989	1586-11-10	17:18:20	5 18⅓	clock	star	Vultur	center	hour_angle	23 50¼	deg	W				Armill.			
+bookXI_moon_1586_pp30-47.md	989	1586-11-10	17:18:20	5 18⅓	clock	moon		west	hour_angle	39 38½	deg	E				Armill.			
+bookXI_moon_1586_pp30-47.md	989	1586-11-10	17:18:20	5 18⅓	clock	moon		west	ra_diff	63 28¾	deg	E	star	Vultur	center	Armill.			
+bookXI_moon_1586_pp30-47.md	990	1586-11-10	17:19:30	5 19½	clock	star	Vultur	center	hour_angle	24 8¼	deg	W				Armill.			
+bookXI_moon_1586_pp30-47.md	990	1586-11-10	17:19:30	5 19½	clock	moon		west	hour_angle	39 21½	deg	E				Armill.			
+bookXI_moon_1586_pp30-47.md	990	1586-11-10	17:19:30	5 19½	clock	moon		west	ra_diff	63 29¾	deg	E	star	Vultur	center	Armill.			
+bookXI_moon_1586_pp30-47.md	991	1586-11-10	17:21:20	5 21⅓	clock	star	Vultur	center	hour_angle	24 34½	deg	W				Armill.			
+bookXI_moon_1586_pp30-47.md	991	1586-11-10	17:21:20	5 21⅓	clock	moon		west	hour_angle	38 54¾	deg	E				Armill.			
+bookXI_moon_1586_pp30-47.md	991	1586-11-10	17:21:20	5 21⅓	clock	moon		west	ra_diff	63 29¼	deg	E	star	Vultur	center	Armill.			
+bookXI_moon_1586_pp30-47.md	992	1586-11-10	17:22	5 22	clock	star	Vultur	center	hour_angle	24 49	deg	W				Armill.			
+bookXI_moon_1586_pp30-47.md	992	1586-11-10	17:22	5 22	clock	moon		west	hour_angle	38 40¾	deg	E				Armill.			
+bookXI_moon_1586_pp30-47.md	992	1586-11-10	17:22	5 22	clock	moon		west	ra_diff	63 29¾	deg	E	star	Vultur	center	Armill.			
+bookXI_moon_1586_pp30-47.md	993	1586-11-10	17:23:30	5 23½	clock	star	Vultur	center	hour_angle	25 8	deg	W				Armill.			
+bookXI_moon_1586_pp30-47.md	993	1586-11-10	17:23:30	5 23½	clock	moon		west	hour_angle	38 21	deg	E				Armill.			
+bookXI_moon_1586_pp30-47.md	993	1586-11-10	17:23:30	5 23½	clock	moon		west	ra_diff	63 29	deg	E	star	Vultur	center	Armill.			
+bookXI_moon_1586_pp30-47.md	1000	1586-11-10	17:38	H.5 M.38	clock	moon		upper	decl	0 10½	deg	S				Armill.			time l.999
+bookXI_moon_1586_pp30-47.md	1001	1586-11-10	17:40	5 40	clock	moon		lower	decl	0 38½	deg	S				Armill.			S from Auſtr. on superior (l.1000)
+bookXI_moon_1586_pp30-47.md	1024	1586-11-11	16:40:20	4 40⅓	clock	moon		upper	decl	3 25½	deg	N				Armill.			
+bookXI_moon_1586_pp30-47.md	1025	1586-11-11	16:40:20	4 40⅓	clock	moon		lower	decl	2 54	deg	N				Armill.			
+bookXI_moon_1586_pp30-47.md	1026	1586-11-11	16:40:20	4 40⅓	clock	moon		center	diameter	0 31½	deg					Armill.			
+bookXI_moon_1586_pp30-47.md	1027	1586-11-11	16:40:20	4 40⅓	clock	moon		upper	alt	18¾	deg								
+bookXI_moon_1586_pp30-47.md	1028	1586-11-11	16:46	4 46	clock	venus		center	decl	25 16¾	deg					Armill.			N/S not printed
+bookXI_moon_1586_pp30-47.md	1030	1586-11-11	16:46	4 46	clock	moon		west	ra_diff	81 49½	deg		venus		center	Armill.			direction not printed; "Diſt. æquat. ab occid. limbo ☾" (from ♀)
+bookXI_moon_1586_pp30-47.md	1031	1586-11-11	16:46	4 46	clock	venus		center	alt	6 36	deg								
+bookXI_moon_1586_pp30-47.md	1031	1586-11-11	16:46	4 46	clock	moon		center	alt	19½	deg								limb not printed
+bookXI_moon_1586_pp30-47.md	1039	1586-11-11	17:55:30	5 55½	clock	moon		upper	decl	3 38	deg	N				Armill.			
+bookXI_moon_1586_pp30-47.md	1039	1586-11-11	17:55:30	5 55½	clock	moon		lower	decl	3 4	deg	N				Armill.			
+bookXI_moon_1586_pp30-47.md	1039	1586-11-11	17:55:30	5 55½	clock	moon		center	diameter	34	min					Armill.			
+bookXI_moon_1586_pp30-47.md	1040	1586-11-11	17:59	5 59	clock	moon		upper	decl	3 38½	deg	N				Armill.			
+bookXI_moon_1586_pp30-47.md	1040	1586-11-11	17:59	5 59	clock	moon		lower	decl	3 5	deg	N				Armill.			
+bookXI_moon_1586_pp30-47.md	1040	1586-11-11	17:59	5 59	clock	moon		center	diameter	33½	min					Armill.			
+bookXI_moon_1586_pp30-47.md	1041	1586-11-11	18:02	6 2	clock	moon		upper	decl	3 38½	deg	N				Armill.			
+bookXI_moon_1586_pp30-47.md	1041	1586-11-11	18:02	6 2	clock	moon		lower	decl	3 6	deg	N				Armill.			
+bookXI_moon_1586_pp30-47.md	1041	1586-11-11	18:02	6 2	clock	moon		center	diameter	32½	min					Armill.			
+bookXI_moon_1586_pp30-47.md	1049	1586-11-11	18:06	6 6	clock	moon		west	hour_angle	39 23	deg	E				Armill.		dub.	remark printed under Diſt. æquat. (l.1050)
+bookXI_moon_1586_pp30-47.md	1049	1586-11-11	18:06	6 6	clock	star	Vulturis lucida	center	hour_angle	35 34½	deg	W				Armill.		dub.	remark printed under Diſt. æquat. (l.1050)
+bookXI_moon_1586_pp30-47.md	1049	1586-11-11	18:06	6 6	clock	moon		west	ra_diff	74 57½	deg	E	star	Vulturis lucida	center	Armill.		dub.	remark printed under Diſt. æquat. (l.1050)
+bookXI_moon_1586_pp30-47.md	1051	1586-11-11	18:08:15	6 8¼	clock	moon		west	hour_angle	38 49	deg	E				Armill.		melior	remark printed under Diſt. æquat. (l.1052)
+bookXI_moon_1586_pp30-47.md	1051	1586-11-11	18:08:15	6 8¼	clock	star	Vulturis lucida	center	hour_angle	36 7	deg	W				Armill.		melior	remark printed under Diſt. æquat. (l.1052)
+bookXI_moon_1586_pp30-47.md	1051	1586-11-11	18:08:15	6 8¼	clock	moon		west	ra_diff	74 56	deg	E	star	Vulturis lucida	center	Armill.		melior	remark printed under Diſt. æquat. (l.1052)
+bookXI_moon_1586_pp30-47.md	1051	1586-11-11	18:08:15	6 8¼	clock	moon		upper	alt	29	deg								
+bookXI_moon_1586_pp30-47.md	1053	1586-11-11	18:10:20	6 10⅓	clock	moon		west	hour_angle	38 16½	deg	E				Armill.			
+bookXI_moon_1586_pp30-47.md	1053	1586-11-11	18:10:20	6 10⅓	clock	star	Vulturis lucida	center	hour_angle	36 39½	deg	W				Armill.			
+bookXI_moon_1586_pp30-47.md	1053	1586-11-11	18:10:20	6 10⅓	clock	moon		west	ra_diff	74 56	deg	E	star	Vulturis lucida	center	Armill.			
+bookXI_moon_1586_pp30-47.md	1053	1586-11-11	18:10:20	6 10⅓	clock	moon		upper	alt	29¼	deg								
+bookXI_moon_1586_pp30-47.md	1054	1586-11-11	18:13:40	6 13⅔	clock	moon		west	hour_angle	37 30	deg	E				Armill.			
+bookXI_moon_1586_pp30-47.md	1054	1586-11-11	18:13:40	6 13⅔	clock	star	Vulturis lucida	center	hour_angle	37 28	deg	W				Armill.			
+bookXI_moon_1586_pp30-47.md	1054	1586-11-11	18:13:40	6 13⅔	clock	moon		west	ra_diff	74 58	deg	E	star	Vulturis lucida	center	Armill.			
+bookXI_moon_1586_pp30-47.md	1054	1586-11-11	18:13:40	6 13⅔	clock	moon		upper	alt	29½	deg								
+bookXI_moon_1586_pp30-47.md	1055	1586-11-11	18:15:10	6 15⅙	clock	moon		west	hour_angle	37 7¾	deg	E				Armill.			
+bookXI_moon_1586_pp30-47.md	1055	1586-11-11	18:15:10	6 15⅙	clock	star	Vulturis lucida	center	hour_angle	37 53	deg	W				Armill.			
+bookXI_moon_1586_pp30-47.md	1055	1586-11-11	18:15:10	6 15⅙	clock	moon		west	ra_diff	75 0¾	deg	E	star	Vulturis lucida	center	Armill.			
+bookXI_moon_1586_pp30-47.md	1055	1586-11-11	18:15:10	6 15⅙	clock	moon		upper	alt	29¾	deg								
+bookXI_moon_1586_pp30-47.md	1065	1586-11-11	18:18:50	6 18⅚	clock	star	Luc. ♈	center	hour_angle	54 32½	deg	E				Armill.			
+bookXI_moon_1586_pp30-47.md	1065	1586-11-11	18:18:50	6 18⅚	clock	moon		west	hour_angle	36 20	deg	E				Armill.			
+bookXI_moon_1586_pp30-47.md	1065	1586-11-11	18:18:50	6 18⅚	clock	moon		west	ra_diff	18 12½	deg	W	star	Luc. ♈	center	Armill.			W: star printed farther east
+bookXI_moon_1586_pp30-47.md	1065	1586-11-11	18:18:50	6 18⅚	clock	moon		upper	alt	30	deg								upper horn per l.1074
+bookXI_moon_1586_pp30-47.md	1066	1586-11-11	18:20:20	6 20⅓	clock	star	Luc. ♈	center	hour_angle	54 9½	deg	E				Armill.			
+bookXI_moon_1586_pp30-47.md	1066	1586-11-11	18:20:20	6 20⅓	clock	moon		west	hour_angle	35 57¼	deg	E				Armill.			
+bookXI_moon_1586_pp30-47.md	1066	1586-11-11	18:20:20	6 20⅓	clock	moon		west	ra_diff	18 12¼	deg	W	star	Luc. ♈	center	Armill.			W: star printed farther east
+bookXI_moon_1586_pp30-47.md	1066	1586-11-11	18:20:20	6 20⅓	clock	moon		upper	alt	30¼	deg								upper horn per l.1074
+bookXI_moon_1586_pp30-47.md	1067	1586-11-11	18:21:30	6 21½	clock	star	Luc. ♈	center	hour_angle	53 47¾	deg	E				Armill.		incerta	remark printed under Diſt. æquat. (l.1068)
+bookXI_moon_1586_pp30-47.md	1067	1586-11-11	18:21:30	6 21½	clock	moon		west	hour_angle	35 36¼	deg	E				Armill.		incerta	remark printed under Diſt. æquat. (l.1068)
+bookXI_moon_1586_pp30-47.md	1067	1586-11-11	18:21:30	6 21½	clock	moon		west	ra_diff	18 11½	deg	W	star	Luc. ♈	center	Armill.		incerta	remark printed under Diſt. æquat. (l.1068); W: star printed farther east
+bookXI_moon_1586_pp30-47.md	1069	1586-11-11	18:23:10	6 23⅙	clock	star	Luc. ♈	center	hour_angle	53 23¾	deg	E				Armill.			
+bookXI_moon_1586_pp30-47.md	1069	1586-11-11	18:23:10	6 23⅙	clock	moon		west	hour_angle	35 10¾	deg	E				Armill.			
+bookXI_moon_1586_pp30-47.md	1069	1586-11-11	18:23:10	6 23⅙	clock	moon		west	ra_diff	18 13	deg	W	star	Luc. ♈	center	Armill.			W: star printed farther east
+bookXI_moon_1586_pp30-47.md	1069	1586-11-11	18:23:10	6 23⅙	clock	moon		upper	alt	30½	deg								upper horn per l.1074
+bookXI_moon_1586_pp30-47.md	1070	1586-11-11	18:25	6 25	clock	star	Luc. ♈	center	hour_angle	52 59½	deg	E				Armill.			
+bookXI_moon_1586_pp30-47.md	1070	1586-11-11	18:25	6 25	clock	moon		west	hour_angle	34 47¼	deg	E				Armill.			
+bookXI_moon_1586_pp30-47.md	1070	1586-11-11	18:25	6 25	clock	moon		west	ra_diff	18 12¼	deg	W	star	Luc. ♈	center	Armill.			W: star printed farther east
+bookXI_moon_1586_pp30-47.md	1070	1586-11-11	18:25	6 25	clock	moon		upper	alt	30⅔	deg								upper horn per l.1074
+bookXI_moon_1586_pp30-47.md	1071	1586-11-11	18:26:40	6 26⅔	clock	star	Luc. ♈	center	hour_angle	52 33	deg	E				Armill.			
+bookXI_moon_1586_pp30-47.md	1071	1586-11-11	18:26:40	6 26⅔	clock	moon		west	hour_angle	34 23½	deg	E				Armill.			
+bookXI_moon_1586_pp30-47.md	1071	1586-11-11	18:26:40	6 26⅔	clock	moon		west	ra_diff	18 9½	deg	W	star	Luc. ♈	center	Armill.			W: star printed farther east
+bookXI_moon_1586_pp30-47.md	1071	1586-11-11	18:26:40	6 26⅔	clock	moon		upper	alt	30⅚	deg								upper horn per l.1074
+bookXI_moon_1586_pp30-47.md	1072	1586-11-11	18:29	6 29	clock	star	Luc. ♈	center	hour_angle	51 58½	deg	E				Armill.			
+bookXI_moon_1586_pp30-47.md	1072	1586-11-11	18:29	6 29	clock	moon		west	hour_angle	33 48	deg	E				Armill.			
+bookXI_moon_1586_pp30-47.md	1072	1586-11-11	18:29	6 29	clock	moon		west	ra_diff	18 10½	deg	W	star	Luc. ♈	center	Armill.			W: star printed farther east
+bookXI_moon_1586_pp30-47.md	1072	1586-11-11	18:29	6 29	clock	moon		upper	alt	31	deg								upper horn per l.1074
+bookXI_moon_1586_pp30-47.md	1078	1586-11-11	18:31:20	6 31⅓	clock	star	Luc. ♈	center	hour_angle	51 20	deg	E				Armill.		bona	remark printed under Diſt. æquat. (l.1079); columns as table l.1063
+bookXI_moon_1586_pp30-47.md	1078	1586-11-11	18:31:20	6 31⅓	clock	moon		west	hour_angle	33 12	deg	E				Armill.		bona	remark printed under Diſt. æquat. (l.1079); columns as table l.1063
+bookXI_moon_1586_pp30-47.md	1078	1586-11-11	18:31:20	6 31⅓	clock	moon		west	ra_diff	18 8	deg	W	star	Luc. ♈	center	Armill.		bona	remark printed under Diſt. æquat. (l.1079); columns as table l.1063; W: star printed farther east
+bookXI_moon_1586_pp30-47.md	1078	1586-11-11	18:31:20	6 31⅓	clock	moon		upper	alt	31⅙	deg								upper horn per l.1074
+bookXI_moon_1586_pp30-47.md	1080	1586-11-11	18:32:50	6 32⅚	clock	star	Luc. ♈	center	hour_angle	50 56½	deg	E				Armill.			columns as table l.1063
+bookXI_moon_1586_pp30-47.md	1080	1586-11-11	18:32:50	6 32⅚	clock	moon		west	hour_angle	32 48½	deg	E				Armill.			columns as table l.1063
+bookXI_moon_1586_pp30-47.md	1080	1586-11-11	18:32:50	6 32⅚	clock	moon		west	ra_diff	18 8	deg	W	star	Luc. ♈	center	Armill.			columns as table l.1063; W: star printed farther east
+bookXI_moon_1586_pp30-47.md	1080	1586-11-11	18:32:50	6 32⅚	clock	moon		upper	alt	31½	deg								upper horn per l.1074
+bookXI_moon_1586_pp30-47.md	1086	1586-11-11	18:35	6 35	clock	moon		upper	decl	3 41¾	deg	N				Armill.			B. printed in entry (l.1024, 1100)
+bookXI_moon_1586_pp30-47.md	1087	1586-11-11	18:35	6 35	clock	moon		lower	decl	3 13½	deg	N				Armill.			
+bookXI_moon_1586_pp30-47.md	1088	1586-11-11	18:39	6 39	clock	moon		upper	decl	3 45	deg	N				Armill.		melior priore	
+bookXI_moon_1586_pp30-47.md	1090	1586-11-11	18:40	6 40	clock	moon		lower	decl	3 14½	deg	N				Armill.			
+bookXI_moon_1586_pp30-47.md	1091	1586-11-11	18:40	6 40	clock	moon		center	diameter	0 30½	deg					Armill.			
+bookXI_moon_1586_pp30-47.md	1092	1586-11-11	18:41:20	6 41⅓	clock	moon		upper	decl	3 45	deg	N				Armill.			
+bookXI_moon_1586_pp30-47.md	1093	1586-11-11	18:42:30	6 42½	clock	moon		lower	decl	3 14½	deg	N				Armill.			
+bookXI_moon_1586_pp30-47.md	1094	1586-11-11	18:42:30	6 42½	clock	moon		center	diameter	0 30½	deg					Armill.			unlabeled value = diameter
+bookXI_moon_1586_pp30-47.md	1100	1586-11-11	18:45:30	6 45½	clock	moon		upper	decl	3 45½	deg	N				Armill.			
+bookXI_moon_1586_pp30-47.md	1101	1586-11-11	18:46:20	6 46⅓	clock	moon		lower	decl	3 14	deg	N				Armill.			
+bookXI_moon_1586_pp30-47.md	1103	1586-11-11	18:52:31	6 52 31"	clock	star	luc. Vulturis	center	hour_angle	47 22	deg	W				Armill.			time l.1102; per Armillas æquat. (l.1106)
+bookXI_moon_1586_pp30-47.md	1104	1586-11-11	18:53:22	6 53 22	clock	star	Vultur	center	hour_angle	47 35	deg	W				Armill.			per Armillas æquat. (l.1106)
+bookXI_moon_1586_pp30-47.md	1114	1586-11-12	18:50:55	6 50' 55"	clock	saturn		center	hour_angle	44 0	deg	E				Armill.			"ad ortum" l.1115
+bookXI_moon_1586_pp30-47.md	1115	1586-11-12	18:55:02	6 55 2	clock	saturn		center	hour_angle	42 57	deg	E				Armill.			
+bookXI_moon_1586_pp30-47.md	1121	1586-11-12	18:59:55	6 59 55	clock	moon		west	azimuth	44 0	deg	E							azimuth preset, time observed
+bookXI_moon_1586_pp30-47.md	1121	1586-11-12	18:59:55	6 59 55	clock	moon		upper	alt	33 51	deg								
+bookXI_moon_1586_pp30-47.md	1122	1586-11-12	19:03:34	7 3 34	clock	moon		west	azimuth	43 0	deg	E							azimuth preset, time observed
+bookXI_moon_1586_pp30-47.md	1122	1586-11-12	19:03:34	7 3 34	clock	moon		upper	alt	34 13	deg								
+bookXI_moon_1586_pp30-47.md	1128	1586-11-12	19:07:26	7 7 26	clock	moon		west	azimuth	42 0	deg	E							azimuth preset, time observed; columns as table l.1119
+bookXI_moon_1586_pp30-47.md	1128	1586-11-12	19:07:26	7 7 26	clock	moon		upper	alt	34 34¾	deg								
+bookXI_moon_1586_pp30-47.md	1129	1586-11-12	19:11:04	7 11 4	clock	moon		west	azimuth	41 0	deg	E							azimuth preset, time observed; columns as table l.1119
+bookXI_moon_1586_pp30-47.md	1129	1586-11-12	19:11:04	7 11 4	clock	moon		upper	alt	34 53½	deg								
+bookXI_moon_1586_pp30-47.md	1130	1586-11-12	19:14:56	7 14 56	clock	moon		west	azimuth	40 0	deg	E							azimuth preset, time observed; columns as table l.1119
+bookXI_moon_1586_pp30-47.md	1130	1586-11-12	19:14:56	7 14 56	clock	moon		upper	alt	35 15¾	deg								
+bookXI_moon_1586_pp30-47.md	1131	1586-11-12	19:19:10	7 19 10	clock	moon		west	azimuth	38 43	deg	E							columns as table l.1119
+bookXI_moon_1586_pp30-47.md	1131	1586-11-12	19:19:10	7 19 10	clock	moon		upper	alt	35 36½	deg								
+bookXI_moon_1586_pp30-47.md	1143	1586-11-12	19:26:44	7ᴴ 26ᴹ 44"	clock	moon		west	azimuth	36 50	deg	E							
+bookXI_moon_1586_pp30-47.md	1143	1586-11-12	19:26:44	7ᴴ 26ᴹ 44"	clock	moon		upper	alt	36 15¾	deg								
+bookXI_moon_1586_pp30-47.md	1144	1586-11-12	19:29:45	7 29 45	clock	moon		west	azimuth	36 0	deg	E							azimuth preset, time observed
+bookXI_moon_1586_pp30-47.md	1144	1586-11-12	19:29:45	7 29 45	clock	moon		upper	alt	36 31½	deg								
+bookXI_moon_1586_pp30-47.md	1145	1586-11-12	19:33:20	7 33 20	clock	moon		west	azimuth	35 0	deg	E							azimuth preset, time observed
+bookXI_moon_1586_pp30-47.md	1145	1586-11-12	19:33:20	7 33 20	clock	moon		upper	alt	36 48½	deg								
+bookXI_moon_1586_pp30-47.md	1146	1586-11-12	19:37:07	7 37 7	clock	moon		west	azimuth	34 0	deg	E							azimuth preset, time observed
+bookXI_moon_1586_pp30-47.md	1146	1586-11-12	19:37:07	7 37 7	clock	moon		upper	alt	37 4½	deg								
+bookXI_moon_1586_pp30-47.md	1147	1586-11-12	19:40:32	7 40 32	clock	moon		west	azimuth	33 0	deg	E							azimuth preset, time observed
+bookXI_moon_1586_pp30-47.md	1147	1586-11-12	19:40:32	7 40 32	clock	moon		upper	alt	37 22	deg								
+bookXI_moon_1586_pp30-47.md	1135	1586-11-12	19:10	7 10	clock	moon		upper	decl	7 27	deg	N				Armill.			
+bookXI_moon_1586_pp30-47.md	1136	1586-11-12	19:10	7 10	clock	moon		lower	decl	6 58	deg	N				Armill.			
+bookXI_moon_1586_pp30-47.md	1137	1586-11-12	19:22	7 22	clock	moon		upper	decl	7 28	deg	N				Armill.			
+bookXI_moon_1586_pp30-47.md	1138	1586-11-12	19:22	7 22	clock	moon		lower	decl	6 58½	deg	N				Armill.			
+bookXI_moon_1586_pp30-47.md	1139	1586-11-12	19:22	7 22	clock	moon		center	diameter	29½	min					Armill.			
+bookXI_moon_1586_pp30-47.md	1151	1586-11-12	19:43	7 43	clock	moon		upper	decl	7 30	deg	N				Armill.			
+bookXI_moon_1586_pp30-47.md	1152	1586-11-12	19:44	7 44	clock	moon		lower	decl	7 0¾	deg	N				Armill.			
+bookXI_moon_1586_pp30-47.md	1153	1586-11-12	19:44	7 44	clock	moon		center	diameter	0 29¼	deg					Armill.			
+bookXI_moon_1586_pp30-47.md	1154	1586-11-12	19:46:25	7 46 25	clock	star	Lucida Vult.	center	hour_angle	62 41½	deg	W				Armill.			inter nubes (l.1156)
+bookXI_moon_1586_pp30-47.md	1166	1586-11-13	19:57:30	5 57½	approx	moon		upper	decl	10 53½	deg	N				Armill.			printed 5 57½ (scan checked); read as 7 57½: entry order (after clock check circa 7⅚, before 8 1⅔ repeat with nearly equal values); not for clock
+bookXI_moon_1586_pp30-47.md	1167	1586-11-13	19:57:30	5 57½	approx	moon		lower	decl	10 19	deg	N				Armill.			printed 5 57½ (scan checked); read as 7 57½: entry order (after clock check circa 7⅚, before 8 1⅔ repeat with nearly equal values); not for clock
+bookXI_moon_1586_pp30-47.md	1168	1586-11-13	19:57:30	5 57½	approx	moon		center	diameter	34½	min					Armill.			printed 5 57½ (scan checked); read as 7 57½: entry order (after clock check circa 7⅚, before 8 1⅔ repeat with nearly equal values); not for clock
+bookXI_moon_1586_pp30-47.md	1170	1586-11-13	20:01:40	8 1⅔	clock	moon		upper	decl	10 52½	deg	N				Armill.			time l.1169
+bookXI_moon_1586_pp30-47.md	1171	1586-11-13	20:01:40	8 1⅔	clock	moon		lower	decl	10 20	deg	N				Armill.			
+bookXI_moon_1586_pp30-47.md	1172	1586-11-13	20:01:40	8 1⅔	clock	moon		center	diameter	0 32½	deg					Armill.			
+bookXI_moon_1586_pp30-47.md	1173	1586-11-13	20:01:40	8 1⅔	clock	moon		upper	alt	38⅓	deg								
+bookXI_moon_1586_pp30-47.md	1177	1586-11-13	20:06:54	8ᴴ 6ᴹ 54ˢ	clock	star	Lucida Vulturis	center	hour_angle	67 55	deg	W				Armill.			
+bookXI_moon_1586_pp30-47.md	1177	1586-11-13	20:06:54	8ᴴ 6ᴹ 54ˢ	clock	moon		west	hour_angle	31 0	deg	E				Armill.			
+bookXI_moon_1586_pp30-47.md	1177	1586-11-13	20:06:54	8ᴴ 6ᴹ 54ˢ	clock	moon		west	ra_diff	98 55	deg	E	star	Lucida Vulturis	center	Armill.			
+bookXI_moon_1586_pp30-47.md	1178	1586-11-13	20:08:48	8 8 48	clock	star	Lucida Vulturis	center	hour_angle	68 24	deg	W				Armill.			
+bookXI_moon_1586_pp30-47.md	1178	1586-11-13	20:08:48	8 8 48	clock	moon		west	hour_angle	30 29	deg	E				Armill.			
+bookXI_moon_1586_pp30-47.md	1178	1586-11-13	20:08:48	8 8 48	clock	moon		west	ra_diff	98 53	deg	E	star	Lucida Vulturis	center	Armill.			
+bookXI_moon_1586_pp30-47.md	1179	1586-11-13	20:11:00	8 11 0	clock	star	Lucida Vulturis	center	hour_angle	68 57	deg	W				Armill.			
+bookXI_moon_1586_pp30-47.md	1179	1586-11-13	20:11:00	8 11 0	clock	moon		west	hour_angle	29 59¾	deg	E				Armill.			
+bookXI_moon_1586_pp30-47.md	1179	1586-11-13	20:11:00	8 11 0	clock	moon		west	ra_diff	98 56¾	deg	E	star	Lucida Vulturis	center	Armill.			
+bookXI_moon_1586_pp30-47.md	1180	1586-11-13	20:12:35	8 12 35	clock	star	Lucida Vulturis	center	hour_angle	69 22	deg	W				Armill.			
+bookXI_moon_1586_pp30-47.md	1180	1586-11-13	20:12:35	8 12 35	clock	moon		west	hour_angle	29 37½	deg	E				Armill.			
+bookXI_moon_1586_pp30-47.md	1180	1586-11-13	20:12:35	8 12 35	clock	moon		west	ra_diff	98 59½	deg	E	star	Lucida Vulturis	center	Armill.			
+bookXI_moon_1586_pp30-47.md	1181	1586-11-13	20:14:00	8 14 0	clock	star	Lucida Vulturis	center	hour_angle	69 41½	deg	W				Armill.			
+bookXI_moon_1586_pp30-47.md	1181	1586-11-13	20:14:00	8 14 0	clock	moon		west	hour_angle	29 18	deg	E				Armill.			
+bookXI_moon_1586_pp30-47.md	1181	1586-11-13	20:14:00	8 14 0	clock	moon		west	ra_diff	98 59½	deg	E	star	Lucida Vulturis	center	Armill.			
+bookXI_moon_1586_pp30-47.md	1183	1586-11-13	20:14		approx	star	lucidæ Vulturis	center	alt	17⅔	deg								"circa hanc poſtremam obſeruationem" (8 14 0)
+bookXI_moon_1586_pp30-47.md	1189	1586-11-13	20:20:40	8 20 40	clock	star	Oculus ♉	center	hour_angle	59 1¾	deg	E				Armill.			2nd/3rd columns unlabeled: Occid. limbus ☾ or. and Diſt. æquat. as in table l.1175 (3rd = 1st - 2nd); dir W since star farther east
+bookXI_moon_1586_pp30-47.md	1189	1586-11-13	20:20:40	8 20 40	clock	moon		west	hour_angle	27 35	deg	E				Armill.			2nd/3rd columns unlabeled: Occid. limbus ☾ or. and Diſt. æquat. as in table l.1175 (3rd = 1st - 2nd); dir W since star farther east
+bookXI_moon_1586_pp30-47.md	1189	1586-11-13	20:20:40	8 20 40	clock	moon		west	ra_diff	31 26¾	deg	W	star	Oculus ♉	center	Armill.			2nd/3rd columns unlabeled: Occid. limbus ☾ or. and Diſt. æquat. as in table l.1175 (3rd = 1st - 2nd); dir W since star farther east
+bookXI_moon_1586_pp30-47.md	1190	1586-11-13	20:22:25	8 22 25	clock	star	Oculus ♉	center	hour_angle	58 34	deg	E				Armill.			2nd/3rd columns unlabeled: Occid. limbus ☾ or. and Diſt. æquat. as in table l.1175 (3rd = 1st - 2nd); dir W since star farther east
+bookXI_moon_1586_pp30-47.md	1190	1586-11-13	20:22:25	8 22 25	clock	moon		west	hour_angle	27 9	deg	E				Armill.			2nd/3rd columns unlabeled: Occid. limbus ☾ or. and Diſt. æquat. as in table l.1175 (3rd = 1st - 2nd); dir W since star farther east
+bookXI_moon_1586_pp30-47.md	1190	1586-11-13	20:22:25	8 22 25	clock	moon		west	ra_diff	31 25	deg	W	star	Oculus ♉	center	Armill.			2nd/3rd columns unlabeled: Occid. limbus ☾ or. and Diſt. æquat. as in table l.1175 (3rd = 1st - 2nd); dir W since star farther east
+bookXI_moon_1586_pp30-47.md	1191	1586-11-13	20:23:41	8 23 41	clock	star	Oculus ♉	center	hour_angle	58 15	deg	E				Armill.			2nd/3rd columns unlabeled: Occid. limbus ☾ or. and Diſt. æquat. as in table l.1175 (3rd = 1st - 2nd); dir W since star farther east
+bookXI_moon_1586_pp30-47.md	1191	1586-11-13	20:23:41	8 23 41	clock	moon		west	hour_angle	26 52½	deg	E				Armill.			2nd/3rd columns unlabeled: Occid. limbus ☾ or. and Diſt. æquat. as in table l.1175 (3rd = 1st - 2nd); dir W since star farther east
+bookXI_moon_1586_pp30-47.md	1191	1586-11-13	20:23:41	8 23 41	clock	moon		west	ra_diff	31 22½	deg	W	star	Oculus ♉	center	Armill.			2nd/3rd columns unlabeled: Occid. limbus ☾ or. and Diſt. æquat. as in table l.1175 (3rd = 1st - 2nd); dir W since star farther east
+bookXI_moon_1586_pp30-47.md	1192	1586-11-13	20:25:00	8 25 0	clock	star	Oculus ♉	center	hour_angle	57 55½	deg	E				Armill.			2nd/3rd columns unlabeled: Occid. limbus ☾ or. and Diſt. æquat. as in table l.1175 (3rd = 1st - 2nd); dir W since star farther east
+bookXI_moon_1586_pp30-47.md	1192	1586-11-13	20:25:00	8 25 0	clock	moon		west	hour_angle	26 34½	deg	E				Armill.			2nd/3rd columns unlabeled: Occid. limbus ☾ or. and Diſt. æquat. as in table l.1175 (3rd = 1st - 2nd); dir W since star farther east
+bookXI_moon_1586_pp30-47.md	1192	1586-11-13	20:25:00	8 25 0	clock	moon		west	ra_diff	31 21	deg	W	star	Oculus ♉	center	Armill.			2nd/3rd columns unlabeled: Occid. limbus ☾ or. and Diſt. æquat. as in table l.1175 (3rd = 1st - 2nd); dir W since star farther east
+bookXI_moon_1586_pp30-47.md	1193	1586-11-13	20:26:18	8 26 18	clock	star	Oculus ♉	center	hour_angle	57 36	deg	E				Armill.			2nd/3rd columns unlabeled: Occid. limbus ☾ or. and Diſt. æquat. as in table l.1175 (3rd = 1st - 2nd); dir W since star farther east
+bookXI_moon_1586_pp30-47.md	1193	1586-11-13	20:26:18	8 26 18	clock	moon		west	hour_angle	26 15	deg	E				Armill.			2nd/3rd columns unlabeled: Occid. limbus ☾ or. and Diſt. æquat. as in table l.1175 (3rd = 1st - 2nd); dir W since star farther east
+bookXI_moon_1586_pp30-47.md	1193	1586-11-13	20:26:18	8 26 18	clock	moon		west	ra_diff	31 21	deg	W	star	Oculus ♉	center	Armill.			2nd/3rd columns unlabeled: Occid. limbus ☾ or. and Diſt. æquat. as in table l.1175 (3rd = 1st - 2nd); dir W since star farther east
+bookXI_moon_1586_pp30-47.md	1194	1586-11-13	20:33:12	8 33 12	clock	star	Oculus ♉	center	hour_angle	55 51½	deg	E				Armill.			2nd/3rd columns unlabeled: Occid. limbus ☾ or. and Diſt. æquat. as in table l.1175 (3rd = 1st - 2nd); dir W since star farther east
+bookXI_moon_1586_pp30-47.md	1194	1586-11-13	20:33:12	8 33 12	clock	moon		west	hour_angle	24 30	deg	E				Armill.			2nd/3rd columns unlabeled: Occid. limbus ☾ or. and Diſt. æquat. as in table l.1175 (3rd = 1st - 2nd); dir W since star farther east
+bookXI_moon_1586_pp30-47.md	1194	1586-11-13	20:33:12	8 33 12	clock	moon		west	ra_diff	31 21½	deg	W	star	Oculus ♉	center	Armill.			2nd/3rd columns unlabeled: Occid. limbus ☾ or. and Diſt. æquat. as in table l.1175 (3rd = 1st - 2nd); dir W since star farther east
+bookXI_moon_1586_pp30-47.md	1195	1586-11-13	20:34:47	8 34 47	clock	star	Oculus ♉	center	hour_angle	55 27	deg	E				Armill.			2nd/3rd columns unlabeled: Occid. limbus ☾ or. and Diſt. æquat. as in table l.1175 (3rd = 1st - 2nd); dir W since star farther east
+bookXI_moon_1586_pp30-47.md	1195	1586-11-13	20:34:47	8 34 47	clock	moon		west	hour_angle	24 5¾	deg	E				Armill.			2nd/3rd columns unlabeled: Occid. limbus ☾ or. and Diſt. æquat. as in table l.1175 (3rd = 1st - 2nd); dir W since star farther east
+bookXI_moon_1586_pp30-47.md	1195	1586-11-13	20:34:47	8 34 47	clock	moon		west	ra_diff	31 21¼	deg	W	star	Oculus ♉	center	Armill.			2nd/3rd columns unlabeled: Occid. limbus ☾ or. and Diſt. æquat. as in table l.1175 (3rd = 1st - 2nd); dir W since star farther east
+bookXI_moon_1586_pp30-47.md	1196	1586-11-13	20:36:20	8 36 20	clock	star	Oculus ♉	center	hour_angle	55 4½	deg	E				Armill.			2nd/3rd columns unlabeled: Occid. limbus ☾ or. and Diſt. æquat. as in table l.1175 (3rd = 1st - 2nd); dir W since star farther east
+bookXI_moon_1586_pp30-47.md	1196	1586-11-13	20:36:20	8 36 20	clock	moon		west	hour_angle	23 44½	deg	E				Armill.			2nd/3rd columns unlabeled: Occid. limbus ☾ or. and Diſt. æquat. as in table l.1175 (3rd = 1st - 2nd); dir W since star farther east
+bookXI_moon_1586_pp30-47.md	1196	1586-11-13	20:36:20	8 36 20	clock	moon		west	ra_diff	31 20	deg	W	star	Oculus ♉	center	Armill.			2nd/3rd columns unlabeled: Occid. limbus ☾ or. and Diſt. æquat. as in table l.1175 (3rd = 1st - 2nd); dir W since star farther east
+bookXI_moon_1586_pp30-47.md	1197	1586-11-13	20:37:27	8 37 27	clock	star	Oculus ♉	center	hour_angle	54 45⅙	deg	E				Armill.			2nd/3rd columns unlabeled: Occid. limbus ☾ or. and Diſt. æquat. as in table l.1175 (3rd = 1st - 2nd); dir W since star farther east
+bookXI_moon_1586_pp30-47.md	1197	1586-11-13	20:37:27	8 37 27	clock	moon		west	hour_angle	23 25¾	deg	E				Armill.			2nd/3rd columns unlabeled: Occid. limbus ☾ or. and Diſt. æquat. as in table l.1175 (3rd = 1st - 2nd); dir W since star farther east
+bookXI_moon_1586_pp30-47.md	1197	1586-11-13	20:37:27	8 37 27	clock	moon		west	ra_diff	31 19½	deg	W	star	Oculus ♉	center	Armill.			2nd/3rd columns unlabeled: Occid. limbus ☾ or. and Diſt. æquat. as in table l.1175 (3rd = 1st - 2nd); dir W since star farther east
+bookXI_moon_1586_pp30-47.md	1198	1586-11-13	20:38:55	8 38 55	clock	star	Oculus ♉	center	hour_angle	54 23⅓	deg	E				Armill.			2nd/3rd columns unlabeled: Occid. limbus ☾ or. and Diſt. æquat. as in table l.1175 (3rd = 1st - 2nd); dir W since star farther east
+bookXI_moon_1586_pp30-47.md	1198	1586-11-13	20:38:55	8 38 55	clock	moon		west	hour_angle	23 4	deg	E				Armill.			2nd/3rd columns unlabeled: Occid. limbus ☾ or. and Diſt. æquat. as in table l.1175 (3rd = 1st - 2nd); dir W since star farther east
+bookXI_moon_1586_pp30-47.md	1198	1586-11-13	20:38:55	8 38 55	clock	moon		west	ra_diff	31 19⅓	deg	W	star	Oculus ♉	center	Armill.			2nd/3rd columns unlabeled: Occid. limbus ☾ or. and Diſt. æquat. as in table l.1175 (3rd = 1st - 2nd); dir W since star farther east
+bookXI_moon_1586_pp30-47.md	1203	1586-11-13	20:29:50	8 29 50	clock	moon		upper	decl	10 56¼	deg	N				Armill.			time l.1202
+bookXI_moon_1586_pp30-47.md	1204	1586-11-13	20:29:50	8 29 50	clock	moon		lower	decl	10 25	deg	N				Armill.			
+bookXI_moon_1586_pp30-47.md	1205	1586-11-13	20:29:50	8 29 50	clock	moon		center	diameter	0 31¼	deg					Armill.			
+bookXI_moon_1586_pp30-47.md	1206	1586-11-13	20:41:10	8 41 10	clock	moon		upper	decl	10 58	deg	N				Armill.			
+bookXI_moon_1586_pp30-47.md	1207	1586-11-13	20:41:10	8 41 10	clock	moon		lower	decl	10 26½	deg	N				Armill.			
+bookXI_moon_1586_pp30-47.md	1208	1586-11-13	20:41:10	8 41 10	clock	moon		center	diameter	0 31½	deg					Armill.			
+bookXI_moon_1586_pp30-47.md	1218	1586-11-16	19:23:55	7 23 55	clock	star	Lucida Vult.	center	hour_angle	63 13	deg	W				Armill.			
+bookXI_moon_1586_pp30-47.md	1219	1586-11-16	19:25:05	7 25 5	clock	star	Lucida Vult.	center	hour_angle	63 32	deg	W				Armill.			
+bookXI_moon_1586_pp30-47.md	1225	1586-11-16	23:30	11 30	clock	moon		upper	decl	17 46	deg	N				Armill.			
+bookXI_moon_1586_pp30-47.md	1226	1586-11-16	23:30:30	11 30½	clock	moon		lower	decl	17 13	deg	N				Armill.			
+bookXI_moon_1586_pp30-47.md	1227	1586-11-16	23:30:30	11 30½	clock	moon		center	diameter	0 33	deg					Armill.			
+bookXI_moon_1586_pp30-47.md	1231	1586-11-16	23:38:50	11 38 50	clock	star	Lucida ♈	center	hour_angle	31 15¾	deg	W				Armill.			Seq. limbus = following (east) limb
+bookXI_moon_1586_pp30-47.md	1231	1586-11-16	23:38:50	11 38 50	clock	moon		east	hour_angle	13 58½	deg	E				Armill.			Seq. limbus = following (east) limb
+bookXI_moon_1586_pp30-47.md	1231	1586-11-16	23:38:50	11 38 50	clock	moon		east	ra_diff	45 14¼	deg	E	star	Lucida ♈	center	Armill.			Seq. limbus = following (east) limb
+bookXI_moon_1586_pp30-47.md	1232	1586-11-16	23:40:30	11 40 30	clock	star	Lucida ♈	center	hour_angle	31 40⅔	deg	W				Armill.			Seq. limbus = following (east) limb
+bookXI_moon_1586_pp30-47.md	1232	1586-11-16	23:40:30	11 40 30	clock	moon		east	hour_angle	13 34	deg	E				Armill.			Seq. limbus = following (east) limb
+bookXI_moon_1586_pp30-47.md	1232	1586-11-16	23:40:30	11 40 30	clock	moon		east	ra_diff	45 14⅔	deg	E	star	Lucida ♈	center	Armill.			Seq. limbus = following (east) limb
+bookXI_moon_1586_pp30-47.md	1233	1586-11-16	23:42:10	11 42 10	clock	star	Lucida ♈	center	hour_angle	32 5¾	deg	W				Armill.			Seq. limbus = following (east) limb
+bookXI_moon_1586_pp30-47.md	1233	1586-11-16	23:42:10	11 42 10	clock	moon		east	hour_angle	13 10	deg	E				Armill.			Seq. limbus = following (east) limb
+bookXI_moon_1586_pp30-47.md	1233	1586-11-16	23:42:10	11 42 10	clock	moon		east	ra_diff	45 15¾	deg	E	star	Lucida ♈	center	Armill.			Seq. limbus = following (east) limb
+bookXI_moon_1586_pp30-47.md	1234	1586-11-16	23:44:00	11 44 0	clock	star	Lucida ♈	center	hour_angle	32 35¼	deg	W				Armill.		dubia	Seq. limbus = following (east) limb; dubia printed under Diſt. æquat. (l.1235)
+bookXI_moon_1586_pp30-47.md	1234	1586-11-16	23:44:00	11 44 0	clock	moon		east	hour_angle	12 43	deg	E				Armill.		dubia	Seq. limbus = following (east) limb; dubia printed under Diſt. æquat. (l.1235)
+bookXI_moon_1586_pp30-47.md	1234	1586-11-16	23:44:00	11 44 0	clock	moon		east	ra_diff	45 18¼	deg	E	star	Lucida ♈	center	Armill.		dubia	Seq. limbus = following (east) limb; dubia printed under Diſt. æquat. (l.1235)
+bookXI_moon_1586_pp30-47.md	1236	1586-11-16	23:45:20	11 45 20	clock	star	Lucida ♈	center	hour_angle	32 56	deg	W				Armill.			Seq. limbus = following (east) limb
+bookXI_moon_1586_pp30-47.md	1236	1586-11-16	23:45:20	11 45 20	clock	moon		east	hour_angle	12 21¾	deg	E				Armill.			Seq. limbus = following (east) limb
+bookXI_moon_1586_pp30-47.md	1236	1586-11-16	23:45:20	11 45 20	clock	moon		east	ra_diff	45 17¾	deg	E	star	Lucida ♈	center	Armill.			Seq. limbus = following (east) limb
+bookXI_moon_1586_pp30-47.md	1237	1586-11-16	23:47:35	11 47 35	clock	star	Lucida ♈	center	hour_angle	33 31¾	deg	W				Armill.			Seq. limbus = following (east) limb
+bookXI_moon_1586_pp30-47.md	1237	1586-11-16	23:47:35	11 47 35	clock	moon		east	hour_angle	11 48⅙	deg	E				Armill.			Seq. limbus = following (east) limb
+bookXI_moon_1586_pp30-47.md	1237	1586-11-16	23:47:35	11 47 35	clock	moon		east	ra_diff	45 19⅚	deg	E	star	Lucida ♈	center	Armill.			Seq. limbus = following (east) limb
+bookXI_moon_1586_pp30-47.md	1238	1586-11-16	23:49:00	11 49 0	clock	star	Lucida ♈	center	hour_angle	33 52½	deg	W				Armill.			Seq. limbus = following (east) limb
+bookXI_moon_1586_pp30-47.md	1238	1586-11-16	23:49:00	11 49 0	clock	moon		east	hour_angle	11 26⅔	deg	E				Armill.			Seq. limbus = following (east) limb
+bookXI_moon_1586_pp30-47.md	1238	1586-11-16	23:49:00	11 49 0	clock	moon		east	ra_diff	45 19⅙	deg	E	star	Lucida ♈	center	Armill.			Seq. limbus = following (east) limb
+bookXI_moon_1586_pp30-47.md	1239	1586-11-16	23:53:00	11 53 0	clock	star	Lucida ♈	center	hour_angle	34 53	deg	W				Armill.			Seq. limbus = following (east) limb
+bookXI_moon_1586_pp30-47.md	1239	1586-11-16	23:53:00	11 53 0	clock	moon		east	hour_angle	10 30	deg	E				Armill.			Seq. limbus = following (east) limb
+bookXI_moon_1586_pp30-47.md	1239	1586-11-16	23:53:00	11 53 0	clock	moon		east	ra_diff	45 23	deg	E	star	Lucida ♈	center	Armill.			Seq. limbus = following (east) limb
+bookXI_moon_1586_pp30-47.md	1240	1586-11-16	23:54:40	11 54 40	clock	star	Lucida ♈	center	hour_angle	35 18	deg	W				Armill.			Seq. limbus = following (east) limb
+bookXI_moon_1586_pp30-47.md	1240	1586-11-16	23:54:40	11 54 40	clock	moon		east	hour_angle	10 5½	deg	E				Armill.			Seq. limbus = following (east) limb
+bookXI_moon_1586_pp30-47.md	1240	1586-11-16	23:54:40	11 54 40	clock	moon		east	ra_diff	45 23½	deg	E	star	Lucida ♈	center	Armill.			Seq. limbus = following (east) limb
+bookXI_moon_1586_pp30-47.md	1244	1586-11-16	23:59:05	11 59 5	clock	moon		upper	decl	17 49	deg	N				Armill.			
+bookXI_moon_1586_pp30-47.md	1250	1586-11-16	23:59:05	11 59 5	clock	moon		lower	decl	17 14	deg	N				Armill.			continues l.1244 across column break
+bookXI_moon_1586_pp30-47.md	1251	1586-11-16	23:59:05	11 59 5	clock	moon		center	diameter	0 35	deg					Armill.			
+bookXI_moon_1586_pp30-47.md	1253	1586-11-17	00:01:15	12 1 15	clock	star	oculus ♉	center	alt_merid	49 42¾	deg								12 1 15 after midnight of Nov 16 evening
+bookXI_moon_1586_pp30-47.md	1253	1586-11-17	00:01:15	12 1 15	clock	star	oculus ♉	center	transit_time	12 1 15	time								12 1 15 after midnight of Nov 16 evening
+bookXI_moon_1586_pp30-47.md	1257	1586-11-17	00:05:48	12 5 48	clock	star	Lucida ♈	center	hour_angle	38 10	deg	W				Armill.			Seq. limbus = following (east) limb; after midnight of Nov 16 evening
+bookXI_moon_1586_pp30-47.md	1257	1586-11-17	00:05:48	12 5 48	clock	moon		east	hour_angle	7 16	deg	E				Armill.			Seq. limbus = following (east) limb; after midnight of Nov 16 evening
+bookXI_moon_1586_pp30-47.md	1257	1586-11-17	00:05:48	12 5 48	clock	moon		east	ra_diff	45 26	deg	E	star	Lucida ♈	center	Armill.			Seq. limbus = following (east) limb; after midnight of Nov 16 evening
+bookXI_moon_1586_pp30-47.md	1258	1586-11-17	00:07:00	12 7 0	clock	star	Lucida ♈	center	hour_angle	38 30½	deg	W				Armill.			Seq. limbus = following (east) limb; after midnight of Nov 16 evening
+bookXI_moon_1586_pp30-47.md	1258	1586-11-17	00:07:00	12 7 0	clock	moon		east	hour_angle	6 58	deg	E				Armill.			Seq. limbus = following (east) limb; after midnight of Nov 16 evening
+bookXI_moon_1586_pp30-47.md	1258	1586-11-17	00:07:00	12 7 0	clock	moon		east	ra_diff	45 28½	deg	E	star	Lucida ♈	center	Armill.			Seq. limbus = following (east) limb; after midnight of Nov 16 evening
+bookXI_moon_1586_pp30-47.md	1259	1586-11-17	00:08:10	12 8 10	clock	star	Lucida ♈	center	hour_angle	38 47¾	deg	W				Armill.			Seq. limbus = following (east) limb; after midnight of Nov 16 evening
+bookXI_moon_1586_pp30-47.md	1259	1586-11-17	00:08:10	12 8 10	clock	moon		east	hour_angle	6 42	deg	E				Armill.			Seq. limbus = following (east) limb; after midnight of Nov 16 evening
+bookXI_moon_1586_pp30-47.md	1259	1586-11-17	00:08:10	12 8 10	clock	moon		east	ra_diff	45 29¾	deg	E	star	Lucida ♈	center	Armill.			Seq. limbus = following (east) limb; after midnight of Nov 16 evening
+bookXI_moon_1586_pp30-47.md	1260	1586-11-17	00:09:30	12 9 30	clock	star	Lucida ♈	center	hour_angle	39 9½	deg	W				Armill.			Seq. limbus = following (east) limb; after midnight of Nov 16 evening
+bookXI_moon_1586_pp30-47.md	1260	1586-11-17	00:09:30	12 9 30	clock	moon		east	hour_angle	6 20⅓	deg	E				Armill.			Seq. limbus = following (east) limb; after midnight of Nov 16 evening
+bookXI_moon_1586_pp30-47.md	1260	1586-11-17	00:09:30	12 9 30	clock	moon		east	ra_diff	45 29⅚	deg	E	star	Lucida ♈	center	Armill.			Seq. limbus = following (east) limb; after midnight of Nov 16 evening
+bookXI_moon_1586_pp30-47.md	1264	1586-11-17	00:11:35	12 11 35	clock	moon		upper	decl	17 49½	deg	N				Armill.			after midnight of Nov 16 evening
+bookXI_moon_1586_pp30-47.md	1265	1586-11-17	00:11:35	12 11 35	clock	moon		lower	decl	17 15	deg	N				Armill.			
+bookXI_moon_1586_pp30-47.md	1266	1586-11-17	00:11:35	12 11 35	clock	moon		center	diameter	0 34½	deg					Armill.			
+bookXI_moon_1586_pp30-47.md	1270	1586-11-17	00:16:25	12 16 25	clock	star	Infer caput ♊	center	hour_angle	42 59	deg	E				Armill.			Seq. limbus = following (east) limb; ra_diff W since star farther east
+bookXI_moon_1586_pp30-47.md	1270	1586-11-17	00:16:25	12 16 25	clock	moon		east	hour_angle	4 39¼	deg	E				Armill.			Seq. limbus = following (east) limb; ra_diff W since star farther east
+bookXI_moon_1586_pp30-47.md	1270	1586-11-17	00:16:25	12 16 25	clock	moon		east	ra_diff	38 19¾	deg	W	star	Infer caput ♊	center	Armill.			Seq. limbus = following (east) limb; ra_diff W since star farther east
+bookXI_moon_1586_pp30-47.md	1271	1586-11-17	00:18:00	12 18 0	clock	star	Infer caput ♊	center	hour_angle	42 34¾	deg	E				Armill.			Seq. limbus = following (east) limb; ra_diff W since star farther east
+bookXI_moon_1586_pp30-47.md	1271	1586-11-17	00:18:00	12 18 0	clock	moon		east	hour_angle	4 16	deg	E				Armill.			Seq. limbus = following (east) limb; ra_diff W since star farther east
+bookXI_moon_1586_pp30-47.md	1271	1586-11-17	00:18:00	12 18 0	clock	moon		east	ra_diff	38 18¾	deg	W	star	Infer caput ♊	center	Armill.			Seq. limbus = following (east) limb; ra_diff W since star farther east
+bookXI_moon_1586_pp30-47.md	1272	1586-11-17	00:19:00	12 19 0	clock	star	Infer caput ♊	center	hour_angle	42 20½	deg	E				Armill.			Seq. limbus = following (east) limb; ra_diff W since star farther east
+bookXI_moon_1586_pp30-47.md	1272	1586-11-17	00:19:00	12 19 0	clock	moon		east	hour_angle	4 0½	deg	E				Armill.			Seq. limbus = following (east) limb; ra_diff W since star farther east
+bookXI_moon_1586_pp30-47.md	1272	1586-11-17	00:19:00	12 19 0	clock	moon		east	ra_diff	38 20	deg	W	star	Infer caput ♊	center	Armill.			Seq. limbus = following (east) limb; ra_diff W since star farther east
+bookXI_moon_1586_pp30-47.md	1281	1586-11-18	00:33:40	12 33' 40"	clock	moon		east	hour_angle	12 15	deg	E				Armill.			time l.1280; pro horologio verificando
+bookXI_moon_1586_pp30-47.md	1282	1586-11-18	00:35:09	12 35 9	clock	moon		east	hour_angle	11 53½	deg	E				Armill.			
+bookXI_moon_1586_pp30-47.md	1283	1586-11-18	00:35:49	12 35 49	clock	moon		east	hour_angle	11 44	deg	E				Armill.			Seq. limbus = following (east) limb
+bookXI_moon_1586_pp30-47.md	1288	1586-11-18	00:42:15	12 42 15	clock	moon		east	azimuth	15 0	deg	E							azimuth preset, time observed; non ſatis ſerenum (l.1299)
+bookXI_moon_1586_pp30-47.md	1288	1586-11-18	00:42:15	12 42 15	clock	moon		upper	alt	51 38	deg								
+bookXI_moon_1586_pp30-47.md	1289	1586-11-18	00:46:13	12 46 13	clock	moon		east	azimuth	13 30	deg	E							azimuth preset, time observed; non ſatis ſerenum (l.1299)
+bookXI_moon_1586_pp30-47.md	1289	1586-11-18	00:46:13	12 46 13	clock	moon		upper	alt	51 49	deg								
+bookXI_moon_1586_pp30-47.md	1289	1586-11-18	00:46:13	12 46 13	clock	moon		upper	decl	18 17⅔	deg	N				Armill.			
+bookXI_moon_1586_pp30-47.md	1290	1586-11-18	00:48:56	12 48 56	clock	moon		east	azimuth	12 30	deg	E							azimuth preset, time observed; non ſatis ſerenum (l.1299)
+bookXI_moon_1586_pp30-47.md	1290	1586-11-18	00:48:56	12 48 56	clock	moon		upper	alt	51 54¾	deg								
+bookXI_moon_1586_pp30-47.md	1290	1586-11-18	00:48:56	12 48 56	clock	moon		upper	decl	18 17½	deg	N				Armill.			
+bookXI_moon_1586_pp30-47.md	1291	1586-11-18	00:51:23	12 51 23	clock	moon		east	azimuth	11 30	deg	E							azimuth preset, time observed; non ſatis ſerenum (l.1299)
+bookXI_moon_1586_pp30-47.md	1291	1586-11-18	00:51:23	12 51 23	clock	moon		upper	alt	52 0	deg								
+bookXI_moon_1586_pp30-47.md	1291	1586-11-18	00:51:23	12 51 23	clock	moon		upper	decl	18 18	deg	N				Armill.			
+bookXI_moon_1586_pp30-47.md	1292	1586-11-18	00:54:10	12 54 10	clock	moon		east	azimuth	10 30	deg	E							azimuth preset, time observed; non ſatis ſerenum (l.1299)
+bookXI_moon_1586_pp30-47.md	1292	1586-11-18	00:54:10	12 54 10	clock	moon		upper	alt	52 3½	deg								
+bookXI_moon_1586_pp30-47.md	1292	1586-11-18	00:54:10	12 54 10	clock	moon		upper	decl	18 18	deg	N				Armill.			
+bookXI_moon_1586_pp30-47.md	1293	1586-11-18	00:55:29	12 55 29	clock	moon		east	azimuth	10 0	deg	E							azimuth preset, time observed; non ſatis ſerenum (l.1299)
+bookXI_moon_1586_pp30-47.md	1293	1586-11-18	00:55:29	12 55 29	clock	moon		upper	alt	52 6¼	deg								
+bookXI_moon_1586_pp30-47.md	1293	1586-11-18	00:55:29	12 55 29	clock	moon		upper	decl	18 18	deg	N				Armill.			
+bookXI_moon_1586_pp30-47.md	1294	1586-11-18	00:58:12	12 58 12	clock	moon		east	azimuth	9 0	deg	E							azimuth preset, time observed; non ſatis ſerenum (l.1299)
+bookXI_moon_1586_pp30-47.md	1294	1586-11-18	00:58:12	12 58 12	clock	moon		upper	alt	52 9¾	deg								
+bookXI_moon_1586_pp30-47.md	1294	1586-11-18	00:58:12	12 58 12	clock	moon		upper	decl	18 18	deg	N				Armill.			
+bookXI_moon_1586_pp30-47.md	1295	1586-11-18	01:00:42	13 0 42	clock	moon		east	azimuth	8 0	deg	E							azimuth preset, time observed; non ſatis ſerenum (l.1299)
+bookXI_moon_1586_pp30-47.md	1295	1586-11-18	01:00:42	13 0 42	clock	moon		upper	alt	52 13	deg								
+bookXI_moon_1586_pp30-47.md	1296	1586-11-18	01:06:13	13 6 13	clock	moon		east	azimuth	6 0	deg	E							azimuth preset, time observed; non ſatis ſerenum (l.1299)
+bookXI_moon_1586_pp30-47.md	1296	1586-11-18	01:06:13	13 6 13	clock	moon		upper	alt	52 18	deg								
+bookXI_moon_1586_pp30-47.md	1296	1586-11-18	01:06:13	13 6 13	clock	moon		upper	decl	18 18½	deg	N				Armill.			
+bookXI_moon_1586_pp30-47.md	1297	1586-11-18	01:08:45	13 8 45	clock	moon		east	azimuth	5 0	deg	E							azimuth preset, time observed; non ſatis ſerenum (l.1299)
+bookXI_moon_1586_pp30-47.md	1297	1586-11-18	01:08:45	13 8 45	clock	moon		upper	alt	52 20½	deg								
+bookXI_moon_1586_pp30-47.md	1297	1586-11-18	01:08:45	13 8 45	clock	moon		upper	decl	18 18½	deg	N				Armill.			
+bookXI_moon_1586_pp30-47.md	1303	1586-11-18	01:22:09	1 22 9	clock	moon		west	transit_time	1 22 9	time					Q. Volub.			occident. limb. in Merid.; Q. Volubilis per l.1305
+bookXI_moon_1586_pp30-47.md	1303	1586-11-18	01:22:09	1 22 9	clock	moon		upper	alt_merid	52 26	deg					Q.			per Q. (Volubilem, l.1305)
+bookXI_moon_1586_pp30-47.md	1305	1586-11-18	01:24:14	1 24 14	clock	moon		east	transit_time	1 24 14	time					Q. Volub.			
+bookXI_moon_1586_pp30-47.md	1320	1586-11-23	05:44:23	5 44' 23"	clock	moon		east	transit_time	5 44' 23"	time								
+bookXI_moon_1586_pp30-47.md	1321	1586-11-23	05:44:23	5 44' 23"	clock	moon		upper	alt_merid	40 24¼	deg								time l.1320 (east limb transit)
+bookXI_moon_1586_pp30-47.md	1322	1586-11-23	05:44:23	5 44' 23"	clock	moon		lower	alt_merid	39 52¼	deg								time l.1320 (east limb transit)
+bookXI_moon_1586_pp30-47.md	1323	1586-11-23	05:44:23	5 44' 23"	clock	moon		center	diameter	0 32	deg								from meridian altitudes
+bookXI_moon_1586_pp30-47.md	1330	1586-11-23	07:28:30	7 28½	clock	moon		upper	decl	5 59⅚	deg	N				Armill.			time l.1329; B. printed in entry (l.1367, 1392)
+bookXI_moon_1586_pp30-47.md	1332	1586-11-23	07:29:45	7 29¾	clock	moon		lower	decl	5 28½	deg	N				Armill.			time l.1331
+bookXI_moon_1586_pp30-47.md	1334	1586-11-23	07:29:45	7 29¾	clock	moon		center	diameter	0 31⅓	deg					Armill.			
+bookXI_moon_1586_pp30-47.md	1335	1586-11-23	07:31	7 31	clock	moon		upper	decl	5 59¾	deg	N				Armill.			
+bookXI_moon_1586_pp30-47.md	1336	1586-11-23	07:31:30	7 31½	clock	moon		lower	decl	5 28	deg	N				Armill.			
+bookXI_moon_1586_pp30-47.md	1338	1586-11-23	07:31:30	7 31½	clock	moon		center	diameter	0 31¾	deg					Armill.			
+bookXI_moon_1586_pp30-47.md	1344	1586-11-23	07:34:10	7 34⅙	clock	star	Cor ♌	center	hour_angle	36 1½	deg	W				Armill.			"☾ limbus ſeq." = following (east) limb
+bookXI_moon_1586_pp30-47.md	1344	1586-11-23	07:34:10	7 34⅙	clock	moon		east	hour_angle	26 39½	deg	W				Armill.			"☾ limbus ſeq." = following (east) limb
+bookXI_moon_1586_pp30-47.md	1344	1586-11-23	07:34:10	7 34⅙	clock	moon		east	ra_diff	9 22	deg	E	star	Cor ♌	center	Armill.			"☾ limbus ſeq." = following (east) limb
+bookXI_moon_1586_pp30-47.md	1345	1586-11-23	07:35:40	7 35⅔	clock	star	Cor ♌	center	hour_angle	36 23	deg	W				Armill.			"☾ limbus ſeq." = following (east) limb
+bookXI_moon_1586_pp30-47.md	1345	1586-11-23	07:35:40	7 35⅔	clock	moon		east	hour_angle	27 1	deg	W				Armill.			"☾ limbus ſeq." = following (east) limb
+bookXI_moon_1586_pp30-47.md	1345	1586-11-23	07:35:40	7 35⅔	clock	moon		east	ra_diff	9 22	deg	E	star	Cor ♌	center	Armill.			"☾ limbus ſeq." = following (east) limb
+bookXI_moon_1586_pp30-47.md	1346	1586-11-23	07:37:30	7 37½	clock	star	Cor ♌	center	hour_angle	36 49¾	deg	W				Armill.			"☾ limbus ſeq." = following (east) limb
+bookXI_moon_1586_pp30-47.md	1346	1586-11-23	07:37:30	7 37½	clock	moon		east	hour_angle	27 25	deg	W				Armill.			"☾ limbus ſeq." = following (east) limb
+bookXI_moon_1586_pp30-47.md	1346	1586-11-23	07:37:30	7 37½	clock	moon		east	ra_diff	9 24¾	deg	E	star	Cor ♌	center	Armill.			"☾ limbus ſeq." = following (east) limb
+bookXI_moon_1586_pp30-47.md	1347	1586-11-23	07:38:30	7 38½	clock	star	Cor ♌	center	hour_angle	37 4	deg	W				Armill.		dubia	"☾ limbus ſeq." = following (east) limb; dubia printed under Diſt. æquat. (l.1348)
+bookXI_moon_1586_pp30-47.md	1347	1586-11-23	07:38:30	7 38½	clock	moon		east	hour_angle	27 37½	deg	W				Armill.		dubia	"☾ limbus ſeq." = following (east) limb; dubia printed under Diſt. æquat. (l.1348)
+bookXI_moon_1586_pp30-47.md	1347	1586-11-23	07:38:30	7 38½	clock	moon		east	ra_diff	9 26½	deg	E	star	Cor ♌	center	Armill.		dubia	"☾ limbus ſeq." = following (east) limb; dubia printed under Diſt. æquat. (l.1348)
+bookXI_moon_1586_pp30-47.md	1356	1586-11-23	07:40:45	7 40 45"	clock	star	Cor ♌	center	hour_angle	37 38½	deg	W				Armill.		aurora	"☾ limbus ſeq." = following (east) limb; columns as table l.1342; aurora printed under Diſt. æquat. (l.1357)
+bookXI_moon_1586_pp30-47.md	1356	1586-11-23	07:40:45	7 40 45"	clock	moon		east	hour_angle	28 13	deg	W				Armill.		aurora	"☾ limbus ſeq." = following (east) limb; columns as table l.1342; aurora printed under Diſt. æquat. (l.1357)
+bookXI_moon_1586_pp30-47.md	1356	1586-11-23	07:40:45	7 40 45"	clock	moon		east	ra_diff	9 25½	deg	E	star	Cor ♌	center	Armill.		aurora	"☾ limbus ſeq." = following (east) limb; columns as table l.1342; aurora printed under Diſt. æquat. (l.1357)
+bookXI_moon_1586_pp30-47.md	1358	1586-11-23	07:42:20	7 42 20	clock	star	Cor ♌	center	hour_angle	38 2¾	deg	W				Armill.			"☾ limbus ſeq." = following (east) limb; columns as table l.1342
+bookXI_moon_1586_pp30-47.md	1358	1586-11-23	07:42:20	7 42 20	clock	moon		east	hour_angle	28 37¾	deg	W				Armill.			"☾ limbus ſeq." = following (east) limb; columns as table l.1342
+bookXI_moon_1586_pp30-47.md	1358	1586-11-23	07:42:20	7 42 20	clock	moon		east	ra_diff	9 25	deg	E	star	Cor ♌	center	Armill.			"☾ limbus ſeq." = following (east) limb; columns as table l.1342
+bookXI_moon_1586_pp30-47.md	1364	1586-11-23	07:44:30	7 44½	clock	moon		upper	decl	5 57	deg	N				Armill.			time l.1363
+bookXI_moon_1586_pp30-47.md	1365	1586-11-23	07:45:30	7 45½	clock	moon		lower	decl	5 25	deg	N				Armill.			
+bookXI_moon_1586_pp30-47.md	1366	1586-11-23	07:45:30	7 45½	clock	moon		center	diameter	32	min					Armill.			
+bookXI_moon_1586_pp30-47.md	1378	1586-11-23	07:50:20	7ᴴ 50⅓ᴹ	clock	moon		east	distance	52 5	deg		jupiter		center	Sext.			time l.1377; per Sextantem (l.1369)
+bookXI_moon_1586_pp30-47.md	1379	1586-11-23	07:51:20	7 51⅓	clock	moon		east	distance	52 5½	deg		jupiter		center	Sext.			per Sextantem (l.1369)
+bookXI_moon_1586_pp30-47.md	1380	1586-11-23	07:52:15	7 52¼	clock	moon		east	distance	52 6	deg		jupiter		center	Sext.			per Sextantem (l.1369)
+bookXI_moon_1586_pp30-47.md	1381	1586-11-23	07:53:15	7 53¼	clock	moon		east	distance	52 7	deg		jupiter		center	Sext.			per Sextantem (l.1369)
+bookXI_moon_1586_pp30-47.md	1382	1586-11-23	07:54	7 54	clock	moon		east	distance	52 8	deg		jupiter		center	Sext.			per Sextantem (l.1369)
+bookXI_moon_1586_pp30-47.md	1383	1586-11-23	07:55	7 55	clock	moon		east	distance	52 8½	deg		jupiter		center	Sext.			per Sextantem (l.1369)
+bookXI_moon_1586_pp30-47.md	1384	1586-11-23	07:56	7 56	clock	moon		east	distance	52 9	deg		jupiter		center	Sext.			per Sextantem (l.1369)
+bookXI_moon_1586_pp30-47.md	1385	1586-11-23	07:57:45	7 57¾	clock	moon		east	distance	52 9½	deg		jupiter		center	Sext.			per Sextantem (l.1369)
+bookXI_moon_1586_pp30-47.md	1386	1586-11-23	07:59	7 59	clock	moon		east	distance	52 10	deg		jupiter		center	Sext.			per Sextantem (l.1369)
+bookXI_moon_1586_pp30-47.md	1387	1586-11-23	08:00	8 0	clock	moon		east	distance	52 10½	deg		jupiter		center	Sext.			per Sextantem (l.1369)
+bookXI_moon_1586_pp30-47.md	1393	1586-11-23	08:04	8 4	clock	moon		east	distance	52 13	deg		jupiter		center	Sext.			per Sextantem (l.1369)
+bookXI_moon_1586_pp30-47.md	1394	1586-11-23	08:05:30	8 5½	clock	moon		east	distance	52 13¾	deg		jupiter		center	Sext.			per Sextantem (l.1369)
+bookXI_moon_1586_pp30-47.md	1395	1586-11-23	08:06:30	8 6½	clock	moon		east	distance	52 14¼	deg		jupiter		center	Sext.			per Sextantem (l.1369)
+bookXI_moon_1586_pp30-47.md	1396	1586-11-23	08:07:45	8 7¾	clock	moon		east	distance	52 14½	deg		jupiter		center	Sext.			per Sextantem (l.1369)
+bookXI_moon_1586_pp30-47.md	1397	1586-11-23	08:08:45	8 8¾	clock	moon		east	distance	52 15	deg		jupiter		center	Sext.			per Sextantem (l.1369)
+bookXI_moon_1586_pp30-47.md	1389	1586-11-23	08:01:30	8 1½	clock	moon		upper	decl	5 54	deg	N				Armill.			time l.1388
+bookXI_moon_1586_pp30-47.md	1390	1586-11-23	08:02	8 2	clock	moon		lower	decl	5 24	deg	N				Armill.			
+bookXI_moon_1586_pp30-47.md	1391	1586-11-23	08:02	8 2	clock	moon		center	diameter	0 30	deg					Armill.			
+bookXI_moon_1586_pp30-47.md	1403	1586-11-23	08:12	8 12	clock	jupiter		center	hour_angle	87 4	deg	W				Armill.			"occ." printed l.1403
+bookXI_moon_1586_pp30-47.md	1404	1586-11-23	08:13:40	8 13⅔	clock	jupiter		center	hour_angle	87 32	deg	W				Armill.			"occ." printed l.1403
+bookXI_moon_1586_pp30-47.md	1405	1586-11-23	08:14:45	8 14¾	clock	jupiter		center	hour_angle	87 47	deg	W				Armill.			"occ." printed l.1403
+bookXI_moon_1586_pp30-47.md	1406	1586-11-23	08:15:50	8 15⅚	clock	jupiter		center	hour_angle	87 58	deg	W				Armill.			"occ." printed l.1403
+bookXI_moon_1586_pp30-47.md	1410	1586-11-23	08:20	8 20	clock	sun		center	other	8 20	time								clock time the Sun's centre rose (Medium de corpore Solis oriebatur); refraction
+bookXI_moon_1586_pp30-47.md	1416	1586-11-23	10:58:55	10 58 55	clock	moon		east	ra_diff	91 54	deg		sun		center	Armill.			direction not printed
+bookXI_moon_1586_pp30-47.md	1416	1586-11-23	10:58:55	10 58 55	clock	sun		center	decl	22 5½	deg	S				Armill.			
+bookXI_moon_1586_pp30-47.md	1416	1586-11-23	10:58:55	10 58 55	clock	moon		upper	alt	11 42	deg								
+bookXI_moon_1586_pp30-47.md	1416	1586-11-23	10:58:55	10 58 55	clock	sun		center	alt	10 50	deg								
+bookXI_moon_1586_pp30-47.md	1417	1586-11-23	11:03:53	11 3 53	clock	moon		east	ra_diff	91 53	deg		sun		center	Armill.			direction not printed
+bookXI_moon_1586_pp30-47.md	1417	1586-11-23	11:03:53	11 3 53	clock	sun		center	decl	22 5½	deg	S				Armill.			
+bookXI_moon_1586_pp30-47.md	1417	1586-11-23	11:03:53	11 3 53	clock	moon		upper	alt	11 0	deg								
+bookXI_moon_1586_pp30-47.md	1417	1586-11-23	11:03:53	11 3 53	clock	sun		center	alt	11 0	deg								
+bookXI_moon_1586_pp30-47.md	1418	1586-11-23	11:06:22	11 6 22	clock	moon		east	ra_diff	91 50	deg		sun		center	Armill.			direction not printed
+bookXI_moon_1586_pp30-47.md	1418	1586-11-23	11:06:22	11 6 22	clock	sun		center	decl	22 5½	deg	S				Armill.			
+bookXI_moon_1586_pp30-47.md	1418	1586-11-23	11:06:22	11 6 22	clock	moon		upper	alt	10 40	deg								
+bookXI_moon_1586_pp30-47.md	1418	1586-11-23	11:06:22	11 6 22	clock	sun		center	alt	11 10	deg								
+bookXI_moon_1586_pp30-47.md	1419	1586-11-23	11:08:40	11 8 40	clock	moon		east	ra_diff	91 49	deg		sun		center	Armill.			direction not printed
+bookXI_moon_1586_pp30-47.md	1419	1586-11-23	11:08:40	11 8 40	clock	sun		center	decl	22 5½	deg	S				Armill.			
+bookXI_moon_1586_pp30-47.md	1419	1586-11-23	11:08:40	11 8 40	clock	moon		upper	alt	10 32	deg								
+bookXI_moon_1586_pp30-47.md	1419	1586-11-23	11:08:40	11 8 40	clock	sun		center	alt	11 15	deg								
+bookXI_moon_1586_pp30-47.md	1423	1586-11-23	11:11	H.11 M.11	clock	moon		upper	decl	5 19	deg	N				Armill.			B. printed in entry (l.1367, 1392)
+bookXI_moon_1586_pp30-47.md	1424	1586-11-23	11:11	H.11 M.11	clock	moon		lower	decl	4 51½	deg	N				Armill.			
+bookXI_moon_1586_pp30-47.md	1426	1586-11-23	11:11	H.11 M.11	clock	moon		center	diameter	0 27½	deg					Armill.			
+bookXI_moon_1586_pp30-47.md	1436	1586-11-23	11:18	11ᴴ 18ᴹ	clock	moon		east	other	6 50⅙	deg					Armill. Zodiac.			ecliptic longitude of E limb read on zodiacal armillae (Sun set at 10 30 ♐); degrees of ♍; Locus ☾ viſus in orient. limbo
+bookXI_moon_1586_pp30-47.md	1436	1586-11-23	11:18	11ᴴ 18ᴹ	clock	sun		center	alt	11 30	deg					Q. minim.			instrument l.1445
+bookXI_moon_1586_pp30-47.md	1436	1586-11-23	11:18	11ᴴ 18ᴹ	clock	moon		upper	alt	9 6	deg					Q. Volub.			instrument l.1445 (Q. Volub. Azimutalis)
+bookXI_moon_1586_pp30-47.md	1437	1586-11-23	11:20	11 20	clock	moon		east	other	6 51	deg					Armill. Zodiac.			ecliptic longitude of E limb read on zodiacal armillae (Sun set at 10 30 ♐); degrees of ♍; Locus ☾ viſus in orient. limbo
+bookXI_moon_1586_pp30-47.md	1437	1586-11-23	11:20	11 20	clock	sun		center	alt	11 35	deg					Q. minim.			instrument l.1445
+bookXI_moon_1586_pp30-47.md	1437	1586-11-23	11:20	11 20	clock	moon		upper	alt	8 40	deg					Q. Volub.			instrument l.1445 (Q. Volub. Azimutalis)
+bookXI_moon_1586_pp30-47.md	1438	1586-11-23	11:21:20	11 21⅓	clock	moon		east	other	6 51¾	deg					Armill. Zodiac.			ecliptic longitude of E limb read on zodiacal armillae (Sun set at 10 30 ♐); degrees of ♍; Locus ☾ viſus in orient. limbo
+bookXI_moon_1586_pp30-47.md	1438	1586-11-23	11:21:20	11 21⅓	clock	sun		center	alt	11 40	deg					Q. minim.			instrument l.1445
+bookXI_moon_1586_pp30-47.md	1438	1586-11-23	11:21:20	11 21⅓	clock	moon		upper	alt	8 20	deg					Q. Volub.			instrument l.1445 (Q. Volub. Azimutalis)
+bookXI_moon_1586_pp30-47.md	1439	1586-11-23	11:23:20	11 23⅓	clock	moon		east	other	6 52½	deg					Armill. Zodiac.			ecliptic longitude of E limb read on zodiacal armillae (Sun set at 10 30 ♐); degrees of ♍; Locus ☾ viſus in orient. limbo
+bookXI_moon_1586_pp30-47.md	1439	1586-11-23	11:23:20	11 23⅓	clock	sun		center	alt	11 45	deg					Q. minim.			instrument l.1445
+bookXI_moon_1586_pp30-47.md	1439	1586-11-23	11:23:20	11 23⅓	clock	moon		upper	alt	8 15	deg					Q. Volub.			instrument l.1445 (Q. Volub. Azimutalis)
+bookXI_moon_1586_pp30-47.md	1440	1586-11-23	11:25:10	11 25⅙	clock	moon		east	other	6 53½	deg					Armill. Zodiac.			ecliptic longitude of E limb read on zodiacal armillae (Sun set at 10 30 ♐); degrees of ♍; Locus ☾ viſus in orient. limbo
+bookXI_moon_1586_pp30-47.md	1440	1586-11-23	11:25:10	11 25⅙	clock	sun		center	alt	11 50	deg					Q. minim.			instrument l.1445
+bookXI_moon_1586_pp30-47.md	1440	1586-11-23	11:25:10	11 25⅙	clock	moon		upper	alt	8 5	deg					Q. Volub.			instrument l.1445 (Q. Volub. Azimutalis)
+bookXI_moon_1586_pp30-47.md	1441	1586-11-23	11:26:45	11 26¾	clock	moon		east	other	6 55	deg					Armill. Zodiac.			ecliptic longitude of E limb read on zodiacal armillae (Sun set at 10 30 ♐); degrees of ♍; Locus ☾ viſus in orient. limbo
+bookXI_moon_1586_pp30-47.md	1441	1586-11-23	11:26:45	11 26¾	clock	sun		center	alt	12 0	deg					Q. minim.			instrument l.1445
+bookXI_moon_1586_pp30-47.md	1441	1586-11-23	11:26:45	11 26¾	clock	moon		upper	alt	7 50	deg					Q. Volub.			instrument l.1445 (Q. Volub. Azimutalis)
+bookXI_moon_1586_pp30-47.md	1442	1586-11-23	11:28:30	11 28½	clock	moon		east	other	6 55½	deg					Armill. Zodiac.			ecliptic longitude of E limb read on zodiacal armillae (Sun set at 10 30 ♐); degrees of ♍; Locus ☾ viſus in orient. limbo
+bookXI_moon_1586_pp30-47.md	1442	1586-11-23	11:28:30	11 28½	clock	sun		center	alt	12 5	deg					Q. minim.			instrument l.1445
+bookXI_moon_1586_pp30-47.md	1442	1586-11-23	11:28:30	11 28½	clock	moon		upper	alt	7 40	deg					Q. Volub.			instrument l.1445 (Q. Volub. Azimutalis)
+bookXI_moon_1586_pp30-47.md	1443	1586-11-23	11:29:50	11 29⅚	clock	moon		east	other	6 57	deg					Armill. Zodiac.			ecliptic longitude of E limb read on zodiacal armillae (Sun set at 10 30 ♐); degrees of ♍; Locus ☾ viſus in orient. limbo
+bookXI_moon_1586_pp30-47.md	1443	1586-11-23	11:29:50	11 29⅚	clock	sun		center	alt	12 10	deg					Q. minim.			instrument l.1445
+bookXI_moon_1586_pp30-47.md	1443	1586-11-23	11:29:50	11 29⅚	clock	moon		upper	alt	7 30	deg					Q. Volub.			instrument l.1445 (Q. Volub. Azimutalis)
+bookXI_moon_1586_pp30-47.md	1449	1586-11-23	11:33	H.11 33'	clock	sun		center	decl	22 5⅔	deg	S				Armill.	vno		S from "Decl. ☉ auſtr." l.1414
+bookXI_moon_1586_pp30-47.md	1450	1586-11-23	11:33	H.11 33'	clock	sun		center	decl	22 6	deg	S				Armill.	altero		S from "Decl. ☉ auſtr." l.1414
+bookXI_moon_1586_pp30-47.md	1485	1586-11-24	07:54	H.7 54'	clock	moon		east	other	19 59½	deg					Armill. Zodiac.			ecliptic longitude of E limb read on zodiacal armillae (Jupiter set at 13 41 ♋); degrees of ♍; morning (☉ Medius oriebatur 8 21, l.1530)
+bookXI_moon_1586_pp30-47.md	1489	1586-11-24	07:54	H.7 54'	clock	moon		upper	decl	1 33	deg					Armill.			N/S not printed
+bookXI_moon_1586_pp30-47.md	1490	1586-11-24	07:54	H.7 54'	clock	moon		lower	decl	1 3	deg					Armill.			N/S not printed
+bookXI_moon_1586_pp30-47.md	1491	1586-11-24	07:54	H.7 54'	clock	moon		upper	alt	33 21	deg								
+bookXI_moon_1586_pp30-47.md	1492	1586-11-24	07:57	H.7 57'	clock	moon		east	other	20 1	deg					Armill. Zodiac.			ecliptic longitude of E limb read on zodiacal armillae (Jupiter set at 13 41 ♋); degrees of ♍
+bookXI_moon_1586_pp30-47.md	1493	1586-11-24	07:57	H.7 57'	clock	moon		center	alt	33 20	deg								limb not printed
+bookXI_moon_1586_pp30-47.md	1494	1586-11-24	07:57	H.7 57'	clock	jupiter		center	alt	21 12	deg								
+bookXI_moon_1586_pp30-47.md	1495	1586-11-24	07:59:20	7 59⅓	clock	moon		east	other	20 3	deg					Armill. Zodiac.			ecliptic longitude of E limb read on zodiacal armillae (Jupiter set at 13 41 ♋); degrees of ♍
+bookXI_moon_1586_pp30-47.md	1496	1586-11-24	08:01	8 1	clock	moon		east	other	20 3½	deg					Armill. Zodiac.			ecliptic longitude of E limb read on zodiacal armillae (Jupiter set at 13 41 ♋); degrees of ♍
+bookXI_moon_1586_pp30-47.md	1498	1586-11-24	08:01	8 1	clock	moon		upper	decl	1 32⅔	deg					Armill.			N/S not printed
+bookXI_moon_1586_pp30-47.md	1499	1586-11-24	08:01	8 1	clock	moon		lower	decl	1 2½	deg					Armill.			N/S not printed
+bookXI_moon_1586_pp30-47.md	1500	1586-11-24	08:01	8 1	clock	moon		center	diameter	0 30	deg					Armill.			
+bookXI_moon_1586_pp30-47.md	1501	1586-11-24	08:01	8 1	clock	jupiter		center	alt	20 48½	deg								
+bookXI_moon_1586_pp30-47.md	1502	1586-11-24	08:01	8 1	clock	moon		center	alt	32 50	deg								limb not printed
+bookXI_moon_1586_pp30-47.md	1503	1586-11-24	08:05:50	8 5⅚	clock	moon		east	other	20 5¼	deg					Armill. Zodiac.			ecliptic longitude of E limb read on zodiacal armillae (Jupiter set at 13 41 ♋); degrees of ♍
+bookXI_moon_1586_pp30-47.md	1504	1586-11-24	08:05:50	8 5⅚	clock	moon		upper	decl	1 32½	deg					Armill.			N/S not printed
+bookXI_moon_1586_pp30-47.md	1505	1586-11-24	08:05:50	8 5⅚	clock	moon		lower	decl	1 2⅓	deg					Armill.			N/S not printed
+bookXI_moon_1586_pp30-47.md	1506	1586-11-24	08:05:50	8 5⅚	clock	moon		center	diameter	30	min					Armill.			
+bookXI_moon_1586_pp30-47.md	1507	1586-11-24	08:05:50	8 5⅚	clock	moon		upper	alt	32 34	deg								
+bookXI_moon_1586_pp30-47.md	1508	1586-11-24	08:05:50	8 5⅚	clock	jupiter		center	alt	20 25	deg								
+bookXI_moon_1586_pp30-47.md	1509	1586-11-24	08:09:20	8 9⅓	clock	moon		east	other	20 7¾	deg					Armill. Zodiac.			ecliptic longitude of E limb read on zodiacal armillae (Jupiter set at 13 41 ♋); degrees of ♍
+bookXI_moon_1586_pp30-47.md	1510	1586-11-24	08:09:20	8 9⅓	clock	moon		upper	decl	1 31	deg					Armill.			N/S not printed
+bookXI_moon_1586_pp30-47.md	1511	1586-11-24	08:09:20	8 9⅓	clock	moon		lower	decl	1 1⅓	deg					Armill.			N/S not printed
+bookXI_moon_1586_pp30-47.md	1512	1586-11-24	08:09:20	8 9⅓	clock	moon		center	diameter	30	min					Armill.			
+bookXI_moon_1586_pp30-47.md	1513	1586-11-24	08:09:20	8 9⅓	clock	moon		upper	alt	32 21½	deg								
+bookXI_moon_1586_pp30-47.md	1514	1586-11-24	08:09:20	8 9⅓	clock	jupiter		center	alt	19 55	deg								
+bookXI_moon_1586_pp30-47.md	1515	1586-11-24	08:13:10	8 13⅙	clock	moon		east	other	20 9¾	deg					Armill. Zodiac.			ecliptic longitude of E limb read on zodiacal armillae (Jupiter set at 13 41 ♋); degrees of ♍
+bookXI_moon_1586_pp30-47.md	1516	1586-11-24	08:13:10	8 13⅙	clock	moon		upper	decl	1 30	deg					Armill.			N/S not printed
+bookXI_moon_1586_pp30-47.md	1517	1586-11-24	08:13:10	8 13⅙	clock	moon		lower	decl	1 0⅓	deg					Armill.			N/S not printed
+bookXI_moon_1586_pp30-47.md	1518	1586-11-24	08:13:10	8 13⅙	clock	moon		upper	alt	32 10	deg								
+bookXI_moon_1586_pp30-47.md	1519	1586-11-24	08:13:10	8 13⅙	clock	jupiter		center	alt	19 0	deg								
+bookXI_moon_1586_pp30-47.md	1525	1586-11-24	08:20:10	8 20⅙	clock	moon		east	other	20 10½	deg					Armill. Zodiac.			ecliptic longitude of E limb read on zodiacal armillae (Jupiter set at 13 41 ♋); degrees of ♍
+bookXI_moon_1586_pp30-47.md	1525	1586-11-24	08:20:10	8 20⅙	clock	moon		upper	decl	1 27	deg					Armill.			N/S not printed
+bookXI_moon_1586_pp30-47.md	1525	1586-11-24	08:20:10	8 20⅙	clock	moon		lower	decl	0 59	deg					Armill.			N/S not printed
+bookXI_moon_1586_pp30-47.md	1525	1586-11-24	08:20:10	8 20⅙	clock	moon		upper	alt	31 31	deg								
+bookXI_moon_1586_pp30-47.md	1525	1586-11-24	08:20:10	8 20⅙	clock	jupiter		center	alt	18 30	deg								
+bookXI_moon_1586_pp30-47.md	1526	1586-11-24	08:23	8 23	clock	moon		east	other	20 11½	deg					Armill. Zodiac.			ecliptic longitude of E limb read on zodiacal armillae (Jupiter set at 13 41 ♋); degrees of ♍
+bookXI_moon_1586_pp30-47.md	1526	1586-11-24	08:23	8 23	clock	moon		upper	decl	1 26	deg					Armill.			N/S not printed
+bookXI_moon_1586_pp30-47.md	1526	1586-11-24	08:23	8 23	clock	moon		lower	decl	0 58	deg					Armill.			N/S not printed
+bookXI_moon_1586_pp30-47.md	1526	1586-11-24	08:23	8 23	clock	moon		upper	alt	31 17	deg								
+bookXI_moon_1586_pp30-47.md	1526	1586-11-24	08:23	8 23	clock	jupiter		center	alt	18 5	deg								
+bookXI_moon_1586_pp30-47.md	1527	1586-11-24	08:24:20	8 24⅓	clock	moon		east	other	20 13	deg					Armill. Zodiac.			ecliptic longitude of E limb read on zodiacal armillae (Jupiter set at 13 41 ♋); degrees of ♍
+bookXI_moon_1586_pp30-47.md	1527	1586-11-24	08:24:20	8 24⅓	clock	moon		upper	decl	1 26	deg					Armill.			N/S not printed
+bookXI_moon_1586_pp30-47.md	1527	1586-11-24	08:24:20	8 24⅓	clock	moon		lower	decl	0 58	deg					Armill.			N/S not printed
+bookXI_moon_1586_pp30-47.md	1527	1586-11-24	08:24:20	8 24⅓	clock	moon		upper	alt	31 10	deg								
+bookXI_moon_1586_pp30-47.md	1527	1586-11-24	08:24:20	8 24⅓	clock	jupiter		center	alt	17 40	deg								
+bookXI_moon_1586_pp30-47.md	1528	1586-11-24	08:26:10	8 26⅙	clock	moon		east	other	20 14	deg					Armill. Zodiac.			ecliptic longitude of E limb read on zodiacal armillae (Jupiter set at 13 41 ♋); degrees of ♍
+bookXI_moon_1586_pp30-47.md	1528	1586-11-24	08:26:10	8 26⅙	clock	moon		upper	decl	1 25	deg					Armill.			N/S not printed
+bookXI_moon_1586_pp30-47.md	1528	1586-11-24	08:26:10	8 26⅙	clock	moon		lower	decl	0 57	deg					Armill.			N/S not printed
+bookXI_moon_1586_pp30-47.md	1530	1586-11-24	08:21	8 21	clock	sun		center	other	8 21	time								clock time the Sun's centre rose (☉ Medius oriebatur); refraction
+bookXI_moon_1586_pp30-47.md	1544	1586-11-24	08:29:20	8ᴴ 29ᴹ 20"	clock	jupiter		center	hour_angle	92 47¾	deg	W				Armill.			"verſus occ."; ſolutis Armillis, non ſatis exactum (l.1548)
+bookXI_moon_1586_pp30-47.md	1545	1586-11-24	08:30:57	8 30 57	clock	jupiter		center	hour_angle	93 8	deg	W				Armill.			"verſus occ."; ſolutis Armillis, non ſatis exactum (l.1548)
+bookXI_moon_1586_pp30-47.md	1546	1586-11-24	08:32:32	8 32 32	clock	jupiter		center	hour_angle	93 31	deg	W				Armill.			"verſus occ."; ſolutis Armillis, non ſatis exactum (l.1548)
+bookXI_moon_1586_pp30-47.md	1552	1586-11-24	08:38:03	8 38 3	clock	moon		east	azimuth	35 30	deg	W							"Azim. or. lim. ☾ ad occ."; azimuth preset, time observed
+bookXI_moon_1586_pp30-47.md	1552	1586-11-24	08:38:03	8 38 3	clock	moon		upper	alt	30 18½	deg								
+bookXI_moon_1586_pp30-47.md	1553	1586-11-24	08:40:06	8 40 6	clock	moon		east	azimuth	36 0	deg	W							"Azim. or. lim. ☾ ad occ."; azimuth preset, time observed
+bookXI_moon_1586_pp30-47.md	1553	1586-11-24	08:40:06	8 40 6	clock	moon		upper	alt	30 8	deg								
+bookXI_moon_1586_pp30-47.md	1553	1586-11-24	08:40:06	8 40 6	clock	moon		lower	alt	29 34	deg								
+bookXI_moon_1586_pp30-47.md	1554	1586-11-24	08:43:55	8 43 55	clock	moon		east	azimuth	37 0	deg	W							"Azim. or. lim. ☾ ad occ."; azimuth preset, time observed
+bookXI_moon_1586_pp30-47.md	1554	1586-11-24	08:43:55	8 43 55	clock	moon		upper	alt	29 49¾	deg								
+bookXI_moon_1586_pp30-47.md	1554	1586-11-24	08:43:55	8 43 55	clock	moon		lower	alt	29 16½	deg								
+bookXI_moon_1586_pp30-47.md	1555	1586-11-24	08:47:49	8 47 49	clock	moon		east	azimuth	38 0	deg	W							"Azim. or. lim. ☾ ad occ."; azimuth preset, time observed
+bookXI_moon_1586_pp30-47.md	1555	1586-11-24	08:47:49	8 47 49	clock	moon		upper	alt	29 29¾	deg								
+bookXI_moon_1586_pp30-47.md	1555	1586-11-24	08:47:49	8 47 49	clock	moon		lower	alt	28 55¼	deg								
+bookXI_moon_1586_pp30-47.md	1556	1586-11-24	08:51:44	8 51 44	clock	moon		east	azimuth	39 0	deg	W							"Azim. or. lim. ☾ ad occ."; azimuth preset, time observed
+bookXI_moon_1586_pp30-47.md	1556	1586-11-24	08:51:44	8 51 44	clock	moon		upper	alt	29 9⅓	deg								
+bookXI_moon_1586_pp30-47.md	1556	1586-11-24	08:51:44	8 51 44	clock	moon		lower	alt	28 35¼	deg								
+bookXI_moon_1586_pp30-47.md	1557	1586-11-24	08:55:37	8 55 37	clock	moon		east	azimuth	40 0	deg	W							"Azim. or. lim. ☾ ad occ."; azimuth preset, time observed
+bookXI_moon_1586_pp30-47.md	1557	1586-11-24	08:55:37	8 55 37	clock	moon		upper	alt	28 48¾	deg								
+bookXI_moon_1586_pp30-47.md	1557	1586-11-24	08:55:37	8 55 37	clock	moon		lower	alt	28 15⅙	deg								
+bookXI_moon_1586_pp30-47.md	1558	1586-11-24	08:59:42	8 59 42	clock	moon		east	azimuth	41 0	deg	W							"Azim. or. lim. ☾ ad occ."; azimuth preset, time observed
+bookXI_moon_1586_pp30-47.md	1558	1586-11-24	08:59:42	8 59 42	clock	moon		upper	alt	28 27½	deg								
+bookXI_moon_1586_pp30-47.md	1558	1586-11-24	08:59:42	8 59 42	clock	moon		lower	alt	27 53	deg								
+bookXI_moon_1586_pp30-47.md	1559	1586-11-24	09:03:40	9 3 40	clock	moon		east	azimuth	42 0	deg	W							"Azim. or. lim. ☾ ad occ."; azimuth preset, time observed
+bookXI_moon_1586_pp30-47.md	1559	1586-11-24	09:03:40	9 3 40	clock	moon		upper	alt	28 5	deg								
+bookXI_moon_1586_pp30-47.md	1559	1586-11-24	09:03:40	9 3 40	clock	moon		lower	alt	27 30½	deg								
+bookXI_moon_1586_pp30-47.md	1560	1586-11-24	09:07:44	9 7 44	clock	moon		east	azimuth	43 0	deg	W							"Azim. or. lim. ☾ ad occ."; azimuth preset, time observed
+bookXI_moon_1586_pp30-47.md	1560	1586-11-24	09:07:44	9 7 44	clock	moon		upper	alt	27 41¾	deg								
+bookXI_moon_1586_pp30-47.md	1560	1586-11-24	09:07:44	9 7 44	clock	moon		lower	alt	27 8¾	deg								
+bookXI_moon_1586_pp30-47.md	1561	1586-11-24	09:11:53	9 11 53	clock	moon		east	azimuth	44 0	deg	W							"Azim. or. lim. ☾ ad occ."; azimuth preset, time observed
+bookXI_moon_1586_pp30-47.md	1561	1586-11-24	09:11:53	9 11 53	clock	moon		upper	alt	27 17½	deg								
+bookXI_moon_1586_pp30-47.md	1561	1586-11-24	09:11:53	9 11 53	clock	moon		lower	alt	26 44¼	deg								
+bookXI_moon_1586_pp30-47.md	1562	1586-11-24	09:15:48	9 15 48	clock	moon		east	azimuth	45 0	deg	W							"Azim. or. lim. ☾ ad occ."; azimuth preset, time observed
+bookXI_moon_1586_pp30-47.md	1562	1586-11-24	09:15:48	9 15 48	clock	moon		upper	alt	26 55½	deg								
+bookXI_moon_1586_pp30-47.md	1562	1586-11-24	09:15:48	9 15 48	clock	moon		lower	alt	26 24	deg								
+bookXI_moon_1586_pp30-47.md	1566	1586-11-24	10:19:20	10 19⅓	clock	moon		east	ra_diff	80 1	deg		sun		center	Armill.			direction not printed
+bookXI_moon_1586_pp30-47.md	1566	1586-11-24	10:19:20	10 19⅓	clock	sun		center	decl	22 11¼	deg	S				Armill.			
+bookXI_moon_1586_pp30-47.md	1566	1586-11-24	10:19:20	10 19⅓	clock	sun		center	alt	9 0	deg					Q. Min.			
+bookXI_moon_1586_pp30-47.md	1566	1586-11-24	10:19:20	10 19⅓	clock	moon		upper	alt	19 59	deg					Q. v. Az.			
+bookXI_moon_1586_pp30-47.md	1567	1586-11-24	10:21:50	10 21⅚	clock	moon		east	ra_diff	79 59½	deg		sun		center	Armill.			direction not printed
+bookXI_moon_1586_pp30-47.md	1567	1586-11-24	10:21:50	10 21⅚	clock	sun		center	decl	22 11¼	deg	S				Armill.			
+bookXI_moon_1586_pp30-47.md	1567	1586-11-24	10:21:50	10 21⅚	clock	sun		center	alt	9 10	deg					Q. Min.			
+bookXI_moon_1586_pp30-47.md	1567	1586-11-24	10:21:50	10 21⅚	clock	moon		upper	alt	19 43½	deg					Q. v. Az.			
+bookXI_moon_1586_pp30-47.md	1568	1586-11-24	10:26:40	10 26⅔	clock	moon		east	ra_diff	79 57½	deg		sun		center	Armill.			direction not printed
+bookXI_moon_1586_pp30-47.md	1568	1586-11-24	10:26:40	10 26⅔	clock	sun		center	decl	22 11½	deg	S				Armill.			
+bookXI_moon_1586_pp30-47.md	1568	1586-11-24	10:26:40	10 26⅔	clock	sun		center	alt	9 15	deg					Q. Min.			
+bookXI_moon_1586_pp30-47.md	1568	1586-11-24	10:26:40	10 26⅔	clock	moon		upper	alt	19 10	deg					Q. v. Az.			
+bookXI_moon_1586_pp30-47.md	1569	1586-11-24	10:29:30	10 29½	clock	moon		east	ra_diff	79 56¾	deg		sun		center	Armill.			direction not printed
+bookXI_moon_1586_pp30-47.md	1569	1586-11-24	10:29:30	10 29½	clock	sun		center	decl	22 11⅔	deg	S				Armill.			
+bookXI_moon_1586_pp30-47.md	1569	1586-11-24	10:29:30	10 29½	clock	sun		center	alt	9 23	deg					Q. Min.			
+bookXI_moon_1586_pp30-47.md	1569	1586-11-24	10:29:30	10 29½	clock	moon		upper	alt	18 52	deg					Q. v. Az.			
+bookXI_moon_1586_pp30-47.md	1570	1586-11-24	10:33	10 33	clock	moon		east	ra_diff	79 55¾	deg		sun		center	Armill.			direction not printed
+bookXI_moon_1586_pp30-47.md	1570	1586-11-24	10:33	10 33	clock	sun		center	decl	22 11¾	deg	S				Armill.			
+bookXI_moon_1586_pp30-47.md	1570	1586-11-24	10:33	10 33	clock	sun		center	alt	9 30	deg					Q. Min.			
+bookXI_moon_1586_pp30-47.md	1570	1586-11-24	10:33	10 33	clock	moon		upper	alt	18 27	deg					Q. v. Az.			
+bookXI_moon_1586_pp30-47.md	1572	1586-11-24	10:30	H.10½	approx	sun		center	decl	22 11¾	deg	S				Armill.			same value as 10 33 row (l.1570), probably restated; duplicate
+bookXI_moon_1586_pp30-47.md	1574	1586-11-24	10:42:45	H.10 42¾	clock	moon		east	other	20 22¾	deg					Armill. Zodiac.			ecliptic longitude of E limb read on zodiacal armillae (Sun set at 11 13 ♐, l.1572); degrees of ♍
+bookXI_moon_1586_pp30-47.md	1574	1586-11-24	10:42:45	H.10 42¾	clock	sun		center	alt	10 0	deg								
+bookXI_moon_1586_pp30-47.md	1574	1586-11-24	10:42:45	H.10 42¾	clock	moon		upper	alt	17 19	deg								
+bookXI_moon_1586_pp30-47.md	1580	1586-11-24	10:56	10 56	clock	moon		east	ra_diff	79 46	deg		sun		center	Armill.			per æquatorias Armillas (l.1576); direction not printed
+bookXI_moon_1586_pp30-47.md	1580	1586-11-24	10:56	10 56	clock	sun		center	decl	22 12½	deg	S				Armill.			S from "Decl. ☉ M." l.1564
+bookXI_moon_1586_pp30-47.md	1580	1586-11-24	10:56	10 56	clock	sun		center	alt	10 40	deg								
+bookXI_moon_1586_pp30-47.md	1580	1586-11-24	10:56	10 56	clock	moon		lower	alt	15 0	deg								
+bookXI_moon_1586_pp30-47.md	1581	1586-11-24	11:00:30	11 0½	clock	moon		east	ra_diff	79 45¼	deg		sun		center	Armill.			per æquatorias Armillas (l.1576); direction not printed
+bookXI_moon_1586_pp30-47.md	1581	1586-11-24	11:00:30	11 0½	clock	sun		center	decl	22 12½	deg	S				Armill.			S from "Decl. ☉ M." l.1564
+bookXI_moon_1586_pp30-47.md	1581	1586-11-24	11:00:30	11 0½	clock	sun		center	alt	10 45	deg								
+bookXI_moon_1586_pp30-47.md	1581	1586-11-24	11:00:30	11 0½	clock	moon		lower	alt	14 47	deg								
+bookXI_moon_1586_pp30-47.md	1582	1586-11-24	11:04:40	11 4⅔	clock	moon		east	ra_diff	79 43	deg		sun		center	Armill.			per æquatorias Armillas (l.1576); direction not printed
+bookXI_moon_1586_pp30-47.md	1582	1586-11-24	11:04:40	11 4⅔	clock	sun		center	decl	22 13	deg	S				Armill.			S from "Decl. ☉ M." l.1564
+bookXI_moon_1586_pp30-47.md	1582	1586-11-24	11:04:40	11 4⅔	clock	sun		center	alt	10 50	deg								
+bookXI_moon_1586_pp30-47.md	1582	1586-11-24	11:04:40	11 4⅔	clock	moon		lower	alt	14 15¾	deg								
+bookXI_moon_1586_pp30-47.md	1590	1586-11-24	11:09:25	11 9 25	clock	moon		east	other	20 40½	deg					Armill. Zodiac.			ecliptic longitude of E limb read on zodiacal armillae (Sun set at 11 22 ♐, l.1586); degrees of ♍
+bookXI_moon_1586_pp30-47.md	1590	1586-11-24	11:09:25	11 9 25	clock	sun		center	alt	11 0	deg					Q. min.			
+bookXI_moon_1586_pp30-47.md	1590	1586-11-24	11:09:25	11 9 25	clock	moon		lower	alt	13 37	deg					Q.Vol. Azim.			
+bookXI_moon_1586_pp30-47.md	1591	1586-11-24	11:12:10	11 12 10	clock	moon		east	other	20 41	deg					Armill. Zodiac.			ecliptic longitude of E limb read on zodiacal armillae (Sun set at 11 22 ♐, l.1586); degrees of ♍
+bookXI_moon_1586_pp30-47.md	1591	1586-11-24	11:12:10	11 12 10	clock	sun		center	alt	11 2	deg					Q. min.			
+bookXI_moon_1586_pp30-47.md	1591	1586-11-24	11:12:10	11 12 10	clock	moon		lower	alt	13 17¼	deg					Q.Vol. Azim.			
+bookXI_moon_1586_pp30-47.md	1592	1586-11-24	11:15:05	11 15 5	clock	moon		east	other	20 43	deg					Armill. Zodiac.			ecliptic longitude of E limb read on zodiacal armillae (Sun set at 11 22 ♐, l.1586); degrees of ♍
+bookXI_moon_1586_pp30-47.md	1592	1586-11-24	11:15:05	11 15 5	clock	sun		center	alt	11 10	deg					Q. min.			
+bookXI_moon_1586_pp30-47.md	1592	1586-11-24	11:15:05	11 15 5	clock	moon		lower	alt	12 51½	deg					Q.Vol. Azim.			
+bookXI_moon_1586_pp30-47.md	1593	1586-11-24	11:17:45	11 17 45	clock	moon		east	other	20 44½	deg					Armill. Zodiac.			ecliptic longitude of E limb read on zodiacal armillae (Sun set at 11 22 ♐, l.1586); degrees of ♍
+bookXI_moon_1586_pp30-47.md	1593	1586-11-24	11:17:45	11 17 45	clock	sun		center	alt	11 15	deg					Q. min.			
+bookXI_moon_1586_pp30-47.md	1593	1586-11-24	11:17:45	11 17 45	clock	moon		lower	alt	12 33	deg					Q.Vol. Azim.			
+bookXI_moon_1586_pp30-47.md	1594	1586-11-24	11:19:24	11 19 24	clock	moon		east	other	20 46	deg					Armill. Zodiac.			ecliptic longitude of E limb read on zodiacal armillae (Sun set at 11 22 ♐, l.1586); degrees of ♍
+bookXI_moon_1586_pp30-47.md	1594	1586-11-24	11:19:24	11 19 24	clock	sun		center	alt	11 17	deg					Q. min.			
+bookXI_moon_1586_pp30-47.md	1594	1586-11-24	11:19:24	11 19 24	clock	moon		lower	alt	12 20	deg					Q.Vol. Azim.			
+bookXI_moon_1586_pp30-47.md	1596	1586-11-24	11:21	H. 11 M.21	clock	sun		center	decl	22 13½	deg	S				Armill.			
+bookXI_moon_1586_pp30-47.md	1597	1586-11-24	11:21	H. 11 M.21	clock	sun		center	alt	11 20	deg								time l.1596
+bookXI_moon_1586_pp30-47.md	1602	1586-11-24	11:26:30	11 26 30	clock	moon		east	other	20 53⅔	deg					Armill. Zodiac.			ecliptic longitude of E limb read on zodiacal armillae (Sun set at 11 26 ♐, l.1598); degrees of ♍
+bookXI_moon_1586_pp30-47.md	1602	1586-11-24	11:26:30	11 26 30	clock	sun		center	alt	11 30	deg								
+bookXI_moon_1586_pp30-47.md	1602	1586-11-24	11:26:30	11 26 30	clock	moon		lower	alt	11 29½	deg								
+bookXI_moon_1586_pp30-47.md	1603	1586-11-24	11:29:50	11 29 50	clock	moon		east	other	20 55	deg					Armill. Zodiac.			ecliptic longitude of E limb read on zodiacal armillae (Sun set at 11 26 ♐, l.1598); degrees of ♍
+bookXI_moon_1586_pp30-47.md	1603	1586-11-24	11:29:50	11 29 50	clock	sun		center	alt	11 34	deg								
+bookXI_moon_1586_pp30-47.md	1603	1586-11-24	11:29:50	11 29 50	clock	moon		lower	alt	11 3½	deg								
+bookXI_moon_1586_pp30-47.md	1604	1586-11-24	11:32:40	11 32 40	clock	moon		east	other	20 57	deg					Armill. Zodiac.			ecliptic longitude of E limb read on zodiacal armillae (Sun set at 11 26 ♐, l.1598); degrees of ♍
+bookXI_moon_1586_pp30-47.md	1604	1586-11-24	11:32:40	11 32 40	clock	sun		center	alt	11 37	deg								
+bookXI_moon_1586_pp30-47.md	1604	1586-11-24	11:32:40	11 32 40	clock	moon		lower	alt	10 41	deg								
+bookXI_moon_1586_pp30-47.md	1605	1586-11-24	11:34:50	11 34 50	clock	moon		east	other	20 58½	deg					Armill. Zodiac.			ecliptic longitude of E limb read on zodiacal armillae (Sun set at 11 26 ♐, l.1598); degrees of ♍
+bookXI_moon_1586_pp30-47.md	1605	1586-11-24	11:34:50	11 34 50	clock	sun		center	alt	11 40	deg								
+bookXI_moon_1586_pp30-47.md	1605	1586-11-24	11:34:50	11 34 50	clock	moon		lower	alt	10 22½	deg								
+bookXI_moon_1586_pp30-47.md	1606	1586-11-24	11:38:34	11 38 34	clock	moon		east	other	20 59	deg					Armill. Zodiac.			ecliptic longitude of E limb read on zodiacal armillae (Sun set at 11 26 ♐, l.1598); degrees of ♍
+bookXI_moon_1586_pp30-47.md	1606	1586-11-24	11:38:34	11 38 34	clock	sun		center	alt	11 45	deg								
+bookXI_moon_1586_pp30-47.md	1606	1586-11-24	11:38:34	11 38 34	clock	moon		lower	alt	9 54	deg								
+bookXI_moon_1586_pp30-47.md	1607	1586-11-24	11:41:30	11 41 30	clock	moon		east	other	21 0	deg					Armill. Zodiac.			ecliptic longitude of E limb read on zodiacal armillae (Sun set at 11 26 ♐, l.1598); degrees of ♍
+bookXI_moon_1586_pp30-47.md	1607	1586-11-24	11:41:30	11 41 30	clock	sun		center	alt	11 47	deg								
+bookXI_moon_1586_pp30-47.md	1607	1586-11-24	11:41:30	11 41 30	clock	moon		lower	alt	9 30	deg								
+bookXI_moon_1586_pp30-47.md	1612	1586-11-24	11:44:10	11 44 10	clock	sun		center	decl	22 13½	deg	S				Armill.	vno		time l.1611
+bookXI_moon_1586_pp30-47.md	1615	1586-11-24	11:44:10	11 44 10	clock	sun		center	decl	22 13⅔	deg	S				Armill.	altero		
+bookXI_moon_1586_pp30-47.md	1620	1586-11-24	11:53:45	H.11 53¾	clock	moon		east	other	21 13¼	deg					Armill. Zodiac.			ecliptic longitude of E limb read on zodiacal armillae (Sun set at 11 30 ♐); degrees of ♍ (l.1624)
+bookXI_moon_1586_pp30-47.md	1624	1586-11-24	11:53:45	H.11 53¾	clock	moon		lower	alt	7 40	deg								
+bookXI_moon_1586_pp30-47.md	1625	1586-11-24	11:56:40	H.11 56⅔	clock	moon		east	other	21 11	deg					Armill. Zodiac.		dubia	ecliptic longitude of E limb read on zodiacal armillae (Sun set at 11 30 ♐); degrees of ♍
+bookXI_moon_1586_pp30-47.md	1627	1586-11-24	11:59:40	11 59⅔	clock	moon		east	other	21 17	deg					Armill. Zodiac.			ecliptic longitude of E limb read on zodiacal armillae (Sun set at 11 30 ♐); degrees of ♍
+bookXI_moon_1586_pp30-47.md	1628	1586-11-24	11:59:40	11 59⅔	clock	moon		lower	alt	7 20	deg								
+bookXI_moon_1586_pp30-47.md	1640	1586-11-28	07:15:50	H.7 15' 50"	clock	star	Cor ♌	center	hour_angle	42 21	deg	W				Armill.			morning (mane, l.1669); clock error 22⅙ min slow derived from these (l.1644)
+bookXI_moon_1586_pp30-47.md	1641	1586-11-28	07:17:47	7 17 47	clock	star	Cor ♌	center	hour_angle	42 52	deg	W				Armill.			morning (mane, l.1669); clock error 22⅙ min slow derived from these (l.1644)
+bookXI_moon_1586_pp30-47.md	1642	1586-11-28	07:18:35	7 18 35	clock	star	Cor ♌	center	hour_angle	43 2½	deg	W				Armill.			morning (mane, l.1669); clock error 22⅙ min slow derived from these (l.1644)
+bookXI_moon_1586_pp30-47.md	1652	1586-11-28	07:45:45	H. 7 45' 45"	corr	moon		east	other	18 3¾	deg					Armill. Zodiac.			ecliptic longitude of E limb read on zodiacal armillae (Cor ♌ set at 24 7 ♌); degrees of ♏; times declared verified (N.B. l.1646); time l.1650
+bookXI_moon_1586_pp30-47.md	1654	1586-11-28	07:45:45	H. 7 45' 45"	corr	moon		upper	decl	15 5	deg	S				Armill.			times declared verified (N.B. l.1646)
+bookXI_moon_1586_pp30-47.md	1655	1586-11-28	07:45:45	H. 7 45' 45"	corr	moon		lower	alt	12 40	deg								times declared verified (N.B. l.1646)
+bookXI_moon_1586_pp30-47.md	1659	1586-11-28	07:49:30	H.7 49' 30"	corr	moon		east	other	18 4	deg					Armill. Zodiac.			ecliptic longitude of E limb read on zodiacal armillae (Cor ♌ set at 24 7 ♌); degrees of ♏; times declared verified (N.B. l.1646); time l.1658
+bookXI_moon_1586_pp30-47.md	1660	1586-11-28	07:49:30	H.7 49' 30"	corr	moon		upper	decl	15 15	deg	S				Armill.			times declared verified (N.B. l.1646)
+bookXI_moon_1586_pp30-47.md	1661	1586-11-28	07:49:30	H.7 49' 30"	corr	moon		lower	alt	13 5	deg								times declared verified (N.B. l.1646)
+bookXI_moon_1586_pp30-47.md	1664	1586-11-28	07:52:45	H.7 52' 45"	corr	moon		east	other	18 4½	deg					Armill. Zodiac.			ecliptic longitude of E limb read on zodiacal armillae (Cor ♌ set at 24 7 ♌); degrees of ♏; times declared verified (N.B. l.1646); time l.1662
+bookXI_moon_1586_pp30-47.md	1665	1586-11-28	07:52:45	H.7 52' 45"	corr	moon		lower	alt	13 23	deg								times declared verified (N.B. l.1646)
+bookXI_moon_1586_pp30-47.md	1689	1586-11-29	07:39	H.7 39' (corr.)	corr	moon		east	other	2 25¾	deg					Armill. Zodiac.		incerta	ecliptic longitude of E limb read on zodiacal armillae (Cor ♌ set at 24° 7' ♌); degrees of ♐; times corrected (l.1710)
+bookXI_moon_1586_pp30-47.md	1689	1586-11-29	07:39	H.7 39' (corr.)	corr	moon		lower	alt	5 0	deg								times corrected (l.1710)
+bookXI_moon_1586_pp30-47.md	1691	1586-11-29	07:43:30	H.7 43½	corr	moon		east	other	2 31	deg					Armill. Zodiac.			ecliptic longitude of E limb read on zodiacal armillae (Cor ♌ set at 24° 7' ♌); degrees of ♐; times corrected (l.1710)
+bookXI_moon_1586_pp30-47.md	1691	1586-11-29	07:43:30	H.7 43½	corr	moon		center	alt	5 29	deg								limb not printed (inferior in neighbouring rows); times corrected (l.1710)
+bookXI_moon_1586_pp30-47.md	1697	1586-11-29	07:46	7 46	corr	moon		east	other	2 32½	deg					Armill. Zodiac.			ecliptic longitude of E limb read on zodiacal armillae (Cor ♌ set at 24° 7' ♌); degrees of ♐; times corrected (l.1710)
+bookXI_moon_1586_pp30-47.md	1697	1586-11-29	07:46	7 46	corr	moon		lower	alt	5 37½	deg								times corrected (l.1710)
+bookXI_moon_1586_pp30-47.md	1698	1586-11-29	07:48:30	7 48½	corr	moon		east	other	2 33¾	deg					Armill. Zodiac.			ecliptic longitude of E limb read on zodiacal armillae (Cor ♌ set at 24° 7' ♌); degrees of ♐; times corrected (l.1710)
+bookXI_moon_1586_pp30-47.md	1698	1586-11-29	07:48:30	7 48½	corr	moon		lower	alt	5 52½	deg								times corrected (l.1710)
+bookXI_moon_1586_pp30-47.md	1699	1586-11-29	07:50:40	7 50⅔	corr	moon		east	other	2 35¼	deg					Armill. Zodiac.			ecliptic longitude of E limb read on zodiacal armillae (Cor ♌ set at 24° 7' ♌); degrees of ♐; times corrected (l.1710)
+bookXI_moon_1586_pp30-47.md	1699	1586-11-29	07:50:40	7 50⅔	corr	moon		lower	alt	6 5	deg								times corrected (l.1710)
+bookXI_moon_1586_pp30-47.md	1700	1586-11-29	07:53	7 53	corr	moon		east	other	2 36½	deg					Armill. Zodiac.			ecliptic longitude of E limb read on zodiacal armillae (Cor ♌ set at 24° 7' ♌); degrees of ♐; times corrected (l.1710)
+bookXI_moon_1586_pp30-47.md	1700	1586-11-29	07:53	7 53	corr	moon		lower	alt	6 15½	deg								times corrected (l.1710)
+bookXI_moon_1586_pp30-47.md	1704	1586-11-29	07:42:29	7 42 29"	clock	star	Cor ♌	center	hour_angle	48 27	deg	W				Armill.			clock error 14 35 slow derived from these (l.1708), so clock times
+bookXI_moon_1586_pp30-47.md	1705	1586-11-29	07:44:56	7 44 56	clock	star	Cor ♌	center	hour_angle	49 1	deg	W				Armill.			clock error 14 35 slow derived from these (l.1708), so clock times
+bookXI_moon_1586_pp30-47.md	1706	1586-11-29	07:45:35	7 45 35	clock	star	Cor ♌	center	hour_angle	49 14¼	deg	W				Armill.			clock error 14 35 slow derived from these (l.1708), so clock times
+bookXI_moon_1586_pp30-47.md	1730	1586-12-01	16:42:43	corr.42' 43"	corr	moon		west	distance	32 2½	deg		venus		center				clock 16:45:30
+bookXI_moon_1586_pp30-47.md	1731	1586-12-01	16:42:43	corr.42' 43"	corr	moon		lower	alt	2 30	deg								clock 16:45:30
+bookXI_moon_1586_pp30-47.md	1732	1586-12-01	16:42:43	corr.42' 43"	corr	moon		lower	decl	19 12	deg	S				Armill.			clock 16:45:30; S: inferior > superior and M. in Loca ☾ (l.1762)
+bookXI_moon_1586_pp30-47.md	1733	1586-12-01	16:42:43	corr.42' 43"	corr	moon		upper	decl	18 43	deg	S				Armill.			clock 16:45:30; S: inferior > superior and M. in Loca ☾ (l.1762)
+bookXI_moon_1586_pp30-47.md	1734	1586-12-01	16:44:58	corr.44' 58"	corr	moon		west	distance	32 1	deg		venus		center				clock 16:47:45; "Inter ♀ & ☾": limb from l.1730
+bookXI_moon_1586_pp30-47.md	1735	1586-12-01	16:44:58	corr.44' 58"	corr	moon		lower	alt	1 53	deg								clock 16:47:45
+bookXI_moon_1586_pp30-47.md	1736	1586-12-01	16:46:03	corr.46' 3"	corr	moon		west	distance	32 0	deg		venus		center				clock 16:48:50; "Inter ♀ & ☾": limb from l.1730
+bookXI_moon_1586_pp30-47.md	1737	1586-12-01	16:46:03	corr.46' 3"	corr	moon		lower	alt	1 45	deg								clock 16:48:50
+bookXI_moon_1586_pp30-47.md	1738	1586-12-01	16:46:03	corr.46' 3"	corr	moon		lower	decl	19 11⅓	deg	S				Armill.			clock 16:48:50; S: inferior > superior and M. in Loca ☾ (l.1762)
+bookXI_moon_1586_pp30-47.md	1748	1586-12-01	16:47:13	corr.47' 13"	corr	moon		west	distance	31 59¼	deg		venus		center				clock 16:50:00; "Diſt. vt prius": limb from l.1730
+bookXI_moon_1586_pp30-47.md	1749	1586-12-01	16:47:13	corr.47' 13"	corr	moon		lower	alt	1 36	deg								clock 16:50:00
+bookXI_moon_1586_pp30-47.md	1750	1586-12-01	16:47:13	corr.47' 13"	corr	moon		lower	decl	19 10½	deg	S				Armill.			clock 16:50:00; S: inferior > superior and M. in Loca ☾ (l.1762)
+bookXI_moon_1586_pp30-47.md	1752	1586-12-01	16:49:43	corr.49' 43"	corr	moon		west	distance	31 57¾	deg		venus		center				clock 16:52:30
+bookXI_moon_1586_pp30-47.md	1753	1586-12-01	16:49:43	corr.49' 43"	corr	moon		lower	alt	1 20	deg								clock 16:52:30
+bookXI_moon_1586_pp30-47.md	1754	1586-12-01	16:49:43	corr.49' 43"	corr	moon		lower	decl	19 10	deg	S				Armill.			clock 16:52:30; S: inferior > superior and M. in Loca ☾ (l.1762)
+bookXI_moon_1586_pp30-47.md	1786	1586-12-02	16:32:30	Min. 4ᴴ32½' / Mai. 4 50½	clock	moon		west	distance	19 52½	deg		venus		center				two clocks: Min. (used here) and Mai. 16:50:30; codex M reduction (l.1806) takes Min. clock as "Hora putativa"
+bookXI_moon_1586_pp30-47.md	1788	1586-12-02	16:32:30	Min. 4ᴴ32½' / Mai. 4 50½	clock	moon		lower	alt	8½	deg								"Fuit tunc"; two clocks: Min. (used here) and Mai. 16:50:30; codex M reduction (l.1806) takes Min. clock as "Hora putativa"
+bookXI_moon_1586_pp30-47.md	1792	1586-12-02	16:36	Min. 4 36 / Mai. 4 53¾	clock	moon		west	distance	19 52¼	deg		venus		center				"Inter ♀ & ☾": limb from l.1786; two clocks: Min. (used here) and Mai. 16:53:45; codex M reduction (l.1806) takes Min. clock as "Hora putativa"
+bookXI_moon_1586_pp30-47.md	1793	1586-12-02	16:36	Min. 4 36 / Mai. 4 53¾	clock	moon		lower	alt	8 19	deg								two clocks: Min. (used here) and Mai. 16:53:45; codex M reduction (l.1806) takes Min. clock as "Hora putativa"
+bookXI_moon_1586_pp30-47.md	1794	1586-12-02	16:38:40	Min. 4 38⅔ / Mai. 4 57	clock	moon		west	distance	19 51	deg		venus		center				"Inter ♀ & ☾": limb from l.1786; two clocks: Min. (used here) and Mai. 16:57; codex M reduction (l.1806) takes Min. clock as "Hora putativa"
+bookXI_moon_1586_pp30-47.md	1795	1586-12-02	16:38:40	Min. 4 38⅔ / Mai. 4 57	clock	moon		lower	alt	8 10	deg								two clocks: Min. (used here) and Mai. 16:57; codex M reduction (l.1806) takes Min. clock as "Hora putativa"
+bookXI_moon_1586_pp30-47.md	1797	1586-12-02	16:40:45	Min. 4 40¾ / Mai. 4 59	clock	moon		lower	decl	18 10⅙	deg	S				Armill.			two clocks: Min. (used here) and Mai. 16:59; codex M reduction (l.1806) takes Min. clock as "Hora putativa"
+bookXI_moon_1586_pp30-47.md	1799	1586-12-02	16:42	Min. 4 42 / Mai. 5 0½	clock	moon		upper	decl	17 43½	deg	S				Armill.			S: M. printed on inferior (l.1797); two clocks: Min. (used here) and Mai. 17:00:30; codex M reduction (l.1806) takes Min. clock as "Hora putativa"
+bookXI_moon_1586_pp30-47.md	1800	1586-12-02	16:42	Min. 4 42 / Mai. 5 0½	clock	moon		center	diameter	0 27	deg					Armill.			printed as "Differentia" of the two limb declinations
+bookXI_moon_1586_pp30-47.md	1830	1586-12-07	15:15:40	3ᴴ 15ᴹ 40"	clock	moon		west	azimuth	41 0	deg	E							"or." printed l.1830; azimuth preset, time observed; afternoon (diej & crepuſculi lumen, l.1826)
+bookXI_moon_1586_pp30-47.md	1830	1586-12-07	15:15:40	3ᴴ 15ᴹ 40"	clock	moon		upper	alt	24 46¼	deg								
+bookXI_moon_1586_pp30-47.md	1831	1586-12-07	15:19:37	3 19 37	clock	moon		west	azimuth	40 0	deg	E							"or." printed l.1830; azimuth preset, time observed; afternoon (diej & crepuſculi lumen, l.1826)
+bookXI_moon_1586_pp30-47.md	1831	1586-12-07	15:19:37	3 19 37	clock	moon		upper	alt	25 8¾	deg								
+bookXI_moon_1586_pp30-47.md	1832	1586-12-07	15:21:33	3 21 33	clock	moon		west	azimuth	39 30	deg	E							"or." printed l.1830; azimuth preset, time observed; afternoon (diej & crepuſculi lumen, l.1826)
+bookXI_moon_1586_pp30-47.md	1832	1586-12-07	15:21:33	3 21 33	clock	moon		upper	alt	25 20	deg								
+bookXI_moon_1586_pp30-47.md	1837	1586-12-07	15:21:33		approx	moon		upper	decl	1 58½	deg	S				Armill.			"Tunc" after 3 21 33
+bookXI_moon_1586_pp30-47.md	1838	1586-12-07	15:21:33		approx	moon		lower	decl	2 27¼	deg	S				Armill.			"Tunc" after 3 21 33
+bookXI_moon_1586_pp30-47.md	1839	1586-12-07	15:21:33		approx	moon		center	diameter	0 29	deg					Armill.			unlabeled value = diameter
+bookXI_moon_1586_pp30-47.md	1840	1586-12-07	15:25:30	3 25½	clock	moon		upper	decl	1 59	deg	S				Armill.			
+bookXI_moon_1586_pp30-47.md	1841	1586-12-07	15:25:30	3 25½	clock	moon		lower	decl	2 27½	deg	S				Armill.			unlabeled; inferior horn by order
+bookXI_moon_1586_pp30-47.md	1842	1586-12-07	15:25:30	3 25½	clock	moon		center	diameter	0 28½	deg					Armill.			unlabeled value = diameter
+bookXI_moon_1586_pp30-47.md	1850	1586-12-07	15:45:50	3ᴴ 45' 50"¹. Tempus correctum 3ᴴ 51' 24"	clock	venus		center	hour_angle	6 57¼	deg	W				Armill.			clock 15:45:50; corrected time l.1858 (codex M); codex M corrected time 3 51 24 (l.1858); the rest of the table is in clock times
+bookXI_moon_1586_pp30-47.md	1850	1586-12-07	15:45:50	3ᴴ 45' 50"¹. Tempus correctum 3ᴴ 51' 24"	clock	moon		west	ra_diff	36 16¼	deg		venus		center	Armill.			clock 15:45:50; corrected time l.1858 (codex M); direction not printed; codex M corrected time 3 51 24 (l.1858); the rest of the table is in clock times
+bookXI_moon_1586_pp30-47.md	1851	1586-12-07	15:51:10	3 51 10	clock	venus		center	hour_angle	8 23	deg	W				Armill.			clock; only first row has a printed corrected time (l.1858)
+bookXI_moon_1586_pp30-47.md	1851	1586-12-07	15:51:10	3 51 10	clock	moon		west	ra_diff	36 17⅙	deg		venus		center	Armill.			direction not printed
+bookXI_moon_1586_pp30-47.md	1851	1586-12-07	15:51:10	3 51 10	clock	venus		center	alt	15 0	deg								
+bookXI_moon_1586_pp30-47.md	1851	1586-12-07	15:51:10	3 51 10	clock	moon		lower	alt	27 21½	deg								"Alt. ☾ inf. cor."; inferior limb per l.1856
+bookXI_moon_1586_pp30-47.md	1852	1586-12-07	15:56:25	3 56 25	clock	venus		center	hour_angle	9 45½	deg	W				Armill.			clock; only first row has a printed corrected time (l.1858)
+bookXI_moon_1586_pp30-47.md	1852	1586-12-07	15:56:25	3 56 25	clock	moon		west	ra_diff	36 19	deg		venus		center	Armill.			direction not printed
+bookXI_moon_1586_pp30-47.md	1852	1586-12-07	15:56:25	3 56 25	clock	venus		center	alt	14 30	deg								
+bookXI_moon_1586_pp30-47.md	1852	1586-12-07	15:56:25	3 56 25	clock	moon		lower	alt	27 49	deg								"Alt. ☾ inf. cor."; inferior limb per l.1856
+bookXI_moon_1586_pp30-47.md	1853	1586-12-07	16:01:02	4 1 2	clock	venus		center	hour_angle	10 55¼	deg	W				Armill.			clock; only first row has a printed corrected time (l.1858)
+bookXI_moon_1586_pp30-47.md	1853	1586-12-07	16:01:02	4 1 2	clock	moon		west	ra_diff	36 20	deg		venus		center	Armill.			direction not printed
+bookXI_moon_1586_pp30-47.md	1853	1586-12-07	16:01:02	4 1 2	clock	venus		center	alt	14 15	deg								
+bookXI_moon_1586_pp30-47.md	1853	1586-12-07	16:01:02	4 1 2	clock	moon		lower	alt	28 7¾	deg								"Alt. ☾ inf. cor."; inferior limb per l.1856
+bookXI_moon_1586_pp30-47.md	1854	1586-12-07	16:04:12	4 4 12	clock	venus		center	hour_angle	11 46¾	deg	W				Armill.			clock; only first row has a printed corrected time (l.1858)
+bookXI_moon_1586_pp30-47.md	1854	1586-12-07	16:04:12	4 4 12	clock	moon		west	ra_diff	36 21½	deg		venus		center	Armill.			direction not printed
+bookXI_moon_1586_pp30-47.md	1854	1586-12-07	16:04:12	4 4 12	clock	venus		center	alt	14 0	deg								
+bookXI_moon_1586_pp30-47.md	1854	1586-12-07	16:04:12	4 4 12	clock	moon		lower	alt	28 23	deg								"Alt. ☾ inf. cor."; inferior limb per l.1856
+bookXI_moon_1586_pp30-47.md	1909	1586-12-27	07:47	H.7 M.47	approx	moon		upper	decl	18 34½	deg	S				Armill.			A.M./P.M. not printed; morning inferred from logbook (☾ recens Dec 1, ☾ noua Dec 31, so old crescent); not for clock; S: inferior > superior
+bookXI_moon_1586_pp30-47.md	1910	1586-12-27	07:47	H.7 M.47	approx	moon		lower	decl	19 2¼	deg	S				Armill.			A.M./P.M. not printed; morning inferred from logbook (☾ recens Dec 1, ☾ noua Dec 31, so old crescent); not for clock; S: inferior > superior
+bookXI_moon_1586_pp30-47.md	1911	1586-12-27	07:47	H.7 M.47	approx	moon		lower	alt	11 57	deg								A.M./P.M. not printed; morning inferred from logbook (☾ recens Dec 1, ☾ noua Dec 31, so old crescent); not for clock; "Alt. infer. cornu limbi"
+bookXI_moon_1586_pp30-47.md	1925	1586-12-31	16:17	4ᴴ 17'	clock	moon		west	distance	26 37	deg		venus		center				P.M. (Poſt horam 4 apparebat ☾ noua, l.1915)
+bookXI_moon_1586_pp30-47.md	1926	1586-12-31	16:20	4 20	clock	moon		west	distance	26 35⅔	deg		venus		center				P.M. (Poſt horam 4 apparebat ☾ noua, l.1915)
+bookXI_moon_1586_pp30-47.md	1926	1586-12-31	16:20	4 20	clock	moon		lower	decl	14 27	deg	S				Armill.			"Mer." printed l.1926
+bookXI_moon_1586_pp30-47.md	1926	1586-12-31	16:20	4 20	clock	moon		lower	alt	11½	deg								
+bookXI_moon_1586_pp30-47.md	1927	1586-12-31	16:23	4 23	clock	moon		west	distance	26 33¼	deg		venus		center				P.M. (Poſt horam 4 apparebat ☾ noua, l.1915)
+bookXI_moon_1586_pp30-47.md	1927	1586-12-31	16:23	4 23	clock	moon		lower	decl	14 26	deg	S				Armill.			"Mer." printed l.1926
+bookXI_moon_1586_pp30-47.md	1927	1586-12-31	16:23	4 23	clock	moon		lower	alt	10 50	deg								
+bookXI_moon_1586_pp30-47.md	1928	1586-12-31	16:27:45	4 27¾	clock	moon		west	distance	26 31½	deg		venus		center				P.M. (Poſt horam 4 apparebat ☾ noua, l.1915)
+bookXI_moon_1586_pp30-47.md	1928	1586-12-31	16:27:45	4 27¾	clock	moon		lower	decl	14 25⅔	deg	S				Armill.			"Mer." printed l.1926
+bookXI_moon_1586_pp30-47.md	1928	1586-12-31	16:27:45	4 27¾	clock	moon		lower	alt	10⅓	deg								

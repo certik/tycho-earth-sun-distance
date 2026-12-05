@@ -1,0 +1,183 @@
+file	line	date	time	time_raw	time_kind	body	name	point	quantity	value_raw	unit	dir	ref_body	ref_name	ref_point	instrument	pinnule	remark	note
+bookXII_sun_1590_pp001-015.md	715	1590-05-17				sun		center	alt_merid	55 22⅙	deg					Chalyb.			
+bookXII_sun_1590_pp001-015.md	716	1590-05-17				sun		center	alt_merid	55 22½	deg					Volub.			
+bookXII_sun_1590_pp001-015.md	717	1590-05-17				sun		center	decl	21 18⅙	deg					Armill.			
+bookXII_sun_1590_pp001-015.md	718	1590-05-17				sun		center	decl	21 18	deg					Armill.			second value, unlabelled row under "Declin."
+bookXII_sun_1590_pp001-015.md	729	1590-05-19				sun		center	alt_merid	55 51½	deg					Chalyb.			
+bookXII_sun_1590_pp001-015.md	730	1590-05-19				sun		center	alt_merid	55 50⅔	deg					Volub.			
+bookXII_sun_1590_pp001-015.md	731	1590-05-19				sun		center	alt_merid	55 51⅓	deg					Mural.			
+bookXII_sun_1590_pp001-015.md	732	1590-05-19				sun		center	alt_merid	55 51½	deg					Mural.			second value, unlabelled row under "per Mural."
+bookXII_sun_1590_pp001-015.md	733	1590-05-19				sun		center	decl	21 46¾	deg					Armill.			
+bookXII_sun_1590_pp001-015.md	734	1590-05-19				sun		center	decl	21 47⅙	deg					Armill.			second value, unlabelled row under "Declin."
+bookXII_sun_1590_pp001-015.md	743	1590-05-26				sun		center	alt_merid	56 38½	deg					Chalyb.			
+bookXII_sun_1590_pp001-015.md	744	1590-05-26				sun		center	alt_merid	56 38⅚	deg					Volub.			
+bookXII_sun_1590_pp001-015.md	745	1590-05-26				sun		center	alt_merid	56 38⅓	deg					Mural.			
+bookXII_sun_1590_pp001-015.md	746	1590-05-26				sun		center	alt_merid	56 38½	deg					Mural.			second value, unlabelled row under "per Mural."
+bookXII_sun_1590_pp001-015.md	747	1590-05-26				sun		center	decl	22 34⅙	deg					Armill.			
+bookXII_sun_1590_pp001-015.md	748	1590-05-26				sun		center	decl	22 34⅚	deg					Armill.			second value, unlabelled row under "Declin."
+bookXII_sun_1590_pp001-015.md	757	1590-05-30				sun		center	alt_merid	57 2⅚	deg					Volub.			
+bookXII_sun_1590_pp001-015.md	758	1590-05-30				sun		center	alt_merid	57 2½	deg					Chalyb.			
+bookXII_sun_1590_pp001-015.md	759	1590-05-30				sun		center	decl	22 57½	deg					Armill.			
+bookXII_sun_1590_pp001-015.md	760	1590-05-30				sun		center	decl	22 57¾	deg					Armill.			second value, unlabelled row under "Declin."
+bookXII_sun_1590_pp001-015.md	769	1590-05-31				sun		center	alt_merid	57 8	deg					Chalyb.			
+bookXII_sun_1590_pp001-015.md	770	1590-05-31				sun		center	alt_merid	57 7⅚	deg					Volub.			
+bookXII_sun_1590_pp001-015.md	779	1590-06-01				sun		center	alt_merid	57 11⅚	deg					Chalyb.			
+bookXII_sun_1590_pp001-015.md	780	1590-06-01				sun		center	alt_merid	57 11½	deg					Volub.			
+bookXII_sun_1590_pp001-015.md	781	1590-06-01				sun		center	alt_merid	57 12	deg					Mural.			
+bookXII_sun_1590_pp001-015.md	782	1590-06-01				sun		center	alt_merid	57 11⅚	deg					Mural.			second value, unlabelled row under "per Mural."
+bookXII_sun_1590_pp001-015.md	783	1590-06-01				sun		center	decl	23 8	deg					Armill.			
+bookXII_sun_1590_pp001-015.md	784	1590-06-01				sun		center	decl	23 8⅙	deg					Armill.			second value, unlabelled row under "Declin."
+bookXII_sun_1590_pp001-015.md	793	1590-06-02				sun		center	alt_merid	57 17	deg					Chalyb.			
+bookXII_sun_1590_pp001-015.md	794	1590-06-02				sun		center	alt_merid	57 16⅔	deg					Volub.			
+bookXII_sun_1590_pp001-015.md	795	1590-06-02				sun		center	alt_merid	57 16⅚	deg					Mural.			
+bookXII_sun_1590_pp001-015.md	796	1590-06-02				sun		center	alt_merid	57 16¾	deg					Mural.			second value, unlabelled row under "per Mural."
+bookXII_sun_1590_pp001-015.md	797	1590-06-02				sun		center	decl	23 11¾	deg					Armill.			
+bookXII_sun_1590_pp001-015.md	798	1590-06-02				sun		center	decl	23 11	deg					Armill.			second value, unlabelled row under "Declin."
+bookXII_sun_1590_pp001-015.md	809	1590-06-05				sun		center	alt_merid	57 26½	deg					Chalyb.			
+bookXII_sun_1590_pp001-015.md	810	1590-06-05				sun		center	alt_merid	57 26⅔	deg					Volub.			
+bookXII_sun_1590_pp001-015.md	811	1590-06-05				sun		center	alt_merid	57 27	deg					Mural.			
+bookXII_sun_1590_pp001-015.md	812	1590-06-05				sun		center	alt_merid	57 26⅚	deg					Mural.			second value, unlabelled row under "per Mural."
+bookXII_sun_1590_pp001-015.md	813	1590-06-05				sun		center	decl	23 21⅓	deg					Armill.			
+bookXII_sun_1590_pp001-015.md	814	1590-06-05				sun		center	decl	23 21	deg					Armill.			second value, unlabelled row under "Declin."
+bookXII_sun_1590_pp001-015.md	823	1590-06-07				sun		center	alt_merid	57 30⅙	deg					Volub.			
+bookXII_sun_1590_pp001-015.md	824	1590-06-07				sun		center	alt_merid	57 30¾	deg					Chalyb.			
+bookXII_sun_1590_pp001-015.md	825	1590-06-07				sun		center	decl	23 26	deg					Armill.			
+bookXII_sun_1590_pp001-015.md	826	1590-06-07				sun		center	decl	23 26⅙	deg					Armill.			second value, unlabelled row under "Declin."
+bookXII_sun_1590_pp001-015.md	835	1590-06-16				sun		center	alt_merid	57 31⅓	deg					Volub.			
+bookXII_sun_1590_pp001-015.md	836	1590-06-16				sun		center	alt_merid	57 30⅔	deg					Chalyb.			
+bookXII_sun_1590_pp001-015.md	837	1590-06-16				sun		center	alt_merid	57 31⅔	deg					Mural.			
+bookXII_sun_1590_pp001-015.md	838	1590-06-16				sun		center	alt_merid	57 31½	deg					Mural.			second value, unlabelled row under "per Mural."
+bookXII_sun_1590_pp001-015.md	839	1590-06-16				sun		center	decl	23 26	deg					Armill.			
+bookXII_sun_1590_pp001-015.md	840	1590-06-16				sun		center	decl	23 26⅓	deg					Armill.			second value, unlabelled row under "Declin."
+bookXII_sun_1590_pp001-015.md	849	1590-06-18				sun		center	alt_merid	57 26⅙	deg					Chalyb.			
+bookXII_sun_1590_pp001-015.md	850	1590-06-18				sun		center	alt_merid	57 26	deg					Volub.			
+bookXII_sun_1590_pp001-015.md	851	1590-06-18				sun		center	alt_merid	57 26½	deg					Mural.			
+bookXII_sun_1590_pp001-015.md	852	1590-06-18				sun		center	decl	23 21	deg					Armill.			
+bookXII_sun_1590_pp001-015.md	853	1590-06-18				sun		center	decl	23 20⅚	deg					Armill.			second value, unlabelled row under "Declin."
+bookXII_sun_1590_pp001-015.md	862	1590-06-19				sun		center	alt_merid	57 24⅓	deg					Chalyb.			
+bookXII_sun_1590_pp001-015.md	863	1590-06-19				sun		center	alt_merid	57 21⅔	deg					Volub.			footnote ¹ "Sic in codice E."
+bookXII_sun_1590_pp001-015.md	864	1590-06-19				sun		center	alt_merid	57 24	deg					Mural.			
+bookXII_sun_1590_pp001-015.md	865	1590-06-19				sun		center	decl	23 19½	deg					Armill.			
+bookXII_sun_1590_pp001-015.md	866	1590-06-19				sun		center	decl	23 19⅓	deg					Armill.			second value, unlabelled row under "Declin."
+bookXII_sun_1590_pp001-015.md	875	1590-06-20				sun		center	alt_merid	57 21¼	deg					Chalyb.			
+bookXII_sun_1590_pp001-015.md	876	1590-06-20				sun		center	alt_merid	57 20	deg					Volub.			
+bookXII_sun_1590_pp001-015.md	884	1590-06-20				sun		center	decl	23 15¼	deg					Armill.			
+bookXII_sun_1590_pp001-015.md	885	1590-06-20				sun		center	decl	23 15¾	deg					Armill.			second value, unlabelled row under "Declin."
+bookXII_sun_1590_pp001-015.md	894	1590-06-22				sun		center	alt_merid	57 12⅔	deg					Volub.			
+bookXII_sun_1590_pp001-015.md	895	1590-06-22				sun		center	alt_merid	57 12⅓	deg					Chalyb.			
+bookXII_sun_1590_pp001-015.md	896	1590-06-22				sun		center	decl	23 7⅚	deg					Armill.			
+bookXII_sun_1590_pp001-015.md	897	1590-06-22				sun		center	decl	23 8	deg					Armill.			second value, unlabelled row under "Declin."
+bookXII_sun_1590_pp001-015.md	906	1590-06-23				sun		center	alt_merid	57 6½	deg					Volub.			
+bookXII_sun_1590_pp001-015.md	907	1590-06-23				sun		center	alt_merid	57 7⅔	deg					Chalyb.			
+bookXII_sun_1590_pp001-015.md	908	1590-06-23				sun		center	decl	23 3½	deg					Armill.			
+bookXII_sun_1590_pp001-015.md	909	1590-06-23				sun		center	decl	23 4	deg					Armill.			second value, unlabelled row under "Declin."
+bookXII_sun_1590_pp001-015.md	918	1590-06-24				sun		center	alt_merid	57 3⅙	deg					Volub.			
+bookXII_sun_1590_pp001-015.md	919	1590-06-24				sun		center	alt_merid	57 3	deg					Chalyb.			
+bookXII_sun_1590_pp001-015.md	920	1590-06-24				sun		center	decl	22 57⅚	deg					Armill.			
+bookXII_sun_1590_pp001-015.md	921	1590-06-24				sun		center	decl	22 57	deg					Armill.			second value, unlabelled row under "Declin."
+bookXII_sun_1590_pp001-015.md	930	1590-06-25				sun		center	alt_merid	56 57⅓	deg					Volub.			
+bookXII_sun_1590_pp001-015.md	931	1590-06-25				sun		center	alt_merid	56 58½	deg					Chalyb.			
+bookXII_sun_1590_pp001-015.md	932	1590-06-25				sun		center	alt_merid	56 58⅓	deg					Mural.			
+bookXII_sun_1590_pp001-015.md	933	1590-06-25				sun		center	alt_merid	56 58¼	deg					Mural.			second value, unlabelled row under "per Mural."
+bookXII_sun_1590_pp001-015.md	934	1590-06-25				sun		center	decl	22 52⅚	deg					Armill.			
+bookXII_sun_1590_pp001-015.md	935	1590-06-25				sun		center	decl	22 53⅔	deg					Armill.			second value, unlabelled row under "Declin."
+bookXII_sun_1590_pp001-015.md	944	1590-06-26				sun		center	alt_merid	56 51⅔	deg					Volub.			
+bookXII_sun_1590_pp001-015.md	945	1590-06-26				sun		center	alt_merid	56 52⅔	deg					Chalyb.			
+bookXII_sun_1590_pp001-015.md	946	1590-06-26				sun		center	alt_merid	56 52¾	deg					Mural.			
+bookXII_sun_1590_pp001-015.md	947	1590-06-26				sun		center	alt_merid	56 52½	deg					Mural.			second value, unlabelled row under "per Mural."
+bookXII_sun_1590_pp001-015.md	948	1590-06-26				sun		center	decl	22 48	deg					Armill.			
+bookXII_sun_1590_pp001-015.md	949	1590-06-26				sun		center	decl	22 48½	deg					Armill.			second value, unlabelled row under "Declin."
+bookXII_sun_1590_pp001-015.md	958	1590-06-27				sun		center	alt_merid	56 46 0	deg					Chalyb.			
+bookXII_sun_1590_pp001-015.md	964	1590-06-27				sun		center	alt_merid	56 45 30	deg					Volub.			
+bookXII_sun_1590_pp001-015.md	965	1590-06-27				sun		center	alt_merid	56 46⅚	deg					Mural.			
+bookXII_sun_1590_pp001-015.md	966	1590-06-27				sun		center	alt_merid	56 46¾	deg					Mural.			second value, unlabelled row under "per Mural."
+bookXII_sun_1590_pp001-015.md	967	1590-06-27				sun		center	decl	22 41⅙	deg					Armill.			
+bookXII_sun_1590_pp001-015.md	968	1590-06-27				sun		center	decl	22 41⅚	deg					Armill.			second value, unlabelled row under "Declin."
+bookXII_sun_1590_pp001-015.md	975	1590-06-28				sun		center	alt_merid	56 40⅔	deg					Chalyb.			
+bookXII_sun_1590_pp001-015.md	976	1590-06-28				sun		center	alt_merid	56 37⅚	deg					Volub.		non bona	
+bookXII_sun_1590_pp001-015.md	978	1590-06-28				sun		center	alt_merid	56 41¼	deg					Mural.			
+bookXII_sun_1590_pp001-015.md	979	1590-06-28				sun		center	alt_merid	56 41⅙	deg					Mural.			second value, unlabelled row under "per Mural."
+bookXII_sun_1590_pp001-015.md	980	1590-06-28				sun		center	decl	22 35	deg					Armill.			no instrument printed ("Declin.")
+bookXII_sun_1590_pp001-015.md	981	1590-06-28				sun		center	decl	22 35½	deg					Armill.			second value, unlabelled row under "Declin."
+bookXII_sun_1590_pp001-015.md	990	1590-06-29				sun		center	alt_merid	56 31⅚	deg					Volub.			
+bookXII_sun_1590_pp001-015.md	991	1590-06-29				sun		center	alt_merid	56 32¾	deg					Chalyb.			
+bookXII_sun_1590_pp001-015.md	992	1590-06-29				sun		center	alt_merid	56 33½	deg					Mural.			
+bookXII_sun_1590_pp001-015.md	993	1590-06-29				sun		center	alt_merid	56 33⅓	deg					Mural.			second value, unlabelled row under "per Mural."
+bookXII_sun_1590_pp001-015.md	994	1590-06-29				sun		center	decl	22 27½	deg					Armill.			
+bookXII_sun_1590_pp001-015.md	995	1590-06-29				sun		center	decl	22 27	deg					Armill.			second value, unlabelled row under "Declin."
+bookXII_sun_1590_pp001-015.md	1004	1590-07-01				sun		center	alt_merid	56 17⅚	deg					Chalyb.			
+bookXII_sun_1590_pp001-015.md	1005	1590-07-01				sun		center	alt_merid	56 17	deg					Volub.			
+bookXII_sun_1590_pp001-015.md	1006	1590-07-01				sun		center	decl	22 13	deg					Armill.			
+bookXII_sun_1590_pp001-015.md	1007	1590-07-01				sun		center	decl	22 13⅔	deg					Armill.			second value, unlabelled row under "Declin."
+bookXII_sun_1590_pp001-015.md	1015	1590-07-03				sun		center	alt_merid	56 2	deg					Mural.			value on the "Alt. ☉ merid." label line; instrument from the next label line ("per Mural."), two-line label
+bookXII_sun_1590_pp001-015.md	1016	1590-07-03				sun		center	alt_merid	56 1¾	deg					Mural.			
+bookXII_sun_1590_pp001-015.md	1017	1590-07-03				sun		center	alt_merid	56 1½	deg					Volub.			
+bookXII_sun_1590_pp001-015.md	1018	1590-07-03				sun		center	alt_merid	56 2⅙	deg					Chalyb.			
+bookXII_sun_1590_pp001-015.md	1019	1590-07-03				sun		center	decl	21 57⅙	deg					Armill.			
+bookXII_sun_1590_pp001-015.md	1020	1590-07-03				sun		center	decl	21 57½	deg					Armill.			second value, unlabelled row under "Declin."
+bookXII_sun_1590_pp001-015.md	1029	1590-07-09				sun		center	alt_merid	55 3¼	deg					Chalyb.			
+bookXII_sun_1590_pp001-015.md	1030	1590-07-09				sun		center	alt_merid	55 3⅙	deg					Volub.			
+bookXII_sun_1590_pp001-015.md	1031	1590-07-09				sun		center	alt_merid	55 4⅙	deg					Mural.	vtroque		
+bookXII_sun_1590_pp001-015.md	1032	1590-07-09				sun		center	decl	20 59	deg					Armill.			
+bookXII_sun_1590_pp001-015.md	1033	1590-07-09				sun		center	decl	20 58¼	deg					Armill.			second value, unlabelled row under "Declin."
+bookXII_sun_1590_pp001-015.md	1044	1590-07-10				sun		center	alt_merid	54 52	deg					Volub.			
+bookXII_sun_1590_pp001-015.md	1045	1590-07-10				sun		center	alt_merid	54 52¾	deg					Chalyb.			
+bookXII_sun_1590_pp001-015.md	1046	1590-07-10				sun		center	decl	20 47	deg					Armill.			
+bookXII_sun_1590_pp001-015.md	1047	1590-07-10				sun		center	decl	20 46⅔	deg					Armill.			second value, unlabelled row under "Declin."
+bookXII_sun_1590_pp001-015.md	1056	1590-07-13				sun		center	alt_merid	54 17½	deg					Chalyb.			
+bookXII_sun_1590_pp001-015.md	1057	1590-07-13				sun		center	alt_merid	54 17	deg					Volub.			
+bookXII_sun_1590_pp001-015.md	1058	1590-07-13				sun		center	alt_merid	54 18¼	deg					Mural.			
+bookXII_sun_1590_pp001-015.md	1059	1590-07-13				sun		center	alt_merid	54 18	deg					Mural.			second value, unlabelled row under "per Mural."
+bookXII_sun_1590_pp001-015.md	1065	1590-07-13				sun		center	decl	20 12⅔	deg					Armill.			
+bookXII_sun_1590_pp001-015.md	1066	1590-07-13				sun		center	decl	20 12⅓	deg					Armill.			second value, unlabelled row under "Declin."
+bookXII_sun_1590_pp001-015.md	1074	1590-07-14				sun		center	alt_merid	54 6	deg					Tychon.			value on the "Alt. ☉ merid." label line; instrument from the next label line ("per Tychon."), two-line label
+bookXII_sun_1590_pp001-015.md	1075	1590-07-14				sun		center	alt_merid	54 5⅚	deg					Tychon.			
+bookXII_sun_1590_pp001-015.md	1076	1590-07-14				sun		center	alt_merid	54 6⅙	deg					Chalyb.			
+bookXII_sun_1590_pp001-015.md	1077	1590-07-14				sun		center	alt_merid	54 4⅙	deg					Volub.			
+bookXII_sun_1590_pp001-015.md	1078	1590-07-14				sun		center	decl	19 59⅔	deg					Armill.			
+bookXII_sun_1590_pp001-015.md	1079	1590-07-14				sun		center	decl	20 0½	deg					Armill.			second value, unlabelled row under "Declin."
+bookXII_sun_1590_pp001-015.md	1222	1590-07-22				sun		center	alt_merid	52 15¹⁄₁₂	deg					Chalyb.			
+bookXII_sun_1590_pp001-015.md	1223	1590-07-22				sun		center	alt_merid	52 15	deg					Volub.			
+bookXII_sun_1590_pp001-015.md	1224	1590-07-22				sun		center	alt_merid	52 15⅙	deg					Mural.			
+bookXII_sun_1590_pp001-015.md	1225	1590-07-22				sun		center	alt_merid	52 15⅓	deg					Mural.			second value, unlabelled row under "per Mural."
+bookXII_sun_1590_pp001-015.md	1226	1590-07-22				sun		center	decl	18 9⅓	deg					Arm. ſubt.			label "Declin. per Armill. ſubterraneas"
+bookXII_sun_1590_pp001-015.md	1227	1590-07-22				sun		center	decl	18 10	deg					Arm. ſubt.			label "Declin. per Armill. ſubterraneas"
+bookXII_sun_1590_pp001-015.md	1238	1590-07-23				sun		center	alt_merid	51 59¹⁄₁₂	deg					Chalyb.			
+bookXII_sun_1590_pp001-015.md	1239	1590-07-23				sun		center	alt_merid	51 58½	deg					Volub.			
+bookXII_sun_1590_pp001-015.md	1240	1590-07-23				sun		center	alt_merid	52 0⅙	deg					Mural.	vtroque	vtroque pinnacidio	
+bookXII_sun_1590_pp001-015.md	1242	1590-07-23				sun		center	decl	17 54⅙	deg					Armill.			
+bookXII_sun_1590_pp001-015.md	1243	1590-07-23				sun		center	decl	17 55	deg					Armill.			second value, unlabelled row under "Declin."
+bookXII_sun_1590_pp001-015.md	1091	1590-07-21	06:37:10	6`\textsuperscript{H}` 37⅙'	clock	sun		center	other	9° 20'	deg	E							hour angle given as "☉ orientalis 9° 20' a nonaginta numerando", i.e. counted from the 90° (6h) circle; probably hour angle 80 40 E (fits the clock); before the eclipse, check of the clock
+bookXII_sun_1590_pp001-015.md	1097	1590-07-21	06:51:30	H. 6 51½'	clock	sun		center	hour_angle	76° 30'	deg	E				Armill.			solar eclipse; "Reſp. 6 53" printed on l.1098 (computed time); "☉ orient."; instrument not printed (armillary hour angle)
+bookXII_sun_1590_pp001-015.md	1098	1590-07-21	06:51:30	H. 6 51½'	clock	sun		center	alt	21 29	deg					Volub.			solar eclipse; "Reſp. 6 53" printed on l.1098 (computed time); altitude "per Volub."
+bookXII_sun_1590_pp001-015.md	1103	1590-07-21	06:56:30	H. 6 56½	clock	sun		center	hour_angle	75 47	deg	E				Armill.			solar eclipse; "Reſp. 6 58 melius" printed on l.1104 (computed time); "☉ orient."; instrument not printed (armillary hour angle)
+bookXII_sun_1590_pp001-015.md	1104	1590-07-21	06:56:30	H. 6 56½	clock	sun		center	alt	23 11	deg					Volub.			solar eclipse; "Reſp. 6 58 melius" printed on l.1104 (computed time); Volub. stated only at the first eclipse altitude (l.1098)
+bookXII_sun_1590_pp001-015.md	1106	1590-07-21	07:04:50	H. 7 4⅚	clock	sun		center	hour_angle	73 47	deg	E				Armill.			solar eclipse; "☉ orient."; instrument not printed (armillary hour angle)
+bookXII_sun_1590_pp001-015.md	1107	1590-07-21	07:04:50	H. 7 4⅚	clock	sun		center	alt	24 16⅔	deg					Volub.			solar eclipse; Volub. stated only at the first eclipse altitude (l.1098)
+bookXII_sun_1590_pp001-015.md	1109	1590-07-21	07:14	7 14	clock	sun		center	hour_angle	71 30	deg	E				Armill.			solar eclipse; "☉ orient."; instrument not printed (armillary hour angle)
+bookXII_sun_1590_pp001-015.md	1110	1590-07-21	07:14	7 14	clock	sun		center	alt	25 20	deg					Volub.			solar eclipse; Volub. stated only at the first eclipse altitude (l.1098)
+bookXII_sun_1590_pp001-015.md	1114	1590-07-21	07:35:40	7 35⅔	clock	sun		center	hour_angle	66 9	deg	E				Armill.			solar eclipse; italic "7 35½" bracketed with the clock time on l.1114, probably the computed (Reſp.) time; "☉ orient."; instrument not printed (armillary hour angle)
+bookXII_sun_1590_pp001-015.md	1115	1590-07-21	07:35:40	7 35⅔	clock	sun		center	alt	28 34¼	deg					Volub.			solar eclipse; italic "7 35½" bracketed with the clock time on l.1114, probably the computed (Reſp.) time; Volub. stated only at the first eclipse altitude (l.1098)
+bookXII_sun_1590_pp001-015.md	1129	1590-07-21	07:56:10	7 56⅙	clock	sun		center	hour_angle	61 0⅔	deg	E				Armill.			solar eclipse; "☉ orient."; instrument not printed (armillary hour angle)
+bookXII_sun_1590_pp001-015.md	1130	1590-07-21	07:56:10	7 56⅙	clock	sun		center	alt	31 22⅓	deg					Volub.			solar eclipse; Volub. stated only at the first eclipse altitude (l.1098)
+bookXII_sun_1590_pp001-015.md	1132	1590-07-21	08:04	8 4	clock	sun		center	hour_angle	59 25½	deg	E				Armill.			solar eclipse; "☉ orient."; instrument not printed (armillary hour angle)
+bookXII_sun_1590_pp001-015.md	1133	1590-07-21	08:04	8 4	clock	sun		center	alt	32 14½	deg					Volub.			solar eclipse; Volub. stated only at the first eclipse altitude (l.1098)
+bookXII_sun_1590_pp001-015.md	1137	1590-07-21	08:12	8 12	clock	sun		center	hour_angle	57 5	deg	E				Armill.			solar eclipse; "☉ orient."; instrument not printed (armillary hour angle)
+bookXII_sun_1590_pp001-015.md	1138	1590-07-21	08:12	8 12	clock	sun		center	alt	33 36	deg					Volub.			solar eclipse; Volub. stated only at the first eclipse altitude (l.1098)
+bookXII_sun_1590_pp001-015.md	1143	1590-07-21	08:20:50	8 20⅚	clock	sun		center	hour_angle	54 53½	deg	E				Armill.			solar eclipse; "☉ orient."; instrument not printed (armillary hour angle)
+bookXII_sun_1590_pp001-015.md	1144	1590-07-21	08:20:50	8 20⅚	clock	sun		center	alt	34 44½	deg					Volub.			solar eclipse; Volub. stated only at the first eclipse altitude (l.1098)
+bookXII_sun_1590_pp001-015.md	1147	1590-07-21	08:32:50	8 32⅚	clock	sun		center	hour_angle	51 54	deg	E				Armill.			solar eclipse; "☉ orient."; instrument not printed (armillary hour angle)
+bookXII_sun_1590_pp001-015.md	1148	1590-07-21	08:32:50	8 32⅚	clock	sun		center	alt	36 12	deg					Volub.			solar eclipse; Volub. stated only at the first eclipse altitude (l.1098)
+bookXII_sun_1590_pp001-015.md	1151	1590-07-21	08:42	8 42	clock	sun		center	hour_angle	49 37	deg	E				Armill.			solar eclipse; "☉ orient."; instrument not printed (armillary hour angle)
+bookXII_sun_1590_pp001-015.md	1152	1590-07-21	08:42	8 42	clock	sun		center	alt	37 22	deg					Volub.			solar eclipse; Volub. stated only at the first eclipse altitude (l.1098)
+bookXII_sun_1590_pp001-015.md	1155	1590-07-21	08:50:20	8 50⅓	clock	sun		center	hour_angle	47 34⅓	deg	E				Armill.			solar eclipse; "Azimuth ☉ a meridie ad ortum"; "☉ orient."; instrument not printed (armillary hour angle)
+bookXII_sun_1590_pp001-015.md	1156	1590-07-21	08:50:20	8 50⅓	clock	sun		center	alt	38 25	deg					Volub.			solar eclipse; "Azimuth ☉ a meridie ad ortum"; Volub. stated only at the first eclipse altitude (l.1098)
+bookXII_sun_1590_pp001-015.md	1157	1590-07-21	08:50:20	8 50⅓	clock	sun		center	azimuth	63 3	deg	E							solar eclipse; "Azimuth ☉ a meridie ad ortum"; dir from "a meridie ad ortum"
+bookXII_sun_1590_pp001-015.md	1161	1590-07-21	08:55:50	8 55⅚	clock	sun		center	hour_angle	46 13½	deg	E				Armill.			solar eclipse; "☉ orient."; instrument not printed (armillary hour angle)
+bookXII_sun_1590_pp001-015.md	1162	1590-07-21	08:55:50	8 55⅚	clock	sun		center	alt	39 5	deg					Volub.			solar eclipse; Volub. stated only at the first eclipse altitude (l.1098)
+bookXII_sun_1590_pp001-015.md	1163	1590-07-21	08:55:50	8 55⅚	clock	sun		center	azimuth	61 40	deg	E							solar eclipse; dir E as at l.1157 ("a meridie ad ortum"); instrument not printed
+bookXII_sun_1590_pp001-015.md	1166	1590-07-21	09:00	9 0	clock	sun		center	hour_angle	45 10½	deg	E				Armill.			solar eclipse; end of eclipse ("Totus recuperauit lumen"); "☉ orient."; instrument not printed (armillary hour angle)
+bookXII_sun_1590_pp001-015.md	1167	1590-07-21	09:00	9 0	clock	sun		center	alt	39 35	deg					Volub.			solar eclipse; end of eclipse ("Totus recuperauit lumen"); Volub. stated only at the first eclipse altitude (l.1098)
+bookXII_sun_1590_pp001-015.md	1168	1590-07-21	09:00	9 0	clock	sun		center	azimuth	60 40	deg	E							solar eclipse; end of eclipse ("Totus recuperauit lumen"); dir E as at l.1157 ("a meridie ad ortum"); instrument not printed
+bookXII_sun_1590_pp001-015.md	1207	1590-07-21	06:15	quadrante poſt horam 6	approx	sun		center	other	quadrante poſt horam 6	time								Pegelius (Rostock, camera obscura): time of the beginning of the solar eclipse, ~06:15
+bookXII_sun_1590_pp001-015.md	1207	1590-07-21	08:45	quadrante aut amplius ante 9	approx	sun		center	other	quadrante aut amplius ante 9	time								Pegelius (Rostock, camera obscura): time of the end of the solar eclipse, ~08:45 or earlier

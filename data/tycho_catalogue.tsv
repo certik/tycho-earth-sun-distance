@@ -1,0 +1,1009 @@
+# Tycho Brahe's star catalogue, Kepler's 1627 edition as emended by Verbunt & van Gent (2010),
+# A&A 516, A28; VizieR J/A+A/516/A28/Tycho-Brahe. Elon, Elat: Tycho's ecliptic longitude and
+# latitude for the end of 1600 (equinox 1601.0). Modern Hipparcos comparison columns from the
+# VizieR table (HIP, I, Dlon, Dlat, Delta) have been removed.
+M	B	K	cst	N	Elon	Elat	VB	Name
+336	307	1	UMi	1	083:02.5	+66:02	2	In extremo caudae, vulgo Polaris
+337	308	2	UMi	2	085:36.0	+69:50	4	Penultima caudae
+338	309	3	UMi	3	093:24.0	+73:50	4	Quae in caudae radice
+339	310	4	UMi	4	111:29.0	+75:00	4	Superior duar. in $\Box$ sequentium
+340	311	5	UMi	5	114:52.0	+77:38	5	Earundem inferior
+341	312	6	UMi	6	127:16.5	+72:51	2	Superior duar. in quadrato praeced.
+342	313	7	UMi	7	134:41.0	+75:23	3	Earundem inferior
+343		8	UMi	8	122:54.0	+71:23	6	Infor. duar. supr. lu. ce. Ur. mi. austr.
+344		9	UMi	9	117:20.0	+70:18	6	Quae supra hanc
+345		10	UMi	10	077:17.0	+35:50	6	Pri ear. quae in rec. li. fere cum polari et capella
+346		11	UMi	11	077:28.0	+37:20	6	Secunda earundem
+347		12	UMi	12	077:45.0	+40:13	6	Tertia obscura
+348		13	UMi	13	078:03.0	+42:56	6	Quarta
+349		14	UMi	14	111:38.0	+57:55	6	Prima informium circa pola. Stellam
+350		15	UMi	15	081:55.0	+70:42	6	Secunda earundem
+351		16	UMi	16	084:31.0	+69:03	6	Tertia
+352		17	UMi	17	075:07.0	+68:04	6	Quarta
+353		18	UMi	18	067:22.0	+67:43	6	Quinta
+354		19	UMi	19	069:57.0	+67:22	6	Sexta
+355		20	UMi	20	086:30.0	+63:55	6	Polari proxima
+356	314	21	UMa	1	107:36.5	+40:02	4	Quae in rostro
+357	315	22	UMa	2	107:10.0	+43:55	4	Sub oculo sinistro
+358	316	23	UMa	3	106:08.0	+44:22	5	Contigua sub hac
+359	317	24	UMa	4	108:25.0	+47:50	4	Supra oculum dextrum
+360	318	25	UMa	5	109:44.5	+47:44	4	Supra oculum sinistrum
+361	319	26	UMa	6	114:42.5	+51:36	5	Ad aurem sinistram
+362	320	27	UMa	7	113:50.0	+42:30	5	Infima et praecedens in parvo $\triangle$ colli
+363	321	28	UMa	8	115:02.0	+45:03	4	Sequens in eodem triangulo
+364	322	29	UMa	9	118:00.0	+46:21	5	Suprema in apice ejusdem $\triangle$
+365	323	30	UMa	10	120:38.0	+42:36	4	In collo, dicto triangulo succedens
+366	324	31	UMa	11	123:38.5	+38:15	4	Sequens infra hanc
+367	325	32	UMa	12	120:32.5	+34:34	3	In genu sinistro anteriori
+368	326	33	UMa	13	115:56.0	+29:15	3	Duarum in dextro pede borealior
+369	327	34	UMa	14	117:10.0	+28:38	3	Australior
+370	328	35	UMa	15	117:07.0	+33:30	5	Infra genu dextrum
+371	329	36	UMa	16	117:26.0	+36:06	5	In ipso genu dextro
+372	330	37	UMa	17	129:34.0	+49:40	2	Superior praecedenti. in $\Box$ majori
+373	331	38	UMa	18	133:43.5	+45:03	2	Inferior ejusdem
+374	332	39	UMa	19	145:25.5	+51:37	2	Superior sequentium quadrati
+375	333	40	UMa	20	144:45.0	+47:06	2	Inferior earundem
+376	334	41	UMa	21	133:56.5	+29:51	4	Superior sinistri pedis posterior.
+377	335	42	UMa	22	135:04.5	+28:45	4	Sequens et australior
+378	336	43	UMa	23	142:33.0	+35:14	4	In genu praecedentis pedum poster.
+379	337	44	UMa	24	150:55.0	+26:14	4	Praecedens duar. in dex. pede poster.
+380	338	45	UMa	25	151:36.0	+24:54	4	Sequens et australior
+381	339	46	UMa	26	153:10.0	+54:18	2	Antepenultima caudae
+382	340	47	UMa	27	159:56.5	+56:22	2	Penultima
+383	341	48	UMa	28	171:12.0	+54:25	2	Ultima caudae
+384	342	49	UMa	29	167:43.5	+40:06	2	Informis inter caud. huius et leonis
+385		50	UMa	30	148:10.0	+41:30	4	Quae in clune
+386		51	UMa	31	141:02.0	+33:01	5	In posteriore sinistro pede
+387		52	UMa	32	126:17.0	+17:55	3	Infor. inter Ur. prio. ped. et cap. \leo\ pri.
+388		53	UMa	33	128:10.0	+20:42	4	Quae supra hanc ad ortum
+389		54	UMa	34	125:00.0	+20:05	4	Quae hanc praeit
+390		55	UMa	35	121:57.0	+20:51	4	Ante hanc duarum sequens
+391		56	UMa	36	119:42.0	+23:41	4	Praecedens earundem
+392		57	UMa	37	134:12.0	+21:53	4	Inter posterior. pedes \&\ \leo\ praeced.
+393		58	UMa	38	138:55.0	+25:04	4	Sequens ad boream
+394		59	UMa	39	139:57.0	+24:50	3	Quae hanc ad Austrum sequitur
+395		60	UMa	40	143:22.0	+21:28	3	Praecedens duar. in basi Oxigon.
+396		61	UMa	41	146:09.0	+20:44	3	Sequens
+397		62	UMa	42	145:19.0	+24:58	4	Tertia et Borealis in Oxygonio
+398		63	UMa	43	162:16.0	+40:30	5	Quae inter ur. clunes et luci. infor. sup. comam Bereni.
+399		64	UMa	44	111:29.0	+58:08	6	Prima quae inter ext. et penult. caudae
+400		65	UMa	45	113:55.0	+47:14	6	Secunda earundem
+401		66	UMa	46	109:49.0	+47:30	6	Tertia
+402		67	UMa	47	143:17.0	+46:50	6	Prima quae sub infor. cau. ur. mi. et caudam \leo
+403		68	UMa	48	153:58.0	+47:55	6	Secunda earundem
+404		69	UMa	49	156:00.0	+48:40	6	Tertia
+405		70	UMa	50	156:30.0	+49:42	6	Quarta
+406		71	UMa	51	156:19.0	+49:42	6	Quinta
+407		72	UMa	52	169:05.0	+49:00	6	Sexta
+408		73	UMa	53	168:01.0	+49:27	6	Septima
+409		74	UMa	54	175:42.0	+48:11	6	Octava
+410		75	UMa	55	166:02.0	+52:25	6	Nona
+411		76	UMa	56	121:41.0	+35:40	6	Parvula contiguarum in femore
+412	343	77	Dra	1	228:56.5	+76:17	4	Quae est in lingua
+413	344	78	Dra	2	244:14.5	+78:15	4	In ore
+414	345	79	Dra	3	246:19.5	+75:21	3	Duar. lucidarum in capite praeced.
+415	346	80	Dra	4	259:03.0	+80:21	4	Quae ad genam
+416	347	81	Dra	5	262:24.0	+75:03	3	Sequens lucidarum (vulgo lucida cap.)
+417	348	82	Dra	6	287:04.0	+81:53	5	In prima colli infexione tri. borealium
+418	349	83	Dra	7	294:31.0	+77:57	5	Australis
+419	350	84	Dra	8	290:33.5	+79:51	5	Media earundem
+420	351	85	Dra	9	309:29.0	+80:53	4	Quae sequitur ad ortum
+421	352	86	Dra	10	358:33.0	+81:51	4	Quae est prope secundam flexuram
+422	353	87	Dra	11	012:26.5	+82:49	3	Borea $\Box$ secundae flexurae
+423	354	88	Dra	12	015:21.0	+78:09	4	Borea lateris sequentis
+424	355	89	Dra	13	027:47.0	+79:25	3	Australis eiusdem lateris
+425	356	90	Dra	14	045:18.0	+83:05	4	Sequentis trianguli praecedens
+426	357	91	Dra	15	049:40.5	+80:38	4	Quae sequitur ad austrum
+427	358	92	Dra	16	026:44.0	+80:54	4	Quae supra hanc
+428	359	93	Dra	17	096:34.5	+83:04	4	In reliquo triangulo sequens
+429	360	94	Dra	18	091:28.0	+83:29	4	Australis eiusdem
+430	361	95	Dra	19	065:31.0	+84:48	4	Praecedens ac borealis trianguli
+431	362	96	Dra	20	149:44.5	+81:04	3	Quae in flexura nodi tertij
+432	363	97	Dra	21	126:26.0	+86:53	4	Polo Zodiaci proxima
+433	364	98	Dra	22	178:21.0	+83:18	5	Quae 24 sequitur
+434	365	99	Dra	23	178:22.0	+81:41	5	Succedens huic
+435	366	100	Dra	24	176:51.5	+84:46	3	Polo vicionior, mediocriter lucida
+436	367	101	Dra	25	187:55.0	+78:32	3	Praecedens antepe. ab extre. flexione
+437	368	102	Dra	26	192:28.5	+74:12	3	Antepenultima flexuram praecedens
+438	369	103	Dra	27	179:22.0	+71:04	3	Penultima ad flexuram
+439	370	104	Dra	28	149:17.0	+65:18	5	Quae flexuram sequitur, secunda
+440	371	105	Dra	29	152:10.5	+66:36	2	Quae feluram proxime sequitur
+441	372	106	Dra	30	130:26.0	+61:33	3	Penultim caudae
+442	373	107	Dra	31	124:37.5	+57:07	3	Ultima caudae
+443	374	108	Dra	32	001:04.0	+77:31	5	Inter 11 et brachium Cephei, infor.
+444	375	109	Cep	1	030:13.0	+71:07	3	In cingulo
+445	376	110	Cep	2	007:13.0	+68:54	3	Lucida in humero
+446	377	111	Cep	3	027:53.5	+62:35	4	Quae in sinistro humero
+447	378	112	Cep	4	008:29.0	+61:03	4	Quae in tiara sequitur ad boream
+448		113	Cep	5	007:53.5	+59:59	4	Quae in tiara ad Austrum
+449		114	Cep	6	013:39.0	+58:46	4	Quae in tiara ad Ortum
+450		115	Cep	7	359:21.0	+71:49	4	Australis duar.in flexura dex. bra.
+451		116	Cep	8	359:54.0	+74:00	4	Borealis
+452		117	Cep	9	018:46.0	+65:42	5	Quae in scapulis
+453		118	Cep	10	057:33.0	+75:27	4	In dextro pede
+454		119	Cep	11	054:23.0	+64:28	3	In sinistro pede
+455	379	120	Boo	1	174:09.5	+58:53	4	In manu sinistra trium praecedens
+456	380	121	Boo	2	175:33.0	+58:51	4	Secunda
+457	381	122	Boo	3	176:59.5	+60:05	4	Tertia
+458	382	123	Boo	4	181:18.0	+54:40	4	In cubito sinistro
+459	383	124	Boo	5	193:05.5	+49:33	3	In humero sinistro
+460	384	125	Boo	6	198:43.5	+54:15	3	In capite
+461	385	126	Boo	7	207:29.5	+49:01	3	In dextro humero supra coronam
+462	386	127	Boo	8	202:29.5	+40:40	3	Quae in coxendice sub brac. dextro
+463	387	128	Boo	9	198:16.0	+42:11	4	Inferior duar. contiguar. in dorso
+464	388	129	Boo	10	197:17.5	+42:35	4	Superior earundem
+465	389	130	Boo	11	207:26.5	+27:57	3	Quae est in crure dextro
+466	390	131	Boo	12	193:42.0	+28:09	3	Suprema in tibia sinistra
+467	391	132	Boo	13	192:25.0	+26:33	4	Media
+468	392	133	Boo	14	193:37.0	+25:14	4	Infima
+469	393	134	Boo	15	198:39.0	+31:02	1	In fimbria tunicae Arcturus dicta
+470	394	135	Boo	16	206:13.5	+30:27	4	Infima tri. infor. circa dext. genu
+471	395	136	Boo	17	207:11.0	+31:22	4	Media
+472	396	137	Boo	18	207:52.0	+33:52	4	Suprema
+473		138	Boo	19	208:11.0	+40:14	5	Praecedens 4 in dextra manu
+474		139	Boo	20	209:40.0	+40:31	5	Sequens ad Austrum
+475		140	Boo	21	207:53.0	+42:16	5	Borealis
+476		141	Boo	22	209:16.0	+41:55	6	Quae hanc sequitur
+477		142	Boo	23	209:34.5	+45:06	5	Praece. duar. austral. sub ma. in Coloboro
+478		143	Boo	24	211:26.5	+46:52	5	Sequens
+479		144	Boo	25	207:32.0	+53:27	4	Superior in Coloboro
+480		145	Boo	26	212:35.0	+54:00	4	Informis hanc sequens
+481		146	Boo	27	191:49.0	+60:40	6	Pri. ear. quae. sup. ca. Bo. in re. li. cum flex. ulti. et cap. Dra.
+482		147	Boo	28	192:33.0	+60:57	6	Secunda earundem
+497	397	148	CrB	1	216:38.5	+44:23	2	Lucida coronae
+498	398	149	CrB	2	213:37.0	+46:08	4	Praecedens
+499	399	150	CrB	3	213:10.5	+48:25	5	Supra hanc
+500	400	151	CrB	4	218:02.0	+50:21	6	Quae succedit magis septent. versus
+501	401	152	CrB	5	219:14.5	+44:33	4	Quae sequitur lucidam
+502	402	153	CrB	6	221:25.0	+44:52	4	Proxime sequens
+503	403	154	CrB	7	223:32.0	+46:09	4	Quae hanc rursus comitatur
+504	404	155	CrB	8	223:02.0	+48:24	6	Omnium ultima
+505	405	156	Her	1	250:31.0	+37:23	3	In capite
+506	406	157	Her	2	235:27.5	+42:48	3	In humero dextro
+507	407	158	Her	3	233:36.0	+40:05	3	Penultima dextri brachij
+508	408	159	Her	4	230:06.5	+37:19	4	Infima in dextro brachio
+509	409	160	Her	5	249:10.0	+47:47	3	In sinsitro humero
+510	410	161	Her	6	254:22.0	+49:23	4	In sinistro brachio
+511	411	162	Her	7	259:36.0	+51:16	4	Praecedens in exuvijs leonis
+512	412	163	Her	8	267:19.0	+52:19	4	Sequens in triangulo exuviarum
+513	413	164	Her	9	263:57.0	+53:46	4	In basi trianguli ad boream
+514	414	165	Her	10	263:38.0	+52:47	4	Media earum quae in exuvijs
+515	415	166	Her	11	236:02.0	+53:10	3	Quae est in coxa sinistra
+516	416	167	Her	12	242:45.5	+53:21	3	Hac orientalior, in femore sinistro
+517	417	168	Her	13	246:21.5	+59:38	4	Praecedens tri. contiguar. in femore
+518	418	169	Her	14	247:19.0	+60:11	4	Media
+519	419	170	Her	15	249:47.5	+60:13	4	Sequens
+520	420	171	Her	16	262:56.0	+60:47	3	In genu sinistro
+521	421	172	Her	17	254:17.0	+69:22	3	Quae in sinis. sura prope cap. Draco.
+522	422	173	Her	18	247:05.5	+71:20	6	Praeced. tri. obscurar. in pede sinis.
+523	423	174	Her	19	251:07.0	+71:14	6	Media earundem
+524	424	175	Her	20	258:00.0	+71:05	9	Ultima
+525	425	176	Her	21	233:08.5	+60:22	3	In superiori femore dextro
+526	426	177	Her	22	227:39.5	+63:14	4	Borealior in eodem femore
+527	427	178	Her	23	218:43.5	+65:55	4	Quae est in dextro genu
+528	428	179	Her	24	215:57.0	+63:51	4	Quae est in superiore sura
+529	429	180	Her	25	212:43.0	+64:23	4	Quae in crure
+530	430	181	Her	26	226:32.0	+62:29	5	Praecedens in dextro crure
+531	431	182	Her	27	212:28.5	+60:15	4	Quae in tibia dextri ped. circa talum
+532	432	183	Her	28	207:06.0	+57:15	4	Extrema in dextro pede
+533	433	184	Lyr	1	279:43.0	+61:47	1	Lucida Lyrae
+534	434	185	Lyr	2	283:14.0	+62:27	5	Quae supra lucidem ad aquilonem
+535	435	186	Lyr	3	282:26.0	+60:26	5	Quae infra lucidam ad Eurum
+536	436	187	Lyr	4	286:10.5	+59:26	4	Quae in medio eductionis cornuum
+537	437	188	Lyr	5	294:32.5	+60:46	5	Duarum contiguarum ad boream
+538	438	189	Lyr	6	295:02.0	+59:41	5	Quae ad Austrum
+539	439	190	Lyr	7	283:16.5	+56:05	3	Duar. praecedentium in iugo, borea
+540	440	191	Lyr	8	283:03.5	+55:16	6	Parva sub hac
+541	441	192	Lyr	9	286:11.0	+55:06	3	In iugo duar. sequentium borea
+542	442	193	Lyr	10	286:20.0	+54:31	6	Parva, quae huic subest
+543	443	194	Lyr	11	290:52.0	+58:06	5	Quae in medio fere corpore
+544	444	195	Cyg	1	295:44.0	+49:02	3	In rostro
+545	445	196	Cyg	2	299:20.0	+50:42	5	In capite
+546	446	197	Cyg	3	307:33.0	+54:19	4	In medio colli
+547	447	198	Cyg	4	319:25.0	+57:09	3	In pectore
+548	448	199	Cyg	5	329:53.5	+59:56	2	In cauda
+549	449	200	Cyg	6	310:53.0	+64:28	3	Prima et lucidis. in ancone super. alae
+550	450	201	Cyg	7	313:21.0	+69:42	4	Trium in superiori vola, australis
+551	451	202	Cyg	8	312:39.5	+71:31	4	Penultima superioris alae
+552	452	203	Cyg	9	309:36.5	+73:50	4	Extrema superioris alae
+553	453	204	Cyg	10	322:09.5	+49:26	3	Quae in ancone inferioris alae
+554	454	205	Cyg	11	324:18.0	+51:41	4	In medio ipsius
+555	455	206	Cyg	12	327:43.0	+43:44	3	Extrema inferioris alase
+556	456	207	Cyg	13	330:32.0	+54:59	4	Praecedens in infimo pede
+557	457	208	Cyg	14	335:21.5	+56:36	4	Quae sequitur in infimo genu
+558	458	209	Cyg	15	322:50.0	+63:37	4	Aust. et praec. duar. contig. in sup. pede
+559	459	210	Cyg	16	324:34.5	+64:17	4	Sequens earundem et borealior
+560	460	211	Cyg	17	333:03.5	+50:33	4	Inferior duar. infor. dex. alam sequens
+561	461	212	Cyg	18	334:53.5	+51:31	4	Superior earundem
+562		213	Cyg	19	334:33.0	+38:39	3	In extrema dextra ala Cygni
+563		214	Cyg	20	289:57.0	+66:15	4	Infer. Praec. duar. infor. int. ly. et sup. alam Cygni
+564		215	Cyg	21	294:49.5	+68:52	4	Superior earundem
+565		216	Cyg	22	313:31.0	+69:35	4	Trium in superior. ala Cygni infima
+566		217	Cyg	23	328:44.0	+25:11	6	Prima in infer. ala Cygni
+567		218	Cyg	24	328:22.0	+35:35	6	Quae in inferior. eius femore
+568		219	Cyg	25	318:15.0	+53:12	6	Ultima in inf. ala Cygni
+569		220	Cyg	26	313:18.0	+69:42	6	Quae in superior. ala Cygni
+		221	Cyg	27	316:15.0	+55:30	0	Nova an:1600, in pectore Cygni
+570	462	222	Cas	1	029:35.0	+44:40	4	In capite
+571	463	223	Cas	2	032:17.5	+46:35	3	In pectore, Schedir
+572	464	224	Cas	3	034:38.0	+47:05	4	In cingulo
+573	465	225	Cas	4	038:27.5	+48:46	3	In flexura ad coxas
+574	466	226	Cas	5	042:21.0	+46:22	3	Ad genu
+575	467	227	Cas	6	049:13.5	+47:29	3	In crure
+576	468	228	Cas	7	056:39.0	+48:54	4	Extrema pedis
+577	469	229	Cas	8	036:14.5	+43:06	4	In brachio sinistro
+578	470	230	Cas	9	035:16.0	+43:28	5	In cubito sinitro
+579	471	231	Cas	10	024:39.0	+49:24	6	In cubite dextro
+580	472	232	Cas	11	037:06.0	+52:14	4	In erectione sedis
+581	473	233	Cas	12	029:35.5	+51:14	3	Lucida cathedrae
+582	474	234	Cas	13	025:34.0	+51:08	6	Extrema cathedrae
+583	475	235	Cas	14	025:32.0	+52:39	6	Quae iuxta hanc ad extremitat. Sellae
+584	476	236	Cas	15	049:28.0	+52:48	6	Quae in rec. fere linea cum XI et XVII
+585	477	237	Cas	16	052:21.0	+56:13	6	Extrema scabelli
+586	478	238	Cas	17	052:23.0	+54:27	6	Media scabelli
+587	479	239	Cas	18	051:58.0	+52:08	6	In scabello proxime ad plantam ped.
+588	480	240	Cas	19	042:57.5	+44:57	6	Quae genu sequitur
+589	481	241	Cas	20	040:00.0	+45:04	6	Quae genu praecedit
+590	482	242	Cas	21	036:52.0	+47:31	6	Gyrus umbilici
+591	483	243	Cas	22	029:10.0	+45:38	6	Parvula ad crinea Cassiopeae
+592	484	244	Cas	23	029:32.0	+41:15	6	Sequens ex duabus borealib. in virga
+593	485	245	Cas	24	027:57.0	+41:25	6	Praecendes earundem
+594	486	246	Cas	25	026:56.0	+39:15	6	Penultima Virgae
+595	487	247	Cas	26	025:54.5	+38:09	6	Extrema virgae
+596		248	Cas	27	061:46.0	+53:16	6	Prima supra cathedram Cassiopeae
+597		249	Cas	28	066:12.0	+53:32	6	Secunda earundem
+598		250	Cas	29	060:11.0	+52:04	6	Tertia
+599		251	Cas	30	066:45.0	+59:08	6	Quarta
+600		252	Cas	31	077:17.0	+35:50	6	Quae in cusp. par. trian. prox. pol. Zodia.
+601		253	Cas	32	087:19.0	+35:48	6	Inform. cir. Urs. min. prima
+602		254	Cas	33	092:33.0	+34:49	6	Secunda earundem
+603		255	Cas	34	093:00.0	+30:22	6	Tertia
+604		256	Cas	35	090:45.0	+44:10	6	Quarta
+605		257	Cas	36	090:57.0	+45:32	6	Quinta
+606		258	Cas	37	086:15.0	+45:32	6	Sexta
+607		259	Cas	38	090:10.0	+54:43	6	Septima
+608		260	Cas	39	087:45.0	+56:15	6	Octava
+609		261	Cas	40	094:13.0	+56:55	6	Nona
+610		262	Cas	41	089:58.0	+59:18	6	Decima
+611		263	Cas	42	097:54.0	+60:07	6	Undecima
+612		264	Cas	43	100:14.0	+62:04	6	Duodecima
+613		265	Cas	44	099:37.0	+62:46	6	Decima tertia
+614		266	Cas	45	110:58.0	+63:17	6	Decima quarta
+		267	Cas	46	036:54.0	+53:45	0	Nova anni 1572
+615	488	268	Per	1	048:31.0	+39:00	6	In extrema dext. manus obvolutione
+616	489	269	Per	2	053:09.5	+37:28	4	In cubito dextro
+617	490	270	Per	3	054:26.5	+34:30	3	In humero dextro
+618	491	271	Per	4	049:04.5	+31:34	4	Quae in sinistro humero
+619	492	272	Per	5	051:50.0	+34:26	5	Quae in capitis vertice
+620	493	273	Per	6	053:33.0	+30:36	4	Quae in dorso est
+621	494	274	Per	7	056:17.0	+30:05	2	Fulgens in dextro latere
+622	495	275	Per	8	057:04.5	+27:59	5	Quae proxime infra sequitur
+623	496	276	Per	9	058:13.5	+27:55	5	Hanc sequens parva
+624	497	277	Per	10	059:15.0	+27:14	3	Quae est ad flexuram eijusdem lateris
+625	498	278	Per	11	052:06.0	+26:04	4	Quae in cubito sinistro
+626	499	279	Per	12	050:37.0	+22:22	3	Caput Medusae seu Algol
+627	500	280	Per	13	050:31.0	+20:54	5	Quae sub Algol
+628	501	281	Per	14	049:18.0	+20:33	4	Hanc praecedens
+629	502	282	Per	15	048:20.0	+21:35	4	Praecedens ad boream in eodem capite
+630	503	283	Per	16	066:13.5	+28:22	5	In poplite dextro
+631	504	284	Per	17	064:11.5	+28:50	4	Quae dextrum genu praecedit
+632	505	285	Per	18	063:55.0	+26:11	5	Flexuram genu praecedens
+633	506	286	Per	19	065:14.0	+26:39	4	Media in genu dextro
+634	507	287	Per	20	066:00.0	+24:35	6	Quae infra genu dextrum
+635	508	288	Per	21	068:01.0	+18:56	5	Quae est in planta pedis dextri
+636	509	289	Per	22	058:11.0	+22:06	4	Quae in sinistro femore
+637	510	290	Per	23	060:08.0	+19:04	3	Quae in sinistro genu
+638	511	291	Per	24	059:23.5	+14:53	5	In crure sinitro
+639	512	292	Per	25	055:33.0	+12:08	4	Quae in sinsitro calcaneo
+640	513	293	Per	26	057:36.0	+11:17	3	Sequens sinistri pedis
+641	514	294	Per	27	056:45.0	+42:26	5	Informis supra caput
+642	515	295	Per	28	062:32.0	+29:31	5	Quae in superiori parte femoris dextri
+643	516	296	Per	29	046:16.0	+20:53	4	Informis praecedens caput Medusae
+644		297	Per	30	062:18.0	+45:10	6	Prima ear. quae in rec. li. cum luci. lat. Pers. et Stel. Polari
+645		298	Per	31	064:12.0	+48:07	6	Secunda earundem
+646		299	Per	32	064:41.0	+49:27	6	Tertia earundem
+647		300	Per	33	066:25.0	+53:37	6	Quarta
+648	517	301	Aur	1	083:38.0	+32:15	6	Superior et praecedens duarum in capite
+649	518	302	Aur	2	084:14.0	+30:50	4	Inferior et sequens
+650	519	303	Aur	3	076:16.0	+22:50	1	In sinistro humero fulgens, Capella
+651	520	304	Aur	4	085:52.0	+21:27	2	Lucida in dextro humero
+652	521	305	Aur	5	084:28.0	+13:44	4	In dextro brachio
+653	522	306	Aur	6	073:09.0	+20:52	4	Que in sinsitro cubito
+654	523	307	Aur	7	073:05.5	+18:08	4	Praecedens haedus
+655	524	308	Aur	8	073:49.5	+18:11	4	Sequens haedus
+656	525	309	Aur	9	071:04.5	+10:22	4	In superiori pede
+657		310	Aur	10	084:25.5	+27:27	5	Quae supra lucidam in dextro humero
+658		311	Aur	11	076:52.5	+18:34	6	Duarum in lumbis borea
+659		312	Aur	12	076:06.0	+16:59	5	Australis
+660		313	Aur	13	074:58.0	+15:21	5	Quae infra hanc ad Occasum
+661		314	Aur	14	077:09.0	+14:04	6	Qae hanc sequitur
+662		315	Aur	15	072:00.0	+15:03	5	Quae infra haedos circa clunes
+663		316	Aur	16	082:12.5	+15:42	5	Duarum in dextro brachio praeced.
+664		317	Aur	17	082:24.0	+15:43	5	Sequens
+665		318	Aur	18	082:35.0	+13:49	6	Quae infra hanc in dextro crure
+666		319	Aur	19	076:39.5	+11:15	5	Quae in sinistro crure
+667		320	Aur	20	078:34.0	+08:51	5	In dextro pede
+668		321	Aur	21	070:04.5	+14:51	5	Duar. informi. circa Ericht. Praeced.
+669		322	Aur	22	070:31.0	+14:02	5	Sequens et australis
+670		323	Aur	23	087:47.0	+06:04	4	Infor. int. Ericht. et pe. \gemini\ quae ad ort. B.
+671		324	Aur	24	082:58.0	+04:06	4	Secunda
+672		325	Aur	25	083:58.0	+02:26	4	Quae infra hanc ad ortum
+673		326	Aur	26	079:52.5	+02:28	4	Quae hanc praeit
+674		327	Aur	27	081:55.0	+01:06	4	Praecedens omnium
+688	540	328	Oph	1	256:50.0	+35:57	3	In capite
+689	541	329	Oph	2	259:45.0	+28:01	3	In dextro humero
+690	542	330	Oph	3	261:05.0	+26:11	3	Inferior et sequens in dextro humero
+691	543	331	Oph	4	244:59.5	+32:35	4	Praecedens in sinistro humero
+692	544	332	Oph	5	246:16.0	+31:56	4	Sequens in eodem humero
+693	545	333	Oph	6	240:03.0	+23:39	4	Quae in sinistro cubito
+694	546	334	Oph	7	236:44.5	+17:19	3	In sinistra manu borealior
+695	547	335	Oph	8	237:57.0	+16:30	3	Sequens et australior
+696	548	336	Oph	9	259:33.0	+15:19	4	In dextro ancone
+697	549	337	Oph	10	264:13.5	+13:47	4	Australior et praeced. in dextra manu
+698	550	338	Oph	11	265:14.5	+15:20	5	Borealior et sequens in eadem manu
+699	551	339	Oph	12	252:24.0	+07:18	3	In dextro genu
+700	552	340	Oph	13	243:39.0	+11:30	3	Quae in sinistro genu
+701	553	341	Oph	14	254:23.0	+02:12	3	In dextra tibia
+702	554	342	Oph	15	266:31.0	+33:02	4	Quinta informium in via lactea
+703		343	Oph	16	226:48.0	+26:36	4	Quae supra lucidam in collo serpentis
+704		344	Oph	17	254:49.0	+10:21	4	Quae post dextrum femur Ophiuchi a tergo
+705		345	Oph	18	258:57.0	+08:04	3	Sequentium duarum austrina
+706		346	Oph	19	259:48.0	+10:35	4	Quae borea
+707		347	Oph	20	258:45.0	+15:18	4	Quae supra hanc
+708		348	Oph	21	240:57.0	+13:19	5	Quae inter sinist. man. en genus Ophiu.
+709		349	Oph	22	264:30.0	+27:55	4	Infor. cir. Ophiuch. ab or. in dext. hu. Bo.
+710		350	Oph	23	264:38.0	+26:23	4	Media earum
+711		351	Oph	24	264:53.0	+24:50	4	Australis trium
+712		352	Oph	25	265:58.0	+26:10	4	Adhuc sequens tres
+676		353	Oph	26	254:01.0	+02:16	3	In pede dextro ex quatuor praeced.
+677		354	Oph	27	255:42.0	+01:32	4	Sequens
+678		355	Oph	28	256:23.0	+00:20	4	Tertia sequens
+679		356	Oph	29	257:12.0	+00:29	5	Reliqua sequens
+680		357	Oph	30	257:36.0	+00:58	5	Quae calcaneum contingit
+681		358	Oph	31	256:50.0	+07:10	5	In crure dextro
+682		359	Oph	32	261:45.0	+04:20	6	Informis extra crus
+683		360	Oph	33	240:07.0	+23:34	5	Quae sequitur duas in manu
+684		361	Oph	34	255:00.0	+10:18	5	Quae in femore Ophiuchi
+685		362	Oph	35	259:02.0	+08:05	4	Sequens australior
+686		363	Oph	36	260:04.0	+10:40	5	Versus duas in dextra manu
+687		364	Oph	37	259:05.0	+15:06	5	Borealior
+713	555	365	Ser	1	221:35.0	+38:12	5	Praecedens in ore
+714	556	366	Ser	2	224:24.5	+39:06	3	Quae in ore est
+715	557	367	Ser	3	227:06.5	+35:25	3	Quae in Temporibus
+716	558	368	Ser	4	224:21.5	+34:27	3	In eductione colli
+717	559	369	Ser	5	225:10.0	+37:28	4	Quae ad sinistrum oculum
+718	560	370	Ser	6	226:32.0	+42:37	4	Quae ad nares
+719	561	371	Ser	7	222:46.5	+28:58	3	Secunda in collo infra caput
+720	562	372	Ser	8	226:30.0	+25:35	2	In medio nexu colli
+721	563	373	Ser	9	228:46.5	+24:05	3	Australior trium
+722	564	374	Ser	10	230:26.5	+16:26	4	Quae est in secunda flexione
+723	565	375	Ser	11	264:34.5	+19:57	3	Antepenultima caudae
+724	566	376	Ser	12	270:12.5	+20:37	3	Penultima
+725	567	377	Ser	13	280:10.0	+26:59	3	Ultima
+726	568	378	Sge	1	301:32.0	+39:13	4	Superior et orientalior
+727	569	379	Sge	2	297:55.0	+38:58	5	Media seu hanc przecedens
+728	570	380	Sge	3	298:31.0	+39:31	6	Parvula quae est supra mediam
+729	571	381	Sge	4	295:30.5	+38:53	4	Super. duar. contiguar. in Glyphide
+730	572	382	Sge	5	295:39.0	+38:18	4	Inferior earundem
+731		383	Sge	6	300:13.0	+42:43	4	Inferior duar. infro. supra sagittam
+732		384	Sge	7	301:36.0	+44:02	4	Superior earundem informium
+733		385	Sge	8	293:57.0	+46:03	4	Tertia in Oxygenio earun. informium
+734	573	386	Aql	1	299:28.5	+27:08	6	Quae est in capite
+735	574	387	Aql	2	296:53.0	+26:49	3	In collo
+736	575	388	Aql	3	296:09.0	+29:21	2	Lucida in scapulis
+737	576	389	Aql	4	295:33.0	+30:54	6	Parva quae supra lucidam
+738	577	390	Aql	5	295:26.0	+31:18	3	Quae in sinistro humero
+739	578	391	Aql	6	296:08.5	+31:59	5	Quae sequitur parva
+740	579	392	Aql	7	291:16.5	+28:46	4	Superior et praecedens in inferiori ala
+741	580	393	Aql	8	292:14.0	+26:35	5	Inferior et sequens in ala
+742	581	394	Aql	9	284:15.5	+36:16	3	Cauda Vulturis
+743	582	395	Aql	10	282:44.0	+37:40	3	Quae proxime caudam praecedit, informis
+744	583	396	Aql	11	279:12.0	+43:32	4	Media informium supra caudam
+745	584	397	Aql	12	279:17.5	+41:05	4	Septima infor. quae sci. ex tribus sequitur
+746	585	398	Atn	1	299:21.5	+18:48	3	Manus sinistra
+747	586	399	Atn	2	290:17.5	+20:14	3	Latus dextrum
+748	587	400	Atn	3	289:17.0	+14:28	3	Genu
+749		401	Atn	4	288:01.0	+24:56	3	Quae in dextro brachio
+750		402	Atn	5	294:50.0	+21:38	3	Quae in pectore
+751		403	Atn	6	281:46.0	+17:41	3	In dextro pede
+752		404	Atn	7	280:29.0	+16:57	4	Informis hanc praecedens
+753	588	405	Del	1	308:32.0	+29:08	3	Lucida caudae
+754	589	406	Del	2	309:48.0	+28:52	6	Quae caudam sequitur
+755	590	407	Del	3	309:42.0	+27:34	6	Quae infra caudam
+756	591	408	Del	4	310:56.0	+31:57	3	In rhomboide praecede. lateris australior
+757	592	409	Del	5	311:50.5	+33:05	3	Eiusdem lateris borealior
+758	593	410	Del	6	313:36.5	+32:00	3	Sequentis lateris australior
+759	594	411	Del	7	313:52.0	+32:47	3	Quae est in capite
+760	595	412	Del	8	310:17.0	+32:08	5	Quae in praec. latere IIII contigue anteit
+761	596	413	Del	9	309:18.0	+30:41	6	Praecedens duar. infimar. in rhomboide
+762	597	414	Del	10	310:42.0	+30:41	6	Sequens earundem
+763	598	415	Equ	1	317:32.5	+20:12	4	Praecedens capitis
+764	599	416	Equ	2	319:54.5	+21:06	4	Sequens capitis
+765	600	417	Equ	3	317:54.0	+25:16	4	Praecedens oris
+766	601	418	Equ	4	318:54.5	+24:52	4	Sequens oris
+767	602	419	Peg	1	326:22.0	+22:07	3	Os Pegasi
+768	603	420	Peg	2	331:15.5	+16:25	4	Caput
+769	604	421	Peg	3	329:45.5	+15:43	5	Quae ad Austrum in capite
+770	605	422	Peg	4	343:00.0	+14:30	6	Inferior et sequens in iuba
+771	606	423	Peg	5	342:44.0	+15:43	6	Superior et sequens in iuba
+772	607	424	Peg	6	340:39.5	+17:41	3	Lucida colli
+773	608	425	Peg	7	342:25.0	+18:29	5	Sequens in collo
+774	609	426	Peg	8	333:23.0	+36:42	4	Sinistrum crus
+775	610	427	Peg	9	338:50.0	+34:19	4	Sinistrum genu
+776	611	428	Peg	10	344:03.0	+41:00	4	Dextrum crus
+777	612	429	Peg	11	347:29.5	+28:49	4	Praecedens duarum in pectore
+778	613	430	Peg	12	348:53.5	+29:24	4	Sequens
+779	614	431	Peg	13	350:10.5	+35:07	3	Dextrum genu
+780	615	432	Peg	14	349:25.0	+34:24	5	In eodem genus ad Austrum
+781	616	433	Peg	15	355:33.0	+25:35	6	Praecedens duarum in ala
+782	617	434	Peg	16	357:06.0	+24:50	6	Sequens in ala et australior
+783	618	435	Peg	17	347:56.5	+19:26	2	Prima alae, Marchab
+784	619	436	Peg	18	353:49.0	+31:07	2	Eductio cruris, Scheat
+785	620	437	Peg	19	003:38.0	+12:35	2	Extrema alae
+786		438	Peg	20	336:28.0	+20:51	4	In collo Pegasi
+787		439	Peg	21	324:51.0	+33:21	4	Infor. int. os Peg. et ped. sin. et quae in rec. li. ad alam Pegasi
+788		440	Peg	22	328:47.0	+36:11	4	Quae supra hanc
+789		441	Peg	23	345:15.0	+23:16	4	Quae primam sequitur
+790	621	442	And	1	008:47.0	+25:42	2	Caput
+791	622	443	And	2	017:06.5	+27:06	5	Infima in scapula dextra
+792	623	444	And	3	015:25.0	+23:03	4	Inferior in sinistro humero
+793	624	445	And	4	014:58.0	+31:33	5	In dextro brachio trium australior
+794	625	446	And	5	015:45.5	+33:20	4	Borea
+795	626	447	And	6	016:07.0	+32:14	5	Media
+796	627	448	And	7	010:28.0	+40:56	4	Australior in superiori manu
+797	628	449	And	8	011:46.0	+41:44	4	Borealior
+798	629	450	And	9	014:23.0	+42:08	5	Obscura ibidem
+799	630	451	And	10	012:47.0	+43:49	4	Suprema omnium in boreali manu
+800	631	452	And	11	015:09.0	+17:48	4	Praeced. et sup. duar. in sinis. brachio
+801	632	453	And	12	016:53.5	+15:58	5	Quae in sinistro cubito
+802	633	454	And	13	024:49.0	+25:59	2	Australior in cingulo
+803	634	455	And	14	024:06.5	+30:33	4	Media
+804	635	456	And	15	023:36.0	+32:30	4	Borea
+805	636	457	And	16	038:39.0	+27:46	2	In australi pede lucida
+806	637	458	And	17	039:06.5	+36:49	5	Extrema in superiori pede
+807	638	459	And	18	036:52.0	+35:21	4	Lucidior et praeced. in dextro pede
+808	639	460	And	19	035:06.0	+28:59	5	Suprema in sinistra sura
+809	640	461	And	20	033:23.0	+27:54	5	Inferior
+810	641	462	And	21	030:56.0	+36:20	5	Quae ad genu dextrum
+811	642	463	And	22	354:00.0	+57:19	4	Quae in extremo catenae annulo
+812	643	464	And	23	016:19.5	+24:20	3	Clarior et superior in sinistra scapula
+813	644	465	Tri	1	031:19.0	+16:49	4	In apice trianguli
+814	645	466	Tri	2	036:49.5	+20:33	4	In basi ad boream
+815	646	467	Tri	3	037:59.0	+19:29	5	Media
+816	647	468	Tri	4	037:58.0	+18:57	4	Australior in basi
+483	527	469	Com	1	168:17.0	+28:25	3	In cuspide pri. et borealis trianguli
+484	540	470	Com	2	178:15.0	+28:32	5	Meus solus. Forte eadem
+485	528	471	Com	3	168:42.0	+27:23	4	Suprema contiguarum sequens
+486	529	472	Com	4	168:46.0	+27:20	4	Inferior earundem
+487	530	473	Com	5	169:19.0	+27:07	4	Quae contiguas sequitur
+488	531	474	Com	6	168:25.0	+25:51	4	Praecedens duar. australi. contiguar.
+489	532	475	Com	7	168:48.5	+26:07	4	Altera ad ortum
+490	533	476	Com	8	168:00.0	+23:30	4	Quae praecedit ad Austrum
+491	534	477	Com	9	171:10.0	+25:16	4	Sequens contiguarum
+492	535	478	Com	10	170:51.0	+24:56	4	Altera contiguarum
+493	536	479	Com	11	172:52.0	+24:00	4	Infima sequens
+494	537	480	Com	12	178:58.5	+32:46	4	Postrema in extensione comae
+495	538	481	Com	13	177:49.5	+31:42	4	Quae hanc mox praecedit
+496	539	482	Com	14	174:17.0	+30:16	4	Quae et hac anterior est
+		483	Com	15	178:15.0	+28:32	5	Quae est in australi cusp. $\triangle$ parvi
+1	1	484	Ari	1	027:37.0	+07:08	4	Australis in praecedente cornu
+2	2	485	Ari	2	028:23.0	+08:29	4	Borealis ac sequens in eoduem cornu
+3	3	486	Ari	3	032:06.0	+09:57	3	Lucida in vertice capitis: Principalis
+4	4	487	Ari	4	032:34.0	+07:23	6	In rictu duarum borea
+5	5	488	Ari	5	033:20.0	+05:43	6	Quae magis ad Austrum
+6	6	489	Ari	6	027:57.0	+05:24	5	Quae in cervice
+7	7	490	Ari	7	038:36.0	+06:07	6	In renibus
+8	8	491	Ari	8	042:57.0	+04:08	5	Quae in eductione caudae
+9	9	492	Ari	9	045:15.0	+01:46	4	Praecedens trium in caudae
+10	10	493	Ari	10	046:24.0	+02:50	5	Media
+11	11	494	Ari	11	047:50.5	+02:36	6	Ultima
+12	12	495	Ari	12	041:22.0	+01:12	6	In femore
+13	13	496	Ari	13	039:35.0	+01:07	6	In poplite
+14	14	497	Ari	14	039:23.0	-01:30	6	In genu sinistro
+15	15	498	Ari	15	037:52.0	-00:39	6	In genu dextro
+16	16	499	Ari	16	038:46.0	+04:01	6	Parvula in alvo
+17	17	500	Ari	17	031:41.0	+09:13	6	Quae est infra lucidam capitis
+18	18	501	Ari	18	040:35.0	+10:50	5	Supra dorsum 4 informium praeced.
+19	19	502	Ari	19	041:23.0	+11:16	4	Sequens sc.\ ad basin occi.\ $\triangle$ ex seq.
+20	20	503	Ari	20	042:40.0	+10:24	3	Orientalis in basi trianguli
+21	21	504	Ari	21	042:51.0	+12:25	4	In apice eiusdem trianguli ad bor.
+22	22	505	Tau	1	048:00.0	-05:57	5	Suprema in sectione
+23	23	506	Tau	2	047:30.0	-07:29	6	Altera post ipsam
+24	24	507	Tau	3	046:18.0	-08:49	4	Tertia
+25	25	508	Tau	4	045:35.5	-09:22	4	Quarta maxime austrina
+26	26	509	Tau	5	051:46.0	-08:41	5	In dextro armo
+27	27	510	Tau	6	055:01.0	-08:03	4	In pectore
+28	28	511	Tau	7	057:59.0	-12:13	4	In geno dextro
+29	29	512	Tau	8	054:19.0	-14:30	4	In suffragine dextra
+30	30	513	Tau	9	064:09.0	-09:32	5	In geno sinistro
+31	31	514	Tau	10	063:11.0	-11:48	5	In suffragine sinistra
+32	32	515	Tau	11	060:12.0	-05:46	3	In facie sucularum prima in naribus
+33	33	516	Tau	12	061:16.5	-04:02	3	Inter hanc et oculorum boreum
+34	34	517	Tau	13	062:22.0	-05:53	4	Quae inter eandem er oculum austr.
+35	35	518	Tau	14	064:12.5	-05:31	1	In austr.ocul. Aldebaran, Pililicium
+36	36	519	Tau	15	062:53.0	-02:36	3	In boreo oculo
+37	37	520	Tau	16	068:12.0	-03:40	6	Ad radicem cornu australis
+38	38	521	Tau	17	072:13.5	-02:30	6	In eodem cornu duarum australior
+39	39	522	Tau	18	071:04.0	-01:49	4	Quae magis at boream
+40	40	523	Tau	19	079:12.0	-02:14	3	In extremum eiusdem
+41	41	524	Tau	20	066:35.0	+00:40	5	In origine cornu septentrionalis
+42	42	525	Tau	21	076:59.5	+05:20	2	In extremitate, communis cum dex.ped.Heniochi
+43	43	526	Tau	22	062:54.0	+01:04	5	In aure duarum borea
+44	44	527	Tau	23	062:38.0	+00:35	4	Australior
+45	45	528	Tau	24	057:51.0	+01:12	5	In collo duarum praecedens
+46	46	529	Tau	25	060:28.5	-00:46	6	Quae sequitur
+47	47	530	Tau	26	060:04.0	+05:16	6	In cervice quadrilla. praeced. Austr.
+48	48	531	Tau	27	059:45.5	+07:55	5	Eiusdem lateris borea
+49	49	532	Tau	28	062:34.0	+03:57	5	Sequentis lateris australis
+50	50	533	Tau	29	062:25.5	+05:46	5	Eiusdem lateris borea
+51	51	534	Tau	30	053:13.5	+04:11	5	Occidentalis lucidior. tri. in pleiadib.
+52	52	535	Tau	31	054:03.0	+04:02	6	Infima et occidentali proxima
+53	53	536	Tau	32	054:24.0	+04:00	3	Media et lucida pleiadem
+54	54	537	Tau	33	054:47.0	+03:55	5	Quae est in cuspide ad ortum
+55	55	538	Tau	34	049:57.0	-13:30	6	In ungula pedis sequentis
+56	56	539	Tau	35	060:10.0	-12:02	6	Stellula in talo pedis sequentis
+57	57	540	Tau	36	061:58.5	-08:41	5	Quae in armo dextro
+58	58	541	Tau	37	061:42.0	-06:56	5	Praecedens trium infra Suculas
+59	59	542	Tau	38	063:28.0	-07:04	5	Media earundem
+60	60	543	Tau	39	064:55.0	-06:17	5	Sequens
+61	61	544	Tau	40	075:02.0	-01:04	6	Parvula in australi cornu
+62	62	545	Tau	41	076:55.5	-01:20	6	Sequens in eodem cornu
+63	63	546	Tau	42	047:33.0	-09:34	6	Parvula sequens quatuor in sectione
+64	64	547	Tau	43	059:22.5	+06:33	5	Quae est inter binas praec. in $\Box$ colli
+65	65	548	Gem	1	104:41.0	+10:02	2	In superiore capite Castor, Apollo
+66	66	549	Gem	2	107:43.0	+06:38	2	In inferiore capite Pollux, Hercules
+67	67	550	Gem	3	095:32.0	+10:58	5	In sinistra manu praecedentis gemini
+68	68	551	Gem	4	099:54.0	+07:43	4	In sinistro brachio
+69	69	552	Gem	5	103:24.0	+05:43	4	In scapulis eiusdem
+70	70	553	Gem	6	105:47.0	+05:10	5	In dextro humero
+71	71	554	Gem	7	108:06.0	+03:03	4	In sinistro humero sequentis gemini
+72	72	555	Gem	8	103:18.0	+02:56	6	In latere dextro antecedentis $\gemini$
+73	73	556	Gem	9	104:10.0	+06:00	6	Stellula in sinistro cubito superior $\gemini$
+74	74	557	Gem	10	094:22.0	+02:11	3	In boreali et supremo genu
+75	75	558	Gem	11	099:26.0	-02:06	3	In sinsitro genu sequentis
+76	76	559	Gem	12	102:56.0	-00:13	3	Quae in ventre meridionalis gemini
+77	77	560	Gem	13	103:13.0	-05:41	4	In poplite inferioris gemini
+78	78	561	Gem	14	087:53.0	-00:58	4	In pede praece. gemini antecedens
+79	79	562	Gem	15	089:44.0	-00:53	3	Sequens in eodem pede, dicta Calx
+80	80	563	Gem	16	091:14.0	-03:08	4	In extremit. pedis dextri praeced. $\gemini$
+81	81	564	Gem	17	093:31.0	-06:48	2	Lucida pedis
+82	82	565	Gem	18	095:29.5	-10:09	4	In infimo pede sequentis $\gemini$
+83	83	566	Gem	19	097:56.0	-09:41	6	In calce pedis eiusdem
+84	84	567	Gem	20	096:23.0	-01:12	6	Quae est supra genu inferioris gemini
+85	85	568	Gem	21	098:37.5	+01:31	6	In femore superioris gemini
+86	86	569	Gem	22	109:42.0	+05:44	6	Quae infra caput inferius in manu
+87	87	570	Gem	23	107:04.5	+07:24	5	Parvula inter utrumque caput
+88	88	571	Gem	24	103:29.0	+09:42	5	Ad aurem superioris gemini
+89	89	572	Gem	25	085:22.0	-00:13	4	Praeced. ad summum ped. Propus graece
+90		573	Gem	26	107:02.5	-05:52	6	Informium 5 infra $\gemini$ infima praeced.
+91		574	Gem	27	108:06.0	-03:48	6	Sequens supra hanc
+92		575	Gem	28	109:30.5	-02:42	6	Tertia
+93		576	Gem	29	111:28.0	-00:57	6	Quarta
+95	90	577	Cnc	1	121:46.5	+01:14	9	Nebul. in pect. quae Praesepe vocatur
+96	91	578	Cnc	2	119:49.0	+01:31	5	Borea praecedentium in $\Box$ cancri
+97	92	579	Cnc	3	120:09.5	-00:47	5	Australior
+98	93	580	Cnc	4	121:57.0	+03:08	4	Asellus boreus
+99	94	581	Cnc	5	123:08.0	-00:04	4	Asellus australis
+100	95	582	Cnc	6	128:03.5	-05:08	3	In brachio austrino
+101	96	583	Cnc	7	120:44.0	+10:23	5	In brachio boreali
+102	97	584	Cnc	8	113:56.0	+01:15	5	In extremitate pedis borei
+103	98	585	Cnc	9	115:04.0	-07:05	5	In extremitate pedis austrini
+104	99	586	Cnc	10	115:45.5	-02:18	4	Quae in radice caudae lucidior
+105	100	587	Cnc	11	118:12.5	-01:04	6	Proxime sequens in dorso
+106	101	588	Cnc	12	126:47.5	-01:54	6	Borealis trium in brachio australi
+107	102	589	Cnc	13	130:36.0	-05:36	5	Australis in eodem
+108	103	590	Cnc	14	125:27.0	+07:14	6	Duarum in rostro septentrionalis
+109	104	591	Cnc	15	127:36.5	+05:20	6	Inferior et australis
+110	105	592	Leo	1	129:41.5	+10:23	4	In naribus
+111	106	593	Leo	2	132:16.5	+07:52	4	In hiatu
+112	107	594	Leo	3	135:51.0	+12:21	4	In capite duarum borealior
+113	108	595	Leo	4	135:05.0	+09:40	3	Australior
+114	109	596	Leo	5	141:57.5	+11:50	3	In collo trium borea
+115	110	597	Leo	6	143:59.0	+08:47	2	Media et lucida coli
+116	111	598	Leo	7	142:20.0	+04:52	3	Australis
+117	112	599	Leo	8	144:17.0	+00:26	1	Cor, regulus, Basiliscus
+118	113	600	Leo	9	144:50.5	-01:25	5	In pectore australior
+119	114	601	Leo	10	141:43.5	+00:00	4	Antecedens regulum proxime
+120	115	602	Leo	11	137:54.5	+00:16	5	Quae hanc praecedit in genu dextro
+121	116	603	Leo	12	136:07.0	-03:10	4	In Drace dextra
+122	117	604	Leo	13	138:40.0	-03:47	4	Sequens in altero pede
+123	118	605	Leo	14	143:46.0	-03:55	4	In Drace sinistra
+124	119	606	Leo	15	150:48.0	+00:08	4	In sinistra axilla
+125	120	607	Leo	16	142:24.0	+02:10	6	In ventre trium antecedens
+126	121	608	Leo	17	152:06.0	+05:56	6	Sequentium borealior
+127	122	609	Leo	18	154:05.0	+02:49	6	Australior
+128	123	610	Leo	19	153:14.0	+12:53	5	Praecedens duarum in lumbis
+129	124	611	Leo	20	155:41.0	+14:20	2	Quae sequitur lucida
+130	125	612	Leo	21	157:50.0	+09:41	3	In clune duar. praecedens et borea
+131	126	613	Leo	22	159:08.0	+07:50	6	Sequens et austrina
+132	127	614	Leo	23	161:58.5	+06:07	3	In femore
+133	128	615	Leo	24	163:08.5	+01:40	4	In genus posteriori
+134	129	616	Leo	25	165:57.0	-00:33	4	Media in pede
+135	130	617	Leo	26	169:27.0	-03:02	4	Infima in pede
+136	131	618	Leo	27	166:03.0	+12:18	1	In extremo caudae lucida
+137	132	619	Leo	28	136:32.0	-04:48	6	Extrema in ungula pedis sinistri
+138	133	620	Leo	29	136:01.5	-05:43	5	In ungula alterius pedis praeced.
+139	134	621	Leo	30	150:14.0	+10:17	6	Quae in medio corpore fere
+140		622	Leo	31	136:13.0	+10:47	6	Parvula in capite
+141		623	Leo	32	165:53.0	-07:39	4	Praeced. duar. in poster. sinistr. pede
+142		624	Leo	33	168:50.0	-05:41	5	Sequens
+143		625	Leo	34	146:22.5	+17:40	5	Informium supra dors. duar. praec.
+144		626	Leo	35	149:57.0	+16:30	5	Sequens
+145		627	Leo	36	154:54.5	+16:47	5	Quae supra lucidam in dorso
+146		628	Leo	37	163:22.0	+17:19	4	Sup. cau.\leo s. commod. in dex. ma. \virgo
+147		629	Leo	38	158:58.0	+01:20	4	Sub ventre trium borea
+148		630	Leo	39	158:30.0	-00:10	5	Media
+149		631	Leo	40	159:20.0	-02:29	5	Australis trium
+150	135	632	Vir	1	167:44.0	+06:06	5	Borealis praecedent. in $\Box$ capitis
+151	136	633	Vir	2	168:33.0	+04:37	5	Australis
+152	137	634	Vir	3	172:07.0	+08:33	5	Sequentium duar. in vulto borea
+153	138	635	Vir	4	171:58.0	+06:10	5	Australis
+154	139	636	Vir	5	171:32.0	+00:43	3	In extremo alae austrinae et sinistrae
+155	140	637	Vir	6	179:16.0	+01:25	4	Praecedens quatuor in sinistra ala
+156	141	638	Vir	7	184:35.5	+02:50	3	Altera sequens
+157	142	639	Vir	8	189:28.5	+02:23	6	Penultima parva
+158	143	640	Vir	9	192:37.0	+01:45	4	Ultima
+159	144	641	Vir	10	185:55.0	+08:41	3	In dextro latere sub cingulo
+160	145	642	Vir	11	179:53.0	+13:36	5	In dextra et borea ala trium praeced.
+161	146	643	Vir	12	181:52.0	+11:37	6	Reliquarum duarum austrina
+162	147	644	Vir	13	184:23.5	+16:15	3	Borealior, Vindemiatrix vocata
+163	148	645	Vir	14	198:16.0	-01:59	1	In sinistra manu spica \virgo
+164	149	646	Vir	15	195:22.5	+08:10	3	Sub perizomate in clune dextra
+165	150	647	Vir	16	197:58.5	+03:11	6	In sinistra coxa borealisima
+166	151	648	Vir	17	201:09.5	+01:45	6	Sequentium duarum borealior
+167	152	649	Vir	18	199:44.0	-00:20	6	Australior
+168	153	650	Vir	19	204:44.0	+02:24	6	In genus sinsitro
+169	154	651	Vir	20	207:49.0	+11:02	5	Borealior in superiori fimbra duar.
+170	155	652	Vir	21	208:09.0	+07:18	4	Medium trium in fimbria
+171	156	653	Vir	22	208:51.0	+02:57	4	Infima et australis
+172	157	654	Vir	23	209:51.5	+11:48	4	Ausralior duar. in superio. fimbria
+173	158	655	Vir	24	211:22.0	+00:31	4	In australi pede
+174	159	656	Vir	25	214:30.0	+09:49	4	In boreali seu dextro pede
+175	160	657	Vir	26	181:21.0	+10:26	6	Inferior duar. inter uindem. en cing.
+176	161	658	Vir	27	201:37.5	+09:40	6	Sequens illam quae in clune dextra
+177	162	659	Vir	28	177:45.5	+05:00	6	Quae est in cervice
+178	163	660	Vir	29	188:25.0	+16:14	6	Parvula sequens vindemiatricem
+179	164	661	Vir	30	190:11.0	+12:40	5	Praeced. trium in rec. linea alae bor.
+180	165	662	Vir	31	194:46.0	+12:34	6	Media earundem
+181	166	663	Vir	32	202:11.0	+13:07	5	Sequens
+182	167	664	Vir	33	172:56.5	+03:22	6	Quae est inter quartam en quintem
+183		665	Vir	34	186:38.0	-03:25	5	Infer. sub bra. sinis. in rec. li. trium praeced.
+184		666	Vir	35	190:39.0	-03:23	5	Media
+185		667	Vir	36	194:08.5	-03:13	5	Sequens
+186		668	Vir	37	197:13.0	-07:51	5	Sub spica virginis trium praecedens
+187		669	Vir	38	199:35.0	-09:16	5	Media ad Austrum
+188		670	Vir	39	200:35.5	-06:16	5	Sequens et Orientalior
+189	168	671	Lib	1	219:31.0	+00:26	2	Lanx austrina
+190	169	672	Lib	2	218:42.0	+01:55	5	Quae est supra australem lancem
+191	170	673	Lib	3	223:48.0	+08:35	2	Lanx borea
+192	171	674	Lib	4	219:40.5	+08:18	4	Quae supra borealem lanc. ad. occas.
+193	172	675	Lib	5	222:26.5	+01:14	5	Prima ab austrina lancem ad ortum
+194	173	676	Lib	6	226:19.0	+02:58	6	Secunda ab eadem lance ad ortum
+195	174	677	Lib	7	229:33.0	+04:28	3	Tertia ab eadem lance ad ortum
+196	175	678	Lib	8	231:48.5	+04:04	4	Quae est infra hanc ad ortum
+197	176	679	Lib	9	229:27.0	+02:21	4	Quae infra eandem ad occasum
+198	177	680	Lib	10	225:46.0	+08:07	4	Quae est infra boream lanc. ad ort.
+199		681	Lib	11	232:11.0	+00:02	4	Infor. duar. infra Austr. lanc. \libra\ super.
+200		682	Lib	12	235:03.5	+00:07	4	Inferior earundem
+201		683	Lib	13	234:16.0	+03:33	4	Posthanc in rec. li. trium praecedens
+202		684	Lib	14	234:48.0	+06:10	4	Media
+203		685	Lib	15	235:41.5	+09:19	4	Superior et Orientalior
+204		686	Lib	16	237:19.0	+10:57	5	Quae hanc sequitur
+205		687	Lib	17	225:27.0	-07:37	3	Infra bor. lancem, commode in sin. brac. \virgo
+206		688	Lib	18	225:17.0	-01:48	3	Quae hanc sequitur
+207	178	689	Sco	1	237:36.0	+01:05	2	Suprema in fronte
+208	179	690	Sco	2	236:59.0	-01:54	3	Media in fronte
+209	180	691	Sco	3	237:25.0	-05:22	3	Australis trium in fronte lucidiorum
+210	181	692	Sco	4	237:43.5	-08:27	4	Quae adhuc magis ad austrum in pede
+211	182	693	Sco	5	239:03.5	+01:42	4	Borealissima frontis
+212	183	694	Sco	6	238:07.0	+00:14	5	Parvula in $\triangle$ cum luc. front. et quinta
+213	184	695	Sco	7	242:11.0	-03:55	4	Praecedens cor, ad boream
+214	185	696	Sco	8	244:13.0	-04:27	1	Inmed. rutlinas, Antares seu Cor dicta
+215	186	697	Sco	9	245:53.0	-05:50	4	Quae cor sequitur as austrum
+216	187	698	Sco	10	240:46.5	-06:37	5	In praecedentibus inferioribus pedib.
+217	188	699	Sgr	1	270:47.5	-02:00	4	In boreali parte arcus duar. austral.
+218	189	700	Sgr	2	267:41.5	+02:27	4	Borealior in eadem parte arcus
+219	190	701	Sgr	3	276:51.0	-03:31	4	In sinistro humero
+220	191	702	Sgr	4	274:40.0	-03:50	5	Antecedens hanc in iaculo
+221	192	703	Sgr	5	277:56.5	+01:44	4	Trium in capite praecedens
+222	193	704	Sgr	6	279:28.0	+00:59	4	Media
+223	194	705	Sgr	7	280:43.0	+01:31	4	Ultima
+224	195	706	Sgr	8	282:44.0	+03:06	6	Prima in contactu
+225	196	707	Sgr	9	283:54.5	+04:17	4	In boreo contactu, Media
+226	197	708	Sgr	10	284:11.0	+06:09	5	Sequens et superior
+227	198	709	Sgr	11	289:08.5	+05:08	6	Hac orient. duab. obsu. for. $\triangle$ subiuncta
+228	199	710	Sgr	12	292:52.5	+05:12	6	Orientalis et ultima in sup. contactu
+229	200	711	Sgr	13	289:24.0	+01:25	6	Obscura in inferiori contactu ad ort.
+230	201	712	Sgr	14	286:26.0	-03:08	6	Obscura in dextro cubito
+231	202	713	Cap	1	298:18.0	+07:02	3	Borealis trium in cornu praecedente
+232	203	714	Cap	2	298:51.0	+06:53	6	Media
+233	204	715	Cap	3	298:31.0	+04:41	3	Australis
+234	205	716	Cap	4	297:08.0	+07:16	6	Nebulosa superius cornu praecedens
+235	206	717	Cap	5	298:57.0	+00:48	9	Nebulosa occidem. basis $\triangle$ in fronte
+236	207	718	Cap	6	299:41.0	+00:28	9	Nebulosa orientalis
+237	208	719	Cap	7	299:37.0	+01:20	6	Suprema in eodem triangulo
+238	209	720	Cap	8	297:13.0	+00:24	9	Nebulosa praecedens in fronte
+239	210	721	Cap	9	302:49.0	+03:25	6	In cervice duarum borea
+240	211	722	Cap	10	302:06.0	+00:15	6	Australis
+241	212	723	Cap	11	301:47.0	-06:58	6	Praecedens in dextro genu obscura
+242	213	724	Cap	12	302:28.0	-09:02	6	Sequens in sinistro genu
+243	214	725	Cap	13	306:13.0	-08:08	6	In sinistro armo
+244	215	726	Cap	14	311:24.5	-06:56	5	Infima in ventre
+245	216	727	Cap	15	312:00.0	-06:29	6	Sequens borea duar. contig. sub alvo
+246	217	728	Cap	16	309:23.0	-04:25	6	Trium in medio ventre orientalior
+247	218	729	Cap	17	307:31.0	-04:27	6	Infima earum
+248	219	730	Cap	18	307:18.0	-03:01	5	Septentrionalis trium
+249	220	731	Cap	19	308:21.0	-00:29	5	Duarum in dorso anterior
+250	221	732	Cap	20	312:07.0	-01:16	5	Sequens earundem in dorso
+251	222	733	Cap	21	314:25.0	-04:48	4	Antecedens duarum ad ilia
+252	223	734	Cap	22	316:06.0	-04:49	5	Sequens earundem
+253	224	735	Cap	23	316:14.0	-02:26	3	Duarum lucidar. in cauda praeced.
+254	225	736	Cap	24	318:00.0	-02:29	3	Sequens
+255	226	737	Cap	25	318:14.0	+02:22	5	Antecedens in cauda superiori
+256	227	738	Cap	26	320:27.0	-00:14	5	Reliquar. in superiori cauda austr.
+257	228	739	Cap	27	320:16.0	-00:10	6	Praecedens hanc ad septentrionem
+258	229	740	Cap	28	319:54.0	+04:17	6	Borea in extremo caudae
+259	230	741	Aqr	1	322:26.5	+15:23	6	In capite
+260	231	742	Aqr	2	327:49.5	+10:42	3	In humero dextro, clarior
+261	232	743	Aqr	3	326:36.0	+09:11	5	Obscurior et Australior
+262	233	744	Aqr	4	317:51.0	+08:42	3	In humero sinistro
+263	234	745	Aqr	5	318:38.0	+06:00	5	Quae in dorso sub axilla
+264	235	746	Aqr	6	310:51.0	+04:50	5	Sequens et inferior tri. in sinis. manu
+265	236	747	Aqr	7	307:28.5	+08:19	5	Media
+266	237	748	Aqr	8	306:12.0	+08:10	4	Antecedens lucidior
+267	238	749	Aqr	9	331:10.0	+08:17	3	In cubito dextro
+268	239	750	Aqr	10	333:04.5	+10:31	5	In dexta manu borealior
+269	240	751	Aqr	11	333:23.0	+08:52	4	Reliquar. duar. australium praeced.
+270	241	752	Aqr	12	334:53.0	+08:10	4	Sequens
+271	242	753	Aqr	13	327:45.0	+02:46	4	In cotyla dextra duarum praecedens
+272	243	754	Aqr	14	328:31.0	+02:29	6	Sequens earum
+273	244	755	Aqr	15	329:53.0	-01:10	5	In dextro femore
+274	245	756	Aqr	16	323:13.0	-02:00	4	Quae est ad clunes
+275	246	757	Aqr	17	333:22.0	-08:10	3	Australis in dextra tibia, Scheat
+276	247	758	Aqr	18	333:05.0	-05:37	5	Borea seu quae ad genu est
+277	248	759	Aqr	19	329:40.0	-05:40	6	In sinistra coxa
+278	249	760	Aqr	20	326:55.5	-10:48	5	In sinistro genu duar. australior
+279	250	761	Aqr	21	329:50.0	-09:57	6	Borealior
+280	251	762	Aqr	22	333:52.0	+04:08	4	In effusione aquae a manu prima
+281	252	763	Aqr	23	336:04.0	-00:20	4	Succedens australis
+282	253	764	Aqr	24	339:00.0	-01:24	6	Sequens in primo flexu aquae
+283	254	765	Aqr	25	341:38.0	-01:00	5	Quae eam comitatur
+284	255	766	Aqr	26	341:33.0	-02:49	5	In altero flexu australi
+285	256	767	Aqr	27	340:43.0	-03:58	5	Praeced et borealior duar. sequen.
+286	257	768	Aqr	28	341:11.0	-04:11	5	Sequens et australior
+287	258	769	Aqr	29	341:14.5	-04:44	5	Prope hanc in austrum declinans
+288	259	770	Aqr	30	344:07.0	-10:59	5	Post hanc duar. contig. praecedens
+289	260	771	Aqr	31	344:38.0	-11:33	5	Sequens earundem contiguarum
+290	261	772	Aqr	32	343:03.0	-14:29	5	In tertio aquae flexu borea trium
+291	262	773	Aqr	33	343:46.0	-15:16	6	Medio in tertio aquae flexu
+292	263	774	Aqr	34	344:44.0	-16:23	6	Sequens trium et australis
+293	264	775	Aqr	35	337:54.5	-14:45	5	Sequentium trium borealis
+294	265	776	Aqr	36	338:21.0	-15:30	5	Media trium earundem
+295	266	777	Aqr	37	339:50.0	-16:31	5	Australis harum trium
+296	267	778	Aqr	38	334:25.0	-14:25	5	In ultimo flexu trium superior
+297	268	779	Aqr	39	334:02.0	-15:40	5	Media
+298	269	780	Aqr	40	333:17.0	-15:53	5	Infima proxima Fomahant
+299	270	781	Aqr	41	328:11.5	-21:00	1	Ultima in effusione, Fomahant
+300	271	782	Psc	1	343:02.0	+09:04	5	In ore piscis austrini
+301	272	783	Psc	2	345:50.5	+07:17	4	Duarum in occipite australis
+302	273	784	Psc	3	347:30.5	+08:54	6	Borea in occipite
+303	274	785	Psc	4	349:42.0	+09:03	5	Praecedens duarum in dorso
+304	275	786	Psc	5	351:56.5	+07:13	5	Sequens in dorso
+305	276	787	Psc	6	347:21.0	+04:27	5	Praecedens in alvo
+306	277	788	Psc	7	351:05.0	+03:25	5	Sequens in alvo
+307	278	789	Psc	8	357:02.0	+06:23	5	In cauda
+308	279	790	Psc	9	358:27.0	+07:27	6	Supra hanc ad ortum
+309	280	791	Psc	10	002:29.0	+05:28	6	Sequens
+310	281	792	Psc	11	008:36.0	+02:11	4	In lino austr. lucidior tri. praecedens
+311	282	793	Psc	12	011:58.0	+01:05	4	Earundem media
+312	283	794	Psc	13	014:19.0	+00:57	4	Sequens
+313	284	795	Psc	14	012:25.0	-01:31	6	In flexu lini duar. exiguar. antecedens et borea
+314	285	796	Psc	15	013:46.0	-04:19	6	Earundem sequens ad autrum
+315	286	797	Psc	16	017:33.0	-03:03	5	Post flexionem trium praecedens
+316	287	798	Psc	17	019:56.0	-04:41	5	Media
+317	288	799	Psc	18	021:57.5	-07:56	5	Sequens et Ultima
+318	289	800	Psc	19	023:47.5	-09:04	3	Lucidior in nexu amborum linorum
+319	290	801	Psc	20	022:12.0	-01:38	5	In lino boro a connexu praecedens
+320	291	802	Psc	21	021:16.0	+01:51	5	Post hanc trium australis
+321	292	803	Psc	22	021:16.0	+05:21	4	Media et lucidior in nexu boreo
+322	293	804	Psc	23	021:36.5	+09:24	5	Borea trium et ultima in lino
+323	294	805	Psc	24	023:15.0	+22:00	6	Borea duar. in ore piscis borei
+324	295	806	Psc	25	022:49.5	+20:43	5	Australis
+325	296	807	Psc	26	019:22.5	+20:55	6	Borealis trianguli in capite
+326	297	808	Psc	27	018:06.5	+19:24	6	Australis eiusdem trianguli
+327	298	809	Psc	28	017:03.5	+20:24	6	Media et antecedens trianguli
+328	299	810	Psc	29	017:56.5	+13:21	5	In austra. spina. tri. praece. prope sin. cub. Andromedae
+329	300	811	Psc	30	018:02.5	+12:21	6	Media
+330	301	812	Psc	31	018:09.0	+11:21	6	Infima trium
+331	302	813	Psc	32	023:18.0	+17:26	5	In alvo duarum borea
+332	303	814	Psc	33	020:58.5	+15:30	5	Quae magis ad austrum
+333	304	815	Psc	34	019:00.0	+12:27	5	Sequens mediam tri. in australi spina
+334	305	816	Psc	35	024:11.0	+18:31	6	Sequens boream in alvo ad Septentr.
+335	306	817	Psc	36	021:41.0	+23:03	6	In occipite borei piscis
+817	648	818	Cet	1	039:31.0	-07:50	4	Quae in rostro
+818	649	819	Cet	2	038:47.0	-12:37	2	Lucida mandibulae Cetae
+819	650	820	Cet	3	033:53.5	-12:02	3	Media in ore
+820	651	821	Cet	4	032:02.0	-14:32	3	Praecedens trium ad genam
+821	652	822	Cet	5	031:54.0	-05:52	4	Quae infra oculum
+822	653	823	Cet	6	036:07.0	-05:36	4	Quae est supra oculum
+823	654	824	Cet	7	028:29.5	-04:19	4	In occipite
+824	655	825	Cet	8	024:09.0	-25:17	4	In pectore quadrila, praeced. borea
+825	656	826	Cet	9	024:32.5	-28:31	4	Duar. infer. praecedentium ad austrum
+826	657	827	Cet	10	028:11.5	-28:16	4	Sequentibus in pectore australis
+827	658	828	Cet	11	027:47.5	-25:58	3	Praecedens et borealis
+828	659	829	Cet	12	012:25.0	-25:01	4	In ventre media
+829	660	830	Cet	13	013:50.0	-31:04	4	Infima in ventre
+830	661	831	Cet	14	016:25.0	-20:19	3	Borea ventris
+831	662	832	Cet	15	010:42.5	-15:46	3	Duar. lucidior. in dorso orientalior
+832	663	833	Cet	16	006:11.5	-16:55	3	Occidentalior earundem
+833	664	834	Cet	17	355:23.0	-10:01	3	Borealis caudae
+834	665	835	Cet	18	356:56.0	-20:47	2	Australis seu lucida caudae
+835	666	836	Cet	19	042:45.0	-14:30	5	Lucidam mandib. ad ort. seq. infor.
+836	667	837	Cet	20	015:04.5	-21:55	5	Boream ventris praeced. ad austrum
+837	668	838	Cet	21	032:49.5	-09:12	4	Quae in rec. linea cum III et V Cap.
+838	669	839	Ori	1	078:11.5	-13:26	4	Suprema tri. coninunctarum in capite
+839	670	840	Ori	2	078:06.5	-13:54	5	Occidentalior
+840	671	841	Ori	3	078:33.5	-14:04	5	Tertia quae ad ortum
+841	672	842	Ori	4	083:12.0	-16:06	2	Sequens seu lucidus humerus
+842	673	843	Ori	5	075:23.0	-16:53	2	Sinister seu praecedens humerus
+843	674	844	Ori	6	076:47.0	-17:22	5	Sequens in sinistro humero
+844	675	845	Ori	7	085:04.5	-14:51	4	Quae in dextro brachio
+845	676	846	Ori	8	088:30.5	-11:30	6	In dextra vina
+846	677	847	Ori	9	087:23.5	-09:15	4	In manu dextra australior
+847	678	848	Ori	10	086:21.0	-08:44	4	Praecedens in dextra manu
+848	679	849	Ori	11	087:22.0	-07:20	6	Proxima supremae in dextra manu
+849	680	850	Ori	12	088:08.5	-07:19	6	Suprema et ultima earum quae in manu
+850	681	851	Ori	13	083:09.0	-03:12	5	Praecedens duarum in Coloboro
+851	682	852	Ori	14	085:21.5	-03:21	5	Sequens earundem
+852	683	853	Ori	15	078:56.5	-19:17	5	Quae est infra dextrum humerum ad occas.
+853	684	854	Ori	16	077:40.0	-19:36	6	Ex duabus obsuris in dorso sequens
+854	685	855	Ori	17	076:46.0	-19:52	6	Praecedens earundem
+855	686	856	Ori	18	075:34.0	-20:08	5	Quae ex quatuor in dorso praecedit
+856	687	857	Ori	19	067:53.0	-08:17	4	In clypeo novem borealissima
+857	688	858	Ori	20	068:48.0	-09:07	4	Secunda
+858	689	859	Ori	21	068:10.0	-11:06	6	Tertia
+859	690	860	Ori	22	068:00.5	-12:25	4	Quarta
+860	691	861	Ori	23	066:49.0	-13:03	4	Quinta
+861	692	862	Ori	24	066:23.0	-15:27	4	Sexta
+862	693	863	Ori	25	066:33.0	-16:50	4	Septima
+863	694	864	Ori	26	066:58.0	-20:02	4	Octava
+864	695	865	Ori	27	067:57.0	-20:55	4	Ultima
+865	696	866	Ori	28	076:50.5	-23:38	2	Prima baltei
+866	697	867	Ori	29	077:54.0	-24:33	2	Media
+867	698	868	Ori	30	079:06.5	-25:21	2	Ultima
+868	699	869	Ori	31	074:37.5	-25:36	3	Quae in manubrio ensis
+869	700	870	Ori	32	077:28.0	-28:09	5	Suprema trium in ense
+870	701	871	Ori	33	077:24.5	-28:45	3	Media ensis
+871	702	872	Ori	34	077:27.5	-29:17	3	Australis
+872	703	873	Ori	35	076:20.0	-30:37	4	Praecedens duarum infra ensem
+873	704	874	Ori	36	078:23.0	-30:38	5	Sequens duarum infra ensem
+874	705	875	Ori	37	071:17.0	-31:11	1	Lucida in sinistro pede, Regel
+875	706	876	Ori	38	072:15.5	-29:53	4	Quae in sinistro calcaneo
+876	707	877	Ori	39	074:02.0	-31:00	5	Quae in sura sinistri pedis
+877	708	878	Ori	40	080:49.5	-33:08	3	In genus dextro
+878	709	879	Ori	41	078:39.0	-26:00	4	Quae ultimam baltei praecedit ad austr.
+879	710	880	Ori	42	074:34.0	-19:40	6	Quae ad dorsum est hanc praecedens
+880		881	Ori	43	074:45.0	-24:06	6	Duar. supra manubrium ensis sequens
+881		882	Ori	44	073:59.0	-23:32	5	Quae supra hanc praeit
+882		883	Ori	45	074:57.0	-21:23	5	Quae supra hanc in sinistro latere
+883		884	Ori	46	071:58.0	-20:08	4	Quae hanc praeit infra sin. bach. in Clyp.
+884		885	Ori	47	079:45.0	-21:58	5	Praecedens duarum in dextro latere
+885		886	Ori	48	082:25.5	-21:39	5	Sequens
+886		887	Ori	49	084:10.0	-22:57	5	Informis hanc sequens
+887		888	Ori	50	073:36.5	-11:45	6	Superior trium in sinistra manu
+888		889	Ori	51	071:33.5	-13:08	6	Media
+889		890	Ori	52	071:00.0	-14:24	6	Australis
+890		891	Ori	53	088:44.0	-29:31	4	Infor. decem sup. Orio. praecedens infer.
+891		892	Ori	54	092:43.0	-29:49	4	Sequens
+892		893	Ori	55	092:22.0	-28:04	5	Quae supra hanc
+893		894	Ori	56	091:08.0	-18:47	4	Praeced. australior ti. in rec. li. infra pedes \gemini
+894		895	Ori	57	092:58.0	-15:56	4	Media
+895		896	Ori	58	094:50.0	-13:15	4	Borealis
+896		897	Ori	59	092:58.0	-18:24	5	Quae infra lin. rectam ad Austrum
+897		898	Ori	60	096:36.0	-14:59	5	Quae supra hanc ad Ortum
+898		899	Ori	61	097:14.5	-20:33	4	Infra Canem minor. duarum praeced.
+899		900	Ori	62	104:00.0	-22:47	4	Sequens earundem
+900	711	901	Eri	1	069:40.0	-31:35	4	Quae ad sinis. ped. Orio. in princip. fluvij
+901	712	902	Eri	2	069:42.0	-27:54	3	Supra pedem Orionis in fluvio
+902	713	903	Eri	3	067:39.0	-29:52	5	Duarum aliarum sequens
+903	714	904	Eri	4	065:29.5	-27:51	5	Praecedens
+904	715	905	Eri	5	063:45.5	-25:34	4	Sequens duarum superiorum
+905	716	906	Eri	6	061:14.5	-25:11	4	Praecedens earundem
+906	717	907	Eri	7	048:18.0	-33:13	3	Post intevallum sequens ex quatuor
+907	718	908	Eri	8	045:22.5	-31:09	4	Quae praeit hanc
+908	719	909	Eri	9	045:07.0	-28:46	3	Quae ad septentr. est seu tertia praeced.
+909	720	910	Eri	10	042:45.0	-27:47	3	Quae omnes quatuor antecedit
+910		911	Eri	11	033:10.0	-24:34	3	Prima cete contiguarum
+911		912	Eri	12	035:36.0	-23:58	4	Quae inter hanc et tertiam
+912		913	Eri	13	038:16.0	-25:59	3	Tertia quae hanc sequitur
+914		914	Eri	14	053:49.0	-30:25	5	Praecedens et inferior
+915		915	Eri	15	053:53.0	-27:32	4	Quae supra hanc
+916		916	Eri	16	054:58.0	-28:09	4	Quae hanc sequitur
+917		917	Eri	17	057:46.0	-25:03	5	Superior et Orientalior
+918		918	Eri	18	046:25.5	-18:26	4	Praeced. duar. infer. inter Erid, et \taurus
+919		919	Eri	19	050:07.0	-22:45	4	Sequens et Australis
+920	721	920	Lep	1	070:14.5	-34:34	5	Superior praecedentis auris
+921	722	921	Lep	2	070:20.5	-35:54	5	Inferior eiusdem auris
+922	723	922	Lep	3	072:27.0	-35:18	6	Superior sequentis auris
+923	724	923	Lep	4	072:14.0	-36:14	5	Inferior sequentis auris
+924	725	924	Lep	5	069:49.0	-39:04	5	Quae est in capite
+925	726	925	Lep	6	066:25.5	-45:00	4	Extrema anteriorem pedum
+926	727	926	Lep	7	075:49.5	-41:05	3	Quae in dorso seu medio corpore
+927	728	927	Lep	8	074:06.5	-43:57	3	In armo sinistro
+928	729	928	Lep	9	079:21.5	-45:49	3	Australior duar. in posteriorib. pedib.
+929	730	929	Lep	10	081:36.0	-44:18	3	Borealior earundem
+930	731	930	Lep	11	080:26.5	-38:16	4	Praecedens in dorso
+931	732	931	Lep	12	083:27.5	-37:40	4	Sequens in dorso
+932	733	932	Lep	13	086:22.0	-38:26	4	Ultima in cauda
+933	734	933	CMa	1	098:35.5	-39:30	1	In ore splendidissima, Sirius vocata
+934	735	934	CMa	2	101:01.5	-34:50	4	Quae in fronte ad dextram aurem
+935	736	935	CMa	3	101:27.0	-36:43	5	In media fronte
+936	737	936	CMa	4	104:06.0	-38:02	3	Quae sub sinistra aure
+937	738	937	CMa	5	102:03.0	-39:30	4	In collo
+938	739	938	CMa	6	096:32.5	-42:12	5	In armo dextro anteriorum pedum
+939	740	939	CMa	7	091:42.5	-41:18	2	Quae in extremitate pedis prioris
+940	741	940	CMa	8	105:30.5	-46:09	5	Quae in dorso
+941	742	941	CMa	9	102:36.5	-46:39	5	Media in pectore
+942	743	942	CMa	10	107:55.0	-48:30	3	Quae in ventre
+943	744	943	CMa	11	105:21.5	-51:24	3	In ventre inter posteriora femora
+944	745	944	CMa	12	091:07.0	-51:46	3	Inferior dextri pedis priorum
+945	746	945	CMa	13	114:11.5	-51:24	3	Quae in cauda
+946	747	946	CMi	1	106:39.5	-13:33	3	In collo
+947	748	947	CMi	2	110:18.5	-15:57	2	In femore, Procyon
+948		948	CMi	3	106:49.0	-12:51	6	Parvula in collo supra lucidam
+949		949	CMi	4	106:42.5	-09:46	6	Informis supra hanc
+950		950	CMi	5	110:57.5	-10:19	5	Quae hanc sequitur, commode in cauda \cancer\ inc.
+951	749	951	Arg	1	125:53.5	-43:18	3	Quae in suprema puppi
+952	750	952	Arg	2	120:35.5	-44:58	3	Suprema clypei navis
+953	751	953	Arg	3	118:00.0	-47:28	3	Praecedens clypei
+954		954	Arg	4	124:06.5	-32:07	4	In velo
+955		955	Arg	5	124:27.0	-38:31	4	Informis ad austrum
+956		956	Arg	6	132:26.5	-32:56	6	Infer. et occidentalior trium in malo
+957		957	Arg	7	132:51.5	-30:18	4	Quae supra hanc
+958		958	Arg	8	130:01.5	-24:29	4	Suprema earundem
+959		959	Arg	9	149:26.0	-21:39	4	Praecedens duarum in cygno
+960		960	Arg	10	154:20.5	-22:29	3	Sequens earundem
+961		961	Arg	11	173:44.0	-30:30	3	Informis inter velum et viam lacteam
+962	752	962	Hya	1	125:39.5	-14:37	5	Praecedens in capite
+963	753	963	Hya	2	126:46.0	-14:16	4	Supra primam ad aquilonem
+964	754	964	Hya	3	126:48.0	-11:08	4	Borealior in occipite
+965	755	965	Hya	4	127:22.5	-11:36	5	Quae tertiam ad austrum praeit
+966	756	966	Hya	5	129:00.5	-11:01	4	Omnium in capite orientalior
+967	757	967	Hya	6	131:51.5	-11:05	6	Quae in collo praecedit
+968	758	968	Hya	7	134:41.5	-13:05	4	Sequens in eductione colli
+969	759	969	Hya	8	140:11.5	-15:00	5	Media colli et praeced. trium in nexu
+970	760	970	Hya	9	142:04.0	-14:17	4	Borea trium in flexu colli
+971	761	971	Hya	10	139:53.5	-16:46	5	Australis in nexu
+972	762	972	Hya	11	141:45.5	-22:24	1	Lucida Hydrae sive Cor
+973	763	973	Hya	12	147:12.0	-26:33	4	Quae proxime Cor sequitur
+974	764	974	Hya	13	150:09.0	-26:12	5	Quae hanc deinde sequitur
+975	765	975	Hya	14	152:48.0	-23:13	5	Praeced. ex duab. contig. supra hanc
+976	766	976	Hya	15	153:53.0	-21:51	4	Sequens earundem
+977	767	977	Hya	16	159:31.5	-24:38	4	Quae a corde quinta est
+978	768	978	Hya	17	162:41.5	-23:31	5	Quae in rec. linea cum hac et sequente
+979	769	979	Hya	18	164:51.0	-21:48	4	Cratere proxime praecedens
+980	770	980	Hya	19	124:45.5	-12:27	4	Informis caput proxime praecedens
+981		981	Hya	20	173:01.5	-25:36	4	Duar. infra Basin Crateris borealis
+982		982	Hyd	21	173:49.0	-30:17	5	Australis earundem
+983		983	Hya	22	201:24.0	-13:43	3	Quae infra caudam corvi
+984		984	Hya	23	199:24.0	-14:37	6	Parvula quae hanc praeit
+985		985	Hya	24	118:44.0	-10:19	3	Informis antecedens caput hydrae
+986	771	986	Crt	1	168:13.0	-22:41	4	Quae est in basi Crateris
+987	772	987	Crt	2	173:43.0	-19:39	4	Sequens duarum in medio
+988	773	988	Crt	3	171:10.5	-17:25	4	Praecedens earundem
+989		989	Crt	4	170:27.0	-13:10	4	Praecedens duar. super. in Crat.
+990		990	Crt	5	173:02.0	-11:17	4	Sequens earundem
+991		991	Crt	6	178:30.0	-18:10	4	Praecedens duarum inferiorum
+992		992	Crt	7	180:33.0	-16:02	4	Sequens
+993		993	Crt	8	174:55.0	-14:09	5	In medio Crateris
+994	774	994	Crv	1	186:08.0	-19:39	4	Quae ad oculum
+995	775	995	Crv	2	185:13.0	-14:25	3	Praecedens duar. superiorum in $\Box$
+996	776	996	Crv	3	187:55.0	-12:07	3	Sequens earundem
+997	777	997	Crv	4	191:49.0	-17:59	3	Sequens inferiorum in quadrato
+998		998	Crv	5	186:38.0	-21:46	4	Quae in rostro
+999		999	Crv	6	188:14.0	-18:14	5	In collo
+1000		1000	Crv	7	188:21.5	-11:28	5	Parvula supra lucidam in sinistra ala
+1001		1001	Cen	1	211:27.0	-21:49	5	In capite maxime australis
+1002		1002	Cen	2	210:59.0	-19:08	5	Quae magis in boream
+1003		1003	Cen	3	210:12.0	-20:51	5	Mediantium duar. praecedens
+1004		1004	Cen	4	211:03.0	-20:12	5	Sequens et reliqua e quatuor

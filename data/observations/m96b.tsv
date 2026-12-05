@@ -1,0 +1,107 @@
+file	line	date	time	time_raw	time_kind	body	name	point	quantity	value_raw	unit	dir	ref_body	ref_name	ref_point	instrument	pinnule	remark	note
+bookXIII_sun_moon_1596_supplement.md	31	1596-01-13	06:20	6 20	clock	saturn		center	distance	12 47?	deg		star	Corde ♌	center				"Obſeruabatur inter nubes ♄ pro ☾ᵃᵉ heſternæ diej obſeruationibus" (l.27); fraction after 47 unresolved in the source image (l.33-36)
+bookXIII_sun_moon_1596_supplement.md	66	1596-01-26	18:05?	6 5?	clock	jupiter		center	distance	27 24	deg		star	Cap. Androm.	center				"Diſt. ♃" from Cap. Androm.
+bookXIII_sun_moon_1596_supplement.md	66	1596-01-26	18:05?	6 5?	clock	jupiter		center	alt	26 18	deg								"Altit."; instrument not printed
+bookXIII_sun_moon_1596_supplement.md	66	1596-01-26	18:05?	6 5?	clock	star	Sin. hum. Orion.	center	hour_angle	41 49	deg	E				Armill.			"Sin. hum. Orion. or."
+bookXIII_sun_moon_1596_supplement.md	68	1596-01-26	18:10	6 10	clock	jupiter		center	distance	33 31	deg		star	Scheat Pegaſi	center				"Diſt. ♃" from Scheat Pegaſi
+bookXIII_sun_moon_1596_supplement.md	68	1596-01-26	18:10	6 10	clock	jupiter		center	decl	0 8¼	deg	N				Armill.			"Declin. Bor."
+bookXIII_sun_moon_1596_supplement.md	69	1596-01-26	18:10	6 10	clock	jupiter		center	decl	0 9	deg	N				Armill.			"Declin. Bor."
+bookXIII_sun_moon_1596_supplement.md	68	1596-01-26	18:10	6 10	clock	jupiter		center	alt	25 55	deg								"Altit."; instrument not printed
+bookXIII_sun_moon_1596_supplement.md	68	1596-01-26	18:10	6 10	clock	star	Sin. hum. Orion.	center	hour_angle	40 48	deg	E				Armill.			"Sin. hum. Orion. or."
+bookXIII_sun_moon_1596_supplement.md	70	1596-01-26	18:12?	6 12?	clock	jupiter		center	distance	33 30	deg		star	Scheat Pegaſi	center				"Diſt. ♃" from Scheat Pegaſi
+bookXIII_sun_moon_1596_supplement.md	70	1596-01-26	18:12?	6 12?	clock	jupiter		center	alt	25 30	deg								"Altit."; instrument not printed
+bookXIII_sun_moon_1596_supplement.md	70	1596-01-26	18:12?	6 12?	clock	star	Sin. hum. Orion.	center	hour_angle	40 13	deg	E				Armill.			"Sin. hum. Orion. or."
+bookXIII_sun_moon_1596_supplement.md	71	1596-01-26	18:15?	6 15?	clock	jupiter		center	distance	33 31	deg		star	Scheat Pegaſi	center				"Diſt. ♃" from Scheat Pegaſi
+bookXIII_sun_moon_1596_supplement.md	71	1596-01-26	18:15?	6 15?	clock	jupiter		center	decl	0 8¼	deg	N				Armill.			"Declin. Bor."
+bookXIII_sun_moon_1596_supplement.md	72	1596-01-26	18:15?	6 15?	clock	jupiter		center	decl	0 9	deg	N				Armill.			"Declin. Bor."
+bookXIII_sun_moon_1596_supplement.md	71	1596-01-26	18:15?	6 15?	clock	jupiter		center	alt	25 20	deg								"Altit."; instrument not printed
+bookXIII_sun_moon_1596_supplement.md	71	1596-01-26	18:15?	6 15?	clock	star	Sin. hum. Orion.	center	hour_angle	39 37	deg	E				Armill.			"Sin. hum. Orion. or."
+bookXIII_sun_moon_1596_supplement.md	78	1596-01-26	18:18?	6 18?	clock	jupiter		center	distance	30 55¼	deg		star	Lucida ♈	center				"Diſt. ♃" from Lucida ♈
+bookXIII_sun_moon_1596_supplement.md	78	1596-01-26	18:18?	6 18?	clock	star	Sin. hum. Orion.	center	hour_angle	38 38	deg	E				Armill.			"Sin. hum. Orion. or."
+bookXIII_sun_moon_1596_supplement.md	79	1596-01-26	18:22	6 22	clock	jupiter		center	distance	30 55¼	deg		star	Lucida ♈	center				"Diſt. ♃" from Lucida ♈
+bookXIII_sun_moon_1596_supplement.md	79	1596-01-26	18:22	6 22	clock	jupiter		center	alt	24 40	deg								"Altit."; instrument not printed
+bookXIII_sun_moon_1596_supplement.md	79	1596-01-26	18:22	6 22	clock	star	Sin. hum. Orion.	center	hour_angle	37 58	deg	E				Armill.			"Sin. hum. Orion. or."
+bookXIII_sun_moon_1596_supplement.md	80	1596-01-26	18:24	6 24	clock	jupiter		center	distance	30 55	deg		star	Lucida ♈	center				"Diſt. ♃" from Lucida ♈
+bookXIII_sun_moon_1596_supplement.md	80	1596-01-26	18:24	6 24	clock	jupiter		center	decl	0 8	deg	N				Armill.			"Declin. Bor."
+bookXIII_sun_moon_1596_supplement.md	81	1596-01-26	18:24	6 24	clock	jupiter		center	decl	0 9	deg	N				Armill.			"Declin. Bor."
+bookXIII_sun_moon_1596_supplement.md	80	1596-01-26	18:24	6 24	clock	jupiter		center	alt	24 30	deg								"Altit."; instrument not printed
+bookXIII_sun_moon_1596_supplement.md	80	1596-01-26	18:24	6 24	clock	star	Sin. hum. Orion.	center	hour_angle	37 24	deg	E				Armill.			"Sin. hum. Orion. or."
+bookXIII_sun_moon_1596_supplement.md	97	1596-01-29	18:07:30	6 7½	clock	jupiter		center	distance	36 31½	deg		star	Luc. Mand. Cete	center				"Diſt. ♃ a Luc. Mand. Cete"
+bookXIII_sun_moon_1596_supplement.md	97	1596-01-29	18:07:30	6 7½	clock	jupiter		center	alt	23 44	deg								"Altit. ♃"; instrument not printed
+bookXIII_sun_moon_1596_supplement.md	98	1596-01-29	18:10	6 10 0	clock	jupiter		center	distance	36 32½	deg		star	Luc. Mand. Cete	center			melior	
+bookXIII_sun_moon_1596_supplement.md	98	1596-01-29	18:10	6 10 0	clock	jupiter		center	decl	0 24½	deg	N				Armill.			"Declin. ♃ Bor."
+bookXIII_sun_moon_1596_supplement.md	99	1596-01-29	18:10	6 10 0	clock	jupiter		center	decl	0 24	deg	N				Armill.			"Declin. ♃ Bor."
+bookXIII_sun_moon_1596_supplement.md	98	1596-01-29	18:10	6 10 0	clock	jupiter		center	alt	23 34	deg								"Altit. ♃"; instrument not printed
+bookXIII_sun_moon_1596_supplement.md	98	1596-01-29	18:10	6 10 0	clock	star	Aldeb.	center	hour_angle	13 37	deg	E				Armill.			"Aldeb. or."
+bookXIII_sun_moon_1596_supplement.md	100	1596-01-29	18:13	6 13	clock	jupiter		center	distance	36 31?	deg		star	Luc. Mand. Cete	center				
+bookXIII_sun_moon_1596_supplement.md	100	1596-01-29	18:13	6 13	clock	jupiter		center	alt	23 15	deg								"Altit. ♃"; instrument not printed
+bookXIII_sun_moon_1596_supplement.md	100	1596-01-29	18:13	6 13	clock	star	Aldeb.	center	hour_angle	13 19	deg	E				Armill.			
+bookXIII_sun_moon_1596_supplement.md	106	1596-01-29	17:56:15	5 56¼	clock	jupiter		center	distance	36 31?	deg		star	Luc. Mand. Cete	center				on the clock corrected at l.102 ("Hic corrigebatur Horolog. quod 19 Min. plus iuſto mouebatur")
+bookXIII_sun_moon_1596_supplement.md	106	1596-01-29	17:56:15	5 56¼	clock	jupiter		center	decl	0 24	deg	N				Armill.			on the clock corrected at l.102 ("Hic corrigebatur Horolog. quod 19 Min. plus iuſto mouebatur"); "Declin. ♃ Bor."
+bookXIII_sun_moon_1596_supplement.md	107	1596-01-29	17:56:15	5 56¼	clock	jupiter		center	decl	0 24?	deg	N				Armill.			on the clock corrected at l.102 ("Hic corrigebatur Horolog. quod 19 Min. plus iuſto mouebatur"); "Declin. ♃ Bor."
+bookXIII_sun_moon_1596_supplement.md	106	1596-01-29	17:56:15	5 56¼	clock	star	Luc. hum. Orion.	center	hour_angle	32 36	deg	E				Armill.			on the clock corrected at l.102 ("Hic corrigebatur Horolog. quod 19 Min. plus iuſto mouebatur"); "Luc. hum. Orion. or."
+bookXIII_sun_moon_1596_supplement.md	131	1596-01-31	18:28	6 28	clock	jupiter		center	distance	36 8	deg		star	Luc. Mandib. Cete	center				"Obſeruabatur ♃ vt ſequitur propter ♀"
+bookXIII_sun_moon_1596_supplement.md	131	1596-01-31	18:28	6 28	clock	star	Luc. hum. Orion.	center	hour_angle	26 39	deg	E				Armill.			"Luc. hum. Orion. or."
+bookXIII_sun_moon_1596_supplement.md	132	1596-01-31	18:31:30	6 31½	clock	jupiter		center	distance	36 8?	deg		star	Luc. Mandib. Cete	center				
+bookXIII_sun_moon_1596_supplement.md	132	1596-01-31	18:31:30	6 31½	clock	jupiter		center	decl	0 35½	deg	N				Armill.			"Declin. Bor."
+bookXIII_sun_moon_1596_supplement.md	133	1596-01-31	18:31:30	6 31½	clock	jupiter		center	decl	0 36	deg	N				Armill.			"Declin. Bor."
+bookXIII_sun_moon_1596_supplement.md	132	1596-01-31	18:31:30	6 31½	clock	star	Luc. hum. Orion.	center	hour_angle	25 53	deg	E				Armill.			
+bookXIII_sun_moon_1596_supplement.md	134	1596-01-31	18:34	6 34	clock	jupiter		center	distance	36 8?	deg		star	Luc. Mandib. Cete	center				
+bookXIII_sun_moon_1596_supplement.md	134	1596-01-31	18:34	6 34	clock	star	Luc. hum. Orion.	center	hour_angle	25 29	deg	E				Armill.			
+bookXIII_sun_moon_1596_supplement.md	140	1596-01-31	20:05:30	8 5½	clock	star	Lucidi humeri Orion.	center	transit_time	8 5½	time								"8 5½ ... Altit. Merid." (meridian altitude at this time)
+bookXIII_sun_moon_1596_supplement.md	145	1596-01-31	20:05:30	8 5½	clock	star	Lucidi humeri Orion.	center	alt_merid	41 20¾	deg					Chalyb.			"pro examinandis Quadrantibus"; N. B. l.174: "Hæ altitudines obſeruatæ ſunt pro ☾ altitudine Meridiana per Quadrantes diuerſos examinanda"
+bookXIII_sun_moon_1596_supplement.md	146	1596-01-31	20:05:30	8 5½	clock	star	Lucidi humeri Orion.	center	alt_merid	41 22	deg					Volub.			"pro examinandis Quadrantibus"; N. B. l.174: "Hæ altitudines obſeruatæ ſunt pro ☾ altitudine Meridiana per Quadrantes diuerſos examinanda"
+bookXIII_sun_moon_1596_supplement.md	148	1596-01-31	20:48:40	8 48⅔	clock	star	lucidi pedis ♊	center	transit_time	8 48⅔	time								"8 48⅔ ... Altit. Merid." (meridian altitude at this time)
+bookXIII_sun_moon_1596_supplement.md	152	1596-01-31	20:48:40	8 48⅔	clock	star	lucidi pedis ♊	center	alt_merid	50 45?	deg					Chalyb.			"pro examinandis Quadrantibus"; N. B. l.174: "Hæ altitudines obſeruatæ ſunt pro ☾ altitudine Meridiana per Quadrantes diuerſos examinanda"
+bookXIII_sun_moon_1596_supplement.md	153	1596-01-31	20:48:40	8 48⅔	clock	star	lucidi pedis ♊	center	alt_merid	50 45½	deg					Volub.			"pro examinandis Quadrantibus"; N. B. l.174: "Hæ altitudines obſeruatæ ſunt pro ☾ altitudine Meridiana per Quadrantes diuerſos examinanda"
+bookXIII_sun_moon_1596_supplement.md	158	1596-01-31	21:02:30	9 2½	clock	star	Canis maioris	center	transit_time	9 2½	time								"9 2½ ... Altit. Merid." (meridian altitude at this time)
+bookXIII_sun_moon_1596_supplement.md	162	1596-01-31	21:02:30	9 2½	clock	star	Canis maioris	center	alt_merid	17 55	deg					Chalyb.		fere	"pro examinandis Quadrantibus"; N. B. l.174: "Hæ altitudines obſeruatæ ſunt pro ☾ altitudine Meridiana per Quadrantes diuerſos examinanda"
+bookXIII_sun_moon_1596_supplement.md	163	1596-01-31	21:02:30	9 2½	clock	star	Canis maioris	center	alt_merid	17 54?	deg					Volub.			"pro examinandis Quadrantibus"; N. B. l.174: "Hæ altitudines obſeruatæ ſunt pro ☾ altitudine Meridiana per Quadrantes diuerſos examinanda"
+bookXIII_sun_moon_1596_supplement.md	165	1596-01-31	21:47:40	9 47⅔	clock	star	inferioris Capitis ♊	center	transit_time	9 47⅔	time								"9 47⅔ ... Altit. Merid." (meridian altitude at this time)
+bookXIII_sun_moon_1596_supplement.md	169	1596-01-31	21:47:40	9 47⅔	clock	star	inferioris Capitis ♊	center	alt_merid	63 0?	deg					Chalyb.			"pro examinandis Quadrantibus"; N. B. l.174: "Hæ altitudines obſeruatæ ſunt pro ☾ altitudine Meridiana per Quadrantes diuerſos examinanda"
+bookXIII_sun_moon_1596_supplement.md	170	1596-01-31	21:47:40	9 47⅔	clock	star	inferioris Capitis ♊	center	alt_merid	63 1 0	deg					Volub.			"pro examinandis Quadrantibus"; N. B. l.174: "Hæ altitudines obſeruatæ ſunt pro ☾ altitudine Meridiana per Quadrantes diuerſos examinanda"
+bookXIII_sun_moon_1596_supplement.md	171	1596-01-31	21:47:40	9 47⅔	clock	star	inferioris Capitis ♊	center	decl	28 56	deg					Armill.		dubia	"Declinatio huius"
+bookXIII_sun_moon_1596_supplement.md	172	1596-01-31	21:47:40	9 47⅔	clock	star	inferioris Capitis ♊	center	decl	28 57	deg					Armill.			"Declinatio huius"
+bookXIII_sun_moon_1596_supplement.md	198	1596-08-08	04:00:40	4 0⅔	clock	star	Oculus ♉	center	hour_angle	48 20	deg	E				Armill.			"Tempus correctum" 3 7½ printed beside it (source only); "Oculus ♉ orient."
+bookXIII_sun_moon_1596_supplement.md	199	1596-08-08	04:04:15	4 4¼	clock	star	Oculus ♉	center	hour_angle	47 35	deg	E				Armill.			"Tempus correctum" 3 10 printed beside it (source only); "Oculus ♉ orient."
+bookXIII_sun_moon_1596_supplement.md	200	1596-08-08	04:07	4 7	clock	star	Oculus ♉	center	hour_angle	47 6	deg	E				Armill.			"Tempus correctum" 3 12 printed beside it (source only); "Oculus ♉ orient."
+bookXIII_sun_moon_1596_supplement.md	201	1596-08-08	04:20	4 20	clock	star	Oculus ♉	center	hour_angle	45 18	deg	E				Armill.			"Tempus correctum" 3 19 printed beside it (source only); "Oculus ♉ orient."
+bookXIII_sun_moon_1596_supplement.md	202	1596-08-08	04:23	4 23	clock	star	Oculus ♉	center	hour_angle	44 49	deg	E				Armill.			"Tempus correctum" 3 21 printed beside it (source only); "Oculus ♉ orient."
+bookXIII_sun_moon_1596_supplement.md	203	1596-08-08	04:26?	4 26?	clock	star	Oculus ♉	center	hour_angle	44 19	deg	E				Armill.			"Tempus correctum" 3 25 printed beside it (source only); "Oculus ♉ orient."
+bookXIII_sun_moon_1596_supplement.md	210	1596-08-08	06:12	H. 6 M. 12	clock	jupiter		center	transit_time	H. 6 M. 12	time								l.217 "Corrige Horologium ex ſuperioribus" (no correction applied); "Tranſijt ♃ per Meridianum"
+bookXIII_sun_moon_1596_supplement.md	214	1596-08-08	06:12	H. 6 M. 12	clock	jupiter		center	alt_merid	47 50?	deg					Chalyb.		bona	l.217 "Corrige Horologium ex ſuperioribus" (no correction applied)
+bookXIII_sun_moon_1596_supplement.md	215	1596-08-08	06:12	H. 6 M. 12	clock	jupiter		center	alt_merid	47 51½	deg					Volub.		incertior	l.217 "Corrige Horologium ex ſuperioribus" (no correction applied)
+bookXIII_sun_moon_1596_supplement.md	219	1596-08-08	06:12	H. 6 M. 12	clock	sun			other	vnum gradum	deg								[unsupported: approximate verbal altitude, no numeral printed] "N. B. Erat hoc tempore ☉ ſupra Horizontem eleuatus circiter vnum gradum": about 1 degree, "hoc tempore" = the H. 6 M. 12 Jupiter transit (l.210); limb and instrument not printed; l.217 "Corrige Horologium ex ſuperioribus" (no correction applied)
+bookXIII_sun_moon_1596_supplement.md	243	1596-12-20	18:20	6 20	clock	jupiter		center	alt_merid	44 46?	deg					Chalyb.			"Altit. ♃ Merid."
+bookXIII_sun_moon_1596_supplement.md	244	1596-12-20	18:20	6 20	clock	jupiter		center	alt_merid	44 45¾	deg					Volub.			"Altit. ♃ Merid."
+bookXIII_sun_moon_1596_supplement.md	243	1596-12-20	18:20	6 20	clock	star	Luc. humer. Orion.	center	hour_angle	54 26	deg	E				Armill.			"Luc. humer. Orion. orient."
+bookXIII_sun_moon_1596_supplement.md	248	1596-12-20	18:31?	6 31?	clock	jupiter		center	distance	46 55?	deg		star	prima alæ Pegaſi	center				"Diſt. a prima alæ Pegaſi"
+bookXIII_sun_moon_1596_supplement.md	248	1596-12-20	18:31?	6 31?	clock	star	Extr. alæ Peg.	center	hour_angle	34 37	deg					Armill.		dubiæ	"Extr. alæ Peg.": side not printed
+bookXIII_sun_moon_1596_supplement.md	249	1596-12-20	18:34	6 34 0	clock	jupiter		center	distance	46 54¾	deg		star	prima alæ Pegaſi	center				"Diſt. a prima alæ Pegaſi"
+bookXIII_sun_moon_1596_supplement.md	249	1596-12-20	18:34	6 34 0	clock	star	Extr. alæ Peg.	center	hour_angle	34 53	deg					Armill.		dubiæ	"Extr. alæ Peg.": side not printed
+bookXIII_sun_moon_1596_supplement.md	255	1596-12-20	18:39:50	6 39⅚	clock	jupiter		center	distance	33 33⅓	deg		star	Aldebora	center				"Viceverſa ab Aldebora" (l.251)
+bookXIII_sun_moon_1596_supplement.md	256	1596-12-20	18:42	6 42	clock	jupiter		center	distance	33 32	deg		star	Aldebora	center				"Viceverſa ab Aldebora" (l.251)
+bookXIII_sun_moon_1596_supplement.md	256	1596-12-20	18:42	6 42	clock	jupiter		center	decl	10 41	deg					Armill.			"Declin. ♃"; N/S not printed
+bookXIII_sun_moon_1596_supplement.md	257	1596-12-20	18:42	6 42	clock	jupiter		center	decl	10 42	deg					Armill.			"Declin. ♃"; N/S not printed
+bookXIII_sun_moon_1596_supplement.md	258	1596-12-20	18:45:10	6 45⅙	clock	jupiter		center	distance	33 32⅙	deg		star	Aldebora	center				"Viceverſa ab Aldebora" (l.251)
+bookXIII_sun_moon_1596_supplement.md	258	1596-12-20	18:45:10	6 45⅙	clock	star	Aldeb.	center	hour_angle	27 17	deg	E				Armill.			"Aldeb. orient."
+bookXIII_sun_moon_1596_supplement.md	281	1596-01-02	18:52:30	6 52½	clock	mars		center	distance	20 10⅙	deg		star	oculo ♉	center				"Diſt. ♂ ab oculo ♉" ("I ab Aldebora")
+bookXIII_sun_moon_1596_supplement.md	282	1596-01-02	18:56:40	6 56⅔	clock	mars		center	distance	20 8½	deg		star	oculo ♉	center				
+bookXIII_sun_moon_1596_supplement.md	282	1596-01-02	18:56:40	6 56⅔	clock	mars		center	decl	18 15	deg					Armill.	vtroque		"18 15 vtroque"; N/S not printed
+bookXIII_sun_moon_1596_supplement.md	282	1596-01-02	18:56:40	6 56⅔	clock	star	Aldebora	center	hour_angle	24 54	deg	E				Armill.			"Aldebora orient."
+bookXIII_sun_moon_1596_supplement.md	283	1596-01-02	18:59?	6 59?	clock	mars		center	distance	20 10⅓	deg		star	oculo ♉	center				
+bookXIII_sun_moon_1596_supplement.md	283	1596-01-02	18:59?	6 59?	clock	star	Aldebora	center	hour_angle	24 16	deg	E				Armill.			
+bookXIII_sun_moon_1596_supplement.md	284	1596-01-02	19:01?	7 1?	clock	mars		center	distance	20 9	deg		star	oculo ♉	center				
+bookXIII_sun_moon_1596_supplement.md	284	1596-01-02	19:01?	7 1?	clock	mars		center	decl	18 14?	deg					Armill.			N/S not printed
+bookXIII_sun_moon_1596_supplement.md	285	1596-01-02	19:01?	7 1?	clock	mars		center	decl	18 15⅙	deg					Armill.			N/S not printed
+bookXIII_sun_moon_1596_supplement.md	284	1596-01-02	19:01?	7 1?	clock	star	Aldebora	center	hour_angle	23 43	deg	E				Armill.			
+bookXIII_sun_moon_1596_supplement.md	286	1596-01-02	19:03?	7 3?	clock	mars		center	distance	20 9	deg		star	oculo ♉	center				"7 4½ corr." printed on the next line (l.287), source only
+bookXIII_sun_moon_1596_supplement.md	286	1596-01-02	19:03?	7 3?	clock	star	Aldebora	center	hour_angle	23 17	deg	E				Armill.			"7 4½ corr." printed on the next line (l.287), source only
+bookXIII_sun_moon_1596_supplement.md	288	1596-01-02	19:11	7 11 0	clock	mars		center	distance	20 10⅓	deg		star	oculo ♉	center				
+bookXIII_sun_moon_1596_supplement.md	290	1596-01-02	19:12:30	7 12½	clock	mars		center	transit_time	7 12½	time								"Tranſiuit ♂ per Meridianum"
+bookXIII_sun_moon_1596_supplement.md	294	1596-01-02	19:12:30	7 12½	clock	mars		center	alt_merid	52 18¾	deg					Chalyb.			
+bookXIII_sun_moon_1596_supplement.md	295	1596-01-02	19:12:30	7 12½	clock	mars		center	alt_merid	52 19½	deg					Volub.			
+bookXIII_sun_moon_1596_supplement.md	296	1596-01-02	19:12:30	7 12½	clock	mars		center	decl	18 15	deg					Armill.			"Declin. ♂" at the transit; N/S not printed
+bookXIII_sun_moon_1596_supplement.md	297	1596-01-02	19:12:30	7 12½	clock	mars		center	decl	18 14?	deg					Armill.			"Declin. ♂" at the transit; N/S not printed
+bookXIII_sun_moon_1596_supplement.md	303	1596-01-02	19:18:40	7 18⅔	clock	mars		center	distance	20 10½	deg		star	Aldeb.	center				"Repetitæ obſeruationes ♂ ab Aldeb."
+bookXIII_sun_moon_1596_supplement.md	304	1596-01-02	19:23:10	7 23⅙	clock	mars		center	distance	20 10½	deg		star	Aldeb.	center				"Repetitæ obſeruationes ♂ ab Aldeb."

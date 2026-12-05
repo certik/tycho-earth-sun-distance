@@ -1,0 +1,865 @@
+file	line	date	time	time_raw	time_kind	body	name	point	quantity	value_raw	unit	dir	ref_body	ref_name	ref_point	instrument	pinnule	remark	note
+bookXI_sun_1589_pp311-325.md	13	1589-01-03				sun		center	alt_merid	12 42⅓	deg					Chalyb.			
+bookXI_sun_1589_pp311-325.md	14	1589-01-03				sun		center	alt_merid	12 41	deg					Volub.			
+bookXI_sun_1589_pp311-325.md	15	1589-01-03				sun		center	alt_merid	12 42¼	deg					Sext.		vel ⅓	primary value as printed first; Tycho's own alternative printed after it ('12 42¼ vel ⅓') kept as source-only provenance, not applied (variant for review)
+bookXI_sun_1589_pp311-325.md	16	1589-01-03				sun		center	alt_merid	12 41½	deg					Tychon.	vtroque		
+bookXI_sun_1589_pp311-325.md	17	1589-01-03				sun		center	decl	21 23	deg					Armillas	vno		
+bookXI_sun_1589_pp311-325.md	18	1589-01-03				sun		center	decl	21 23½	deg					Armillas	alt. pinn.		label of l.17 continued
+bookXI_sun_1589_pp311-325.md	19	1589-01-03				sun		center	decl	21 23⅙	deg					Armillas			"Repetita declinatio" (repeated declination)
+bookXI_sun_1589_pp311-325.md	20	1589-01-03				sun		center	decl	21 23½	deg					Armillas	alt.		label of l.19 continued
+bookXI_sun_1589_pp311-325.md	28	1589-01-06	08:06:40	8 6′ 40″	clock	sun		upper	other	8 6′ 40″	time								sunrise: "☉ supremus limb. oriebatur" (upper limb rising); clock verified at H. 6½ (l.24)
+bookXI_sun_1589_pp311-325.md	29	1589-01-06	08:09:55	8 9 55	clock	sun		center	other	8 9 55	time								sunrise: "Medius ☉ ortus" (centre on the horizon)
+bookXI_sun_1589_pp311-325.md	30	1589-01-06	08:11:35	8 11 35	clock	sun		lower	other	8 11 35	time								sunrise: "☉ totus ortus" (whole Sun risen: lower limb on the horizon)
+bookXI_sun_1589_pp311-325.md	36	1589-01-06				sun		center	alt_merid	13 14⅔	deg					Chalyb.			
+bookXI_sun_1589_pp311-325.md	37	1589-01-06				sun		center	alt_merid	13 13½	deg					Volub.			
+bookXI_sun_1589_pp311-325.md	38	1589-01-06				sun		center	alt_merid	13 14⅔	deg					Sext. nou.			
+bookXI_sun_1589_pp311-325.md	39	1589-01-06				sun		center	decl	20 51	deg					Armill. subterr.	vno pin.		
+bookXI_sun_1589_pp311-325.md	40	1589-01-06				sun		center	decl	20 51¼	deg					Armill. subterr.	alt.		label of l.39 continued
+bookXI_sun_1589_pp311-325.md	48	1589-01-07	08:05:20	8 5′ 20″	clock	sun			other	8 5′ 20″	time								sunrise: "☉ oriebatur ἐν πλάτει" (limb not named); clock rectified at H. 5 (l.44)
+bookXI_sun_1589_pp311-325.md	49	1589-01-07	08:10	8 10 0	clock	sun		lower	other	8 10 0	time								sunrise: "☉ totus supra Horizontem eleuatus" (lower limb on the horizon)
+bookXI_sun_1589_pp311-325.md	55	1589-01-07				sun		center	alt_merid	13 25⅔	deg					Volub.			
+bookXI_sun_1589_pp311-325.md	56	1589-01-07				sun		center	alt_merid	13 26½	deg					Sext.			
+bookXI_sun_1589_pp311-325.md	57	1589-01-07				sun		center	alt_merid	13 26 25	deg					Chalyb.			
+bookXI_sun_1589_pp311-325.md	58	1589-01-07				sun		center	alt_merid	13 25¾	deg					Mural.	vtroque		
+bookXI_sun_1589_pp311-325.md	59	1589-01-07				sun		center	decl	20 39½	deg					Armill.			
+bookXI_sun_1589_pp311-325.md	60	1589-01-07				sun		center	decl	20 39¼	deg					Armill.	alt.		label of l.59 continued
+bookXI_sun_1589_pp311-325.md	66	1589-01-07	14:50	2 50′	clock	sun		center	alt	5 30	deg								"Deinde P. M. Sole versus occasum inclinato" (l.62), pro refractione; instrument not printed
+bookXI_sun_1589_pp311-325.md	66	1589-01-07	14:50	2 50′	clock	sun		center	decl	20 33½	deg								"Deinde P. M. Sole versus occasum inclinato" (l.62), pro refractione; instrument not printed
+bookXI_sun_1589_pp311-325.md	67	1589-01-07	14:55	2 55	clock	sun		center	alt	5 0	deg								"Deinde P. M. Sole versus occasum inclinato" (l.62), pro refractione; instrument not printed
+bookXI_sun_1589_pp311-325.md	67	1589-01-07	14:55	2 55	clock	sun		center	decl	20 32½	deg								"Deinde P. M. Sole versus occasum inclinato" (l.62), pro refractione; instrument not printed
+bookXI_sun_1589_pp311-325.md	68	1589-01-07	15:02	3 2	clock	sun		center	alt	4 16	deg								"Deinde P. M. Sole versus occasum inclinato" (l.62), pro refractione; instrument not printed
+bookXI_sun_1589_pp311-325.md	68	1589-01-07	15:02	3 2	clock	sun		center	decl	20 31⅔	deg							bona	"Deinde P. M. Sole versus occasum inclinato" (l.62), pro refractione; instrument not printed
+bookXI_sun_1589_pp311-325.md	74	1589-01-08				sun		center	alt_merid	13 38½	deg					Chalyb.			
+bookXI_sun_1589_pp311-325.md	75	1589-01-08				sun		center	alt_merid	13 37	deg					Volub.			
+bookXI_sun_1589_pp311-325.md	76	1589-01-08				sun		center	alt_merid	13 38¹⁄₁₂	deg					Tychon.	vtroque		
+bookXI_sun_1589_pp311-325.md	77	1589-01-08				sun		center	decl	20 27½	deg					Armill.			
+bookXI_sun_1589_pp311-325.md	78	1589-01-08				sun		center	decl	20 28	deg					Armill.	alt.		label of l.77 continued
+bookXI_sun_1589_pp311-325.md	86	1589-01-09				sun		center	alt_merid	13 50⅓	deg					Chalyb.			
+bookXI_sun_1589_pp311-325.md	87	1589-01-09				sun		center	alt_merid	13 49⅓	deg					Volub.			
+bookXI_sun_1589_pp311-325.md	88	1589-01-09				sun		center	alt_merid	13 50⅓	deg					Mural.			
+bookXI_sun_1589_pp311-325.md	89	1589-01-09				sun		center	decl	20 15	deg					Armill.			
+bookXI_sun_1589_pp311-325.md	90	1589-01-09				sun		center	decl	20 15½	deg					Armill.	alt.		label of l.89 continued
+bookXI_sun_1589_pp311-325.md	98	1589-01-21				sun		center	alt_merid	16 49	deg					Chalyb.			
+bookXI_sun_1589_pp311-325.md	99	1589-01-21				sun		center	alt_merid	16 48⅚	deg					Sext.			
+bookXI_sun_1589_pp311-325.md	100	1589-01-21				sun		center	alt_merid	16 48½	deg					Volub.			
+bookXI_sun_1589_pp311-325.md	101	1589-01-21				sun		center	alt_merid	16 48⅔	deg					Mural.	vtroque		
+bookXI_sun_1589_pp311-325.md	102	1589-01-21				sun		center	decl	17 16⅚	deg								
+bookXI_sun_1589_pp311-325.md	103	1589-01-21				sun		center	decl	17 16¾	deg								label of l.102 continued
+bookXI_sun_1589_pp311-325.md	121	1589-01-29				sun		center	alt_merid	19 12 38	deg					quadrantem Maximum Chalyb.			
+bookXI_sun_1589_pp311-325.md	122	1589-01-29				sun		center	alt_merid	19 12 40	deg					Sext. rectific.			
+bookXI_sun_1589_pp311-325.md	123	1589-01-29				sun		center	alt_merid	19 12 20	deg					Mural.	vno		
+bookXI_sun_1589_pp311-325.md	124	1589-01-29				sun		center	alt_merid	19 12 15	deg					Mural.	alt. pinn.		label of l.123 continued
+bookXI_sun_1589_pp311-325.md	125	1589-01-29				sun		center	alt_merid	19 11 45	deg					Q. Volub.			
+bookXI_sun_1589_pp311-325.md	126	1589-01-29				sun		center	decl	14 52½	deg					Armill. maximas	vno pinn.	ter repetita	"Declin. per Armill. maximas ter repetita" (repeated declination)
+bookXI_sun_1589_pp311-325.md	127	1589-01-29				sun		center	decl	14 52⅓	deg					Armill. maximas	alt. pinn.		label of l.126 continued
+bookXI_sun_1589_pp311-325.md	135	1589-01-30				sun		center	alt_merid	19 31 40	deg					Chalyb.			
+bookXI_sun_1589_pp311-325.md	136	1589-01-30				sun		center	alt_merid	19 32 15	deg					Sext.			
+bookXI_sun_1589_pp311-325.md	137	1589-01-30				sun		center	alt_merid	19 31 20	deg					Mural.			
+bookXI_sun_1589_pp311-325.md	138	1589-01-30				sun		center	alt_merid	19 30 30	deg					Volub.			
+bookXI_sun_1589_pp311-325.md	139	1589-01-30				sun		center	decl	14 33¼	deg					Armillas maximas	vtroque pin.		
+bookXI_sun_1589_pp311-325.md	140	1589-01-30				sun		center	decl	14 33¼	deg					Armillas maximas			"Repetita eadem" (repeated declination)
+bookXI_sun_1589_pp311-325.md	141	1589-01-30				sun		center	decl	14 33½	deg					Armillas maximas	altero pin.		label of l.140 continued
+bookXI_sun_1589_pp311-325.md	157	1589-01-31				sun		center	alt_merid	19 50½	deg					Chal. max.			
+bookXI_sun_1589_pp311-325.md	158	1589-01-31				sun		center	alt_merid	19 51¼	deg					Sextant.			
+bookXI_sun_1589_pp311-325.md	159	1589-01-31				sun		center	alt_merid	19 50¼	deg					Volub.			
+bookXI_sun_1589_pp311-325.md	160	1589-01-31				sun		center	alt_merid	19 51½	deg					Mural.	vtroq. pin.		
+bookXI_sun_1589_pp311-325.md	161	1589-01-31				sun		center	decl	14 14	deg					Armill.			
+bookXI_sun_1589_pp311-325.md	162	1589-01-31				sun		center	decl	14 14½	deg					Armill.	alt. pinn.		label of l.161 continued
+bookXI_sun_1589_pp311-325.md	170	1589-02-06				sun		center	alt_merid	21 52 40	deg					Chalyb.			
+bookXI_sun_1589_pp311-325.md	171	1589-02-06				sun		center	alt_merid	21 52 30	deg					Sext.			
+bookXI_sun_1589_pp311-325.md	172	1589-02-06				sun		center	alt_merid	21 52 30	deg					Volub.			
+bookXI_sun_1589_pp311-325.md	173	1589-02-06				sun		center	alt_merid	21 51 50	deg					Mural.	vet.		
+bookXI_sun_1589_pp311-325.md	174	1589-02-06				sun		center	alt_merid	21 52 10	deg					Mural.	nouo		label of l.173 continued
+bookXI_sun_1589_pp311-325.md	175	1589-02-06				sun		center	decl	12 12 45	deg					Armill.	vno		
+bookXI_sun_1589_pp311-325.md	176	1589-02-06				sun		center	decl	12 12 50	deg					Armill.	alt.		label of l.175 continued
+bookXI_sun_1589_pp311-325.md	184	1589-02-09	11:52	H. 11 52 A. M.	clock	sun		center	decl	11 10⅙	deg						vno pin.		
+bookXI_sun_1589_pp311-325.md	185	1589-02-09	11:52	H. 11 52 A. M.	clock	sun		center	decl	11 10¼	deg						altero		label of l.184 continued; time of l.184
+bookXI_sun_1589_pp311-325.md	186	1589-02-09				sun		center	alt_merid	22 55⅔	deg					Chalyb.			
+bookXI_sun_1589_pp311-325.md	187	1589-02-09				sun		center	alt_merid	22 55⅚	deg					Sext.			
+bookXI_sun_1589_pp311-325.md	188	1589-02-09				sun		center	alt_merid	22 55⅓	deg					Mural.	vno		
+bookXI_sun_1589_pp311-325.md	189	1589-02-09				sun		center	alt_merid	22 55	deg					Mural.	alt.		label of l.188 continued
+bookXI_sun_1589_pp311-325.md	190	1589-02-09				sun		center	alt_merid	22 54⅔	deg					Volub.			
+bookXI_sun_1589_pp311-325.md	191	1589-02-09				sun		center	decl	11 10 0	deg						vno		"Declinatio paulo post Meridiem repetita" (repeated declination); paulo post Meridiem (untimed, just after noon)
+bookXI_sun_1589_pp311-325.md	192	1589-02-09				sun		center	decl	11 9 50	deg						alt.		label of l.191 continued
+bookXI_sun_1589_pp311-325.md	208	1589-02-10				sun		center	alt_merid	23 17 25	deg					Chalyb. max.			
+bookXI_sun_1589_pp311-325.md	209	1589-02-10				sun		center	alt_merid	23 17 20	deg					Sext. vnum			
+bookXI_sun_1589_pp311-325.md	210	1589-02-10				sun		center	alt_merid	23 17 10	deg					Sext. alterum			
+bookXI_sun_1589_pp311-325.md	211	1589-02-10				sun		center	alt_merid	23 16 40	deg					Q. Volub.			
+bookXI_sun_1589_pp311-325.md	212	1589-02-10				sun		center	alt_merid	23 16 40	deg					Muralem	vno		
+bookXI_sun_1589_pp311-325.md	213	1589-02-10				sun		center	alt_merid	23 17 0	deg					Muralem	alt. pin.		label of l.212 continued
+bookXI_sun_1589_pp311-325.md	214	1589-02-10				sun		center	decl	10 48⅓	deg						vno		
+bookXI_sun_1589_pp311-325.md	215	1589-02-10				sun		center	decl	10 48½	deg						alt.		label of l.214 continued
+bookXI_sun_1589_pp311-325.md	223	1589-02-10	16:26	4 26	clock	sun		center	alt	5 0	deg								"Eodem die post Meridiem. Sequentia pro refractione ☉" (l.219)
+bookXI_sun_1589_pp311-325.md	223	1589-02-10	16:26	4 26	clock	sun		center	azimuth	62 46	deg								"Eodem die post Meridiem. Sequentia pro refractione ☉" (l.219); side not printed (P.M. series)
+bookXI_sun_1589_pp311-325.md	223	1589-02-10	16:26	4 26	clock	sun		center	decl	10 39	deg						vno		"Eodem die post Meridiem. Sequentia pro refractione ☉" (l.219)
+bookXI_sun_1589_pp311-325.md	223	1589-02-10	16:26	4 26	clock	sun		center	decl	10 39½	deg						alt.		"Eodem die post Meridiem. Sequentia pro refractione ☉" (l.219)
+bookXI_sun_1589_pp311-325.md	224	1589-02-10	16:30	4 30	clock	sun		center	alt	4 23⅔	deg								"Eodem die post Meridiem. Sequentia pro refractione ☉" (l.219)
+bookXI_sun_1589_pp311-325.md	224	1589-02-10	16:30	4 30	clock	sun		center	azimuth	63 45	deg								"Eodem die post Meridiem. Sequentia pro refractione ☉" (l.219); side not printed (P.M. series)
+bookXI_sun_1589_pp311-325.md	224	1589-02-10	16:30	4 30	clock	sun		center	decl	10 38½	deg						vno		"Eodem die post Meridiem. Sequentia pro refractione ☉" (l.219)
+bookXI_sun_1589_pp311-325.md	224	1589-02-10	16:30	4 30	clock	sun		center	decl	10 38¼	deg						alt.		"Eodem die post Meridiem. Sequentia pro refractione ☉" (l.219)
+bookXI_sun_1589_pp311-325.md	225	1589-02-10	16:36	4 36	clock	sun		center	alt	3 41¾	deg								"Eodem die post Meridiem. Sequentia pro refractione ☉" (l.219)
+bookXI_sun_1589_pp311-325.md	225	1589-02-10	16:36	4 36	clock	sun		center	azimuth	64 59	deg								"Eodem die post Meridiem. Sequentia pro refractione ☉" (l.219); side not printed (P.M. series)
+bookXI_sun_1589_pp311-325.md	225	1589-02-10	16:36	4 36	clock	sun		center	decl	10 37	deg						vno		"Eodem die post Meridiem. Sequentia pro refractione ☉" (l.219)
+bookXI_sun_1589_pp311-325.md	225	1589-02-10	16:36	4 36	clock	sun		center	decl	10 36½	deg						alt.		"Eodem die post Meridiem. Sequentia pro refractione ☉" (l.219)
+bookXI_sun_1589_pp311-325.md	226	1589-02-10	16:39:30	4 39½	clock	sun		center	alt	3 18½	deg								"Eodem die post Meridiem. Sequentia pro refractione ☉" (l.219)
+bookXI_sun_1589_pp311-325.md	226	1589-02-10	16:39:30	4 39½	clock	sun		center	azimuth	65 41	deg								"Eodem die post Meridiem. Sequentia pro refractione ☉" (l.219); side not printed (P.M. series)
+bookXI_sun_1589_pp311-325.md	226	1589-02-10	16:39:30	4 39½	clock	sun		center	decl	10 35¾	deg						vno		"Eodem die post Meridiem. Sequentia pro refractione ☉" (l.219)
+bookXI_sun_1589_pp311-325.md	226	1589-02-10	16:39:30	4 39½	clock	sun		center	decl	10 35½	deg						alt.		"Eodem die post Meridiem. Sequentia pro refractione ☉" (l.219)
+bookXI_sun_1589_pp311-325.md	227	1589-02-10	16:43:30	4 43½	clock	sun		center	alt	2 48	deg								"Eodem die post Meridiem. Sequentia pro refractione ☉" (l.219)
+bookXI_sun_1589_pp311-325.md	227	1589-02-10	16:43:30	4 43½	clock	sun		center	azimuth	66 34	deg								"Eodem die post Meridiem. Sequentia pro refractione ☉" (l.219); side not printed (P.M. series)
+bookXI_sun_1589_pp311-325.md	227	1589-02-10	16:43:30	4 43½	clock	sun		center	decl	10 34½	deg						vno	vno saltem	"Eodem die post Meridiem. Sequentia pro refractione ☉" (l.219)
+bookXI_sun_1589_pp311-325.md	228	1589-02-10	16:46:30	4 46½	clock	sun		center	alt	2 26½	deg								"Eodem die post Meridiem. Sequentia pro refractione ☉" (l.219)
+bookXI_sun_1589_pp311-325.md	228	1589-02-10	16:46:30	4 46½	clock	sun		center	azimuth	67 8	deg								"Eodem die post Meridiem. Sequentia pro refractione ☉" (l.219); side not printed (P.M. series)
+bookXI_sun_1589_pp311-325.md	228	1589-02-10	16:46:30	4 46½	clock	sun		center	decl	10 33½	deg						vno		"Eodem die post Meridiem. Sequentia pro refractione ☉" (l.219)
+bookXI_sun_1589_pp311-325.md	229	1589-02-10	16:49:30	4 49½	clock	sun		center	alt	2 7¼	deg								"Eodem die post Meridiem. Sequentia pro refractione ☉" (l.219)
+bookXI_sun_1589_pp311-325.md	229	1589-02-10	16:49:30	4 49½	clock	sun		center	azimuth	67 45	deg								"Eodem die post Meridiem. Sequentia pro refractione ☉" (l.219); side not printed (P.M. series)
+bookXI_sun_1589_pp311-325.md	229	1589-02-10	16:49:30	4 49½	clock	sun		center	decl	10 32½	deg						vno		"Eodem die post Meridiem. Sequentia pro refractione ☉" (l.219)
+bookXI_sun_1589_pp311-325.md	230	1589-02-10	16:51:40	4 51⅔	clock	sun		center	alt	1 49¼	deg								"Eodem die post Meridiem. Sequentia pro refractione ☉" (l.219)
+bookXI_sun_1589_pp311-325.md	230	1589-02-10	16:51:40	4 51⅔	clock	sun		center	azimuth	68 15	deg								"Eodem die post Meridiem. Sequentia pro refractione ☉" (l.219); side not printed (P.M. series)
+bookXI_sun_1589_pp311-325.md	230	1589-02-10	16:51:40	4 51⅔	clock	sun		center	decl	10 30⅔	deg						vno		"Eodem die post Meridiem. Sequentia pro refractione ☉" (l.219)
+bookXI_sun_1589_pp311-325.md	231	1589-02-10	16:54:30	4 54½	clock	sun		center	alt	1 30	deg								"Eodem die post Meridiem. Sequentia pro refractione ☉" (l.219)
+bookXI_sun_1589_pp311-325.md	231	1589-02-10	16:54:30	4 54½	clock	sun		center	azimuth	68 47	deg								"Eodem die post Meridiem. Sequentia pro refractione ☉" (l.219); side not printed (P.M. series)
+bookXI_sun_1589_pp311-325.md	231	1589-02-10	16:54:30	4 54½	clock	sun		center	decl	10 29¼	deg						vno		"Eodem die post Meridiem. Sequentia pro refractione ☉" (l.219)
+bookXI_sun_1589_pp311-325.md	233	1589-02-10	17:05	H. 5 M. 5	approx	sun			other	H. 5 M. 5	time							proxime	sunset: "☉ visus est occidere ... proxime" (limb not named); l.237 separately prints "Occidit autem ☉ eodem die H. 4 M. 56" after a reckoning ("itaque"); its relation to this clock reading is not stated: source-only variant, not applied
+bookXI_sun_1589_pp311-325.md	235	1589-02-10	19:12:30	Hora 7 12½	clock	star	sinister humerus Orionis	center	hour_angle	P. 3½	deg	W							"versus occasum vltra Meridianum"; at the last moment of twilight; corrected time printed beside: "verificata H. 7 5′" (source-only)
+bookXI_sun_1589_pp311-325.md	237	1589-02-10	19:00:15	Resp. H. 7 M. 0¼	approx	star	prima balthei	center	transit_time	H. 7 M. 0¼	time								[given time: "(Resp. H. 7 M. 0¼)" is the time set against the transit ("Resp."), not printed as a clock reading; the following "fuit itaque crepusculum ... H. 7 M. 0" is a reckoning] "Quando prima balthei transiuit Merid."; twilight still faintly seen
+bookXI_sun_1589_pp311-325.md	249	1589-02-11				sun		center	alt_merid	23 38 35	deg					Chalyb.			
+bookXI_sun_1589_pp311-325.md	250	1589-02-11				sun		center	alt_merid	23 38 50	deg					Sext. vet.		dubia	
+bookXI_sun_1589_pp311-325.md	251	1589-02-11				sun		center	alt_merid	23 38 30	deg					Sext. nou.			
+bookXI_sun_1589_pp311-325.md	252	1589-02-11				sun		center	alt_merid	23 38 20	deg					Volub.			
+bookXI_sun_1589_pp311-325.md	253	1589-02-11				sun		center	alt_merid	23 38 30	deg					Muralem	nouo		
+bookXI_sun_1589_pp311-325.md	254	1589-02-11				sun		center	alt_merid	23 38 0	deg					Muralem	veteri	dubia	label of l.253 continued
+bookXI_sun_1589_pp311-325.md	255	1589-02-11				sun		center	decl	10 26 45	deg					Armill.			
+bookXI_sun_1589_pp311-325.md	256	1589-02-11				sun		center	decl	10 26 45	deg					Armill.	alt.		label of l.255 continued
+bookXI_sun_1589_pp311-325.md	266	1589-02-12				star	Spica ♍	center	hour_angle	P. 35 M. 20	deg	W							untimed (no clock printed): dawn marker, "prima aurora apparuit"; "versus occasum"; morning of 12 Feb (l.264 "mane")
+bookXI_sun_1589_pp311-325.md	266	1589-02-12				star	Spica ♍	center	hour_angle	P. 36 M. 15	deg	W							untimed (no clock printed): dawn marker, "aurora satis manifesta"; "versus occasum"; morning of 12 Feb (l.264 "mane")
+bookXI_sun_1589_pp311-325.md	274	1589-02-12				sun		center	alt_merid	24 0 40	deg					Chalyb.			
+bookXI_sun_1589_pp311-325.md	275	1589-02-12				sun		center	alt_merid	24 0 50	deg					Sext. I			
+bookXI_sun_1589_pp311-325.md	276	1589-02-12				sun		center	alt_merid	24 0 50	deg					Sext. alt.			
+bookXI_sun_1589_pp311-325.md	277	1589-02-12				sun		center	alt_merid	23 59¾	deg					Q. Volub.			
+bookXI_sun_1589_pp311-325.md	278	1589-02-12				sun		center	alt_merid	24 0¾	deg					Q. Port. min.			
+bookXI_sun_1589_pp311-325.md	279	1589-02-12				sun		center	alt_merid	23 59⅚	deg					Muralem	nouo		
+bookXI_sun_1589_pp311-325.md	280	1589-02-12				sun		center	alt_merid	24 0¼	deg					Muralem	veteri		label of l.279 continued
+bookXI_sun_1589_pp311-325.md	281	1589-02-12	12:07	H. 12 M. 7	clock	sun		center	decl	10 5	deg						vno		
+bookXI_sun_1589_pp311-325.md	282	1589-02-12	12:07	H. 12 M. 7	clock	sun		center	decl	10 5⅙	deg						alt.		label of l.281 continued; time of l.281
+bookXI_sun_1589_pp311-325.md	290	1589-02-12	16:39	4 39	clock	sun		center	azimuth	64 55	deg								"Eodem die P. M. pro refractione ☉" (l.286); l.306: intervals good, clock time not quite right; side not printed (P.M. series)
+bookXI_sun_1589_pp311-325.md	290	1589-02-12	16:39	4 39	clock	sun		center	alt	4 33	deg								"Eodem die P. M. pro refractione ☉" (l.286); l.306: intervals good, clock time not quite right
+bookXI_sun_1589_pp311-325.md	290	1589-02-12	16:39	4 39	clock	sun		center	decl	9 55½	deg								"Eodem die P. M. pro refractione ☉" (l.286); l.306: intervals good, clock time not quite right
+bookXI_sun_1589_pp311-325.md	291	1589-02-12	16:43	4 43	clock	sun		center	azimuth	65 50	deg								"Eodem die P. M. pro refractione ☉" (l.286); l.306: intervals good, clock time not quite right; side not printed (P.M. series)
+bookXI_sun_1589_pp311-325.md	291	1589-02-12	16:43	4 43	clock	sun		center	alt	3 58	deg								"Eodem die P. M. pro refractione ☉" (l.286); l.306: intervals good, clock time not quite right
+bookXI_sun_1589_pp311-325.md	291	1589-02-12	16:43	4 43	clock	sun		center	decl	9 54¾	deg								"Eodem die P. M. pro refractione ☉" (l.286); l.306: intervals good, clock time not quite right
+bookXI_sun_1589_pp311-325.md	292	1589-02-12	16:45	4 45	clock	sun		center	azimuth	66 24	deg								"Eodem die P. M. pro refractione ☉" (l.286); l.306: intervals good, clock time not quite right; side not printed (P.M. series)
+bookXI_sun_1589_pp311-325.md	292	1589-02-12	16:45	4 45	clock	sun		center	alt	3 37	deg								"Eodem die P. M. pro refractione ☉" (l.286); l.306: intervals good, clock time not quite right
+bookXI_sun_1589_pp311-325.md	292	1589-02-12	16:45	4 45	clock	sun		center	decl	9 54	deg								"Eodem die P. M. pro refractione ☉" (l.286); l.306: intervals good, clock time not quite right
+bookXI_sun_1589_pp311-325.md	293	1589-02-12	16:48	4 48	clock	sun		center	azimuth	67 10	deg								"Eodem die P. M. pro refractione ☉" (l.286); l.306: intervals good, clock time not quite right; side not printed (P.M. series)
+bookXI_sun_1589_pp311-325.md	293	1589-02-12	16:48	4 48	clock	sun		center	alt	3 14	deg								"Eodem die P. M. pro refractione ☉" (l.286); l.306: intervals good, clock time not quite right
+bookXI_sun_1589_pp311-325.md	293	1589-02-12	16:48	4 48	clock	sun		center	decl	9 52	deg								"Eodem die P. M. pro refractione ☉" (l.286); l.306: intervals good, clock time not quite right
+bookXI_sun_1589_pp311-325.md	294	1589-02-12	16:52	4 52	clock	sun		center	azimuth	68 11	deg								"Eodem die P. M. pro refractione ☉" (l.286); l.306: intervals good, clock time not quite right; side not printed (P.M. series)
+bookXI_sun_1589_pp311-325.md	294	1589-02-12	16:52	4 52	clock	sun		center	alt	2 38	deg								"Eodem die P. M. pro refractione ☉" (l.286); l.306: intervals good, clock time not quite right
+bookXI_sun_1589_pp311-325.md	294	1589-02-12	16:52	4 52	clock	sun		center	decl	9 50½	deg								"Eodem die P. M. pro refractione ☉" (l.286); l.306: intervals good, clock time not quite right
+bookXI_sun_1589_pp311-325.md	295	1589-02-12	16:56	4 56	clock	sun		center	azimuth	68 52	deg								"Eodem die P. M. pro refractione ☉" (l.286); l.306: intervals good, clock time not quite right; side not printed (P.M. series)
+bookXI_sun_1589_pp311-325.md	295	1589-02-12	16:56	4 56	clock	sun		center	alt	2 14	deg								"Eodem die P. M. pro refractione ☉" (l.286); l.306: intervals good, clock time not quite right
+bookXI_sun_1589_pp311-325.md	295	1589-02-12	16:56	4 56	clock	sun		center	decl	9 49	deg								"Eodem die P. M. pro refractione ☉" (l.286); l.306: intervals good, clock time not quite right
+bookXI_sun_1589_pp311-325.md	296	1589-02-12	16:59	4 59	clock	sun		center	azimuth	69 20	deg								"Eodem die P. M. pro refractione ☉" (l.286); l.306: intervals good, clock time not quite right; side not printed (P.M. series)
+bookXI_sun_1589_pp311-325.md	296	1589-02-12	16:59	4 59	clock	sun		center	alt	1 55	deg								"Eodem die P. M. pro refractione ☉" (l.286); l.306: intervals good, clock time not quite right
+bookXI_sun_1589_pp311-325.md	296	1589-02-12	16:59	4 59	clock	sun		center	decl	9 47½	deg								"Eodem die P. M. pro refractione ☉" (l.286); l.306: intervals good, clock time not quite right
+bookXI_sun_1589_pp311-325.md	297	1589-02-12	17:02	5 2	clock	sun		center	azimuth	70 6	deg								"Eodem die P. M. pro refractione ☉" (l.286); l.306: intervals good, clock time not quite right; side not printed (P.M. series)
+bookXI_sun_1589_pp311-325.md	297	1589-02-12	17:02	5 2	clock	sun		center	alt	1 34	deg								"Eodem die P. M. pro refractione ☉" (l.286); l.306: intervals good, clock time not quite right
+bookXI_sun_1589_pp311-325.md	297	1589-02-12	17:02	5 2	clock	sun		center	decl	9 45⅓	deg								"Eodem die P. M. pro refractione ☉" (l.286); l.306: intervals good, clock time not quite right
+bookXI_sun_1589_pp311-325.md	298	1589-02-12	17:04	5 4	clock	sun		center	azimuth	70 38	deg								"Eodem die P. M. pro refractione ☉" (l.286); l.306: intervals good, clock time not quite right; side not printed (P.M. series)
+bookXI_sun_1589_pp311-325.md	298	1589-02-12	17:04	5 4	clock	sun		center	alt	1 19	deg								"Eodem die P. M. pro refractione ☉" (l.286); l.306: intervals good, clock time not quite right
+bookXI_sun_1589_pp311-325.md	298	1589-02-12	17:04	5 4	clock	sun		center	decl	9 43½	deg								"Eodem die P. M. pro refractione ☉" (l.286); l.306: intervals good, clock time not quite right
+bookXI_sun_1589_pp311-325.md	302	1589-02-12	17:14:15	5 14 15	clock	sun		lower	other	5 14 15	time								sunset: "Incipiebat ☉ attingere horizontem" (lower limb on the horizon); l.306 "tempus horologij non satis recte se habet"
+bookXI_sun_1589_pp311-325.md	303	1589-02-12	17:16:28	5 16 28	clock	sun		center	other	5 16 28	time								sunset: "Conspiciebatur superior media pars" (upper half still visible: centre on the horizon)
+bookXI_sun_1589_pp311-325.md	304	1589-02-12	17:18:42	5 18 42	clock	sun		upper	other	5 18 42	time								sunset: "Totus horizontem subibat" (upper limb on the horizon)
+bookXI_sun_1589_pp311-325.md	308	1589-02-12				star	lucida humeri Orionis	center	hour_angle	P. 1 M. 55	deg	E							untimed (no clock printed): evening twilight marker; "ante Meridianum versus ortum in gradibus æquatoris"
+bookXI_sun_1589_pp311-325.md	308	1589-02-12				star	lucida humeri Orionis	center	hour_angle	1½	deg	E							untimed: "appropinquabat Meridiano per gradus 1½" (no twilight left); twilight marker
+bookXI_sun_1589_pp311-325.md	316	1589-02-13	05:00:30	H. 5 M. 0½	clock	star	Spica	center	hour_angle	27 28½	deg	W							"a Merid. versus occ."; dawn not certain (clouds)
+bookXI_sun_1589_pp311-325.md	320	1589-02-13	05:06:30	5 6½	clock	star	Spica	center	hour_angle	28 48	deg	W							column "Spica occid."; dawn marker (l.324: not certain, clouds); "aurora videbatur exoriri"
+bookXI_sun_1589_pp311-325.md	321	1589-02-13	05:10:30	5 10½	clock	star	Spica	center	hour_angle	29 48	deg	W							column "Spica occid."; dawn marker (l.324: not certain, clouds)
+bookXI_sun_1589_pp311-325.md	322	1589-02-13	05:18:15	5 18¼	clock	star	Spica	center	hour_angle	31 41½	deg	W							column "Spica occid."; dawn marker (l.324: not certain, clouds); "Tunc aurora satis erat manifesta."
+bookXI_sun_1589_pp311-325.md	330	1589-02-15				sun		center	alt_merid	25 7	deg					Sext.			
+bookXI_sun_1589_pp311-325.md	331	1589-02-15				sun		center	alt_merid	25 7	deg					Chalyb.			
+bookXI_sun_1589_pp311-325.md	332	1589-02-15				sun		center	alt_merid	25 6⅙	deg					Volub.			
+bookXI_sun_1589_pp311-325.md	333	1589-02-15				sun		center	alt_merid	25 6¾	deg					Mural.	nouo		
+bookXI_sun_1589_pp311-325.md	334	1589-02-15				sun		center	alt_merid	25 6⅔	deg					Mural.	veteri		label of l.333 continued
+bookXI_sun_1589_pp311-325.md	335	1589-02-15				sun		center	decl	8 59	deg								
+bookXI_sun_1589_pp311-325.md	345	1589-02-15	19:15:15	7 M. 15¼	clock	star	lucidus humerus Orionis	center	hour_angle	0° 49½′	deg	W							"ad occasum" (in the equator); twilight marker (no twilight seen); clock rectified at noon to the Sun (l.341)
+bookXI_sun_1589_pp311-325.md	346	1589-02-15	19:16:30	7 16½	clock	star	Lucidus hum. Orionis	center	hour_angle	1° 7′	deg	W							"ad occasum" (in the equator); twilight marker (no twilight seen); clock rectified at noon to the Sun (l.341)
+bookXI_sun_1589_pp311-325.md	347	1589-02-15	19:17:30	7 17½	clock	star	lucid. hum. Orion.	center	hour_angle	1° 23′	deg	W							"ad occasum" (in the equator); twilight marker (no twilight seen); clock rectified at noon to the Sun (l.341)
+bookXI_sun_1589_pp311-325.md	353	1589-02-28				sun		center	alt_merid	30 4 50	deg					Chalyb.			
+bookXI_sun_1589_pp311-325.md	354	1589-02-28				sun		center	alt_merid	30 5 0	deg					Volub.			
+bookXI_sun_1589_pp311-325.md	355	1589-02-28				sun		center	alt_merid	30 5 0	deg					Sext. trig.			
+bookXI_sun_1589_pp311-325.md	356	1589-02-28				sun		center	alt_merid	30 5 10	deg					Mural.	veteri		
+bookXI_sun_1589_pp311-325.md	357	1589-02-28				sun		center	alt_merid	30 5 15	deg					Mural.	nouo		label of l.356 continued
+bookXI_sun_1589_pp311-325.md	358	1589-02-28				sun		center	decl	4 0	deg					Armillas	vno		
+bookXI_sun_1589_pp311-325.md	359	1589-02-28				sun		center	decl	4 0⅙	deg					Armillas	alt.		label of l.358 continued
+bookXI_sun_1589_pp311-325.md	367	1589-03-01				sun		center	alt_merid	30 28	deg					Chalyb.			
+bookXI_sun_1589_pp311-325.md	368	1589-03-01				sun		center	alt_merid	30 28½	deg					Sext.			
+bookXI_sun_1589_pp311-325.md	369	1589-03-01				sun		center	alt_merid	30 27⅔	deg					Volub.			
+bookXI_sun_1589_pp311-325.md	370	1589-03-01				sun		center	alt_merid	30 28	deg					Mural.			
+bookXI_sun_1589_pp311-325.md	371	1589-03-01				sun		center	decl	3 37	deg					Armill.	vno		
+bookXI_sun_1589_pp311-325.md	372	1589-03-01				sun		center	decl	3 36¾	deg					Armill.	alt.		label of l.371 continued
+bookXI_sun_1589_pp311-325.md	380	1589-03-07				sun		center	alt_merid	32 49⅔	deg					Chalyb.			
+bookXI_sun_1589_pp311-325.md	381	1589-03-07				sun		center	alt_merid	32 50	deg					Sext.			
+bookXI_sun_1589_pp311-325.md	382	1589-03-07				sun		center	alt_merid	32 50½	deg					Volub.			
+bookXI_sun_1589_pp311-325.md	383	1589-03-07				sun		center	alt_merid	32 50	deg					Tychon.	vno		
+bookXI_sun_1589_pp311-325.md	384	1589-03-07				sun		center	alt_merid	32 49½	deg					Tychon.	alt.		label of l.383 continued
+bookXI_sun_1589_pp311-325.md	385	1589-03-07				sun		center	decl	1 15¾	deg					Armill.	vno		
+bookXI_sun_1589_pp311-325.md	389	1589-03-07	19:59:20	H. 7 59⅓′	clock	star	Canis minor	center	hour_angle	9° 37′	deg	W							"Vesperi"; "a mer. versus occ."; twilight marker
+bookXI_sun_1589_pp311-325.md	395	1589-03-07	20:01:30	H. 8 1½	clock	star	Canis minor	center	hour_angle	10° 15′	deg	W							"ad occ. a Merid."; no twilight left
+bookXI_sun_1589_pp311-325.md	399	1589-03-10	12:15	Hora 12¼	clock	sun		center	decl	0° 3½′	deg	S					vtroque pinn.		"Mer." printed after the value; clock verified that afternoon to the Sun in the equator
+bookXI_sun_1589_pp311-325.md	405	1589-03-10	19:57	7 57′	clock	star	Canis min.	center	hour_angle	11° 57½	deg								"Eodem die vesperi" (l.401); side not printed on this line (l.406: occ.); twilight marker
+bookXI_sun_1589_pp311-325.md	406	1589-03-10	20:00:10	8 0⅙′	clock	star	Canis min.	center	hour_angle	12° 36′	deg	W							"Eodem die vesperi" (l.401); "a Mer. occ."; twilight marker
+bookXI_sun_1589_pp311-325.md	412	1589-03-11				sun		center	alt_merid	34 24 50	deg					Chalyb.			
+bookXI_sun_1589_pp311-325.md	413	1589-03-11				sun		center	alt_merid	34 25	deg					Volub.			
+bookXI_sun_1589_pp311-325.md	414	1589-03-11				sun		center	alt_merid	34 24 55	deg					Sextant.			
+bookXI_sun_1589_pp311-325.md	415	1589-03-11				sun		center	alt_merid	34 24 55	deg					Mural.	veteri		
+bookXI_sun_1589_pp311-325.md	416	1589-03-11				sun		center	alt_merid	34 25 0	deg					Mural.	nouo		label of l.415 continued
+bookXI_sun_1589_pp311-325.md	417	1589-03-11				sun		center	decl	0 19¾	deg	N							
+bookXI_sun_1589_pp311-325.md	418	1589-03-11				sun		center	decl	0 19½	deg	N					alt. pinn.		label of l.417 continued; N/S from the label of l.417
+bookXI_sun_1589_pp311-325.md	426	1589-03-12	04:00:30	Mane H. 4 0½′	clock	star	lucida Vulturis	center	hour_angle	51° 5′	deg	E							"a meridiano versus ortum in grad. Æquatoris"; dawn marker, uncertain (mist)
+bookXI_sun_1589_pp311-325.md	430	1589-03-12				sun		center	alt_merid	34 48 25	deg					Chalyb.			
+bookXI_sun_1589_pp311-325.md	431	1589-03-12				sun		center	alt_merid	34 48 20	deg					Sext.			
+bookXI_sun_1589_pp311-325.md	432	1589-03-12				sun		center	alt_merid	34 48½	deg					Volub.			
+bookXI_sun_1589_pp311-325.md	433	1589-03-12				sun		center	alt_merid	34 48 35	deg					Mural.			
+bookXI_sun_1589_pp311-325.md	434	1589-03-12				sun		center	alt_merid	34 48 50	deg					Mural.			label of l.433 continued; second Mural. reading; no label printed
+bookXI_sun_1589_pp311-325.md	435	1589-03-12				sun		center	decl	0 43½	deg						vno		
+bookXI_sun_1589_pp311-325.md	445	1589-03-13	20:01:30	8 1½′	clock	star	Canis min.	center	hour_angle	15 28	deg	W							occ. printed; VESPERI heading; twilight marker
+bookXI_sun_1589_pp311-325.md	446	1589-03-13	20:02:50	8 2⅚	clock	star	Can. min.	center	hour_angle	15 48	deg	W							occ. printed; VESPERI heading; twilight marker
+bookXI_sun_1589_pp311-325.md	452	1589-03-14	03:25	3 25′	clock	star	Spica	center	hour_angle	40 30	deg	W							occ. printed; MANE heading; dawn marker
+bookXI_sun_1589_pp311-325.md	453	1589-03-14	03:26:30	3 26½	clock	star	Spica	center	hour_angle	40 50	deg	W							occ. printed; MANE heading; dawn marker
+bookXI_sun_1589_pp311-325.md	459	1589-03-15	20:15:30	8 15½′	clock	star	Canis minor	center	hour_angle	17 52	deg	W							occ. printed; VESPERI heading; twilight marker
+bookXI_sun_1589_pp311-325.md	460	1589-03-15	20:16:30	8 16½	clock	star	Canis min.	center	hour_angle	18 14	deg	W							occ. printed; VESPERI heading; twilight marker
+bookXI_sun_1589_pp311-325.md	466	1589-03-16				sun		center	alt_merid	36 23	deg					Tychon.			
+bookXI_sun_1589_pp311-325.md	467	1589-03-16				sun		center	alt_merid	36 22½	deg					Chalyb.			
+bookXI_sun_1589_pp311-325.md	468	1589-03-16				sun		center	alt_merid	36 22	deg					Q. min. Azim.			
+bookXI_sun_1589_pp311-325.md	469	1589-03-16				sun		center	alt_merid	36 22	deg					Volub.			
+bookXI_sun_1589_pp311-325.md	470	1589-03-16				sun		center	decl	2 18	deg	N					vtroque		
+bookXI_sun_1589_pp311-325.md	476	1589-03-18				sun		center	alt_merid	37 9¾	deg					Q. Min.			
+bookXI_sun_1589_pp311-325.md	477	1589-03-18				sun		center	alt_merid	37 9½	deg					Chalyb.			
+bookXI_sun_1589_pp311-325.md	478	1589-03-18				sun		center	alt_merid	37 9¼	deg					Volub.			
+bookXI_sun_1589_pp311-325.md	479	1589-03-18				sun		center	alt_merid	37 9½	deg					Mural.			
+bookXI_sun_1589_pp311-325.md	480	1589-03-18				sun		center	alt_merid	37 10	deg					Mural.	alt.		label of l.479 continued
+bookXI_sun_1589_pp311-325.md	481	1589-03-18				sun		center	decl	3 5	deg					Armill.			
+bookXI_sun_1589_pp311-325.md	482	1589-03-18				sun		center	decl	3 4¾	deg					Armill.	alt.		label of l.481 continued
+bookXI_sun_1589_pp311-325.md	488	1589-03-23				sun		center	alt_merid	39 5 40	deg					Chalyb.			
+bookXI_sun_1589_pp311-325.md	489	1589-03-23				sun		center	alt_merid	39 5 20	deg					Volub.			
+bookXI_sun_1589_pp311-325.md	490	1589-03-23				sun		center	alt_merid	39 5	deg					Mural.			
+bookXI_sun_1589_pp311-325.md	491	1589-03-23				sun		center	alt_merid	39 5 20	deg					Mural.	nouo		label of l.490 continued
+bookXI_sun_1589_pp311-325.md	492	1589-03-23				sun		center	decl	5 0¼	deg								
+bookXI_sun_1589_pp311-325.md	493	1589-03-23				sun		center	decl	5 0½	deg						alt.		label of l.492 continued
+bookXI_sun_1589_pp311-325.md	501	1589-03-25				sun		center	alt_merid	39 51	deg					Chalyb.			
+bookXI_sun_1589_pp311-325.md	502	1589-03-25				sun		center	alt_merid	39 50⅚	deg					Volub.			
+bookXI_sun_1589_pp311-325.md	503	1589-03-25				sun		center	alt_merid	39 51	deg					Mural.			
+bookXI_sun_1589_pp311-325.md	504	1589-03-25				sun		center	decl	5 46⅓	deg					Armill.			
+bookXI_sun_1589_pp311-325.md	505	1589-03-25				sun		center	decl	5 46½	deg					Armill.	alt. pinn.		label of l.504 continued
+bookXI_sun_1589_pp311-325.md	517	1589-03-27				sun		center	alt_merid	40 36½	deg					Mural.	nouo		
+bookXI_sun_1589_pp311-325.md	518	1589-03-27				sun		center	alt_merid	40 36⅙	deg					Mural.	vet.		label of l.517 continued
+bookXI_sun_1589_pp311-325.md	519	1589-03-27				sun		center	alt_merid	40 36½	deg					Chalyb.			
+bookXI_sun_1589_pp311-325.md	520	1589-03-27				sun		center	alt_merid	40 36¼	deg					Volub.			
+bookXI_sun_1589_pp311-325.md	521	1589-03-27				sun		center	decl	6 31	deg								
+bookXI_sun_1589_pp311-325.md	522	1589-03-27				sun		center	decl	6 30⅚	deg						alt.		label of l.521 continued
+bookXI_sun_1589_pp311-325.md	526	1589-03-27	20:56	H. 8 56′	clock	star	Cor ♌	center	hour_angle	3° 0′	deg	W							"Vesperi"; "occ."; twilight marker (no evening twilight left)
+bookXI_sun_1589_pp311-325.md	534	1589-03-28				sun		center	alt_merid	40 59⅙	deg					Volub.			
+bookXI_sun_1589_pp311-325.md	535	1589-03-28				sun		center	alt_merid	40 59	deg					Chalyb.			
+bookXI_sun_1589_pp311-325.md	536	1589-03-28				sun		center	alt_merid	40 59⅓	deg					Sext. △			
+bookXI_sun_1589_pp311-325.md	537	1589-03-28				sun		center	alt_merid	40 59⅙	deg					Muralem	nouo		
+bookXI_sun_1589_pp311-325.md	538	1589-03-28				sun		center	alt_merid	40 58¾	deg					Muralem	vet.		label of l.537 continued
+bookXI_sun_1589_pp311-325.md	539	1589-03-28				sun		center	alt_merid	40 59½	deg					Q. minim.			
+bookXI_sun_1589_pp311-325.md	540	1589-03-28				sun		center	decl	6 54	deg	N					vno		
+bookXI_sun_1589_pp311-325.md	541	1589-03-28				sun		center	decl	6 54⅓	deg	N					alt. pin.		label of l.540 continued; N/S from the label of l.540
+bookXI_sun_1589_pp311-325.md	549	1589-03-29				sun		center	alt_merid	41 20⅚	deg					Chalyb.			
+bookXI_sun_1589_pp311-325.md	550	1589-03-29				sun		center	alt_merid	41 21	deg					Volub.			
+bookXI_sun_1589_pp311-325.md	551	1589-03-29				sun		center	alt_merid	41 20	deg					Q. Minim.			
+bookXI_sun_1589_pp311-325.md	552	1589-03-29				sun		center	alt_merid	41 21	deg					Mural.	vet.		
+bookXI_sun_1589_pp311-325.md	553	1589-03-29				sun		center	alt_merid	41 21½	deg					Mural.	nouo pin.		label of l.552 continued
+bookXI_sun_1589_pp311-325.md	554	1589-03-29				sun		center	decl	7 15½	deg						vno		
+bookXI_sun_1589_pp311-325.md	555	1589-03-29				sun		center	decl	7 16	deg						alt. pin.		label of l.554 continued
+bookXI_sun_1589_pp311-325.md	565	1589-04-01				sun		center	alt_merid	42 27⅚	deg					Volub.			
+bookXI_sun_1589_pp311-325.md	566	1589-04-01				sun		center	alt_merid	42 27⅔	deg					Chalyb.			
+bookXI_sun_1589_pp311-325.md	567	1589-04-01				sun		center	alt_merid	42 28¼	deg					Mural.	nouo		
+bookXI_sun_1589_pp311-325.md	568	1589-04-01				sun		center	alt_merid	42 27⅚	deg					Mural.	vet.		label of l.567 continued
+bookXI_sun_1589_pp311-325.md	569	1589-04-01				sun		center	decl	8 22⅚	deg					Armill.			
+bookXI_sun_1589_pp311-325.md	570	1589-04-01				sun		center	decl	8 23¼	deg					Armill.	alt.		label of l.569 continued
+bookXI_sun_1589_pp311-325.md	578	1589-04-05				sun		center	alt_merid	43 55	deg					Volub.			
+bookXI_sun_1589_pp311-325.md	579	1589-04-05				sun		center	alt_merid	43 54⅓	deg					Chalyb.			
+bookXI_sun_1589_pp311-325.md	580	1589-04-05				sun		center	alt_merid	43 55	deg					Mural.	vet.		
+bookXI_sun_1589_pp311-325.md	581	1589-04-05				sun		center	alt_merid	43 55⅓	deg					Mural.	nouo		label of l.580 continued
+bookXI_sun_1589_pp311-325.md	582	1589-04-05				sun		center	decl	9 49⅓	deg								
+bookXI_sun_1589_pp311-325.md	583	1589-04-05				sun		center	decl	9 49⅔	deg						alt.		label of l.582 continued
+bookXI_sun_1589_pp311-325.md	589	1589-04-11				sun		center	alt_merid	45 59⅚	deg					Chalyb.			
+bookXI_sun_1589_pp311-325.md	590	1589-04-11				sun		center	alt_merid	46 0	deg					Volub.			
+bookXI_sun_1589_pp311-325.md	591	1589-04-11				sun		center	alt_merid	46 0¹⁄₁₂	deg					Mural.			
+bookXI_sun_1589_pp311-325.md	592	1589-04-11				sun		center	alt_merid	46 0 25	deg					Mural.	nouo		label of l.591 continued
+bookXI_sun_1589_pp311-325.md	593	1589-04-11				sun		center	decl	11 55	deg								
+bookXI_sun_1589_pp311-325.md	594	1589-04-11				sun		center	decl	11 54½	deg						alt.		label of l.593 continued
+bookXI_sun_1589_pp311-325.md	600	1589-04-12				sun		center	alt_merid	46 20	deg					Chalyb.			
+bookXI_sun_1589_pp311-325.md	601	1589-04-12				sun		center	alt_merid	46 20⅙	deg					Volub.			
+bookXI_sun_1589_pp311-325.md	602	1589-04-12				sun		center	alt_merid	46 20⅔	deg					Mural.			
+bookXI_sun_1589_pp311-325.md	603	1589-04-12				sun		center	alt_merid	46 20⅚	deg					Mural.	nouo		label of l.602 continued
+bookXI_sun_1589_pp311-325.md	604	1589-04-12				sun		center	decl	12 15	deg								
+bookXI_sun_1589_pp311-325.md	605	1589-04-12				sun		center	decl	12 14½	deg						alt.		label of l.604 continued
+bookXI_sun_1589_pp311-325.md	611	1589-04-14				sun		center	alt_merid	47 0¼	deg					Chalyb.			
+bookXI_sun_1589_pp311-325.md	612	1589-04-14				sun		center	alt_merid	47 0	deg					Volub.			
+bookXI_sun_1589_pp311-325.md	613	1589-04-14				sun		center	alt_merid	47 0¾	deg					Mural.			
+bookXI_sun_1589_pp311-325.md	614	1589-04-14				sun		center	alt_merid	47 1	deg					Mural.	nouo		label of l.613 continued
+bookXI_sun_1589_pp311-325.md	615	1589-04-14				sun		center	decl	12 55	deg								
+bookXI_sun_1589_pp311-325.md	616	1589-04-14				sun		center	decl	12 54½	deg								label of l.615 continued
+bookXI_sun_1589_pp311-325.md	624	1589-04-16				sun		center	alt_merid	47 39⅓	deg					Chalyb.			
+bookXI_sun_1589_pp311-325.md	625	1589-04-16				sun		center	alt_merid	47 39¼	deg					Volub.			
+bookXI_sun_1589_pp311-325.md	626	1589-04-16				sun		center	alt_merid	47 39⅓	deg					Mural.	vet.		
+bookXI_sun_1589_pp311-325.md	627	1589-04-16				sun		center	alt_merid	47 39¾	deg					Mural.	nouo		label of l.626 continued
+bookXI_sun_1589_pp311-325.md	628	1589-04-16				sun		center	decl	13 33½	deg	N							
+bookXI_sun_1589_pp311-325.md	629	1589-04-16				sun		center	decl	13 33¾	deg	N					alt.		label of l.628 continued; N/S from the label of l.628
+bookXI_sun_1589_pp311-325.md	639	1589-04-18				sun		center	alt_merid	48 17⅓	deg					Chalyb.			
+bookXI_sun_1589_pp311-325.md	640	1589-04-18				sun		center	alt_merid	48 17¼	deg					Volub.			
+bookXI_sun_1589_pp311-325.md	641	1589-04-18				sun		center	alt_merid	48 17⅓	deg					Mural.	vet.		
+bookXI_sun_1589_pp311-325.md	642	1589-04-18				sun		center	alt_merid	48 17⅚	deg					Mural.	nouo		label of l.641 continued
+bookXI_sun_1589_pp311-325.md	643	1589-04-18				sun		center	decl	14 12	deg						vtroque pinn.		
+bookXI_sun_1589_pp311-325.md	653	1589-04-22				sun		center	alt_merid	49 30⅙	deg					Chalyb.			
+bookXI_sun_1589_pp311-325.md	654	1589-04-22				sun		center	alt_merid	49 30	deg					Volub.			
+bookXI_sun_1589_pp311-325.md	655	1589-04-22				sun		center	alt_merid	49 30½	deg					Mural.	vet.		
+bookXI_sun_1589_pp311-325.md	656	1589-04-22				sun		center	alt_merid	49 31	deg					Mural.	nouo		label of l.655 continued
+bookXI_sun_1589_pp311-325.md	657	1589-04-22				sun		center	decl	15 25⅓	deg					Armill.	vno		
+bookXI_sun_1589_pp311-325.md	658	1589-04-22				sun		center	decl	15 25	deg					Armill.	alt.		label of l.657 continued
+bookXI_sun_1589_pp311-325.md	664	1589-04-24				sun		center	alt_merid	50 6 5	deg					Chalyb.			
+bookXI_sun_1589_pp311-325.md	665	1589-04-24				sun		center	alt_merid	50 6	deg					Volub.			
+bookXI_sun_1589_pp311-325.md	666	1589-04-24				sun		center	alt_merid	50 7	deg					nouum Isl. Q.			
+bookXI_sun_1589_pp311-325.md	667	1589-04-24				sun		center	alt_merid	50 6¼	deg					Mural.	vet.		
+bookXI_sun_1589_pp311-325.md	668	1589-04-24				sun		center	alt_merid	50 6⅚	deg					Mural.	nouo		label of l.667 continued
+bookXI_sun_1589_pp311-325.md	669	1589-04-24				sun		center	decl	16 0	deg					Armill.	vno		
+bookXI_sun_1589_pp311-325.md	670	1589-04-24				sun		center	decl	16 0¼	deg					Armill.	alt.		label of l.669 continued
+bookXI_sun_1589_pp311-325.md	678	1589-04-26				sun		center	alt_merid	50 40¼	deg					Chalyb.			
+bookXI_sun_1589_pp311-325.md	679	1589-04-26				sun		center	alt_merid	50 40½	deg					Volub.			
+bookXI_sun_1589_pp311-325.md	680	1589-04-26				sun		center	alt_merid	50 41	deg					nouum Islandic.			
+bookXI_sun_1589_pp311-325.md	681	1589-04-26				sun		center	alt_merid	50 40⅙	deg					Mural.	vet.		
+bookXI_sun_1589_pp311-325.md	682	1589-04-26				sun		center	alt_merid	50 40⅓	deg					Mural.	nouo		label of l.681 continued
+bookXI_sun_1589_pp311-325.md	683	1589-04-26				sun		center	decl	16 34	deg					Armill.	vno		
+bookXI_sun_1589_pp311-325.md	684	1589-04-26				sun		center	decl	16 35	deg					Armill.	alt.		label of l.683 continued
+bookXI_sun_1589_pp311-325.md	692	1589-05-06				sun		center	alt_merid	53 13⅓	deg					Chalyb.			
+bookXI_sun_1589_pp311-325.md	693	1589-05-06				sun		center	alt_merid	53 14	deg					Volub.			
+bookXI_sun_1589_pp311-325.md	694	1589-05-06				sun		center	alt_merid	53 14	deg					Mural.	vet.		
+bookXI_sun_1589_pp311-325.md	695	1589-05-06				sun		center	alt_merid	53 14⅙	deg					Mural.	nouo		label of l.694 continued
+bookXI_sun_1589_pp311-325.md	696	1589-05-06				sun		center	decl	19 8¾	deg					Armill.	vno		
+bookXI_sun_1589_pp311-325.md	697	1589-05-06				sun		center	decl	19 9½	deg					Armill.	alt.		label of l.696 continued
+bookXI_sun_1589_pp311-325.md	703	1589-05-07				sun		center	alt_merid	53 26⅚	deg					Chalyb.			
+bookXI_sun_1589_pp311-325.md	704	1589-05-07				sun		center	alt_merid	53 28	deg					Volub.			
+bookXI_sun_1589_pp311-325.md	705	1589-05-07				sun		center	alt_merid	53 28	deg					Mural.	vet.		
+bookXI_sun_1589_pp311-325.md	706	1589-05-07				sun		center	alt_merid	53 27 45	deg					Mural.	nouo		label of l.705 continued
+bookXI_sun_1589_pp311-325.md	707	1589-05-07				sun		center	decl	19 22½	deg					Armill.	vno		
+bookXI_sun_1589_pp311-325.md	708	1589-05-07				sun		center	decl	19 23	deg					Armill.	alt.		label of l.707 continued
+bookXI_sun_1589_pp311-325.md	716	1589-05-10				sun		center	alt_merid	54 6⅙	deg					Chalyb.			
+bookXI_sun_1589_pp311-325.md	717	1589-05-10				sun		center	alt_merid	54 7⅔	deg					Volub.			
+bookXI_sun_1589_pp311-325.md	718	1589-05-10				sun		center	alt_merid	54 6⅔	deg					Mural.	vet.		
+bookXI_sun_1589_pp311-325.md	719	1589-05-10				sun		center	alt_merid	54 7	deg					Mural.	nouo	fere	label of l.718 continued
+bookXI_sun_1589_pp311-325.md	720	1589-05-10				sun		center	decl	20 1	deg					Armill.	vno		
+bookXI_sun_1589_pp311-325.md	721	1589-05-10				sun		center	decl	20 1½	deg					Armill.	alt.		label of l.720 continued
+bookXI_sun_1589_pp311-325.md	729	1589-05-17				sun		center	alt_merid	55 26⅙	deg					Chalyb.			
+bookXI_sun_1589_pp311-325.md	730	1589-05-17				sun		center	alt_merid	55 26½	deg					Volub.			
+bookXI_sun_1589_pp311-325.md	731	1589-05-17				sun		center	alt_merid	55 25¾	deg					Mural.	vet.		
+bookXI_sun_1589_pp311-325.md	732	1589-05-17				sun		center	alt_merid	55 26⅙	deg					Mural.	nouo		label of l.731 continued
+bookXI_sun_1589_pp311-325.md	733	1589-05-17				sun		center	decl	21 21	deg					Armill.	vno		
+bookXI_sun_1589_pp311-325.md	734	1589-05-17				sun		center	decl	21 21	deg					Armill.	alt.		label of l.733 continued
+bookXI_sun_1589_pp311-325.md	740	1589-05-20				sun		center	alt_merid	55 54⅓	deg					Chalyb.			
+bookXI_sun_1589_pp311-325.md	741	1589-05-20				sun		center	alt_merid	55 54½	deg					Volub.			
+bookXI_sun_1589_pp311-325.md	742	1589-05-20				sun		center	alt_merid	55 54⅓	deg					Mural.	vet.		
+bookXI_sun_1589_pp311-325.md	743	1589-05-20				sun		center	alt_merid	55 54⅚	deg					Mural.	nouo		label of l.742 continued
+bookXI_sun_1589_pp311-325.md	744	1589-05-20				sun		center	decl	21 50⅔	deg					Armill.	vno		
+bookXI_sun_1589_pp311-325.md	745	1589-05-20				sun		center	decl	21 50	deg					Armill.	alt.		label of l.744 continued
+bookXI_sun_1589_pp311-325.md	753	1589-05-21				sun		center	alt_merid	56 3⅙	deg					Chalyb.			
+bookXI_sun_1589_pp311-325.md	754	1589-05-21				sun		center	alt_merid	56 3	deg					Volub.			
+bookXI_sun_1589_pp311-325.md	755	1589-05-21				sun		center	decl	21 59	deg					Armill.	vno		
+bookXI_sun_1589_pp311-325.md	756	1589-05-21				sun		center	decl	21 59¼	deg					Armill.	alt.		label of l.755 continued
+bookXI_sun_1589_pp311-325.md	762	1589-05-23				sun		center	alt_merid	56 19⅓	deg					Chalyb.			
+bookXI_sun_1589_pp311-325.md	763	1589-05-23				sun		center	alt_merid	56 19	deg					Volub.			
+bookXI_sun_1589_pp311-325.md	764	1589-05-23				sun		center	alt_merid	56 19⅓	deg					Mural.	vet.		
+bookXI_sun_1589_pp311-325.md	765	1589-05-23				sun		center	alt_merid	56 19⅚	deg					Mural.	nouo		label of l.764 continued
+bookXI_sun_1589_pp311-325.md	766	1589-05-23				sun		center	decl	22 15	deg					Armill.	vno		
+bookXI_sun_1589_pp311-325.md	767	1589-05-23				sun		center	decl	22 14⅚	deg					Armill.	alt.		label of l.766 continued
+bookXI_sun_1589_pp311-325.md	773	1589-05-24				sun		center	alt_merid	56 27⅙	deg					Chalyb.			
+bookXI_sun_1589_pp311-325.md	774	1589-05-24				sun		center	alt_merid	56 26½	deg					Volub.			
+bookXI_sun_1589_pp311-325.md	775	1589-05-24				sun		center	alt_merid	56 27	deg					Mural.	vet.		
+bookXI_sun_1589_pp311-325.md	776	1589-05-24				sun		center	alt_merid	56 27⅔	deg					Mural.	nouo		label of l.775 continued
+bookXI_sun_1589_pp311-325.md	777	1589-05-24				sun		center	decl	22 21½	deg					Armill.	vno		
+bookXI_sun_1589_pp311-325.md	778	1589-05-24				sun		center	decl	22 22	deg					Armill.	alt.		label of l.777 continued
+bookXI_sun_1589_pp311-325.md	786	1589-05-25				sun		center	alt_merid	56 34⅔	deg					Chalyb.			
+bookXI_sun_1589_pp311-325.md	787	1589-05-25				sun		center	alt_merid	56 34¾	deg					Volub.			
+bookXI_sun_1589_pp311-325.md	788	1589-05-25				sun		center	alt_merid	56 34	deg					Mural.	vet.		
+bookXI_sun_1589_pp311-325.md	789	1589-05-25				sun		center	alt_merid	56 34⅓	deg					Mural.	nouo		label of l.788 continued
+bookXI_sun_1589_pp311-325.md	790	1589-05-25				sun		center	decl	22 30	deg					Armill.	vno		
+bookXI_sun_1589_pp311-325.md	791	1589-05-25				sun		center	decl	22 29¾	deg					Armill.	alt.		label of l.790 continued
+bookXI_sun_1589_pp311-325.md	801	1589-05-26				sun		center	alt_merid	56 40¾	deg					Chalyb.			
+bookXI_sun_1589_pp311-325.md	802	1589-05-26				sun		center	alt_merid	56 41½	deg					Volub.			
+bookXI_sun_1589_pp311-325.md	803	1589-05-26				sun		center	alt_merid	56 41	deg					Mural	vet.		
+bookXI_sun_1589_pp311-325.md	804	1589-05-26				sun		center	alt_merid	56 41¼	deg					Mural	nouo		label of l.803 continued
+bookXI_sun_1589_pp311-325.md	805	1589-05-26				sun		center	decl	22 35½	deg					Armill.	vno		
+bookXI_sun_1589_pp311-325.md	806	1589-05-26				sun		center	decl	22 35⅓	deg					Armill.	alt.		label of l.805 continued
+bookXI_sun_1589_pp311-325.md	814	1589-05-28				sun		center	alt_merid	56 53½	deg					Chalyb.			
+bookXI_sun_1589_pp311-325.md	815	1589-05-28				sun		center	alt_merid	56 54	deg					Volub.			
+bookXI_sun_1589_pp311-325.md	816	1589-05-28				sun		center	alt_merid	56 53¾	deg					Mural	vet.		
+bookXI_sun_1589_pp311-325.md	817	1589-05-28				sun		center	alt_merid	56 54	deg					Mural	nouo		label of l.816 continued
+bookXI_sun_1589_pp311-325.md	825	1589-06-02				sun		center	alt_merid	57 18	deg					Chalyb.			
+bookXI_sun_1589_pp311-325.md	826	1589-06-02				sun		center	alt_merid	57 18¼	deg					Volub.			
+bookXI_sun_1589_pp311-325.md	827	1589-06-02				sun		center	alt_merid	57 18	deg					Mural.	vet.		
+bookXI_sun_1589_pp311-325.md	828	1589-06-02				sun		center	alt_merid	57 18	deg					Mural.	nouo		label of l.827 continued
+bookXI_sun_1589_pp311-325.md	836	1589-06-11				sun		center	alt_merid	57 35 30	deg					Chalyb. maior.		vel 25	primary value as printed first; Tycho's own alternative printed after it ('57 35 30 vel 25') kept as source-only provenance, not applied (variant for review)
+bookXI_sun_1589_pp311-325.md	837	1589-06-11				sun		center	alt_merid	57 35 45	deg					Volubilem			
+bookXI_sun_1589_pp311-325.md	838	1589-06-11				sun		center	alt_merid	57 35 45	deg					Tychon.			
+bookXI_sun_1589_pp311-325.md	839	1589-06-11				sun		center	alt_merid	57 35 50	deg					Tychon.	altero		label of l.838 continued
+bookXI_sun_1589_pp311-325.md	840	1589-06-11				sun		center	decl	23 29 50	deg					Arm. subterr. mai.			
+bookXI_sun_1589_pp311-325.md	841	1589-06-11				sun		center	decl	23 29 45	deg					Arm. subterr. mai.	alt. pin.		label of l.840 continued
+bookXI_sun_1589_pp311-325.md	851	1589-06-11				sun		center	decl	23 29¾	deg					Armillas maiores	vno		[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; "Eodem die 11 Junij, P. M." (l.845)
+bookXI_sun_1589_pp311-325.md	851	1589-06-11				sun		center	decl	23 29⅚	deg					Armillas maiores	alt. pin.		[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; "Eodem die 11 Junij, P. M." (l.845)
+bookXI_sun_1589_pp311-325.md	851	1589-06-11				sun		center	alt	35 2½	deg					Volub.			[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; "Eodem die 11 Junij, P. M." (l.845)
+bookXI_sun_1589_pp311-325.md	851	1589-06-11				sun		center	azimuth	80 40	deg	W							[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; "Eodem die 11 Junij, P. M." (l.845); "Azim. ☉ a Mer. ad occ."
+bookXI_sun_1589_pp311-325.md	852	1589-06-11				sun		center	decl	23 29¾	deg					Armillas maiores	vno		[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; "Eodem die 11 Junij, P. M." (l.845)
+bookXI_sun_1589_pp311-325.md	852	1589-06-11				sun		center	decl	23 29⅔	deg					Armillas maiores	alt. pin.		[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; "Eodem die 11 Junij, P. M." (l.845)
+bookXI_sun_1589_pp311-325.md	852	1589-06-11				sun		center	alt	33 22½	deg					Volub.			[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; "Eodem die 11 Junij, P. M." (l.845)
+bookXI_sun_1589_pp311-325.md	852	1589-06-11				sun		center	azimuth	83 10	deg	W							[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; "Eodem die 11 Junij, P. M." (l.845); "Azim. ☉ a Mer. ad occ."
+bookXI_sun_1589_pp311-325.md	853	1589-06-11				sun		center	decl	23 29¾	deg					Armillas maiores	vno		[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; "Eodem die 11 Junij, P. M." (l.845)
+bookXI_sun_1589_pp311-325.md	853	1589-06-11				sun		center	decl	23 29⅔	deg					Armillas maiores	alt. pin.		[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; "Eodem die 11 Junij, P. M." (l.845)
+bookXI_sun_1589_pp311-325.md	853	1589-06-11				sun		center	alt	30 13¾	deg					Volub.			[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; "Eodem die 11 Junij, P. M." (l.845)
+bookXI_sun_1589_pp311-325.md	853	1589-06-11				sun		center	azimuth	87 50	deg	W							[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; "Eodem die 11 Junij, P. M." (l.845); "Azim. ☉ a Mer. ad occ."
+bookXI_sun_1589_pp311-325.md	854	1589-06-11				sun		center	decl	23 29⅔	deg					Armillas maiores	vno		[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; "Eodem die 11 Junij, P. M." (l.845)
+bookXI_sun_1589_pp311-325.md	854	1589-06-11				sun		center	decl	23 29¾	deg					Armillas maiores	alt. pin.		[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; "Eodem die 11 Junij, P. M." (l.845)
+bookXI_sun_1589_pp311-325.md	854	1589-06-11				sun		center	alt	29 13	deg					Volub.			[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; "Eodem die 11 Junij, P. M." (l.845)
+bookXI_sun_1589_pp311-325.md	854	1589-06-11				sun		center	azimuth	89 38	deg	W							[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; "Eodem die 11 Junij, P. M." (l.845); "Azim. ☉ a Mer. ad occ."
+bookXI_sun_1589_pp311-325.md	855	1589-06-11				sun		center	decl	23 29¾	deg					Armillas maiores	vtroq.		[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; "Eodem die 11 Junij, P. M." (l.845)
+bookXI_sun_1589_pp311-325.md	855	1589-06-11				sun		center	alt	27 10½	deg					Volub.			[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; "Eodem die 11 Junij, P. M." (l.845)
+bookXI_sun_1589_pp311-325.md	855	1589-06-11				sun		center	azimuth	92 37	deg	W							[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; "Eodem die 11 Junij, P. M." (l.845); "Azim. ☉ a Mer. ad occ."
+bookXI_sun_1589_pp311-325.md	856	1589-06-11				sun		center	decl	23 29¾	deg					Armillas maiores	vno		[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; "Eodem die 11 Junij, P. M." (l.845)
+bookXI_sun_1589_pp311-325.md	856	1589-06-11				sun		center	decl	23 29⅚	deg					Armillas maiores	alt. pin.		[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; "Eodem die 11 Junij, P. M." (l.845)
+bookXI_sun_1589_pp311-325.md	856	1589-06-11				sun		center	alt	20⅚	deg					vtrumq. min. Q.			[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; "Eodem die 11 Junij, P. M." (l.845)
+bookXI_sun_1589_pp311-325.md	857	1589-06-11				sun		center	decl	23 30	deg					Armillas maiores	vno		[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; "Eodem die 11 Junij, P. M." (l.845)
+bookXI_sun_1589_pp311-325.md	857	1589-06-11				sun		center	decl	23 30⅓	deg					Armillas maiores	alt. pin.		[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; "Eodem die 11 Junij, P. M." (l.845)
+bookXI_sun_1589_pp311-325.md	857	1589-06-11				sun		center	alt	18¾	deg					Q. min.			[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; "Eodem die 11 Junij, P. M." (l.845)
+bookXI_sun_1589_pp311-325.md	858	1589-06-11				sun		center	decl	23 30½	deg					Armillas maiores	vno		[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; "Eodem die 11 Junij, P. M." (l.845)
+bookXI_sun_1589_pp311-325.md	858	1589-06-11				sun		center	decl	23 30	deg					Armillas maiores	alt. pin.		[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; "Eodem die 11 Junij, P. M." (l.845)
+bookXI_sun_1589_pp311-325.md	858	1589-06-11				sun		center	alt	17 10	deg					Q. max. Chalyb.			[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; "Eodem die 11 Junij, P. M." (l.845)
+bookXI_sun_1589_pp311-325.md	862	1589-06-11				sun		center	decl	23 30¼	deg						vno		[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 11 June P.M., continued
+bookXI_sun_1589_pp311-325.md	862	1589-06-11				sun		center	decl	23 30⅔	deg						alt. pin.		[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 11 June P.M., continued
+bookXI_sun_1589_pp311-325.md	862	1589-06-11				sun		center	alt	15 54	deg					Chalyb.			[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 11 June P.M., continued
+bookXI_sun_1589_pp311-325.md	863	1589-06-11				sun		center	decl	23 30⅔	deg						vno		[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 11 June P.M., continued
+bookXI_sun_1589_pp311-325.md	863	1589-06-11				sun		center	decl	23 30⅓	deg						alt. pin.		[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 11 June P.M., continued
+bookXI_sun_1589_pp311-325.md	863	1589-06-11				sun		center	alt	13 44½	deg					Chalyb.			[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 11 June P.M., continued
+bookXI_sun_1589_pp311-325.md	864	1589-06-11				sun		center	decl	23 32¼	deg						vno		[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 11 June P.M., continued
+bookXI_sun_1589_pp311-325.md	864	1589-06-11				sun		center	decl	23 31⅚	deg						alt. pin.		[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 11 June P.M., continued
+bookXI_sun_1589_pp311-325.md	864	1589-06-11				sun		center	alt	10 15	deg					Chalyb.			[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 11 June P.M., continued
+bookXI_sun_1589_pp311-325.md	865	1589-06-11				sun		center	decl	23 32⅓	deg						vno		[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 11 June P.M., continued
+bookXI_sun_1589_pp311-325.md	865	1589-06-11				sun		center	decl	23 31⅚	deg						alt. pin.		[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 11 June P.M., continued
+bookXI_sun_1589_pp311-325.md	865	1589-06-11				sun		center	alt	9 47	deg					Chalyb.			[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 11 June P.M., continued
+bookXI_sun_1589_pp311-325.md	866	1589-06-11				sun		center	decl	23 33	deg						vno		[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 11 June P.M., continued
+bookXI_sun_1589_pp311-325.md	866	1589-06-11				sun		center	decl	23 32⅔	deg						alt. pin.		[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 11 June P.M., continued
+bookXI_sun_1589_pp311-325.md	866	1589-06-11				sun		center	alt	7 45	deg					Chalyb.			[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 11 June P.M., continued
+bookXI_sun_1589_pp311-325.md	867	1589-06-11				sun		center	decl	23 33¾	deg						vno		[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 11 June P.M., continued
+bookXI_sun_1589_pp311-325.md	867	1589-06-11				sun		center	decl	23 34	deg						alt. pin.		[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 11 June P.M., continued
+bookXI_sun_1589_pp311-325.md	867	1589-06-11				sun		center	alt	7	deg					Chalyb.			[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 11 June P.M., continued
+bookXI_sun_1589_pp311-325.md	868	1589-06-11				sun		center	decl	23 34¼	deg						vno		[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 11 June P.M., continued
+bookXI_sun_1589_pp311-325.md	868	1589-06-11				sun		center	decl	23 34	deg						alt. pin.		[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 11 June P.M., continued
+bookXI_sun_1589_pp311-325.md	868	1589-06-11				sun		center	alt	6½	deg					Chalyb.			[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 11 June P.M., continued
+bookXI_sun_1589_pp311-325.md	869	1589-06-11				sun		center	decl	23 34⅓	deg						vno		[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 11 June P.M., continued
+bookXI_sun_1589_pp311-325.md	869	1589-06-11				sun		center	decl	23 34	deg						alt. pin.		[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 11 June P.M., continued
+bookXI_sun_1589_pp311-325.md	869	1589-06-11				sun		center	alt	6¼	deg					Chalyb.			[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 11 June P.M., continued
+bookXI_sun_1589_pp311-325.md	870	1589-06-11				sun		center	decl	23 34 30″	deg						vno		[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 11 June P.M., continued
+bookXI_sun_1589_pp311-325.md	870	1589-06-11				sun		center	decl	23 34 45″	deg						alt. pin.		[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 11 June P.M., continued
+bookXI_sun_1589_pp311-325.md	870	1589-06-11				sun		center	alt	5 30	deg					Chalyb.			[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 11 June P.M., continued
+bookXI_sun_1589_pp311-325.md	871	1589-06-11				sun		center	decl	23 35⅔	deg						vno		[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 11 June P.M., continued
+bookXI_sun_1589_pp311-325.md	871	1589-06-11				sun		center	decl	23 36¼	deg						alt. pin.		[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 11 June P.M., continued
+bookXI_sun_1589_pp311-325.md	871	1589-06-11				sun		center	alt	4 50	deg					Chalyb.			[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 11 June P.M., continued
+bookXI_sun_1589_pp311-325.md	872	1589-06-11				sun		center	decl	23 36½	deg						vno		[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 11 June P.M., continued
+bookXI_sun_1589_pp311-325.md	872	1589-06-11				sun		center	decl	23 35¾	deg						alt. pin.		[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 11 June P.M., continued
+bookXI_sun_1589_pp311-325.md	872	1589-06-11				sun		center	alt	4 5	deg					Chalyb.			[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 11 June P.M., continued
+bookXI_sun_1589_pp311-325.md	878	1589-06-11				sun		center	decl	23 37⅔	deg						vno		[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 11 June P.M., continued; altitude instrument not printed
+bookXI_sun_1589_pp311-325.md	878	1589-06-11				sun		center	decl	23 38	deg						alt. pin.		[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 11 June P.M., continued; altitude instrument not printed
+bookXI_sun_1589_pp311-325.md	878	1589-06-11				sun		center	alt	3 40	deg								[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 11 June P.M., continued; altitude instrument not printed
+bookXI_sun_1589_pp311-325.md	879	1589-06-11				sun		center	decl	23 38	deg						vno		[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 11 June P.M., continued; altitude instrument not printed
+bookXI_sun_1589_pp311-325.md	879	1589-06-11				sun		center	decl	23 38½	deg						alt. pin.		[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 11 June P.M., continued; altitude instrument not printed
+bookXI_sun_1589_pp311-325.md	879	1589-06-11				sun		center	alt	3 10	deg								[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 11 June P.M., continued; altitude instrument not printed
+bookXI_sun_1589_pp311-325.md	880	1589-06-11				sun		center	decl	23 40	deg						vno		[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 11 June P.M., continued; altitude instrument not printed
+bookXI_sun_1589_pp311-325.md	880	1589-06-11				sun		center	decl	23 39¾	deg						alt. pin.		[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 11 June P.M., continued; altitude instrument not printed
+bookXI_sun_1589_pp311-325.md	880	1589-06-11				sun		center	alt	2 45	deg								[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 11 June P.M., continued; altitude instrument not printed
+bookXI_sun_1589_pp311-325.md	881	1589-06-11				sun		center	decl	23 40½	deg						vno		[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 11 June P.M., continued; altitude instrument not printed
+bookXI_sun_1589_pp311-325.md	881	1589-06-11				sun		center	decl	23 40⅙	deg						alt. pin.		[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 11 June P.M., continued; altitude instrument not printed
+bookXI_sun_1589_pp311-325.md	881	1589-06-11				sun		center	alt	2 20	deg								[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 11 June P.M., continued; altitude instrument not printed
+bookXI_sun_1589_pp311-325.md	882	1589-06-11				sun		center	decl	23 41½	deg						vno		[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 11 June P.M., continued; altitude instrument not printed
+bookXI_sun_1589_pp311-325.md	882	1589-06-11				sun		center	decl	23 42	deg						alt. pin.		[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 11 June P.M., continued; altitude instrument not printed
+bookXI_sun_1589_pp311-325.md	882	1589-06-11				sun		center	alt	1⅚	deg							per æstimationem.	[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 11 June P.M., continued; altitude instrument not printed
+bookXI_sun_1589_pp311-325.md	883	1589-06-11				sun		center	decl	23 42⅚	deg						vno	vnico saltem pinnac.	[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 11 June P.M., continued; altitude instrument not printed
+bookXI_sun_1589_pp311-325.md	883	1589-06-11				sun		center	alt	1½	deg							per æstimationem.	[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 11 June P.M., continued; altitude instrument not printed
+bookXI_sun_1589_pp311-325.md	884	1589-06-11				sun		center	decl	23 44	deg						vno		[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 11 June P.M., continued; altitude instrument not printed
+bookXI_sun_1589_pp311-325.md	894	1589-06-12				sun		center	decl	23 40½	deg								[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 12 June MANE; the two declination columns' pinnules not labelled
+bookXI_sun_1589_pp311-325.md	894	1589-06-12				sun		center	decl	23 40⅚	deg								[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 12 June MANE; the two declination columns' pinnules not labelled
+bookXI_sun_1589_pp311-325.md	894	1589-06-12				sun		center	alt	2 43½	deg								[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 12 June MANE; the two declination columns' pinnules not labelled
+bookXI_sun_1589_pp311-325.md	895	1589-06-12				sun		center	decl	23 40½	deg								[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 12 June MANE; the two declination columns' pinnules not labelled
+bookXI_sun_1589_pp311-325.md	895	1589-06-12				sun		center	alt	3 17⅔	deg								[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 12 June MANE; the two declination columns' pinnules not labelled
+bookXI_sun_1589_pp311-325.md	895	1589-06-12				sun		center	azimuth	129 8	deg	E							[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 12 June MANE; the two declination columns' pinnules not labelled; "Azim. ☉ ab ortu in Mer. numerand."
+bookXI_sun_1589_pp311-325.md	896	1589-06-12				sun		center	decl	23 37	deg								[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 12 June MANE; the two declination columns' pinnules not labelled
+bookXI_sun_1589_pp311-325.md	896	1589-06-12				sun		center	decl	23 36½	deg								[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 12 June MANE; the two declination columns' pinnules not labelled
+bookXI_sun_1589_pp311-325.md	896	1589-06-12				sun		center	alt	4 42	deg								[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 12 June MANE; the two declination columns' pinnules not labelled
+bookXI_sun_1589_pp311-325.md	896	1589-06-12				sun		center	azimuth	126 25	deg	E							[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 12 June MANE; the two declination columns' pinnules not labelled; "Azim. ☉ ab ortu in Mer. numerand."
+bookXI_sun_1589_pp311-325.md	897	1589-06-12				sun		center	decl	23 35	deg								[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 12 June MANE; the two declination columns' pinnules not labelled
+bookXI_sun_1589_pp311-325.md	897	1589-06-12				sun		center	decl	23 35⅙	deg								[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 12 June MANE; the two declination columns' pinnules not labelled
+bookXI_sun_1589_pp311-325.md	897	1589-06-12				sun		center	alt	5 4	deg								[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 12 June MANE; the two declination columns' pinnules not labelled
+bookXI_sun_1589_pp311-325.md	897	1589-06-12				sun		center	azimuth	125 50	deg	E							[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 12 June MANE; the two declination columns' pinnules not labelled; "Azim. ☉ ab ortu in Mer. numerand."
+bookXI_sun_1589_pp311-325.md	903	1589-06-12				sun		center	decl	23 34⅚	deg								[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 12 June MANE, continued
+bookXI_sun_1589_pp311-325.md	903	1589-06-12				sun		center	decl	23 35	deg								[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 12 June MANE, continued
+bookXI_sun_1589_pp311-325.md	903	1589-06-12				sun		center	alt	5 25	deg								[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 12 June MANE, continued
+bookXI_sun_1589_pp311-325.md	903	1589-06-12				sun		center	azimuth	125 15	deg								[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 12 June MANE, continued; "Azim. ☉" (side not printed in this table; MANE)
+bookXI_sun_1589_pp311-325.md	904	1589-06-12				sun		center	decl	23 34	deg						vtroq.		[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 12 June MANE, continued
+bookXI_sun_1589_pp311-325.md	904	1589-06-12				sun		center	alt	6 54	deg								[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 12 June MANE, continued
+bookXI_sun_1589_pp311-325.md	904	1589-06-12				sun		center	azimuth	122 32	deg								[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 12 June MANE, continued; "Azim. ☉" (side not printed in this table; MANE)
+bookXI_sun_1589_pp311-325.md	905	1589-06-12				sun		center	decl	23 32⅓	deg								[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 12 June MANE, continued
+bookXI_sun_1589_pp311-325.md	905	1589-06-12				sun		center	decl	23 32⅚	deg								[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 12 June MANE, continued
+bookXI_sun_1589_pp311-325.md	905	1589-06-12				sun		center	alt	8 33½	deg								[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 12 June MANE, continued
+bookXI_sun_1589_pp311-325.md	905	1589-06-12				sun		center	azimuth	119 55	deg								[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 12 June MANE, continued; "Azim. ☉" (side not printed in this table; MANE)
+bookXI_sun_1589_pp311-325.md	906	1589-06-12				sun		center	decl	23 31⅔	deg								[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 12 June MANE, continued
+bookXI_sun_1589_pp311-325.md	906	1589-06-12				sun		center	decl	23 32⅙	deg								[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 12 June MANE, continued
+bookXI_sun_1589_pp311-325.md	906	1589-06-12				sun		center	alt	10 42	deg								[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 12 June MANE, continued
+bookXI_sun_1589_pp311-325.md	906	1589-06-12				sun		center	azimuth	116 20	deg								[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 12 June MANE, continued; "Azim. ☉" (side not printed in this table; MANE)
+bookXI_sun_1589_pp311-325.md	907	1589-06-12				sun		center	decl	23 31	deg								[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 12 June MANE, continued
+bookXI_sun_1589_pp311-325.md	907	1589-06-12				sun		center	decl	23 31½	deg								[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 12 June MANE, continued
+bookXI_sun_1589_pp311-325.md	907	1589-06-12				sun		center	alt	11 17	deg								[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 12 June MANE, continued
+bookXI_sun_1589_pp311-325.md	907	1589-06-12				sun		center	azimuth	115 25	deg								[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 12 June MANE, continued; "Azim. ☉" (side not printed in this table; MANE)
+bookXI_sun_1589_pp311-325.md	919	1589-06-12				sun		center	decl	23 30⅚	deg							bis vno quia altero non potuit	[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 12 June MANE, continued on p. 321
+bookXI_sun_1589_pp311-325.md	919	1589-06-12				sun		center	alt	11 50	deg								[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 12 June MANE, continued on p. 321
+bookXI_sun_1589_pp311-325.md	919	1589-06-12				sun		center	azimuth	114 35	deg	E							[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 12 June MANE, continued on p. 321; "Azim. ☉ ab ortu ad Mer."
+bookXI_sun_1589_pp311-325.md	920	1589-06-12				sun		center	decl	23 30¾	deg							vnico tantum pinnac.	[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 12 June MANE, continued on p. 321
+bookXI_sun_1589_pp311-325.md	920	1589-06-12				sun		center	alt	13 48	deg								[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 12 June MANE, continued on p. 321
+bookXI_sun_1589_pp311-325.md	920	1589-06-12				sun		center	azimuth	111 40	deg	E							[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 12 June MANE, continued on p. 321; "Azim. ☉ ab ortu ad Mer."
+bookXI_sun_1589_pp311-325.md	921	1589-06-12				sun		center	decl	23 30½	deg								[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 12 June MANE, continued on p. 321
+bookXI_sun_1589_pp311-325.md	921	1589-06-12				sun		center	decl	23 30¾	deg								[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 12 June MANE, continued on p. 321
+bookXI_sun_1589_pp311-325.md	921	1589-06-12				sun		center	alt	16 27½	deg								[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 12 June MANE, continued on p. 321
+bookXI_sun_1589_pp311-325.md	921	1589-06-12				sun		center	azimuth	107 45	deg	E							[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 12 June MANE, continued on p. 321; "Azim. ☉ ab ortu ad Mer."
+bookXI_sun_1589_pp311-325.md	922	1589-06-12				sun		center	decl	23 29⅚	deg								[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 12 June MANE, continued on p. 321
+bookXI_sun_1589_pp311-325.md	922	1589-06-12				sun		center	decl	23 30¼	deg								[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 12 June MANE, continued on p. 321
+bookXI_sun_1589_pp311-325.md	922	1589-06-12				sun		center	alt	19 57	deg								[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 12 June MANE, continued on p. 321
+bookXI_sun_1589_pp311-325.md	922	1589-06-12				sun		center	azimuth	102 40	deg	E							[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 12 June MANE, continued on p. 321; "Azim. ☉ ab ortu ad Mer."
+bookXI_sun_1589_pp311-325.md	923	1589-06-12				sun		center	decl	23 30⅓	deg								[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 12 June MANE, continued on p. 321
+bookXI_sun_1589_pp311-325.md	923	1589-06-12				sun		center	decl	23 29⅚	deg								[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 12 June MANE, continued on p. 321
+bookXI_sun_1589_pp311-325.md	923	1589-06-12				sun		center	alt	22 44	deg								[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 12 June MANE, continued on p. 321
+bookXI_sun_1589_pp311-325.md	923	1589-06-12				sun		center	azimuth	99 3	deg	E							[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 12 June MANE, continued on p. 321; "Azim. ☉ ab ortu ad Mer."
+bookXI_sun_1589_pp311-325.md	924	1589-06-12				sun		center	decl	23 29½	deg								[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 12 June MANE, continued on p. 321
+bookXI_sun_1589_pp311-325.md	924	1589-06-12				sun		center	decl	23 30⅓	deg								[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 12 June MANE, continued on p. 321
+bookXI_sun_1589_pp311-325.md	924	1589-06-12				sun		center	alt	25 36	deg								[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 12 June MANE, continued on p. 321
+bookXI_sun_1589_pp311-325.md	924	1589-06-12				sun		center	azimuth	94 35	deg	E							[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 12 June MANE, continued on p. 321; "Azim. ☉ ab ortu ad Mer."
+bookXI_sun_1589_pp311-325.md	925	1589-06-12				sun		center	decl	23 30¼	deg								[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 12 June MANE, continued on p. 321
+bookXI_sun_1589_pp311-325.md	925	1589-06-12				sun		center	decl	23 29½	deg								[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 12 June MANE, continued on p. 321
+bookXI_sun_1589_pp311-325.md	925	1589-06-12				sun		center	alt	32 10	deg								[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 12 June MANE, continued on p. 321
+bookXI_sun_1589_pp311-325.md	925	1589-06-12				sun		center	azimuth	84 50	deg	E							[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 12 June MANE, continued on p. 321; "Azim. ☉ ab ortu ad Mer."
+bookXI_sun_1589_pp311-325.md	929	1589-06-12				sun		center	alt_merid	57 35 30	deg					Chalyb.		vel 25	primary value as printed first; Tycho's own alternative printed after it ('57 35 30 vel 25') kept as source-only provenance, not applied (variant for review); l.934: Chalybeus & Volubilis gave the same altitude as on 11 June (stated by the source; not a copy)
+bookXI_sun_1589_pp311-325.md	930	1589-06-12				sun		center	alt_merid	57 35 45	deg					Volub.			l.934: same altitude as on 11 June (stated by the source)
+bookXI_sun_1589_pp311-325.md	931	1589-06-12				sun		center	alt_merid	57 36¹⁄₁₂	deg					Tych.	nouo		
+bookXI_sun_1589_pp311-325.md	932	1589-06-12				sun		center	alt_merid	57 35⅚	deg					Tych.	veteri		label of l.931 continued
+bookXI_sun_1589_pp311-325.md	938	1589-06-12				sun		center	decl	23 29⅚	deg					Armillas maiores			label of l.936 continued
+bookXI_sun_1589_pp311-325.md	939	1589-06-12				sun		center	decl	23 30	deg					Armillas maiores			label of l.936 continued
+bookXI_sun_1589_pp311-325.md	947	1589-06-12				sun		center	decl	23 29½	deg								[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; "Eodem die 12 P. M." (l.943)
+bookXI_sun_1589_pp311-325.md	947	1589-06-12				sun		center	decl	23 29⅓	deg								[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; "Eodem die 12 P. M." (l.943)
+bookXI_sun_1589_pp311-325.md	947	1589-06-12				sun		center	alt	28 1¾	deg					Volub.			[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; "Eodem die 12 P. M." (l.943)
+bookXI_sun_1589_pp311-325.md	947	1589-06-12				sun		center	azimuth	91 5	deg	W							[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; "Eodem die 12 P. M." (l.943); "Azim. ☉ a Mer. a occ."
+bookXI_sun_1589_pp311-325.md	948	1589-06-12				sun		center	decl	23 29½	deg								[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; "Eodem die 12 P. M." (l.943)
+bookXI_sun_1589_pp311-325.md	948	1589-06-12				sun		center	decl	23 29⅓	deg								[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; "Eodem die 12 P. M." (l.943)
+bookXI_sun_1589_pp311-325.md	948	1589-06-12				sun		center	alt	26 57½	deg					Volub.			[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; "Eodem die 12 P. M." (l.943)
+bookXI_sun_1589_pp311-325.md	948	1589-06-12				sun		center	azimuth	92 45	deg	W							[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; "Eodem die 12 P. M." (l.943); "Azim. ☉ a Mer. a occ."
+bookXI_sun_1589_pp311-325.md	949	1589-06-12				sun		center	decl	23 29½	deg								[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; "Eodem die 12 P. M." (l.943)
+bookXI_sun_1589_pp311-325.md	949	1589-06-12				sun		center	decl	23 29⅓	deg								[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; "Eodem die 12 P. M." (l.943)
+bookXI_sun_1589_pp311-325.md	949	1589-06-12				sun		center	alt	20¾	deg					Q. Min.			[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; "Eodem die 12 P. M." (l.943)
+bookXI_sun_1589_pp311-325.md	950	1589-06-12				sun		center	decl	23 29⅔	deg								[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; "Eodem die 12 P. M." (l.943)
+bookXI_sun_1589_pp311-325.md	950	1589-06-12				sun		center	decl	23 29⅚	deg								[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; "Eodem die 12 P. M." (l.943)
+bookXI_sun_1589_pp311-325.md	950	1589-06-12				sun		center	alt	20¹⁄₁₂	deg					Q. Min.			[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; "Eodem die 12 P. M." (l.943)
+bookXI_sun_1589_pp311-325.md	951	1589-06-12				sun		center	decl	23 30	deg						vtroq.		[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; "Eodem die 12 P. M." (l.943)
+bookXI_sun_1589_pp311-325.md	951	1589-06-12				sun		center	alt	17	deg					Q. Min.			[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; "Eodem die 12 P. M." (l.943)
+bookXI_sun_1589_pp311-325.md	952	1589-06-12				sun		center	decl	23 30⅓	deg								[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; "Eodem die 12 P. M." (l.943)
+bookXI_sun_1589_pp311-325.md	952	1589-06-12				sun		center	decl	23 30⅙	deg								[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; "Eodem die 12 P. M." (l.943)
+bookXI_sun_1589_pp311-325.md	952	1589-06-12				sun		center	alt	15⅙	deg					Volub.			[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; "Eodem die 12 P. M." (l.943)
+bookXI_sun_1589_pp311-325.md	953	1589-06-12				sun		center	decl	23 30¼	deg								[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; "Eodem die 12 P. M." (l.943)
+bookXI_sun_1589_pp311-325.md	953	1589-06-12				sun		center	decl	23 30⅓	deg								[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; "Eodem die 12 P. M." (l.943)
+bookXI_sun_1589_pp311-325.md	953	1589-06-12				sun		center	alt	14 0	deg					Chalyb.			[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; "Eodem die 12 P. M." (l.943)
+bookXI_sun_1589_pp311-325.md	954	1589-06-12				sun		center	decl	23 30¼	deg								[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; "Eodem die 12 P. M." (l.943)
+bookXI_sun_1589_pp311-325.md	954	1589-06-12				sun		center	decl	23 30⅓	deg								[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; "Eodem die 12 P. M." (l.943)
+bookXI_sun_1589_pp311-325.md	954	1589-06-12				sun		center	alt	13 20	deg					Volub.			[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; "Eodem die 12 P. M." (l.943)
+bookXI_sun_1589_pp311-325.md	960	1589-06-12				sun		center	decl	23 30⅚	deg								[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 12 June P.M., continued; altitude instrument not printed
+bookXI_sun_1589_pp311-325.md	960	1589-06-12				sun		center	decl	23 30½	deg								[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 12 June P.M., continued; altitude instrument not printed
+bookXI_sun_1589_pp311-325.md	960	1589-06-12				sun		center	alt	12 40	deg								[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 12 June P.M., continued; altitude instrument not printed
+bookXI_sun_1589_pp311-325.md	961	1589-06-12				sun		center	decl	23 30⅔	deg								[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 12 June P.M., continued; altitude instrument not printed
+bookXI_sun_1589_pp311-325.md	961	1589-06-12				sun		center	decl	23 31⅓	deg								[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 12 June P.M., continued; altitude instrument not printed
+bookXI_sun_1589_pp311-325.md	961	1589-06-12				sun		center	alt	11⅙	deg								[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 12 June P.M., continued; altitude instrument not printed
+bookXI_sun_1589_pp311-325.md	962	1589-06-12				sun		center	decl	23 32	deg								[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 12 June P.M., continued; altitude instrument not printed
+bookXI_sun_1589_pp311-325.md	962	1589-06-12				sun		center	decl	23 31⅓	deg								[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 12 June P.M., continued; altitude instrument not printed
+bookXI_sun_1589_pp311-325.md	962	1589-06-12				sun		center	alt	9¼	deg								[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 12 June P.M., continued; altitude instrument not printed
+bookXI_sun_1589_pp311-325.md	963	1589-06-12				sun		center	decl	23 32	deg								[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 12 June P.M., continued; altitude instrument not printed
+bookXI_sun_1589_pp311-325.md	963	1589-06-12				sun		center	decl	23 32½	deg								[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 12 June P.M., continued; altitude instrument not printed
+bookXI_sun_1589_pp311-325.md	963	1589-06-12				sun		center	alt	8 0	deg					Q. min.			[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 12 June P.M., continued; altitude instrument not printed
+bookXI_sun_1589_pp311-325.md	964	1589-06-12				sun		center	decl	23 32⅓	deg								[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 12 June P.M., continued; altitude instrument not printed
+bookXI_sun_1589_pp311-325.md	964	1589-06-12				sun		center	decl	23 33	deg								[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 12 June P.M., continued; altitude instrument not printed
+bookXI_sun_1589_pp311-325.md	964	1589-06-12				sun		center	alt	6 45	deg								[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 12 June P.M., continued; altitude instrument not printed
+bookXI_sun_1589_pp311-325.md	965	1589-06-12				sun		center	decl	23 33½	deg								[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 12 June P.M., continued; altitude instrument not printed
+bookXI_sun_1589_pp311-325.md	965	1589-06-12				sun		center	decl	23 33⅔	deg								[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 12 June P.M., continued; altitude instrument not printed
+bookXI_sun_1589_pp311-325.md	965	1589-06-12				sun		center	alt	6 10	deg								[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 12 June P.M., continued; altitude instrument not printed
+bookXI_sun_1589_pp311-325.md	966	1589-06-12				sun		center	decl	23 34¼	deg								[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 12 June P.M., continued; altitude instrument not printed
+bookXI_sun_1589_pp311-325.md	966	1589-06-12				sun		center	decl	23 33⅚	deg								[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 12 June P.M., continued; altitude instrument not printed
+bookXI_sun_1589_pp311-325.md	966	1589-06-12				sun		center	alt	5 40	deg								[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 12 June P.M., continued; altitude instrument not printed
+bookXI_sun_1589_pp311-325.md	967	1589-06-12				sun		center	decl	23 34⅚	deg								[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 12 June P.M., continued; altitude instrument not printed
+bookXI_sun_1589_pp311-325.md	967	1589-06-12				sun		center	decl	23 34¼	deg								[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 12 June P.M., continued; altitude instrument not printed
+bookXI_sun_1589_pp311-325.md	967	1589-06-12				sun		center	alt	5 15	deg								[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 12 June P.M., continued; altitude instrument not printed
+bookXI_sun_1589_pp311-325.md	968	1589-06-12				sun		center	decl	23 35⅙	deg								[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 12 June P.M., continued; altitude instrument not printed
+bookXI_sun_1589_pp311-325.md	968	1589-06-12				sun		center	decl	23 35½	deg								[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 12 June P.M., continued; altitude instrument not printed
+bookXI_sun_1589_pp311-325.md	968	1589-06-12				sun		center	alt	4 50	deg								[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 12 June P.M., continued; altitude instrument not printed
+bookXI_sun_1589_pp311-325.md	969	1589-06-12				sun		center	decl	23 35⅚	deg								[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 12 June P.M., continued; altitude instrument not printed
+bookXI_sun_1589_pp311-325.md	969	1589-06-12				sun		center	alt	4 30	deg								[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 12 June P.M., continued; altitude instrument not printed
+bookXI_sun_1589_pp311-325.md	975	1589-06-13				sun		center	decl	23 31½	deg								[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 13 June MANE
+bookXI_sun_1589_pp311-325.md	975	1589-06-13				sun		center	decl	23 32⅙	deg								[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 13 June MANE
+bookXI_sun_1589_pp311-325.md	975	1589-06-13				sun		center	alt	9 55¾	deg								[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 13 June MANE
+bookXI_sun_1589_pp311-325.md	976	1589-06-13				sun		center	decl	23 31⅙	deg								[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 13 June MANE
+bookXI_sun_1589_pp311-325.md	976	1589-06-13				sun		center	decl	23 32	deg								[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 13 June MANE
+bookXI_sun_1589_pp311-325.md	976	1589-06-13				sun		center	alt	10 30⅚	deg								[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 13 June MANE
+bookXI_sun_1589_pp311-325.md	976	1589-06-13				sun		center	azimuth	116 35	deg	E							[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 13 June MANE; "Azim. ☉ ab ortu ad Mer."
+bookXI_sun_1589_pp311-325.md	977	1589-06-13				sun		center	decl	23 31⅙	deg								[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 13 June MANE
+bookXI_sun_1589_pp311-325.md	977	1589-06-13				sun		center	decl	23 31¾	deg								[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 13 June MANE
+bookXI_sun_1589_pp311-325.md	977	1589-06-13				sun		center	alt	11 31¼	deg								[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 13 June MANE
+bookXI_sun_1589_pp311-325.md	977	1589-06-13				sun		center	azimuth	115 0	deg	E							[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 13 June MANE; "Azim. ☉ ab ortu ad Mer."
+bookXI_sun_1589_pp311-325.md	978	1589-06-13				sun		center	decl	23 31⅔	deg							vno pin.	[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 13 June MANE
+bookXI_sun_1589_pp311-325.md	978	1589-06-13				sun		center	alt	11 57½	deg								[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 13 June MANE
+bookXI_sun_1589_pp311-325.md	978	1589-06-13				sun		center	azimuth	114 20	deg	E							[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 13 June MANE; "Azim. ☉ ab ortu ad Mer."
+bookXI_sun_1589_pp311-325.md	979	1589-06-13				sun		center	decl	23 30	deg								[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 13 June MANE
+bookXI_sun_1589_pp311-325.md	979	1589-06-13				sun		center	alt	12 40½	deg								[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 13 June MANE
+bookXI_sun_1589_pp311-325.md	979	1589-06-13				sun		center	azimuth	113 25	deg	E							[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 13 June MANE; "Azim. ☉ ab ortu ad Mer."
+bookXI_sun_1589_pp311-325.md	980	1589-06-13				sun		center	decl	23 31⅓	deg								[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 13 June MANE
+bookXI_sun_1589_pp311-325.md	980	1589-06-13				sun		center	decl	23 32	deg								[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 13 June MANE
+bookXI_sun_1589_pp311-325.md	980	1589-06-13				sun		center	alt	13 47½	deg								[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 13 June MANE
+bookXI_sun_1589_pp311-325.md	980	1589-06-13				sun		center	azimuth	112 0	deg	E							[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 13 June MANE; "Azim. ☉ ab ortu ad Mer."
+bookXI_sun_1589_pp311-325.md	981	1589-06-13				sun		center	decl	23 31	deg								[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 13 June MANE
+bookXI_sun_1589_pp311-325.md	981	1589-06-13				sun		center	decl	23 30½	deg								[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 13 June MANE
+bookXI_sun_1589_pp311-325.md	981	1589-06-13				sun		center	alt	14 30½	deg								[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 13 June MANE
+bookXI_sun_1589_pp311-325.md	981	1589-06-13				sun		center	azimuth	111 0½	deg	E							[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 13 June MANE; "Azim. ☉ ab ortu ad Mer."
+bookXI_sun_1589_pp311-325.md	982	1589-06-13				sun		center	decl	23 31⅓	deg								[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 13 June MANE
+bookXI_sun_1589_pp311-325.md	982	1589-06-13				sun		center	decl	23 31¾	deg								[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 13 June MANE
+bookXI_sun_1589_pp311-325.md	982	1589-06-13				sun		center	alt	15 46	deg								[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 13 June MANE
+bookXI_sun_1589_pp311-325.md	982	1589-06-13				sun		center	azimuth	108 40½	deg	E							[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 13 June MANE; "Azim. ☉ ab ortu ad Mer."
+bookXI_sun_1589_pp311-325.md	983	1589-06-13				sun		center	decl	23 30	deg								[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 13 June MANE
+bookXI_sun_1589_pp311-325.md	983	1589-06-13				sun		center	decl	23 30¾	deg								[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 13 June MANE
+bookXI_sun_1589_pp311-325.md	983	1589-06-13				sun		center	alt	16 57	deg								[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 13 June MANE
+bookXI_sun_1589_pp311-325.md	983	1589-06-13				sun		center	azimuth	107 0	deg	E							[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 13 June MANE; "Azim. ☉ ab ortu ad Mer."
+bookXI_sun_1589_pp311-325.md	984	1589-06-13				sun		center	decl	23 29½	deg								[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 13 June MANE
+bookXI_sun_1589_pp311-325.md	984	1589-06-13				sun		center	decl	23 30	deg								[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 13 June MANE
+bookXI_sun_1589_pp311-325.md	984	1589-06-13				sun		center	alt	19 3¾	deg								[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 13 June MANE
+bookXI_sun_1589_pp311-325.md	984	1589-06-13				sun		center	azimuth	103 55	deg	E							[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 13 June MANE; "Azim. ☉ ab ortu ad Mer."
+bookXI_sun_1589_pp311-325.md	985	1589-06-13				sun		center	decl	23 29½	deg								[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 13 June MANE
+bookXI_sun_1589_pp311-325.md	985	1589-06-13				sun		center	decl	23 30	deg								[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 13 June MANE
+bookXI_sun_1589_pp311-325.md	985	1589-06-13				sun		center	alt	21 10	deg								[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 13 June MANE
+bookXI_sun_1589_pp311-325.md	985	1589-06-13				sun		center	azimuth	100 53	deg	E							[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 13 June MANE; "Azim. ☉ ab ortu ad Mer."
+bookXI_sun_1589_pp311-325.md	986	1589-06-13				sun		center	decl	23 29⅓	deg								[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 13 June MANE
+bookXI_sun_1589_pp311-325.md	986	1589-06-13				sun		center	decl	23 30	deg								[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 13 June MANE
+bookXI_sun_1589_pp311-325.md	986	1589-06-13				sun		center	alt	22 9	deg								[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 13 June MANE
+bookXI_sun_1589_pp311-325.md	986	1589-06-13				sun		center	azimuth	99 28	deg	E							[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 13 June MANE; "Azim. ☉ ab ortu ad Mer."
+bookXI_sun_1589_pp311-325.md	992	1589-06-14				sun		center	decl	23 28	deg								[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 14 June VESPERI
+bookXI_sun_1589_pp311-325.md	992	1589-06-14				sun		center	decl	23 27⅚	deg								[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 14 June VESPERI
+bookXI_sun_1589_pp311-325.md	992	1589-06-14				sun		center	alt	17 0	deg					Q. min.			[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 14 June VESPERI
+bookXI_sun_1589_pp311-325.md	993	1589-06-14				sun		center	decl	23 28	deg								[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 14 June VESPERI
+bookXI_sun_1589_pp311-325.md	993	1589-06-14				sun		center	decl	23 28⅔	deg								[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 14 June VESPERI
+bookXI_sun_1589_pp311-325.md	993	1589-06-14				sun		center	alt	15 30¾	deg								[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 14 June VESPERI
+bookXI_sun_1589_pp311-325.md	994	1589-06-14				sun		center	decl	23 28	deg								[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 14 June VESPERI
+bookXI_sun_1589_pp311-325.md	994	1589-06-14				sun		center	decl	23 28½	deg								[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 14 June VESPERI
+bookXI_sun_1589_pp311-325.md	994	1589-06-14				sun		center	alt	15 0	deg								[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 14 June VESPERI
+bookXI_sun_1589_pp311-325.md	995	1589-06-14				sun		center	decl	23 30	deg								[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 14 June VESPERI
+bookXI_sun_1589_pp311-325.md	995	1589-06-14				sun		center	decl	23 29¼	deg								[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 14 June VESPERI
+bookXI_sun_1589_pp311-325.md	995	1589-06-14				sun		center	alt	10⅙	deg								[unsupported: untimed off-meridian reading (refraction series); no time printed, so the model cannot place it, and it is not a meridian reading (notebook.py would give an untimed solar declination noon)]; 14 June VESPERI
+bookXI_sun_1589_pp311-325.md	1003	1589-06-16				sun		center	alt_merid	57 31½	deg					Volub.			
+bookXI_sun_1589_pp311-325.md	1004	1589-06-16				sun		center	alt_merid	57 31 25	deg					Chalyb.			
+bookXI_sun_1589_pp311-325.md	1005	1589-06-16				sun		center	alt_merid	57 31	deg					Tychon.	vet.		
+bookXI_sun_1589_pp311-325.md	1006	1589-06-16				sun		center	alt_merid	57 31⅓	deg					Tychon.	nouo pin.		label of l.1005 continued
+bookXI_sun_1589_pp311-325.md	1007	1589-06-16				sun		center	decl	23 25 15	deg					Armill. maior.			
+bookXI_sun_1589_pp311-325.md	1008	1589-06-16				sun		center	decl	23 25 30	deg					Armill. maior.			label of l.1007 continued
+bookXI_sun_1589_pp311-325.md	1016	1589-06-17				sun		center	alt_merid	57 29	deg					Chalyb.			
+bookXI_sun_1589_pp311-325.md	1017	1589-06-17				sun		center	alt_merid	57 29½	deg					Volub.			
+bookXI_sun_1589_pp311-325.md	1018	1589-06-17				sun		center	alt_merid	57 29	deg					Tychon.	vet.		
+bookXI_sun_1589_pp311-325.md	1019	1589-06-17				sun		center	alt_merid	57 29½	deg					Tychon.	nouo		label of l.1018 continued
+bookXI_sun_1589_pp311-325.md	1020	1589-06-17				sun		center	decl	23 23¾	deg					Armillas mai. subterraneas			
+bookXI_sun_1589_pp311-325.md	1021	1589-06-17				sun		center	decl	23 23½	deg					Armillas mai. subterraneas			label of l.1020 continued
+bookXI_sun_1589_pp311-325.md	1029	1589-06-18				sun		center	alt_merid	57 26⅓	deg					Chalyb.			
+bookXI_sun_1589_pp311-325.md	1030	1589-06-18				sun		center	alt_merid	57 26¼	deg					Tychon.	vet.		
+bookXI_sun_1589_pp311-325.md	1031	1589-06-18				sun		center	alt_merid	57 26¾	deg					Tychon.	nouo		label of l.1030 continued
+bookXI_sun_1589_pp311-325.md	1032	1589-06-18				sun		center	decl	23 21	deg					Armillas subterraneas			
+bookXI_sun_1589_pp311-325.md	1033	1589-06-18				sun		center	decl	23 20⅚	deg					Armillas subterraneas	alt.		label of l.1032 continued
+bookXI_sun_1589_pp311-325.md	1039	1589-06-20				sun		center	decl	23 15	deg					Armill. mai. subterr.			"Paulo ante duodecimam meridianam" (untimed, just before noon)
+bookXI_sun_1589_pp311-325.md	1039	1589-06-20				sun		center	decl	23 14¼	deg					Armill. mai. subterr.	alt.		"Paulo ante duodecimam meridianam" (untimed, just before noon)
+bookXI_sun_1589_pp311-325.md	1051	1589-06-22				sun		center	alt_merid	57 12¼	deg					Volub.			
+bookXI_sun_1589_pp311-325.md	1052	1589-06-22				sun		center	alt_merid	57 12⅙	deg					Chalyb.			
+bookXI_sun_1589_pp311-325.md	1053	1589-06-22				sun		center	alt_merid	57 11¾	deg					Tychon.	nouo		
+bookXI_sun_1589_pp311-325.md	1054	1589-06-22				sun		center	alt_merid	57 12	deg					Tychon.	vet. pin.		label of l.1053 continued
+bookXI_sun_1589_pp311-325.md	1055	1589-06-22				sun		center	decl	23 6¼	deg					Arm. mai.			
+bookXI_sun_1589_pp311-325.md	1056	1589-06-22				sun		center	decl	23 5½	deg					Arm. mai.	alt.		label of l.1055 continued
+bookXI_sun_1589_pp311-325.md	1062	1589-06-26				sun		center	alt_merid	56 50¾	deg					Volub.			
+bookXI_sun_1589_pp311-325.md	1063	1589-06-26				sun		center	alt_merid	56 50⅓	deg					Chalyb.			
+bookXI_sun_1589_pp311-325.md	1064	1589-06-26				sun		center	decl	22 45½	deg					Arm. subterr.			
+bookXI_sun_1589_pp311-325.md	1065	1589-06-26				sun		center	decl	22 46	deg					Arm. subterr.	alt. pin.		label of l.1064 continued
+bookXI_sun_1589_pp311-325.md	1071	1589-07-03				sun		center	alt_merid	56 0	deg					Tychon.	nouo		
+bookXI_sun_1589_pp311-325.md	1072	1589-07-03				sun		center	alt_merid	55 59⅔	deg					Tychon.	vet.		label of l.1071 continued
+bookXI_sun_1589_pp311-325.md	1073	1589-07-03				sun		center	alt_merid	55 59½	deg					Volub.			
+bookXI_sun_1589_pp311-325.md	1074	1589-07-03				sun		center	decl	22 5	deg					Armill. mai.			
+bookXI_sun_1589_pp311-325.md	1075	1589-07-03				sun		center	decl	22 6	deg					Armill. mai.	alt. pin.		label of l.1074 continued
+bookXI_sun_1589_pp311-325.md	1083	1589-07-10				sun		center	alt_merid	54 49 55	deg					Chalyb.			
+bookXI_sun_1589_pp311-325.md	1084	1589-07-10				sun		center	alt_merid	54 49 50	deg					Tychon.	nouo		
+bookXI_sun_1589_pp311-325.md	1085	1589-07-10				sun		center	alt_merid	54 50 10	deg					Tychon.	vet.		label of l.1084 continued
+bookXI_sun_1589_pp311-325.md	1086	1589-07-10				sun		center	decl	20 45½	deg					Armill. subterr.			
+bookXI_sun_1589_pp311-325.md	1087	1589-07-10				sun		center	decl	20 45	deg					Armill. subterr.	alt. pin.		label of l.1086 continued
+bookXI_sun_1589_pp311-325.md	1093	1589-07-19				sun		center	alt_merid	52 55	deg					Chalyb.			
+bookXI_sun_1589_pp311-325.md	1094	1589-07-19				sun		center	decl	18 50½	deg					Arm. maiores			
+bookXI_sun_1589_pp311-325.md	1095	1589-07-19				sun		center	decl	18 50	deg					Arm. maiores	altero		label of l.1094 continued
+bookXI_sun_1589_pp311-325.md	1101	1589-07-22				sun		center	alt_merid	52 11½	deg					Chalyb.			
+bookXI_sun_1589_pp311-325.md	1102	1589-07-22				sun		center	alt_merid	51 11⅓	deg					Muralem	nouo		literal value as printed (51 for the new mural; the other two read 52); not emended
+bookXI_sun_1589_pp311-325.md	1103	1589-07-22				sun		center	alt_merid	52 11½	deg					Muralem	vet.		label of l.1102 continued
+bookXI_sun_1589_pp311-325.md	1104	1589-07-22				sun		center	decl	18 6⅓	deg					Arm. subterr.			
+bookXI_sun_1589_pp311-325.md	1105	1589-07-22				sun		center	decl	18 5½	deg					Arm. subterr.			label of l.1104 continued
+bookXI_sun_1589_pp311-325.md	1115	1589-07-29				sun		center	alt_merid	50 17¾	deg					Chalyb.			
+bookXI_sun_1589_pp311-325.md	1116	1589-07-29				sun		center	alt_merid	50 18½	deg					Tychon.	nouo		
+bookXI_sun_1589_pp311-325.md	1117	1589-07-29				sun		center	alt_merid	50 18⅔	deg					Tychon.	vet.		label of l.1116 continued
+bookXI_sun_1589_pp311-325.md	1118	1589-07-29				sun		center	decl	16 13⅓	deg					Arm. subterr.			
+bookXI_sun_1589_pp311-325.md	1119	1589-07-29				sun		center	decl	16 12½	deg					Arm. subterr.	alt. pin.		label of l.1118 continued
+bookXI_sun_1589_pp311-325.md	1127	1589-07-31				sun		center	alt_merid	49 43⅚	deg					Chalyb.			
+bookXI_sun_1589_pp311-325.md	1128	1589-07-31				sun		center	alt_merid	49 43¾	deg					Tychon.			
+bookXI_sun_1589_pp311-325.md	1129	1589-07-31				sun		center	alt_merid	49 44	deg					Tychon.	nouo		label of l.1128 continued
+bookXI_sun_1589_pp311-325.md	1130	1589-07-31				sun		center	decl	15 38½	deg					Armill. mai.			
+bookXI_sun_1589_pp311-325.md	1131	1589-07-31				sun		center	decl	15 38⅓	deg					Armill. mai.			label of l.1130 continued
+bookXI_sun_1589_pp311-325.md	1137	1589-08-02				sun		center	alt_merid	49 7½	deg					Chalyb.			
+bookXI_sun_1589_pp311-325.md	1138	1589-08-02				sun		center	alt_merid	49 8	deg					Tychon.	vno tantum		
+bookXI_sun_1589_pp311-325.md	1139	1589-08-02				sun		center	decl	15 3	deg					Arm. subterr.			
+bookXI_sun_1589_pp311-325.md	1140	1589-08-02				sun		center	decl	15 2¼	deg					Arm. subterr.	altero pin.		label of l.1139 continued
+bookXI_sun_1589_pp311-325.md	1148	1589-08-15				sun		center	alt_merid	45 15¼	deg					Chalyb.			
+bookXI_sun_1589_pp311-325.md	1149	1589-08-15				sun		center	alt_merid	45 14⅚	deg					Mural.	veteri		
+bookXI_sun_1589_pp311-325.md	1150	1589-08-15				sun		center	alt_merid	45 15⅙	deg					Mural.	nouo		label of l.1149 continued
+bookXI_sun_1589_pp311-325.md	1156	1589-08-16				sun		center	alt_merid	44 55	deg					Chalyb.			
+bookXI_sun_1589_pp311-325.md	1157	1589-08-16				sun		center	alt_merid	44 54⅙	deg					Tychon.			
+bookXI_sun_1589_pp311-325.md	1158	1589-08-16				sun		center	alt_merid	44 54½	deg					Tychon.	nouo		label of l.1157 continued
+bookXI_sun_1589_pp311-325.md	1159	1589-08-16				sun		center	decl	10 49½	deg					Armill. subterr.			
+bookXI_sun_1589_pp311-325.md	1160	1589-08-16				sun		center	decl	10 49¾	deg					Armill. subterr.	altero		label of l.1159 continued
+bookXI_sun_1589_pp311-325.md	1168	1589-08-23				sun		center	alt_merid	42 3⅓	deg					Tychon.			
+bookXI_sun_1589_pp311-325.md	1169	1589-08-23				sun		center	alt_merid	42 3⅔	deg					Tychon.	altero		label of l.1168 continued
+bookXI_sun_1589_pp311-325.md	1170	1589-08-23				sun		center	alt_merid	42 3	deg					Chalyb.			
+bookXI_sun_1589_pp311-325.md	1171	1589-08-23				sun		center	decl	7 57¼	deg					Armill. maior.			
+bookXI_sun_1589_pp311-325.md	1172	1589-08-23				sun		center	decl	7 57⅔	deg					Armill. maior.	alt. pin.		label of l.1171 continued
+bookXI_sun_1589_pp311-325.md	1178	1589-09-02				sun		center	alt_merid	38 17½	deg					Chalyb.			
+bookXI_sun_1589_pp311-325.md	1179	1589-09-02				sun		center	decl	4 12½	deg					Armill. subterr.			
+bookXI_sun_1589_pp311-325.md	1187	1589-09-04				sun		center	alt_merid	37 30⅚	deg					Tych.	vet.		
+bookXI_sun_1589_pp311-325.md	1188	1589-09-04				sun		center	alt_merid	37 31⅙	deg					Tych.	nouo		label of l.1187 continued
+bookXI_sun_1589_pp311-325.md	1189	1589-09-04				sun		center	alt_merid	37 31½	deg					Chalyb.			
+bookXI_sun_1589_pp311-325.md	1190	1589-09-04				sun		center	decl	3 25½	deg					Armill. subterr.			
+bookXI_sun_1589_pp311-325.md	1191	1589-09-04				sun		center	decl	3 25	deg					Armill. subterr.			label of l.1190 continued
+bookXI_sun_1589_pp311-325.md	1203	1589-09-05				sun		center	alt_merid	37 7⅚	deg					Tychon.			
+bookXI_sun_1589_pp311-325.md	1204	1589-09-05				sun		center	alt_merid	37 8	deg					Tychon.	nouo		label of l.1203 continued
+bookXI_sun_1589_pp311-325.md	1205	1589-09-05				sun		center	alt_merid	37 8⅓	deg					Chalyb.			
+bookXI_sun_1589_pp311-325.md	1206	1589-09-05				sun		center	decl	3 2	deg					Armill. maior.			
+bookXI_sun_1589_pp311-325.md	1207	1589-09-05				sun		center	decl	3 2½	deg					Armill. maior.	alt. pin.		label of l.1206 continued
+bookXI_sun_1589_pp311-325.md	1215	1589-09-06				sun		center	alt_merid	36 45	deg					Chalyb.			
+bookXI_sun_1589_pp311-325.md	1216	1589-09-06				sun		center	alt_merid	36 44⅓	deg					Mural.			
+bookXI_sun_1589_pp311-325.md	1217	1589-09-06				sun		center	alt_merid	36 44⅚	deg					Mural.	nouo		label of l.1216 continued
+bookXI_sun_1589_pp311-325.md	1218	1589-09-06				sun		center	decl	2 40½	deg					Armill. subterr.			
+bookXI_sun_1589_pp311-325.md	1219	1589-09-06				sun		center	decl	2 39	deg					Armill. subterr.			label of l.1218 continued
+bookXI_sun_1589_pp311-325.md	1227	1589-09-08				sun		center	alt_merid	35 34½	deg					Muralem			
+bookXI_sun_1589_pp311-325.md	1228	1589-09-08				sun		center	alt_merid	35 35	deg					Muralem	nouo		label of l.1227 continued
+bookXI_sun_1589_pp311-325.md	1229	1589-09-08				sun		center	alt_merid	35 35⅓	deg					Chalyb.			
+bookXI_sun_1589_pp311-325.md	1230	1589-09-08				sun		center	decl	1 29½	deg					Armill.			
+bookXI_sun_1589_pp311-325.md	1231	1589-09-08				sun		center	decl	1 28⅓	deg					Armill.			label of l.1230 continued
+bookXI_sun_1589_pp311-325.md	1239	1589-09-15				sun		center	alt_merid	33 13½	deg					Tychon.			
+bookXI_sun_1589_pp311-325.md	1240	1589-09-15				sun		center	alt_merid	33 13¾	deg					Tychon.	nouo		label of l.1239 continued
+bookXI_sun_1589_pp311-325.md	1241	1589-09-15				sun		center	alt_merid	33 14	deg					Chalyb.			
+bookXI_sun_1589_pp311-325.md	1242	1589-09-15				sun		center	decl	0 51½	deg					Armillas			
+bookXI_sun_1589_pp311-325.md	1243	1589-09-15				sun		center	decl	0 52	deg					Armillas	alt. pin.		label of l.1242 continued
+bookXI_sun_1589_pp311-325.md	1251	1589-09-27				sun		center	alt_merid	28 33⅙	deg					Tychon.	veteri		
+bookXI_sun_1589_pp311-325.md	1252	1589-09-27				sun		center	alt_merid	28 33⅔	deg					Tychon.	nouo		label of l.1251 continued
+bookXI_sun_1589_pp311-325.md	1253	1589-09-27				sun		center	alt_merid	28 34⅚	deg					Chalyb.			
+bookXI_sun_1589_pp311-325.md	1254	1589-09-27				sun		center	decl	5 29¾	deg								first of two declinations (l.1255 repeated with the same pinnule)
+bookXI_sun_1589_pp311-325.md	1255	1589-09-27				sun		center	decl	5 30¾	deg						Eodem pinnacidio	quia alterum non bene se habebat	"Eodem pinnacidio (quia alterum non bene se habebat) repetita" (repeated declination); "Eodem pinnacidio (quia alterum non bene se habebat) repetita"
+bookXI_sun_1589_pp311-325.md	1263	1589-10-09				sun		center	alt_merid	24 3¼	deg					Tychon.			
+bookXI_sun_1589_pp311-325.md	1264	1589-10-09				sun		center	alt_merid	24 3½	deg					Tychon.			label of l.1263 continued
+bookXI_sun_1589_pp311-325.md	1265	1589-10-09				sun		center	alt_merid	24 4⅚	deg					Chalyb.			
+bookXI_sun_1589_pp311-325.md	1266	1589-10-09				sun		center	decl	10 2	deg					Armill. subterr.			
+bookXI_sun_1589_pp311-325.md	1267	1589-10-09				sun		center	decl	10 2⅚	deg					Armill. subterr.			label of l.1266 continued
+bookXI_sun_1589_pp311-325.md	1275	1589-10-10				sun		center	alt_merid	23 42½	deg					Tychon.			
+bookXI_sun_1589_pp311-325.md	1276	1589-10-10				sun		center	alt_merid	23 43	deg					Tychon.	nouo		label of l.1275 continued
+bookXI_sun_1589_pp311-325.md	1277	1589-10-10				sun		center	alt_merid	23 43	deg					Chalyb.			
+bookXI_sun_1589_pp311-325.md	1278	1589-10-10				sun		center	decl	10 24	deg					Armill. maior.			
+bookXI_sun_1589_pp311-325.md	1279	1589-10-10				sun		center	decl	10 24½	deg					Armill. maior.			label of l.1278 continued
+bookXI_sun_1589_pp311-325.md	1287	1589-10-13				sun		center	alt_merid	22 38	deg					Tychon.			
+bookXI_sun_1589_pp311-325.md	1288	1589-10-13				sun		center	alt_merid	22 37½	deg					Tychon.	veteri		label of l.1287 continued
+bookXI_sun_1589_pp311-325.md	1289	1589-10-13				sun		center	alt_merid	22 39⅙	deg					Chalyb.			
+bookXI_sun_1589_pp311-325.md	1290	1589-10-13				sun		center	decl	11 28	deg					Armill. subterr.			
+bookXI_sun_1589_pp311-325.md	1291	1589-10-13				sun		center	decl	11 28⅔	deg					Armill. subterr.	veteri		label of l.1290 continued
+bookXI_sun_1589_pp311-325.md	1299	1589-10-23				sun		center	alt_merid	19 16⅔	deg					Tychon.			
+bookXI_sun_1589_pp311-325.md	1300	1589-10-23				sun		center	alt_merid	19 16⅚	deg					Tychon.			label of l.1299 continued
+bookXI_sun_1589_pp311-325.md	1301	1589-10-23				sun		center	alt_merid	19 17¾	deg					Chalyb.			
+bookXI_sun_1589_pp311-325.md	1302	1589-10-23				sun		center	decl	14 48¹⁄₁₂	deg					Armill.		bis	"bis" printed beside the value
+bookXI_sun_1589_pp311-325.md	1310	1589-10-28				sun		center	alt_merid	17 46⅓	deg					Chalyb.			
+bookXI_sun_1589_pp311-325.md	1311	1589-10-28				sun		center	alt_merid	17 44¾	deg					Muralem	vet.		
+bookXI_sun_1589_pp311-325.md	1312	1589-10-28				sun		center	alt_merid	17 45¼	deg					Muralem	nouo		label of l.1311 continued
+bookXI_sun_1589_pp311-325.md	1313	1589-10-28				sun		center	decl	16 20	deg					Armill. subterr.			
+bookXI_sun_1589_pp311-325.md	1314	1589-10-28				sun		center	decl	16 20⅓	deg					Armill. subterr.	nouo		label of l.1313 continued
+bookXI_sun_1589_pp311-325.md	1322	1589-11-06				sun		center	alt_merid	14 48½	deg					Tychon.	nouo		
+bookXI_sun_1589_pp311-325.md	1323	1589-11-06				sun		center	alt_merid	14 48	deg					Tychon.			label of l.1322 continued
+bookXI_sun_1589_pp311-325.md	1324	1589-11-06				sun		center	alt_merid	14 45½	deg					Chalyb.			
+bookXI_sun_1589_pp311-325.md	1325	1589-11-06				sun		center	decl	19 16¼	deg					Armill. subterr.			
+bookXI_sun_1589_pp311-325.md	1326	1589-11-06				sun		center	decl	19 17	deg					Armill. subterr.			label of l.1325 continued
+bookXI_sun_1589_pp311-325.md	1334	1589-11-11				sun		center	alt_merid	14 7½	deg					Tychon.			
+bookXI_sun_1589_pp311-325.md	1335	1589-11-11				sun		center	alt_merid	14 7¾	deg					Tychon.			label of l.1334 continued
+bookXI_sun_1589_pp311-325.md	1336	1589-11-11				sun		center	alt_merid	14 8⅙	deg					Chalyb.			
+bookXI_sun_1589_pp311-325.md	1337	1589-11-11				sun		center	decl	20 2½	deg					Armill. max.		incerta	"incerta" printed beside the value
+bookXI_sun_1589_pp311-325.md	1338	1589-11-11				sun		center	decl	20 2⅓	deg					Armill. max.			label of l.1337 continued
+bookXI_sun_1589_pp311-325.md	1350	1589-11-14				sun		center	alt_merid	13 29⅔	deg					Tych.			
+bookXI_sun_1589_pp311-325.md	1351	1589-11-14				sun		center	alt_merid	13 30	deg					Tych.			label of l.1350 continued
+bookXI_sun_1589_pp311-325.md	1352	1589-11-14				sun		center	alt_merid	13 31½	deg					Chalyb.			
+bookXI_sun_1589_pp311-325.md	1353	1589-11-14				sun		center	decl	20 36⅙	deg					Armill. maiores			
+bookXI_sun_1589_pp311-325.md	1354	1589-11-14				sun		center	decl	20 36	deg					Armill. maiores			label of l.1353 continued
+bookXI_sun_1589_pp311-325.md	1362	1589-11-17				sun		center	alt_merid	12 56⅔	deg					Chalyb.			
+bookXI_sun_1589_pp311-325.md	1363	1589-11-17				sun		center	alt_merid	12 55	deg					Tych.			
+bookXI_sun_1589_pp311-325.md	1364	1589-11-17				sun		center	alt_merid	12 55½	deg					Tych.			label of l.1363 continued
+bookXI_sun_1589_pp311-325.md	1365	1589-11-17				sun		center	decl	21 10	deg					Armill. subterr.			
+bookXI_sun_1589_pp311-325.md	1366	1589-11-17				sun		center	decl	21 10¼	deg					Armill. subterr.			label of l.1365 continued
+bookXI_sun_1589_pp311-325.md	1374	1589-11-20				sun		center	alt_merid	12 24⅓	deg					Tych.		veteri tantum	
+bookXI_sun_1589_pp311-325.md	1375	1589-11-20				sun		center	alt_merid	12 25 35	deg					Chalyb.			
+bookXI_sun_1589_pp311-325.md	1376	1589-11-20				sun		center	alt_merid	12 25 25	deg					Volub.		denuo rectificatum	
+bookXI_sun_1589_pp311-325.md	1377	1589-11-20				sun		center	decl	21 41⅓	deg					Armillas			
+bookXI_sun_1589_pp311-325.md	1378	1589-11-20				sun		center	decl	21 41	deg					Armillas			label of l.1377 continued
+bookXI_sun_1589_pp311-325.md	1388	1589-11-21				sun		center	alt_merid	12 15	deg					Tych.			
+bookXI_sun_1589_pp311-325.md	1389	1589-11-21				sun		center	alt_merid	12 16	deg					Volub.			
+bookXI_sun_1589_pp311-325.md	1390	1589-11-21				sun		center	alt_merid	12 15⅚	deg					Chalyb.			
+bookXI_sun_1589_pp311-325.md	1391	1589-11-21				sun		center	decl	21 50	deg					Armill.			
+bookXI_sun_1589_pp311-325.md	1392	1589-11-21				sun		center	decl	21 50⅓	deg					Armill.			label of l.1391 continued
+bookXI_sun_1589_pp311-325.md	1400	1589-11-23				sun		center	alt_merid	11 58⅚	deg					Chalyb.			
+bookXI_sun_1589_pp311-325.md	1401	1589-11-23				sun		center	alt_merid	11 58⅔	deg					Volub.			
+bookXI_sun_1589_pp311-325.md	1402	1589-11-23				sun		center	alt_merid	11 57 25	deg					Mural.			
+bookXI_sun_1589_pp311-325.md	1403	1589-11-23				sun		center	decl	22 6⅔	deg					Armill.			
+bookXI_sun_1589_pp311-325.md	1404	1589-11-23				sun		center	decl	22 7	deg					Armill.	alt. pin.		label of l.1403 continued
+bookXI_sun_1589_pp311-325.md	1412	1589-11-24				sun		center	alt_merid	11 49⅓	deg					Tychon.			
+bookXI_sun_1589_pp311-325.md	1413	1589-11-24				sun		center	alt_merid	11 50½	deg					Volub.			
+bookXI_sun_1589_pp311-325.md	1414	1589-11-24				sun		center	alt_merid	11 50¾	deg					Sextant.			
+bookXI_sun_1589_pp311-325.md	1415	1589-11-24				sun		center	alt_merid	11 50⅔	deg					Chalyb.			
+bookXI_sun_1589_pp311-325.md	1416	1589-11-24				sun		center	decl	23 44⅓	deg					Armillas			literal value as printed (well above the other late-November readings); not emended
+bookXI_sun_1589_pp311-325.md	1417	1589-11-24				sun		center	decl	23 44½	deg					Armillas			label of l.1416 continued; literal value as printed; not emended
+bookXI_sun_1589_pp311-325.md	1425	1589-11-29				sun		center	alt_merid	11 16 5	deg					Volub. rectificat.			
+bookXI_sun_1589_pp311-325.md	1426	1589-11-29				sun		center	alt_merid	11 16 15	deg					Q. Chalyb.			
+bookXI_sun_1589_pp311-325.md	1427	1589-11-29				sun		center	alt_merid	11 16 0	deg					Sext. nouum			
+bookXI_sun_1589_pp311-325.md	1428	1589-11-29				sun		center	alt_merid	11 15	deg					Q. Tych.		fere	
+bookXI_sun_1589_pp311-325.md	1429	1589-11-29				sun		center	decl	29 48 50	deg					Armill. subterr.			literal value as printed (29° for a solar declination); not emended
+bookXI_sun_1589_pp311-325.md	1430	1589-11-29				sun		center	decl	29 49 15	deg					Armill. subterr.			label of l.1429 continued; literal value as printed (29° for a solar declination); not emended
+bookXI_sun_1589_pp311-325.md	1440	1589-12-03				sun		center	alt_merid	10 57⅙	deg					Chalyb.			
+bookXI_sun_1589_pp311-325.md	1441	1589-12-03				sun		center	alt_merid	10 57 25	deg					Volub.			
+bookXI_sun_1589_pp311-325.md	1442	1589-12-03				sun		center	alt_merid	10 57¼	deg					Sext.			
+bookXI_sun_1589_pp311-325.md	1443	1589-12-03				sun		center	alt_merid	10 55⅚	deg					Muralem			
+bookXI_sun_1589_pp311-325.md	1444	1589-12-03				sun		center	decl	23 9	deg					Armillas			
+bookXI_sun_1589_pp311-325.md	1445	1589-12-03				sun		center	decl	23 9⅙	deg					Armillas			label of l.1444 continued
+bookXI_sun_1589_pp311-325.md	1453	1589-12-04				sun		center	alt_merid	10 52	deg					Mural.			
+bookXI_sun_1589_pp311-325.md	1454	1589-12-04				sun		center	alt_merid	10 53⅔	deg					Chalyb.			
+bookXI_sun_1589_pp311-325.md	1455	1589-12-04				sun		center	alt_merid	10 54	deg					Volub.			
+bookXI_sun_1589_pp311-325.md	1456	1589-12-04				sun		center	alt_merid	10 54	deg					Sextant.			
+bookXI_sun_1589_pp311-325.md	1457	1589-12-04				sun		center	decl	23 12⅔	deg					Armill.			
+bookXI_sun_1589_pp311-325.md	1458	1589-12-04				sun		center	decl	23 12½	deg					Armill.			label of l.1457 continued
+bookXI_sun_1589_pp311-325.md	1466	1589-12-15				sun		center	alt_merid	10 44⅚	deg					Volub.		bona	
+bookXI_sun_1589_pp311-325.md	1467	1589-12-15				sun		center	alt_merid	10 44¾	deg					Chalyb.			
+bookXI_sun_1589_pp311-325.md	1468	1589-12-15				sun		center	decl	23 22⅔	deg					Armill.			
+bookXI_sun_1589_pp311-325.md	1469	1589-12-15				sun		center	decl	23 22½	deg					Armill.			label of l.1468 continued
+bookXI_sun_1589_pp311-325.md	1470	1589-12-15				sun		center	decl	23 22½	deg					Armill.			"Repetita declin." (repeated declination)
+bookXI_sun_1589_pp311-325.md	1471	1589-12-15				sun		center	decl	23 22	deg					Armill.			label of l.1470 continued
+bookXI_sun_1589_pp311-325.md	1485	1589-12-16				sun		center	alt_merid	10 46	deg					Chalyb.			
+bookXI_sun_1589_pp311-325.md	1486	1589-12-16				sun		center	alt_merid	10 46⅙	deg					Volub.			
+bookXI_sun_1589_pp311-325.md	1487	1589-12-16				sun		center	decl	23 20	deg					Armill. maxim.			
+bookXI_sun_1589_pp311-325.md	1488	1589-12-16				sun		center	decl	23 19⅚	deg					Armill. maxim.			label of l.1487 continued

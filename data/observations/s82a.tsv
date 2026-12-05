@@ -1,0 +1,395 @@
+file	line	date	time	time_raw	time_kind	body	name	point	quantity	value_raw	unit	dir	ref_body	ref_name	ref_point	instrument	pinnule	remark	note
+bookX_sun_1582_pp130-135.md	11	1582-01-10				sun		center	alt_merid	13° 59′ 30″	deg								
+bookX_sun_1582_pp130-135.md	15	1582-01-12				sun		center	alt_merid	14 25 0	deg								
+bookX_sun_1582_pp130-135.md	21	1582-01-13	08:13	8.13	clock	sun		center	other										[unsupported: sunrise contact ('☉ oriebatur'), not in the model]; clock maius; other clock printed: per minus 8.25 (l.22); daypart A. M.: explicit wording
+bookX_sun_1582_pp130-135.md	26	1582-01-14				sun		center	alt_merid	14° 54′	deg							cui an fidendum sit nescio, quia non erat serenum satis coelum	
+bookX_sun_1582_pp130-135.md	30	1582-01-17				sun		center	alt_merid	15° 28½′	deg								
+bookX_sun_1582_pp130-135.md	36	1582-01-20				sun		center	alt	16 26	deg					min. Q.			[unsupported: untimed Sun altitude whose meridian character is not established by the source (no 'merid.' printed for the day); withheld from the noon fallback]; nothing printed but 'per min. Q. 16 26 / sed per Sext. mai. 16 27½' (scan X 130; the Markdown header 'Alt.' is the transcriber's); untimed
+bookX_sun_1582_pp130-135.md	37	1582-01-20				sun		center	alt	16 27½	deg					Sext. mai.		sed	[unsupported: untimed Sun altitude whose meridian character is not established by the source (no 'merid.' printed for the day); withheld from the noon fallback]; nothing printed but 'per min. Q. 16 26 / sed per Sext. mai. 16 27½' (scan X 130; the Markdown header 'Alt.' is the transcriber's); untimed
+bookX_sun_1582_pp130-135.md	43	1582-01-22	07:30	7.30	clock	sun		center	other										[unsupported: sunrise contact ('incepit ☉ oriri'), not in the model]; clock not named; daypart A. M.: explicit wording
+bookX_sun_1582_pp130-135.md	44	1582-01-22	07:32	7.32	clock	sun		center	other										[unsupported: sunrise contact ('medium'), not in the model]; clock not named; daypart A. M.: directly linked record
+bookX_sun_1582_pp130-135.md	45	1582-01-22	07:34	7.34	clock	sun		center	other										[unsupported: sunrise contact ('totus ortus'), not in the model]; clock not named; daypart A. M.: explicit wording
+bookX_sun_1582_pp130-135.md	47	1582-01-22				sun		center	alt_merid	17° 0′ 0″	deg					Q. min.		bona	
+bookX_sun_1582_pp130-135.md	47	1582-01-22				sun		center	alt_merid	17 0 30	deg					Sext. Trig.		sed Sext. Trig. non erat satis praecise adaptatus, quia sol praeueniebat quasi opus	
+bookX_sun_1582_pp130-135.md	49	1582-01-22	16:18	4.18	clock	sun		center	other										[unsupported: sunset contact ('☉ occidit'), not in the model]; clock maius; daypart P. M.: explicit wording
+bookX_sun_1582_pp130-135.md	57	1582-01-23	07:40:20	7.40.20	clock	sun		center	other										[unsupported: sunrise contact ('☉ per maius horol. incepit oriri'), not in the model]; clock maius; daypart A. M.: explicit wording
+bookX_sun_1582_pp130-135.md	58	1582-01-23	07:48:10	7.48.10	clock	sun		center	other										[unsupported: sunrise contact ('desijt oriri'), not in the model]; clock maius (as the row above); daypart A. M.: explicit wording
+bookX_sun_1582_pp130-135.md	62	1582-01-23				sun		center	alt_merid	17° 17′	deg					Q. min.			
+bookX_sun_1582_pp130-135.md	63	1582-01-23				sun		center	alt_merid	17 17¾	deg					Trigon.			
+bookX_sun_1582_pp130-135.md	69	1582-01-23	16:18	4.18	clock	sun		center	other										[unsupported: sunset contact ('☉ occidit per maius'), not in the model]; clock maius; other clock printed: per minus 4 17 (l.70); daypart P. M.: explicit wording
+bookX_sun_1582_pp130-135.md	74	1582-02-07				sun		center	alt_merid	22° 7′	deg					Trigonicum Sextantem		diligenter obseruata ... praecise	
+bookX_sun_1582_pp130-135.md	80	1582-02-14				sun		center	alt_merid	24 37	deg					Sext. Trigon.			
+bookX_sun_1582_pp130-135.md	81	1582-02-14				sun		center	alt_merid	24 36	deg					Q. minor.			
+bookX_sun_1582_pp130-135.md	85	1582-02-14	17:02	H. 5 . 2′ 0″	clock	sun		center	other										[unsupported: sunset contact ('☉ occidit'), not in the model]; clock max. (iuxta horol. max.); other clock printed: minus 4 58 30 (l.86); daypart P. M.: explicit wording
+bookX_sun_1582_pp130-135.md	92	1582-02-15				sun		center	alt_merid	24° 59⅔′	deg					Q. minor.			printed 24° 59⅔′ (kept; the later Loca Solis restatement, not transcribed, is not used: provenance printed_anomalies_preserved)
+bookX_sun_1582_pp130-135.md	93	1582-02-15				sun		center	alt_merid	24 59½	deg					Sext. Trigon.			
+bookX_sun_1582_pp130-135.md	97	1582-02-16				sun		center	alt_merid	25 22	deg					Q. min.		vel potius 25 21¾	primary value as printed first; Tycho's own 'vel potius 25 21¾' kept as source-only provenance (metadata/source_variants.tsv), not applied
+bookX_sun_1582_pp130-135.md	99	1582-02-16				sun		center	alt_merid	25 21¾	deg					Sext. Trigonic.		paulo minorem 25 22	the sextant value as stated ('altitudinem paulo minorem 25 22 vt sit etiam 25 21¾'); '25 22' is the bound it is compared with
+bookX_sun_1582_pp130-135.md	103	1582-02-17				sun		center	alt_merid	25 45	deg					Sext. Trig. et Q. min.			one printed value for both instruments ('tam per Sext. Trig. quam per Q. min.'): one row
+bookX_sun_1582_pp130-135.md	107	1582-02-22				sun		center	alt_merid	27° 39′	deg					Q. minor.			
+bookX_sun_1582_pp130-135.md	111	1582-02-22	17:27	5.27	clock	sun		center	other										[unsupported: sunset contact ('☉ occidit'), not in the model]; clock maius (secundum maius); other clock printed: minus 5.51 (l.112); daypart P. M.: explicit wording
+bookX_sun_1582_pp130-135.md	116	1582-02-23				sun		center	alt_merid	28 0¼	deg					Q. minor.		sed incertum an sit bona propter densas nebulas	
+bookX_sun_1582_pp130-135.md	120	1582-02-23	17:26:40	H. 5 M. 26⅔	clock	sun		center	other										[unsupported: sunset contact ('Centrum ☉ erat in horizonte'), not in the model]; clock not named (maius per the next row); daypart P. M.: directly linked record
+bookX_sun_1582_pp130-135.md	121	1582-02-23	17:33	5 33	clock	sun		center	other										[unsupported: sunset contact ('totus occidit per maius'), not in the model]; clock maius; daypart P. M.: explicit wording
+bookX_sun_1582_pp130-135.md	125	1582-02-24				sun		center	alt_merid	28° 24′	deg					Trig.		ἐν πλάτει propter pinnacid. defectum	
+bookX_sun_1582_pp130-135.md	131	1582-02-25				sun		center	alt_merid	28 48	deg					Q. min.			
+bookX_sun_1582_pp130-135.md	132	1582-02-25				sun		center	alt_merid	28 48	deg					Trig.			
+bookX_sun_1582_pp130-135.md	142	1582-02-26				sun		center	alt_merid	29 11½	deg					Trig.			
+bookX_sun_1582_pp130-135.md	143	1582-02-26				sun		center	alt_merid	29 10	deg					Q. min.			
+bookX_sun_1582_pp130-135.md	149	1582-02-27				sun		center	alt_merid	29 33 30	deg					min. Q. et Sext. Trig.			one printed value for both instruments ('tam per min. Q. quam per Sext. Trig.'): one row
+bookX_sun_1582_pp130-135.md	155	1582-02-27	14:29:25	2 29 25	clock	sun		center	azimuth	41° 0′	deg	W						bona	azimuth W as printed: '☉ fuit in Azim. a meridie versus occasum' (l.151); daypart P. M.: source-native azimuth geometry
+bookX_sun_1582_pp130-135.md	155	1582-02-27	14:29:25	2 29 25	clock	sun		center	alt	22° 16½′	deg							bona	daypart P. M.: source-native azimuth geometry
+bookX_sun_1582_pp130-135.md	156	1582-02-27	14:31:43	2 31 43	clock	sun		center	azimuth	41 30	deg	W							azimuth W as printed: '☉ fuit in Azim. a meridie versus occasum' (l.151); daypart P. M.: source-native azimuth geometry
+bookX_sun_1582_pp130-135.md	156	1582-02-27	14:31:43	2 31 43	clock	sun		center	alt	22 4	deg								daypart P. M.: source-native azimuth geometry
+bookX_sun_1582_pp130-135.md	157	1582-02-27	14:35:26	2 35 26	clock	sun		center	azimuth	42 30	deg	W						bona	azimuth W as printed: '☉ fuit in Azim. a meridie versus occasum' (l.151); altitude printed 21 4 (between 22 4 and 21 30½): printed anomaly kept (provenance printed_anomalies_preserved); daypart P. M.: source-native azimuth geometry
+bookX_sun_1582_pp130-135.md	157	1582-02-27	14:35:26	2 35 26	clock	sun		center	alt	21 4	deg							bona	altitude printed 21 4 (between 22 4 and 21 30½): printed anomaly kept (provenance printed_anomalies_preserved); daypart P. M.: source-native azimuth geometry
+bookX_sun_1582_pp130-135.md	158	1582-02-27	14:37:28	2 37 28	clock	sun		center	azimuth	43 0	deg	W						bona	azimuth W as printed: '☉ fuit in Azim. a meridie versus occasum' (l.151); daypart P. M.: source-native azimuth geometry
+bookX_sun_1582_pp130-135.md	158	1582-02-27	14:37:28	2 37 28	clock	sun		center	alt	21 30½	deg							bona	daypart P. M.: source-native azimuth geometry
+bookX_sun_1582_pp130-135.md	159	1582-02-27	14:53:57	2 53 57	clock	sun		center	azimuth	47 0	deg	W							azimuth W as printed: '☉ fuit in Azim. a meridie versus occasum' (l.151); daypart P. M.: source-native azimuth geometry
+bookX_sun_1582_pp130-135.md	159	1582-02-27	14:53:57	2 53 57	clock	sun		center	alt	19 55	deg								daypart P. M.: source-native azimuth geometry
+bookX_sun_1582_pp130-135.md	160	1582-02-27	14:56:07	2 56 7	clock	sun		center	azimuth	47 30	deg	W							azimuth W as printed: '☉ fuit in Azim. a meridie versus occasum' (l.151); daypart P. M.: source-native azimuth geometry
+bookX_sun_1582_pp130-135.md	160	1582-02-27	14:56:07	2 56 7	clock	sun		center	alt	19 40	deg								daypart P. M.: source-native azimuth geometry
+bookX_sun_1582_pp130-135.md	161	1582-02-27	14:58:09	2 58 9	clock	sun		center	azimuth	48 0	deg	W							azimuth W as printed: '☉ fuit in Azim. a meridie versus occasum' (l.151); daypart P. M.: source-native azimuth geometry
+bookX_sun_1582_pp130-135.md	161	1582-02-27	14:58:09	2 58 9	clock	sun		center	alt	19 29	deg								daypart P. M.: source-native azimuth geometry
+bookX_sun_1582_pp130-135.md	162	1582-02-27	15:58:41	3 58 41	clock	sun		center	azimuth	62 0	deg	W							azimuth W as printed: '☉ fuit in Azim. a meridie versus occasum' (l.151); daypart P. M.: source-native azimuth geometry
+bookX_sun_1582_pp130-135.md	162	1582-02-27	15:58:41	3 58 41	clock	sun		center	alt	12 34½	deg								daypart P. M.: source-native azimuth geometry
+bookX_sun_1582_pp130-135.md	163	1582-02-27	16:03:04	4 3 4	clock	sun		center	azimuth	63 0	deg	W							azimuth W as printed: '☉ fuit in Azim. a meridie versus occasum' (l.151); daypart P. M.: source-native azimuth geometry
+bookX_sun_1582_pp130-135.md	163	1582-02-27	16:03:04	4 3 4	clock	sun		center	alt	12 1½	deg								daypart P. M.: source-native azimuth geometry
+bookX_sun_1582_pp130-135.md	164	1582-02-27	16:21:19	4 21 19	clock	sun		center	azimuth	67 0	deg	W							azimuth W as printed: '☉ fuit in Azim. a meridie versus occasum' (l.151); daypart P. M.: source-native azimuth geometry
+bookX_sun_1582_pp130-135.md	164	1582-02-27	16:21:19	4 21 19	clock	sun		center	alt	9 44½	deg								daypart P. M.: source-native azimuth geometry
+bookX_sun_1582_pp130-135.md	165	1582-02-27	16:26	4 26 0	clock	sun		center	azimuth	68 0	deg	W							azimuth W as printed: '☉ fuit in Azim. a meridie versus occasum' (l.151); daypart P. M.: source-native azimuth geometry
+bookX_sun_1582_pp130-135.md	165	1582-02-27	16:26	4 26 0	clock	sun		center	alt	9 5½	deg								daypart P. M.: source-native azimuth geometry
+bookX_sun_1582_pp130-135.md	169	1582-02-28				sun		center	alt_merid	29° 57′ 30″	deg					vtrumque instrum.			one printed value for both instruments ('per vtrumque instrum.'): one row
+bookX_sun_1582_pp130-135.md	173	1582-02-28		2 17 34		sun		center	azimuth	38 8	deg								E/W of the azimuth not printed for this day (dir left empty); AM/PM not printed: the part of the day is not established by the source (raw clock kept in time_raw; metadata/daypart_audit.tsv)
+bookX_sun_1582_pp130-135.md	173	1582-02-28		2 17 34		sun		center	alt	23 40½	deg								AM/PM not printed: the part of the day is not established by the source (raw clock kept in time_raw; metadata/daypart_audit.tsv)
+bookX_sun_1582_pp130-135.md	174	1582-02-28		2 23 12		sun		center	azimuth	39 30	deg								E/W of the azimuth not printed for this day (dir left empty); AM/PM not printed: the part of the day is not established by the source (raw clock kept in time_raw; metadata/daypart_audit.tsv)
+bookX_sun_1582_pp130-135.md	174	1582-02-28		2 23 12		sun		center	alt	23 12½	deg								AM/PM not printed: the part of the day is not established by the source (raw clock kept in time_raw; metadata/daypart_audit.tsv)
+bookX_sun_1582_pp130-135.md	175	1582-02-28		3 6 14		sun		center	azimuth	50 0	deg								E/W of the azimuth not printed for this day (dir left empty); AM/PM not printed: the part of the day is not established by the source (raw clock kept in time_raw; metadata/daypart_audit.tsv)
+bookX_sun_1582_pp130-135.md	175	1582-02-28		3 6 14		sun		center	alt	19 1½	deg								AM/PM not printed: the part of the day is not established by the source (raw clock kept in time_raw; metadata/daypart_audit.tsv)
+bookX_sun_1582_pp130-135.md	176	1582-02-28		3 10 15		sun		center	azimuth	51 0	deg								E/W of the azimuth not printed for this day (dir left empty); AM/PM not printed: the part of the day is not established by the source (raw clock kept in time_raw; metadata/daypart_audit.tsv)
+bookX_sun_1582_pp130-135.md	176	1582-02-28		3 10 15		sun		center	alt	18 34½	deg								AM/PM not printed: the part of the day is not established by the source (raw clock kept in time_raw; metadata/daypart_audit.tsv)
+bookX_sun_1582_pp130-135.md	182	1582-03-01				sun		center	alt_merid	30 21½	deg					Sext. Trigon.		Et fuit admodum serenum, ac diligens obseruatio	
+bookX_sun_1582_pp130-135.md	182	1582-03-01				sun		center	alt_merid	30 20 15	deg					minor. Quadrantem			
+bookX_sun_1582_pp130-135.md	188	1582-03-01	14:28:48	2 28 48	clock	sun		center	azimuth	41 0	deg	W							azimuth W as printed: 'Haec omnia sequentia Azimutha ☉ numerata sunt a Meridie versus Occasum' (l.184); daypart P. M.: source-native azimuth geometry
+bookX_sun_1582_pp130-135.md	188	1582-03-01	14:28:48	2 28 48	clock	sun		center	alt	23 2⅔	deg								daypart P. M.: source-native azimuth geometry
+bookX_sun_1582_pp130-135.md	189	1582-03-01	14:32:45	2 32 45	clock	sun		center	azimuth	42 0	deg	W							azimuth W as printed: 'Haec omnia sequentia Azimutha ☉ numerata sunt a Meridie versus Occasum' (l.184); daypart P. M.: source-native azimuth geometry
+bookX_sun_1582_pp130-135.md	189	1582-03-01	14:32:45	2 32 45	clock	sun		center	alt	22 40½	deg								daypart P. M.: source-native azimuth geometry
+bookX_sun_1582_pp130-135.md	190	1582-03-01	15:09:54	3 9 54	clock	sun		center	azimuth	51 0	deg	W						minus clara	azimuth W as printed: 'Haec omnia sequentia Azimutha ☉ numerata sunt a Meridie versus Occasum' (l.184); daypart P. M.: source-native azimuth geometry
+bookX_sun_1582_pp130-135.md	190	1582-03-01	15:09:54	3 9 54	clock	sun		center	alt	18 56½	deg							minus clara	daypart P. M.: source-native azimuth geometry
+bookX_sun_1582_pp130-135.md	191	1582-03-01	15:14:05	3 14 5	clock	sun		center	azimuth	52 0	deg	W						hic fuit ☉ satis serenus	azimuth W as printed: 'Haec omnia sequentia Azimutha ☉ numerata sunt a Meridie versus Occasum' (l.184); daypart P. M.: source-native azimuth geometry
+bookX_sun_1582_pp130-135.md	191	1582-03-01	15:14:05	3 14 5	clock	sun		center	alt	18 34½	deg							hic fuit ☉ satis serenus	daypart P. M.: source-native azimuth geometry
+bookX_sun_1582_pp130-135.md	192	1582-03-01	15:18:23	3 18 23	clock	sun		center	azimuth	53 0	deg	W						hic fuit ☉ satis serenus	azimuth W as printed: 'Haec omnia sequentia Azimutha ☉ numerata sunt a Meridie versus Occasum' (l.184); daypart P. M.: source-native azimuth geometry
+bookX_sun_1582_pp130-135.md	192	1582-03-01	15:18:23	3 18 23	clock	sun		center	alt	18 0	deg							hic fuit ☉ satis serenus	daypart P. M.: source-native azimuth geometry
+bookX_sun_1582_pp130-135.md	193	1582-03-01	15:20:34	3 20 34	clock	sun		center	azimuth	53 30	deg	W						minus clara	azimuth W as printed: 'Haec omnia sequentia Azimutha ☉ numerata sunt a Meridie versus Occasum' (l.184); daypart P. M.: source-native azimuth geometry
+bookX_sun_1582_pp130-135.md	193	1582-03-01	15:20:34	3 20 34	clock	sun		center	alt	17 46½	deg							minus clara	daypart P. M.: source-native azimuth geometry
+bookX_sun_1582_pp130-135.md	199	1582-03-01	15:44:25	3 44 25	clock	sun		center	azimuth	59 0	deg	W						Et hic fuit ☉ satis serenus	azimuth W as printed: 'Haec omnia sequentia Azimutha ☉ numerata sunt a Meridie versus Occasum' (l.184); daypart P. M.: source-native azimuth geometry
+bookX_sun_1582_pp130-135.md	199	1582-03-01	15:44:25	3 44 25	clock	sun		center	alt	15 1	deg							Et hic fuit ☉ satis serenus	daypart P. M.: source-native azimuth geometry
+bookX_sun_1582_pp130-135.md	200	1582-03-01	15:46:40	3 46 40	clock	sun		center	azimuth	59 30	deg	W							azimuth W as printed: 'Haec omnia sequentia Azimutha ☉ numerata sunt a Meridie versus Occasum' (l.184); daypart P. M.: source-native azimuth geometry
+bookX_sun_1582_pp130-135.md	200	1582-03-01	15:46:40	3 46 40	clock	sun		center	alt	14 44	deg								daypart P. M.: source-native azimuth geometry
+bookX_sun_1582_pp130-135.md	201	1582-03-01	15:50:57	3 50 57	clock	sun		center	azimuth	60 30	deg	W							azimuth W as printed: 'Haec omnia sequentia Azimutha ☉ numerata sunt a Meridie versus Occasum' (l.184); daypart P. M.: source-native azimuth geometry
+bookX_sun_1582_pp130-135.md	201	1582-03-01	15:50:57	3 50 57	clock	sun		center	alt	14 15½	deg								daypart P. M.: source-native azimuth geometry
+bookX_sun_1582_pp130-135.md	209	1582-03-02				sun		center	alt_merid	30 43	deg							sed non satis fuit clarum propter nubes	instrument not named
+bookX_sun_1582_pp130-135.md	209	1582-03-02				sun		center	alt_merid	30 44	deg					Sext. Trigon.			
+bookX_sun_1582_pp130-135.md	215	1582-03-05				sun		center	alt_merid	31 53½	deg					Q. min.			
+bookX_sun_1582_pp130-135.md	216	1582-03-05				sun		center	alt_merid	31 53½	deg					Q. mai.			
+bookX_sun_1582_pp130-135.md	217	1582-03-05				sun		center	other	62240	scale					□ Geo.			[unsupported: linear scale reading (per □ Geo. (quadratum geometricum)) of the meridian altitude, no angular unit; the model reads angles]; Tycho's printed conversion 'resp. 31 53 55' (l.219) is derived, not a second reading
+bookX_sun_1582_pp130-135.md	227	1582-03-05		2 30 25		sun		center	azimuth	42 0	deg								E/W of the azimuth not printed for this day (dir left empty); AM/PM not printed: the part of the day is not established by the source (raw clock kept in time_raw; metadata/daypart_audit.tsv)
+bookX_sun_1582_pp130-135.md	227	1582-03-05		2 30 25		sun		center	alt	24 23¼	deg								AM/PM not printed: the part of the day is not established by the source (raw clock kept in time_raw; metadata/daypart_audit.tsv)
+bookX_sun_1582_pp130-135.md	228	1582-03-05		2 34 22		sun		center	azimuth	43 0	deg								E/W of the azimuth not printed for this day (dir left empty); AM/PM not printed: the part of the day is not established by the source (raw clock kept in time_raw; metadata/daypart_audit.tsv)
+bookX_sun_1582_pp130-135.md	228	1582-03-05		2 34 22		sun		center	alt	24 0¾	deg								AM/PM not printed: the part of the day is not established by the source (raw clock kept in time_raw; metadata/daypart_audit.tsv)
+bookX_sun_1582_pp130-135.md	229	1582-03-05		2 36 12		sun		center	azimuth	43 30	deg								E/W of the azimuth not printed for this day (dir left empty); AM/PM not printed: the part of the day is not established by the source (raw clock kept in time_raw; metadata/daypart_audit.tsv)
+bookX_sun_1582_pp130-135.md	229	1582-03-05		2 36 12		sun		center	alt	23 49⅓	deg								AM/PM not printed: the part of the day is not established by the source (raw clock kept in time_raw; metadata/daypart_audit.tsv)
+bookX_sun_1582_pp130-135.md	235	1582-03-05		2 56 39		sun		center	azimuth	48 30	deg								E/W of the azimuth not printed for this day (dir left empty); AM/PM not printed: the part of the day is not established by the source (raw clock kept in time_raw; metadata/daypart_audit.tsv)
+bookX_sun_1582_pp130-135.md	235	1582-03-05		2 56 39		sun		center	alt	21 47	deg								AM/PM not printed: the part of the day is not established by the source (raw clock kept in time_raw; metadata/daypart_audit.tsv)
+bookX_sun_1582_pp130-135.md	236	1582-03-05		2 58 44		sun		center	azimuth	49 0	deg								E/W of the azimuth not printed for this day (dir left empty); AM/PM not printed: the part of the day is not established by the source (raw clock kept in time_raw; metadata/daypart_audit.tsv)
+bookX_sun_1582_pp130-135.md	236	1582-03-05		2 58 44		sun		center	alt	21 27	deg								AM/PM not printed: the part of the day is not established by the source (raw clock kept in time_raw; metadata/daypart_audit.tsv)
+bookX_sun_1582_pp130-135.md	237	1582-03-05		3 2 47		sun		center	azimuth	50 0	deg								E/W of the azimuth not printed for this day (dir left empty); AM/PM not printed: the part of the day is not established by the source (raw clock kept in time_raw; metadata/daypart_audit.tsv)
+bookX_sun_1582_pp130-135.md	237	1582-03-05		3 2 47		sun		center	alt	21 10½	deg								AM/PM not printed: the part of the day is not established by the source (raw clock kept in time_raw; metadata/daypart_audit.tsv)
+bookX_sun_1582_pp130-135.md	238	1582-03-05		3 4 51		sun		center	azimuth	50 30	deg								E/W of the azimuth not printed for this day (dir left empty); AM/PM not printed: the part of the day is not established by the source (raw clock kept in time_raw; metadata/daypart_audit.tsv)
+bookX_sun_1582_pp130-135.md	238	1582-03-05		3 4 51		sun		center	alt	20 55	deg								AM/PM not printed: the part of the day is not established by the source (raw clock kept in time_raw; metadata/daypart_audit.tsv)
+bookX_sun_1582_pp130-135.md	239	1582-03-05		3 6 56		sun		center	azimuth	51 0	deg								E/W of the azimuth not printed for this day (dir left empty); AM/PM not printed: the part of the day is not established by the source (raw clock kept in time_raw; metadata/daypart_audit.tsv)
+bookX_sun_1582_pp130-135.md	239	1582-03-05		3 6 56		sun		center	alt	20 44	deg								AM/PM not printed: the part of the day is not established by the source (raw clock kept in time_raw; metadata/daypart_audit.tsv)
+bookX_sun_1582_pp130-135.md	240	1582-03-05		3 11 14		sun		center	azimuth	52 0	deg								E/W of the azimuth not printed for this day (dir left empty); AM/PM not printed: the part of the day is not established by the source (raw clock kept in time_raw; metadata/daypart_audit.tsv)
+bookX_sun_1582_pp130-135.md	240	1582-03-05		3 11 14		sun		center	alt	20 17	deg								AM/PM not printed: the part of the day is not established by the source (raw clock kept in time_raw; metadata/daypart_audit.tsv)
+bookX_sun_1582_pp130-135.md	241	1582-03-05		3 13 19		sun		center	azimuth	52 30	deg								E/W of the azimuth not printed for this day (dir left empty); AM/PM not printed: the part of the day is not established by the source (raw clock kept in time_raw; metadata/daypart_audit.tsv)
+bookX_sun_1582_pp130-135.md	241	1582-03-05		3 13 19		sun		center	alt	20 1½	deg								AM/PM not printed: the part of the day is not established by the source (raw clock kept in time_raw; metadata/daypart_audit.tsv)
+bookX_sun_1582_pp130-135.md	242	1582-03-05		3 15 27		sun		center	azimuth	53 0	deg								E/W of the azimuth not printed for this day (dir left empty); AM/PM not printed: the part of the day is not established by the source (raw clock kept in time_raw; metadata/daypart_audit.tsv)
+bookX_sun_1582_pp130-135.md	242	1582-03-05		3 15 27		sun		center	alt	19 49	deg								AM/PM not printed: the part of the day is not established by the source (raw clock kept in time_raw; metadata/daypart_audit.tsv)
+bookX_sun_1582_pp130-135.md	243	1582-03-05	17:51	5 51	clock	sun		center	other										[unsupported: sunset contact ('Medium ☉ occidebat'), not in the model]; clock not named; daypart P. M.: explicit wording
+bookX_sun_1582_pp130-135.md	249	1582-03-07				sun		center	alt_merid	32 41¼	deg					Q. maiorem			
+bookX_sun_1582_pp130-135.md	250	1582-03-07				sun		center	alt_merid	32 41½	deg					Q. min.			
+bookX_sun_1582_pp130-135.md	252	1582-03-07				sun		center	other	64180	scale					Numerus faecundus			[unsupported: linear scale reading ('Numerus faecundus') of the meridian altitude, no angular unit; the model reads angles]; the printed conversion 'facit 32 41½' on the same line is derived, not a second reading
+bookX_sun_1582_pp130-135.md	266	1582-03-07		2 29 1		sun		center	azimuth	42 0	deg								E/W of the azimuth not printed for this day (dir left empty); AM/PM not printed: the part of the day is not established by the source (raw clock kept in time_raw; metadata/daypart_audit.tsv)
+bookX_sun_1582_pp130-135.md	266	1582-03-07		2 29 1		sun		center	alt	25 6½	deg								AM/PM not printed: the part of the day is not established by the source (raw clock kept in time_raw; metadata/daypart_audit.tsv)
+bookX_sun_1582_pp130-135.md	267	1582-03-07		2 33 10		sun		center	azimuth	43 0	deg								E/W of the azimuth not printed for this day (dir left empty); AM/PM not printed: the part of the day is not established by the source (raw clock kept in time_raw; metadata/daypart_audit.tsv)
+bookX_sun_1582_pp130-135.md	267	1582-03-07		2 33 10		sun		center	alt	24 52½	deg								AM/PM not printed: the part of the day is not established by the source (raw clock kept in time_raw; metadata/daypart_audit.tsv)
+bookX_sun_1582_pp130-135.md	268	1582-03-07		2 35 0		sun		center	azimuth	43½	deg							non satis bona	E/W of the azimuth not printed for this day (dir left empty); AM/PM not printed: the part of the day is not established by the source (raw clock kept in time_raw; metadata/daypart_audit.tsv)
+bookX_sun_1582_pp130-135.md	268	1582-03-07		2 35 0		sun		center	alt	24 43	deg							non satis bona	AM/PM not printed: the part of the day is not established by the source (raw clock kept in time_raw; metadata/daypart_audit.tsv)
+bookX_sun_1582_pp130-135.md	269	1582-03-07		3 3 44		sun		center	azimuth	50½	deg								E/W of the azimuth not printed for this day (dir left empty); AM/PM not printed: the part of the day is not established by the source (raw clock kept in time_raw; metadata/daypart_audit.tsv)
+bookX_sun_1582_pp130-135.md	269	1582-03-07		3 3 44		sun		center	alt	20 17	deg								AM/PM not printed: the part of the day is not established by the source (raw clock kept in time_raw; metadata/daypart_audit.tsv)
+bookX_sun_1582_pp130-135.md	279	1582-03-09		2 30 21		sun		center	azimuth	42 30	deg								E/W of the azimuth not printed for this day (dir left empty); AM/PM not printed: the part of the day is not established by the source (raw clock kept in time_raw; metadata/daypart_audit.tsv)
+bookX_sun_1582_pp130-135.md	279	1582-03-09		2 30 21		sun		center	alt	25 58	deg								AM/PM not printed: the part of the day is not established by the source (raw clock kept in time_raw; metadata/daypart_audit.tsv)
+bookX_sun_1582_pp130-135.md	280	1582-03-09		2 32 28		sun		center	azimuth	43 0	deg								E/W of the azimuth not printed for this day (dir left empty); AM/PM not printed: the part of the day is not established by the source (raw clock kept in time_raw; metadata/daypart_audit.tsv)
+bookX_sun_1582_pp130-135.md	280	1582-03-09		2 32 28		sun		center	alt	25 45	deg								AM/PM not printed: the part of the day is not established by the source (raw clock kept in time_raw; metadata/daypart_audit.tsv)
+bookX_sun_1582_pp130-135.md	281	1582-03-09		2 34 16		sun		center	azimuth	43 30	deg							non satis certa	E/W of the azimuth not printed for this day (dir left empty); AM/PM not printed: the part of the day is not established by the source (raw clock kept in time_raw; metadata/daypart_audit.tsv)
+bookX_sun_1582_pp130-135.md	281	1582-03-09		2 34 16		sun		center	alt	25 32	deg							non satis certa	AM/PM not printed: the part of the day is not established by the source (raw clock kept in time_raw; metadata/daypart_audit.tsv)
+bookX_sun_1582_pp130-135.md	282	1582-03-09		2 36 23		sun		center	azimuth	44 0	deg								E/W of the azimuth not printed for this day (dir left empty); AM/PM not printed: the part of the day is not established by the source (raw clock kept in time_raw; metadata/daypart_audit.tsv)
+bookX_sun_1582_pp130-135.md	282	1582-03-09		2 36 23		sun		center	alt	25 23	deg								AM/PM not printed: the part of the day is not established by the source (raw clock kept in time_raw; metadata/daypart_audit.tsv)
+bookX_sun_1582_pp130-135.md	288	1582-03-09		2 58 39		sun		center	azimuth	49 30	deg								E/W of the azimuth not printed for this day (dir left empty); AM/PM not printed: the part of the day is not established by the source (raw clock kept in time_raw; metadata/daypart_audit.tsv)
+bookX_sun_1582_pp130-135.md	288	1582-03-09		2 58 39		sun		center	alt	23 6	deg								AM/PM not printed: the part of the day is not established by the source (raw clock kept in time_raw; metadata/daypart_audit.tsv)
+bookX_sun_1582_pp130-135.md	289	1582-03-09		3 0 28		sun		center	azimuth	50 0	deg								E/W of the azimuth not printed for this day (dir left empty); AM/PM not printed: the part of the day is not established by the source (raw clock kept in time_raw; metadata/daypart_audit.tsv)
+bookX_sun_1582_pp130-135.md	289	1582-03-09		3 0 28		sun		center	alt	22 54	deg								AM/PM not printed: the part of the day is not established by the source (raw clock kept in time_raw; metadata/daypart_audit.tsv)
+bookX_sun_1582_pp130-135.md	290	1582-03-09		3 4 28		sun		center	azimuth	51 0	deg								E/W of the azimuth not printed for this day (dir left empty); AM/PM not printed: the part of the day is not established by the source (raw clock kept in time_raw; metadata/daypart_audit.tsv)
+bookX_sun_1582_pp130-135.md	290	1582-03-09		3 4 28		sun		center	alt	22 29	deg								AM/PM not printed: the part of the day is not established by the source (raw clock kept in time_raw; metadata/daypart_audit.tsv)
+bookX_sun_1582_pp130-135.md	291	1582-03-09		3 8 55		sun		center	azimuth	52 0	deg								E/W of the azimuth not printed for this day (dir left empty); AM/PM not printed: the part of the day is not established by the source (raw clock kept in time_raw; metadata/daypart_audit.tsv)
+bookX_sun_1582_pp130-135.md	291	1582-03-09		3 8 55		sun		center	alt	22 0	deg								AM/PM not printed: the part of the day is not established by the source (raw clock kept in time_raw; metadata/daypart_audit.tsv)
+bookX_sun_1582_pp130-135.md	292	1582-03-09		3 12 56		sun		center	azimuth	53 0	deg							Haec etiam admodum bona fuit	E/W of the azimuth not printed for this day (dir left empty); AM/PM not printed: the part of the day is not established by the source (raw clock kept in time_raw; metadata/daypart_audit.tsv)
+bookX_sun_1582_pp130-135.md	292	1582-03-09		3 12 56		sun		center	alt	21 36½	deg							Haec etiam admodum bona fuit	AM/PM not printed: the part of the day is not established by the source (raw clock kept in time_raw; metadata/daypart_audit.tsv)
+bookX_sun_1582_pp130-135.md	296	1582-03-09	18:02	H. 6 2′	clock	sun		center	other										[unsupported: sunset contact ('☉ occidere visus est'), not in the model]; clock not named; daypart P. M.: explicit wording
+bookX_sun_1582_pp130-135.md	304	1582-03-15	14:19:50	2 19 50	clock	sun		center	azimuth	41 0	deg	W							azimuth W as printed: '☉ in Azim. a meridie versus occasum' (l.300); daypart P. M.: source-native azimuth geometry
+bookX_sun_1582_pp130-135.md	304	1582-03-15	14:19:50	2 19 50	clock	sun		center	alt	29 1	deg								daypart P. M.: source-native azimuth geometry
+bookX_sun_1582_pp130-135.md	305	1582-03-15	14:23:35	2 23 35	clock	sun		center	azimuth	42 0	deg	W							azimuth W as printed: '☉ in Azim. a meridie versus occasum' (l.300); daypart P. M.: source-native azimuth geometry
+bookX_sun_1582_pp130-135.md	305	1582-03-15	14:23:35	2 23 35	clock	sun		center	alt	28 37	deg								daypart P. M.: source-native azimuth geometry
+bookX_sun_1582_pp130-135.md	306	1582-03-15	14:27:25	2 27 25	clock	sun		center	azimuth	43 0	deg	W							azimuth W as printed: '☉ in Azim. a meridie versus occasum' (l.300); daypart P. M.: source-native azimuth geometry
+bookX_sun_1582_pp130-135.md	306	1582-03-15	14:27:25	2 27 25	clock	sun		center	alt	28 15	deg								daypart P. M.: source-native azimuth geometry
+bookX_sun_1582_pp130-135.md	307	1582-03-15	14:58:30	2 58 30	clock	sun		center	azimuth	51 0	deg	W							azimuth W as printed: '☉ in Azim. a meridie versus occasum' (l.300); daypart P. M.: source-native azimuth geometry
+bookX_sun_1582_pp130-135.md	307	1582-03-15	14:58:30	2 58 30	clock	sun		center	alt	25 6	deg								daypart P. M.: source-native azimuth geometry
+bookX_sun_1582_pp130-135.md	308	1582-03-15	15:02:40	3 2 40	clock	sun		center	azimuth	52 0	deg	W							azimuth W as printed: '☉ in Azim. a meridie versus occasum' (l.300); daypart P. M.: source-native azimuth geometry
+bookX_sun_1582_pp130-135.md	308	1582-03-15	15:02:40	3 2 40	clock	sun		center	alt	24 40	deg								daypart P. M.: source-native azimuth geometry
+bookX_sun_1582_pp130-135.md	309	1582-03-15	15:06:55	3 6 55	clock	sun		center	azimuth	53 0	deg	W							azimuth W as printed: '☉ in Azim. a meridie versus occasum' (l.300); daypart P. M.: source-native azimuth geometry
+bookX_sun_1582_pp130-135.md	309	1582-03-15	15:06:55	3 6 55	clock	sun		center	alt	24 11	deg								daypart P. M.: source-native azimuth geometry
+bookX_sun_1582_pp130-135.md	317	1582-03-16				sun		center	alt_merid	36 15	deg					Q. maior.			
+bookX_sun_1582_pp130-135.md	318	1582-03-16				sun		center	alt_merid	36 14½	deg					Q. minor.			
+bookX_sun_1582_pp130-135.md	319	1582-03-16				sun		center	alt_merid	36 14⅓	deg					Sext. Trigo.			
+bookX_sun_1582_pp130-135.md	325	1582-03-16		2 31 33		sun		center	azimuth	45 0	deg								E/W of the azimuth not printed for this day (dir left empty); AM/PM not printed: the part of the day is not established by the source (raw clock kept in time_raw; metadata/daypart_audit.tsv)
+bookX_sun_1582_pp130-135.md	325	1582-03-16		2 31 33		sun		center	alt	27 59	deg								AM/PM not printed: the part of the day is not established by the source (raw clock kept in time_raw; metadata/daypart_audit.tsv)
+bookX_sun_1582_pp130-135.md	326	1582-03-16		2 33 31		sun		center	azimuth	45 30	deg								E/W of the azimuth not printed for this day (dir left empty); AM/PM not printed: the part of the day is not established by the source (raw clock kept in time_raw; metadata/daypart_audit.tsv)
+bookX_sun_1582_pp130-135.md	326	1582-03-16		2 33 31		sun		center	alt	27 45	deg								AM/PM not printed: the part of the day is not established by the source (raw clock kept in time_raw; metadata/daypart_audit.tsv)
+bookX_sun_1582_pp130-135.md	327	1582-03-16		2 35 20		sun		center	azimuth	46 0	deg								E/W of the azimuth not printed for this day (dir left empty); AM/PM not printed: the part of the day is not established by the source (raw clock kept in time_raw; metadata/daypart_audit.tsv)
+bookX_sun_1582_pp130-135.md	327	1582-03-16		2 35 20		sun		center	alt	27 36	deg								AM/PM not printed: the part of the day is not established by the source (raw clock kept in time_raw; metadata/daypart_audit.tsv)
+bookX_sun_1582_pp130-135.md	335	1582-03-18				sun		center	alt_merid	37 3	deg					Q. maior.			
+bookX_sun_1582_pp130-135.md	336	1582-03-18				sun		center	alt_merid	37 2	deg					Q. minor.			
+bookX_sun_1582_pp130-135.md	337	1582-03-18				sun		center	alt_merid	37 2⅓	deg					Sext. Trigon.			
+bookX_sun_1582_pp130-135.md	343	1582-03-20				sun		center	alt	37 48¾	deg					Q. maior.			[unsupported: untimed Sun altitude whose meridian character is not established by the source (no 'merid.' printed for the day); withheld from the noon fallback]; 'Alt. ☉ per Q. maior.' printed without 'mer.' (scan X 132); untimed
+bookX_sun_1582_pp130-135.md	344	1582-03-20				sun		center	alt	37 48	deg					Q. minor.			[unsupported: untimed Sun altitude whose meridian character is not established by the source (no 'merid.' printed for the day); withheld from the noon fallback]; 'Alt. ☉ per Q. maior.' printed without 'mer.' (scan X 132); untimed
+bookX_sun_1582_pp130-135.md	345	1582-03-20				sun		center	alt	37 48½	deg					Sext. Trigon.			[unsupported: untimed Sun altitude whose meridian character is not established by the source (no 'merid.' printed for the day); withheld from the noon fallback]; 'Alt. ☉ per Q. maior.' printed without 'mer.' (scan X 132); untimed
+bookX_sun_1582_pp130-135.md	349	1582-03-20		2 22 30		sun		center	azimuth	42 0	deg								E/W of the azimuth not printed for this day (dir left empty); AM/PM not printed: the part of the day is not established by the source (raw clock kept in time_raw; metadata/daypart_audit.tsv)
+bookX_sun_1582_pp130-135.md	349	1582-03-20		2 22 30		sun		center	alt	30 45	deg								AM/PM not printed: the part of the day is not established by the source (raw clock kept in time_raw; metadata/daypart_audit.tsv)
+bookX_sun_1582_pp130-135.md	350	1582-03-20		2 26 23		sun		center	azimuth	43 0	deg								E/W of the azimuth not printed for this day (dir left empty); AM/PM not printed: the part of the day is not established by the source (raw clock kept in time_raw; metadata/daypart_audit.tsv)
+bookX_sun_1582_pp130-135.md	350	1582-03-20		2 26 23		sun		center	alt	30 23½	deg								AM/PM not printed: the part of the day is not established by the source (raw clock kept in time_raw; metadata/daypart_audit.tsv)
+bookX_sun_1582_pp130-135.md	351	1582-03-20		2 30 9		sun		center	azimuth	44 0	deg								E/W of the azimuth not printed for this day (dir left empty); AM/PM not printed: the part of the day is not established by the source (raw clock kept in time_raw; metadata/daypart_audit.tsv)
+bookX_sun_1582_pp130-135.md	351	1582-03-20		2 30 9		sun		center	alt	30 2	deg								AM/PM not printed: the part of the day is not established by the source (raw clock kept in time_raw; metadata/daypart_audit.tsv)
+bookX_sun_1582_pp130-135.md	352	1582-03-20		2 57 11		sun		center	azimuth	51 0	deg								E/W of the azimuth not printed for this day (dir left empty); AM/PM not printed: the part of the day is not established by the source (raw clock kept in time_raw; metadata/daypart_audit.tsv)
+bookX_sun_1582_pp130-135.md	352	1582-03-20		2 57 11		sun		center	alt	27 18	deg								AM/PM not printed: the part of the day is not established by the source (raw clock kept in time_raw; metadata/daypart_audit.tsv)
+bookX_sun_1582_pp130-135.md	353	1582-03-20		3 1 20		sun		center	azimuth	52 0	deg								E/W of the azimuth not printed for this day (dir left empty); AM/PM not printed: the part of the day is not established by the source (raw clock kept in time_raw; metadata/daypart_audit.tsv)
+bookX_sun_1582_pp130-135.md	353	1582-03-20		3 1 20		sun		center	alt	26 52	deg								AM/PM not printed: the part of the day is not established by the source (raw clock kept in time_raw; metadata/daypart_audit.tsv)
+bookX_sun_1582_pp130-135.md	354	1582-03-20		3 5 29		sun		center	azimuth	53 0	deg								E/W of the azimuth not printed for this day (dir left empty); AM/PM not printed: the part of the day is not established by the source (raw clock kept in time_raw; metadata/daypart_audit.tsv)
+bookX_sun_1582_pp130-135.md	354	1582-03-20		3 5 29		sun		center	alt	26 23	deg								AM/PM not printed: the part of the day is not established by the source (raw clock kept in time_raw; metadata/daypart_audit.tsv)
+bookX_sun_1582_pp130-135.md	355	1582-03-20		3 9 33		sun		center	azimuth	54 0	deg								E/W of the azimuth not printed for this day (dir left empty); AM/PM not printed: the part of the day is not established by the source (raw clock kept in time_raw; metadata/daypart_audit.tsv)
+bookX_sun_1582_pp130-135.md	355	1582-03-20		3 9 33		sun		center	alt	25 52½	deg								AM/PM not printed: the part of the day is not established by the source (raw clock kept in time_raw; metadata/daypart_audit.tsv)
+bookX_sun_1582_pp130-135.md	359	1582-03-21	05:43	H. 5.43	clock	sun		center	other										[unsupported: sunrise contact ('☉ oriebatur'), not in the model]; clock max.; daypart A. M.: explicit wording
+bookX_sun_1582_pp130-135.md	363	1582-03-21				sun		center	alt_merid	38 12⅔	deg					Q. maior.			
+bookX_sun_1582_pp130-135.md	364	1582-03-21				sun		center	alt_merid	38 9¼	deg					Q. minor.			
+bookX_sun_1582_pp130-135.md	365	1582-03-21				sun		center	alt_merid	38 12⅔	deg					Sext. Trigon.			
+bookX_sun_1582_pp130-135.md	373	1582-03-24				sun		center	alt_merid	39 22	deg					Q. maior.			
+bookX_sun_1582_pp130-135.md	374	1582-03-24				sun		center	alt_merid	39 22	deg					Q. minor.		fere	
+bookX_sun_1582_pp130-135.md	375	1582-03-24				sun		center	alt_merid	39 21¾	deg					Sext. Trig.			
+bookX_sun_1582_pp130-135.md	381	1582-03-24		2 18 11		sun		center	azimuth	42 0	deg								E/W of the azimuth not printed for this day (dir left empty); AM/PM not printed: the part of the day is not established by the source (raw clock kept in time_raw; metadata/daypart_audit.tsv)
+bookX_sun_1582_pp130-135.md	381	1582-03-24		2 18 11		sun		center	alt	32 27	deg								AM/PM not printed: the part of the day is not established by the source (raw clock kept in time_raw; metadata/daypart_audit.tsv)
+bookX_sun_1582_pp130-135.md	382	1582-03-24		2 25 40		sun		center	azimuth	44 0	deg								E/W of the azimuth not printed for this day (dir left empty); AM/PM not printed: the part of the day is not established by the source (raw clock kept in time_raw; metadata/daypart_audit.tsv)
+bookX_sun_1582_pp130-135.md	382	1582-03-24		2 25 40		sun		center	alt	31 43½	deg								AM/PM not printed: the part of the day is not established by the source (raw clock kept in time_raw; metadata/daypart_audit.tsv)
+bookX_sun_1582_pp130-135.md	386	1582-03-28				sun		center	alt_merid	40° 52′ 15″	deg					Q. Maximum			
+bookX_sun_1582_pp130-135.md	394	1582-03-28				sun		center	alt_merid	40 51 0	deg					Q. minorem			
+bookX_sun_1582_pp130-135.md	395	1582-03-28				sun		center	alt_merid	40 52 20	deg					Sext. Trig.			
+bookX_sun_1582_pp130-135.md	399	1582-03-28		2 12 45		sun		center	azimuth	41 0	deg								E/W of the azimuth not printed for this day (dir left empty); AM/PM not printed: the part of the day is not established by the source (raw clock kept in time_raw; metadata/daypart_audit.tsv)
+bookX_sun_1582_pp130-135.md	399	1582-03-28		2 12 45		sun		center	alt	34 26	deg								AM/PM not printed: the part of the day is not established by the source (raw clock kept in time_raw; metadata/daypart_audit.tsv)
+bookX_sun_1582_pp130-135.md	400	1582-03-28		2 16 25		sun		center	azimuth	42 0	deg								E/W of the azimuth not printed for this day (dir left empty); AM/PM not printed: the part of the day is not established by the source (raw clock kept in time_raw; metadata/daypart_audit.tsv)
+bookX_sun_1582_pp130-135.md	400	1582-03-28		2 16 25		sun		center	alt	34 5	deg								AM/PM not printed: the part of the day is not established by the source (raw clock kept in time_raw; metadata/daypart_audit.tsv)
+bookX_sun_1582_pp130-135.md	401	1582-03-28		2 46 24		sun		center	azimuth	50 0	deg								E/W of the azimuth not printed for this day (dir left empty); AM/PM not printed: the part of the day is not established by the source (raw clock kept in time_raw; metadata/daypart_audit.tsv)
+bookX_sun_1582_pp130-135.md	401	1582-03-28		2 46 24		sun		center	alt	31 2½	deg								AM/PM not printed: the part of the day is not established by the source (raw clock kept in time_raw; metadata/daypart_audit.tsv)
+bookX_sun_1582_pp130-135.md	402	1582-03-28		2 50 23		sun		center	azimuth	51 0	deg								E/W of the azimuth not printed for this day (dir left empty); AM/PM not printed: the part of the day is not established by the source (raw clock kept in time_raw; metadata/daypart_audit.tsv)
+bookX_sun_1582_pp130-135.md	402	1582-03-28		2 50 23		sun		center	alt	30 26	deg								AM/PM not printed: the part of the day is not established by the source (raw clock kept in time_raw; metadata/daypart_audit.tsv)
+bookX_sun_1582_pp130-135.md	403	1582-03-28		2 54 14		sun		center	azimuth	52 0	deg								E/W of the azimuth not printed for this day (dir left empty); AM/PM not printed: the part of the day is not established by the source (raw clock kept in time_raw; metadata/daypart_audit.tsv)
+bookX_sun_1582_pp130-135.md	403	1582-03-28		2 54 14		sun		center	alt	30 7	deg								AM/PM not printed: the part of the day is not established by the source (raw clock kept in time_raw; metadata/daypart_audit.tsv)
+bookX_sun_1582_pp130-135.md	409	1582-03-29				sun		center	alt_merid	41 15 0	deg					Q. Max.			
+bookX_sun_1582_pp130-135.md	410	1582-03-29				sun		center	alt_merid	41 13 30	deg					Q. minim.			
+bookX_sun_1582_pp130-135.md	411	1582-03-29				sun		center	alt_merid	41 14 30	deg					Sext. Trig.			
+bookX_sun_1582_pp130-135.md	415	1582-03-30	05:17:30	H. 5 17′ 30″	clock	sun		center	other										[unsupported: sunrise contact ('☉ oriebatur'), not in the model]; clock maius; daypart A. M.: explicit wording
+bookX_sun_1582_pp130-135.md	419	1582-03-30				sun		center	alt_merid	41 36 30	deg					Q. Max.			
+bookX_sun_1582_pp130-135.md	420	1582-03-30				sun		center	alt_merid	41 36 30	deg					Q. min.			
+bookX_sun_1582_pp130-135.md	421	1582-03-30				sun		center	alt_merid	41 37 0	deg					Sext. Trig.			
+bookX_sun_1582_pp130-135.md	429	1582-04-01				sun		center	alt_merid	42 21 30	deg					Q. Max.			
+bookX_sun_1582_pp130-135.md	430	1582-04-01				sun		center	alt_merid	42 19 0	deg					Q. min.			
+bookX_sun_1582_pp130-135.md	431	1582-04-01				sun		center	alt_merid	42 22 0	deg					Sext. Trig.			
+bookX_sun_1582_pp130-135.md	437	1582-04-03				sun		center	alt_merid	43 5 0	deg					Q. Max.			
+bookX_sun_1582_pp130-135.md	438	1582-04-03				sun		center	alt_merid	43 4 30	deg					Q. min.			
+bookX_sun_1582_pp130-135.md	439	1582-04-03				sun		center	alt_merid	43 5 0	deg					Sext. Trig.			
+bookX_sun_1582_pp130-135.md	443	1582-04-03		2 2 35		sun		center	azimuth	39 30	deg								E/W of the azimuth not printed for this day (dir left empty); AM/PM not printed: the part of the day is not established by the source (raw clock kept in time_raw; metadata/daypart_audit.tsv)
+bookX_sun_1582_pp130-135.md	443	1582-04-03		2 2 35		sun		center	alt	37 16	deg								AM/PM not printed: the part of the day is not established by the source (raw clock kept in time_raw; metadata/daypart_audit.tsv)
+bookX_sun_1582_pp130-135.md	444	1582-04-03		2 4 20		sun		center	azimuth	40 0	deg								E/W of the azimuth not printed for this day (dir left empty); AM/PM not printed: the part of the day is not established by the source (raw clock kept in time_raw; metadata/daypart_audit.tsv)
+bookX_sun_1582_pp130-135.md	444	1582-04-03		2 4 20		sun		center	alt	37 4	deg								AM/PM not printed: the part of the day is not established by the source (raw clock kept in time_raw; metadata/daypart_audit.tsv)
+bookX_sun_1582_pp130-135.md	445	1582-04-03		2 7 50		sun		center	azimuth	41 0	deg								E/W of the azimuth not printed for this day (dir left empty); AM/PM not printed: the part of the day is not established by the source (raw clock kept in time_raw; metadata/daypart_audit.tsv)
+bookX_sun_1582_pp130-135.md	445	1582-04-03		2 7 50		sun		center	alt	36 46	deg								AM/PM not printed: the part of the day is not established by the source (raw clock kept in time_raw; metadata/daypart_audit.tsv)
+bookX_sun_1582_pp130-135.md	446	1582-04-03		2 40 15		sun		center	azimuth	50 0	deg								E/W of the azimuth not printed for this day (dir left empty); AM/PM not printed: the part of the day is not established by the source (raw clock kept in time_raw; metadata/daypart_audit.tsv)
+bookX_sun_1582_pp130-135.md	446	1582-04-03		2 40 15		sun		center	alt	33 36	deg								AM/PM not printed: the part of the day is not established by the source (raw clock kept in time_raw; metadata/daypart_audit.tsv)
+bookX_sun_1582_pp130-135.md	447	1582-04-03		2 44 0		sun		center	azimuth	51 0	deg								E/W of the azimuth not printed for this day (dir left empty); AM/PM not printed: the part of the day is not established by the source (raw clock kept in time_raw; metadata/daypart_audit.tsv)
+bookX_sun_1582_pp130-135.md	447	1582-04-03		2 44 0		sun		center	alt	33 10	deg								AM/PM not printed: the part of the day is not established by the source (raw clock kept in time_raw; metadata/daypart_audit.tsv)
+bookX_sun_1582_pp130-135.md	448	1582-04-03		2 47 55		sun		center	azimuth	52 0	deg							haec non adeo bona	E/W of the azimuth not printed for this day (dir left empty); AM/PM not printed: the part of the day is not established by the source (raw clock kept in time_raw; metadata/daypart_audit.tsv)
+bookX_sun_1582_pp130-135.md	448	1582-04-03		2 47 55		sun		center	alt	32 43½	deg							haec non adeo bona	AM/PM not printed: the part of the day is not established by the source (raw clock kept in time_raw; metadata/daypart_audit.tsv)
+bookX_sun_1582_pp130-135.md	454	1582-04-07				sun		center	alt_merid	44 31¼	deg					Q. Max.			
+bookX_sun_1582_pp130-135.md	455	1582-04-07				sun		center	alt_merid	44 30⅓	deg					Q. min.			
+bookX_sun_1582_pp130-135.md	459	1582-04-07		1 59 58		sun		center	azimuth	39 0	deg								E/W of the azimuth not printed for this day (dir left empty); AM/PM not printed: the part of the day is not established by the source (raw clock kept in time_raw; metadata/daypart_audit.tsv)
+bookX_sun_1582_pp130-135.md	459	1582-04-07		1 59 58		sun		center	alt	38 59	deg								AM/PM not printed: the part of the day is not established by the source (raw clock kept in time_raw; metadata/daypart_audit.tsv)
+bookX_sun_1582_pp130-135.md	460	1582-04-07		2 3 42		sun		center	azimuth	40 0	deg							non satis certa	E/W of the azimuth not printed for this day (dir left empty); AM/PM not printed: the part of the day is not established by the source (raw clock kept in time_raw; metadata/daypart_audit.tsv)
+bookX_sun_1582_pp130-135.md	460	1582-04-07		2 3 42		sun		center	alt	38 39	deg							non satis certa	AM/PM not printed: the part of the day is not established by the source (raw clock kept in time_raw; metadata/daypart_audit.tsv)
+bookX_sun_1582_pp130-135.md	461	1582-04-07		2 7 4		sun		center	azimuth	41 0	deg								E/W of the azimuth not printed for this day (dir left empty); AM/PM not printed: the part of the day is not established by the source (raw clock kept in time_raw; metadata/daypart_audit.tsv)
+bookX_sun_1582_pp130-135.md	461	1582-04-07		2 7 4		sun		center	alt	38 19	deg								AM/PM not printed: the part of the day is not established by the source (raw clock kept in time_raw; metadata/daypart_audit.tsv)
+bookX_sun_1582_pp130-135.md	462	1582-04-07		2 39 0		sun		center	azimuth	50 0	deg								E/W of the azimuth not printed for this day (dir left empty); AM/PM not printed: the part of the day is not established by the source (raw clock kept in time_raw; metadata/daypart_audit.tsv)
+bookX_sun_1582_pp130-135.md	462	1582-04-07		2 39 0		sun		center	alt	35 7	deg								AM/PM not printed: the part of the day is not established by the source (raw clock kept in time_raw; metadata/daypart_audit.tsv)
+bookX_sun_1582_pp130-135.md	463	1582-04-07		2 42 49		sun		center	azimuth	51 0	deg								E/W of the azimuth not printed for this day (dir left empty); AM/PM not printed: the part of the day is not established by the source (raw clock kept in time_raw; metadata/daypart_audit.tsv)
+bookX_sun_1582_pp130-135.md	463	1582-04-07		2 42 49		sun		center	alt	34 43	deg								AM/PM not printed: the part of the day is not established by the source (raw clock kept in time_raw; metadata/daypart_audit.tsv)
+bookX_sun_1582_pp130-135.md	464	1582-04-07		2 46 40		sun		center	azimuth	52 0	deg								E/W of the azimuth not printed for this day (dir left empty); AM/PM not printed: the part of the day is not established by the source (raw clock kept in time_raw; metadata/daypart_audit.tsv)
+bookX_sun_1582_pp130-135.md	464	1582-04-07		2 46 40		sun		center	alt	34 19	deg								AM/PM not printed: the part of the day is not established by the source (raw clock kept in time_raw; metadata/daypart_audit.tsv)
+bookX_sun_1582_pp130-135.md	468	1582-04-09	19:09	H. 7 M. 9	clock	sun		center	other										[unsupported: sunset contact ('visus est ☉ occidere'), not in the model]; clock not named; daypart P. M.: explicit wording
+bookX_sun_1582_pp130-135.md	474	1582-04-10				sun		center	alt_merid	45 33 0	deg					Q. maior.			
+bookX_sun_1582_pp130-135.md	475	1582-04-10				sun		center	alt_merid	45 33 0	deg					Q. min.			day 10 carried from the row above
+bookX_sun_1582_pp130-135.md	476	1582-04-10				sun		center	alt_merid	45 33 15	deg					Sext. Trig.			day 10 carried from the row above
+bookX_sun_1582_pp130-135.md	477	1582-04-11				sun		center	alt_merid	45 52 50	deg					Q. mai.			
+bookX_sun_1582_pp130-135.md	478	1582-04-11				sun		center	alt_merid	45 52 45	deg					Q. min.			day 11 carried from the row above
+bookX_sun_1582_pp130-135.md	479	1582-04-11				sun		center	alt_merid	45 53 30	deg					Sext. Trig.			day 11 carried from the row above
+bookX_sun_1582_pp130-135.md	480	1582-04-12				sun		center	alt_merid	46 13 50	deg					Q. Max.			
+bookX_sun_1582_pp130-135.md	481	1582-04-12				sun		center	alt_merid	46 13 0	deg					Q. min.			day 12 carried from the row above
+bookX_sun_1582_pp130-135.md	482	1582-04-12				sun		center	alt_merid	46 15 0	deg					Sext. Trig.			day 12 carried from the row above
+bookX_sun_1582_pp130-135.md	484	1582-04-12	19:19	H. 7 M. 19	clock	sun		center	other										[unsupported: sunset contact ('☉ occidere visus est'), not in the model]; clock not named; daypart P. M.: explicit wording
+bookX_sun_1582_pp130-135.md	488	1582-04-13				sun		center	alt_merid	46 33 20	deg					Q. Max.			
+bookX_sun_1582_pp130-135.md	489	1582-04-13				sun		center	alt_merid	46 32 30	deg					Q. min.			day 13 carried from the row above
+bookX_sun_1582_pp130-135.md	490	1582-04-13				sun		center	alt_merid	46 35 0	deg					Sext. Trig.			day 13 carried from the row above
+bookX_sun_1582_pp130-135.md	491	1582-04-14				sun		center	alt_merid	46 54	deg					Q. Max.			
+bookX_sun_1582_pp130-135.md	492	1582-04-14				sun		center	alt_merid	46 54	deg					Q. min.			day 14 carried from the row above
+bookX_sun_1582_pp130-135.md	493	1582-04-14				sun		center	alt_merid	46 54	deg					Sext. Trig.			day 14 carried from the row above
+bookX_sun_1582_pp130-135.md	494	1582-04-15				sun		center	alt_merid	47 14 0	deg					Q. Max.			
+bookX_sun_1582_pp130-135.md	495	1582-04-15				sun		center	alt_merid	47 15 0	deg					Q. min.			day 15 carried from the row above
+bookX_sun_1582_pp130-135.md	496	1582-04-15				sun		center	alt_merid	47 15 0	deg					Sext. Trig.			day 15 carried from the row above
+bookX_sun_1582_pp130-135.md	497	1582-04-16				sun		center	alt_merid	47 32 40	deg					Q. Max.			
+bookX_sun_1582_pp130-135.md	498	1582-04-16				sun		center	alt_merid	47 30 30	deg					Q. Min.			day 16 carried from the row above
+bookX_sun_1582_pp130-135.md	499	1582-04-16				sun		center	alt_merid	47 35 0	deg					Sext. Trig.			day 16 carried from the row above
+bookX_sun_1582_pp130-135.md	500	1582-04-17				sun		center	alt_merid	47 53 0	deg					Q. Max.			
+bookX_sun_1582_pp130-135.md	501	1582-04-17				sun		center	alt_merid	47 52 30	deg					Q. min.			day 17 carried from the row above
+bookX_sun_1582_pp130-135.md	502	1582-04-18				sun		center	alt_merid	48 10 40	deg					Q. Max.			
+bookX_sun_1582_pp130-135.md	503	1582-04-18				sun		center	alt_merid	48 11 10	deg					Q. min.			day 18 carried from the row above
+bookX_sun_1582_pp130-135.md	505	1582-04-18	19:32	H. 7 M. 32	clock	sun		center	other										[unsupported: sunset contact ('☉ occidere visus est'), not in the model]; clock not named; daypart P. M.: explicit wording
+bookX_sun_1582_pp130-135.md	509	1582-04-21				sun		center	alt_merid	49 7 30	deg					Q. Max.			
+bookX_sun_1582_pp130-135.md	510	1582-04-21				sun		center	alt_merid	49 7 40	deg					Q. min.			day 21 carried from the row above
+bookX_sun_1582_pp130-135.md	511	1582-04-24				sun		center	alt_merid	50 1 0	deg					Q. Max.			
+bookX_sun_1582_pp130-135.md	512	1582-04-24				sun		center	alt_merid	50 0 0	deg					Q. min.			day 24 carried from the row above
+bookX_sun_1582_pp130-135.md	513	1582-04-27				sun		center	alt_merid	50 52 0	deg					Q. Mai.			
+bookX_sun_1582_pp130-135.md	514	1582-04-27				sun		center	alt_merid	50 52 0	deg					Q. min.			day 27 carried from the row above
+bookX_sun_1582_pp130-135.md	515	1582-04-28				sun		center	alt_merid	51 7 30	deg					Q. Mai.			
+bookX_sun_1582_pp130-135.md	516	1582-04-28				sun		center	alt_merid	51 8 0	deg					Q. min.			day 28 carried from the row above
+bookX_sun_1582_pp130-135.md	517	1582-04-29				sun		center	alt_merid	51 23 0	deg					Q. Mai.			
+bookX_sun_1582_pp130-135.md	518	1582-04-29				sun		center	alt_merid	51 23 0	deg					Q. min.			day 29 carried from the row above
+bookX_sun_1582_pp130-135.md	519	1582-04-30				sun		center	alt_merid	51 38 45	deg					Q. Mai.			
+bookX_sun_1582_pp130-135.md	520	1582-04-30				sun		center	alt_merid	51 38 40	deg					Q. min.			day 30 carried from the row above
+bookX_sun_1582_pp130-135.md	526	1582-05-08				sun		center	alt_merid	53 56 30	deg					Q. minor.			meridian by inherited context: continuation of the 'Altitudines meridianae.' list of 9 April (same 'Die N. Per Q.' format under a month subheading; the Markdown header 'Alt.'/'Alt. merid.' is the transcriber's, scan X 133-134); printed 53 56 30 (kept; the later Loca Solis restatement differs and is not used: provenance printed_anomalies_preserved)
+bookX_sun_1582_pp130-135.md	527	1582-05-09				sun		center	alt_merid	53 49 0	deg					Q. minor.			meridian by inherited context: continuation of the 'Altitudines meridianae.' list of 9 April (same 'Die N. Per Q.' format under a month subheading; the Markdown header 'Alt.'/'Alt. merid.' is the transcriber's, scan X 133-134)
+bookX_sun_1582_pp130-135.md	528	1582-05-22				sun		center	alt_merid	56 8 15	deg					Q. Max.			meridian by inherited context: continuation of the 'Altitudines meridianae.' list of 9 April (same 'Die N. Per Q.' format under a month subheading; the Markdown header 'Alt.'/'Alt. merid.' is the transcriber's, scan X 133-134)
+bookX_sun_1582_pp130-135.md	529	1582-05-24				sun		center	alt_merid	56 24 0	deg					Q. maior.			meridian by inherited context: continuation of the 'Altitudines meridianae.' list of 9 April (same 'Die N. Per Q.' format under a month subheading; the Markdown header 'Alt.'/'Alt. merid.' is the transcriber's, scan X 133-134)
+bookX_sun_1582_pp130-135.md	530	1582-05-28				sun		center	alt_merid	56 51 0	deg					Q. minor.			meridian by inherited context: continuation of the 'Altitudines meridianae.' list of 9 April (same 'Die N. Per Q.' format under a month subheading; the Markdown header 'Alt.'/'Alt. merid.' is the transcriber's, scan X 133-134)
+bookX_sun_1582_pp130-135.md	540	1582-06-04				sun		center	alt_merid	57 24 30	deg					Q. minor.			meridian by inherited context: continuation of the 'Altitudines meridianae.' list of 9 April (same 'Die N. Per Q.' format under a month subheading; the Markdown header 'Alt.'/'Alt. merid.' is the transcriber's, scan X 133-134)
+bookX_sun_1582_pp130-135.md	541	1582-06-07				sun		center	alt_merid	57 31 0	deg					Q. minor.			meridian by inherited context: continuation of the 'Altitudines meridianae.' list of 9 April (same 'Die N. Per Q.' format under a month subheading; the Markdown header 'Alt.'/'Alt. merid.' is the transcriber's, scan X 133-134)
+bookX_sun_1582_pp130-135.md	542	1582-06-08				sun		center	alt_merid	57 32 15	deg					Q. minor.			meridian by inherited context: continuation of the 'Altitudines meridianae.' list of 9 April (same 'Die N. Per Q.' format under a month subheading; the Markdown header 'Alt.'/'Alt. merid.' is the transcriber's, scan X 133-134)
+bookX_sun_1582_pp130-135.md	543	1582-06-10				sun		center	alt_merid	57 34	deg					Q. minor.			meridian by inherited context: continuation of the 'Altitudines meridianae.' list of 9 April (same 'Die N. Per Q.' format under a month subheading; the Markdown header 'Alt.'/'Alt. merid.' is the transcriber's, scan X 133-134)
+bookX_sun_1582_pp130-135.md	544	1582-06-10				sun		center	alt_merid	57 34 50	deg					Q. mural. max.			meridian by inherited context: continuation of the 'Altitudines meridianae.' list of 9 April (same 'Die N. Per Q.' format under a month subheading; the Markdown header 'Alt.'/'Alt. merid.' is the transcriber's, scan X 133-134); day 10 carried from the row above
+bookX_sun_1582_pp130-135.md	545	1582-06-11				sun		center	alt_merid	57 35 40	deg					Q. mural. rect.			meridian by inherited context: continuation of the 'Altitudines meridianae.' list of 9 April (same 'Die N. Per Q.' format under a month subheading; the Markdown header 'Alt.'/'Alt. merid.' is the transcriber's, scan X 133-134)
+bookX_sun_1582_pp130-135.md	546	1582-06-11				sun		center	alt_merid	57 34 45	deg					Q. minor.			meridian by inherited context: continuation of the 'Altitudines meridianae.' list of 9 April (same 'Die N. Per Q.' format under a month subheading; the Markdown header 'Alt.'/'Alt. merid.' is the transcriber's, scan X 133-134); day 11 carried from the row above
+bookX_sun_1582_pp130-135.md	547	1582-06-12				sun		center	alt_merid	57 34 30	deg					Q. minor.			meridian by inherited context: continuation of the 'Altitudines meridianae.' list of 9 April (same 'Die N. Per Q.' format under a month subheading; the Markdown header 'Alt.'/'Alt. merid.' is the transcriber's, scan X 133-134)
+bookX_sun_1582_pp130-135.md	548	1582-06-12				sun		center	alt_merid	57 34 45	deg					Q. maior.			meridian by inherited context: continuation of the 'Altitudines meridianae.' list of 9 April (same 'Die N. Per Q.' format under a month subheading; the Markdown header 'Alt.'/'Alt. merid.' is the transcriber's, scan X 133-134); day 12 carried from the row above
+bookX_sun_1582_pp130-135.md	549	1582-06-12				sun		center	alt_merid	57 35 35	deg					Q. mural.			meridian by inherited context: continuation of the 'Altitudines meridianae.' list of 9 April (same 'Die N. Per Q.' format under a month subheading; the Markdown header 'Alt.'/'Alt. merid.' is the transcriber's, scan X 133-134); day 12 carried from the row above
+bookX_sun_1582_pp130-135.md	550	1582-06-14				sun		center	alt_merid	57 34 50	deg					Q. mur.			meridian by inherited context: continuation of the 'Altitudines meridianae.' list of 9 April (same 'Die N. Per Q.' format under a month subheading; the Markdown header 'Alt.'/'Alt. merid.' is the transcriber's, scan X 133-134)
+bookX_sun_1582_pp130-135.md	551	1582-06-14				sun		center	alt_merid	57 33 30	deg					Q. maior.			meridian by inherited context: continuation of the 'Altitudines meridianae.' list of 9 April (same 'Die N. Per Q.' format under a month subheading; the Markdown header 'Alt.'/'Alt. merid.' is the transcriber's, scan X 133-134); day 14 carried from the row above
+bookX_sun_1582_pp130-135.md	552	1582-06-14				sun		center	alt_merid	57 33 0	deg					Q. minor.			meridian by inherited context: continuation of the 'Altitudines meridianae.' list of 9 April (same 'Die N. Per Q.' format under a month subheading; the Markdown header 'Alt.'/'Alt. merid.' is the transcriber's, scan X 133-134); day 14 carried from the row above
+bookX_sun_1582_pp130-135.md	553	1582-06-15				sun		center	alt_merid	57 33 35	deg					Q. mur.			meridian by inherited context: continuation of the 'Altitudines meridianae.' list of 9 April (same 'Die N. Per Q.' format under a month subheading; the Markdown header 'Alt.'/'Alt. merid.' is the transcriber's, scan X 133-134)
+bookX_sun_1582_pp130-135.md	554	1582-06-15				sun		center	alt_merid	57 32 50	deg					Q. maior.			meridian by inherited context: continuation of the 'Altitudines meridianae.' list of 9 April (same 'Die N. Per Q.' format under a month subheading; the Markdown header 'Alt.'/'Alt. merid.' is the transcriber's, scan X 133-134); day 15 carried from the row above
+bookX_sun_1582_pp130-135.md	555	1582-06-15				sun		center	alt_merid	57 32 40	deg					Q. minor.			meridian by inherited context: continuation of the 'Altitudines meridianae.' list of 9 April (same 'Die N. Per Q.' format under a month subheading; the Markdown header 'Alt.'/'Alt. merid.' is the transcriber's, scan X 133-134); day 15 carried from the row above
+bookX_sun_1582_pp130-135.md	556	1582-06-17				sun		center	alt_merid	57 29 0	deg					Q. maior.			meridian by inherited context: continuation of the 'Altitudines meridianae.' list of 9 April (same 'Die N. Per Q.' format under a month subheading; the Markdown header 'Alt.'/'Alt. merid.' is the transcriber's, scan X 133-134)
+bookX_sun_1582_pp130-135.md	557	1582-06-17				sun		center	alt_merid	57 27 40	deg					Q. minor.			meridian by inherited context: continuation of the 'Altitudines meridianae.' list of 9 April (same 'Die N. Per Q.' format under a month subheading; the Markdown header 'Alt.'/'Alt. merid.' is the transcriber's, scan X 133-134); day 17 carried from the row above
+bookX_sun_1582_pp130-135.md	558	1582-06-17				sun		center	alt_merid	57 30 30	deg					Q. mur.			meridian by inherited context: continuation of the 'Altitudines meridianae.' list of 9 April (same 'Die N. Per Q.' format under a month subheading; the Markdown header 'Alt.'/'Alt. merid.' is the transcriber's, scan X 133-134); day 17 carried from the row above
+bookX_sun_1582_pp130-135.md	566	1582-06-20	05:11:20	H. 5. 11ᵐ 20″	clock	sun		center	azimuth	66° 34′	deg	E							[unsupported: export adapter pending (coordinate conversion, not unsupported physics): azimuth printed from the north toward the east ('Azim. ☉ a septentr. versus ortum'); the export reads azimuths from the south; south-reckoned = 180° − printed, same side (metadata/azimuth_conventions.tsv)]; 1582-06-20 solar eclipse, morning ('MANE'); figure label 'prima' (association only); daypart A. M.: explicit wording
+bookX_sun_1582_pp130-135.md	566	1582-06-20	05:11:20	H. 5. 11ᵐ 20″	clock	sun		center	alt	12 22⅔	deg								1582-06-20 solar eclipse, morning ('MANE'); figure label 'prima' (association only); daypart A. M.: explicit wording
+bookX_sun_1582_pp130-135.md	567	1582-06-20	05:17	H. 5. 17.	clock	sun		center	other										[unsupported: eclipse phase sketch time (figura secunda) of the 1582-06-20 solar eclipse, no measured value; the phase is not modelled]; 1582-06-20 solar eclipse, morning ('MANE'); figure label 'secunda' (association only); daypart A. M.: explicit wording
+bookX_sun_1582_pp130-135.md	568	1582-06-20	05:27:17	H. 5. 27′. 17″	clock	sun		center	azimuth	69° 39′	deg	E							[unsupported: export adapter pending (coordinate conversion, not unsupported physics): azimuth printed from the north toward the east ('Azim. ☉ a septentr. versus ortum'); the export reads azimuths from the south; south-reckoned = 180° − printed, same side (metadata/azimuth_conventions.tsv)]; 1582-06-20 solar eclipse, morning ('MANE'); figure label 'tertia' (association only); reckoning printed only with the 5 11 20 reading ('Azim. ☉ a septentr. uersus ortum'); this reading prints 'Azim. ☉ 69° 39′' (scan X 134): inherited; daypart A. M.: explicit wording
+bookX_sun_1582_pp130-135.md	568	1582-06-20	05:27:17	H. 5. 27′. 17″	clock	sun		center	alt	14 30	deg								1582-06-20 solar eclipse, morning ('MANE'); figure label 'tertia' (association only); daypart A. M.: explicit wording
+bookX_sun_1582_pp130-135.md	576	1582-06-22				sun		center	alt_merid	57 13 40	deg					Q. mur.			
+bookX_sun_1582_pp130-135.md	577	1582-06-22				sun		center	alt_merid	57 12 30	deg					Q. maior.			
+bookX_sun_1582_pp130-135.md	578	1582-06-22				sun		center	alt_merid	57 13 0	deg					Q. minor.			
+bookX_sun_1582_pp130-135.md	586	1582-07-02				sun		center	alt_merid	56 11 0	deg					Q. mur.			
+bookX_sun_1582_pp130-135.md	587	1582-07-02				sun		center	alt_merid	56 10 20	deg					Q. minor.			day 2 carried from the row above
+bookX_sun_1582_pp130-135.md	588	1582-07-02				sun		center	alt_merid	56 10 0	deg					Q. maior.			day 2 carried from the row above
+bookX_sun_1582_pp130-135.md	589	1582-07-06				sun		center	alt_merid	55 33 15	deg					Q. max.			
+bookX_sun_1582_pp130-135.md	590	1582-07-06				sun		center	alt_merid	55 33 30	deg					Q. minor.			day 6 carried from the row above
+bookX_sun_1582_pp130-135.md	591	1582-07-07				sun		center	alt_merid	55 23 30	deg					Q. minor.			
+bookX_sun_1582_pp130-135.md	592	1582-07-13				sun		center	alt_merid	54 17	deg					Q. minor.			
+bookX_sun_1582_pp130-135.md	593	1582-07-25				sun		center	alt_merid	51 29 30	deg					Q. mur.			
+bookX_sun_1582_pp130-135.md	594	1582-07-28				sun		center	alt_merid	50 41 10	deg					Q. mur.			
+bookX_sun_1582_pp130-135.md	595	1582-07-28				sun		center	alt_merid	50 40 0	deg					Q. minor.			day 28 carried from the row above
+bookX_sun_1582_pp130-135.md	601	1582-08-09				sun		center	alt_merid	47 3 10	deg					Q. mur.			
+bookX_sun_1582_pp130-135.md	602	1582-08-09				sun		center	alt_merid	47 1	deg					Q. minor.		fere	day 9 carried from the row above
+bookX_sun_1582_pp130-135.md	603	1582-08-15				sun		center	alt_merid	45 1 0	deg					Q. mur.			
+bookX_sun_1582_pp130-135.md	604	1582-08-15				sun		center	alt_merid	44 59 30	deg					Q. minor.		non satis certa propter tempestatem	day 15 carried from the row above
+bookX_sun_1582_pp130-135.md	605	1582-08-20				sun		center	alt_merid	43 15 0	deg					Q. mur.			
+bookX_sun_1582_pp130-135.md	606	1582-08-20				sun		center	alt_merid	43 13 45	deg					Q. minor.			day 20 carried from the row above
+bookX_sun_1582_pp130-135.md	607	1582-08-23				sun		center	alt_merid	42 7 0	deg					Q. min.		ἐν πλάτει propter raras nubes	
+bookX_sun_1582_pp130-135.md	608	1582-08-28				sun		center	alt_merid	40 19 0	deg					Q. min.			
+bookX_sun_1582_pp130-135.md	609	1582-08-29				sun		center	alt_merid	39 56½	deg					Q. mur.			
+bookX_sun_1582_pp130-135.md	610	1582-08-29				sun		center	alt_merid	39 54	deg					Q. minor.		ἐν πλάτει propter raras nubes	day 29 carried from the row above
+bookX_sun_1582_pp130-135.md	616	1582-09-05				sun		center	alt_merid	37 15 25	deg					Q. mural.			
+bookX_sun_1582_pp130-135.md	617	1582-09-05				sun		center	alt_merid	37 14 0	deg					Q. minor.			day 5 carried from the row above
+bookX_sun_1582_pp130-135.md	618	1582-09-08				sun		center	alt_merid	36 6 0	deg					Q. mur.			
+bookX_sun_1582_pp130-135.md	619	1582-09-08				sun		center	alt_merid	36 6 0	deg					Q. minor.			day 8 carried from the row above
+bookX_sun_1582_pp130-135.md	620	1582-09-14				sun		center	alt_merid	33 44 5	deg					Q. mur.			
+bookX_sun_1582_pp130-135.md	621	1582-09-21				sun		center	alt_merid	30 59	deg					Q. mur.			
+bookX_sun_1582_pp130-135.md	622	1582-09-21				sun		center	alt_merid	30 59	deg					Q. minor.			day 21 carried from the row above
+bookX_sun_1582_pp130-135.md	628	1582-10-07				sun		center	alt_merid	24 55 0	deg					Q. minor.			
+bookX_sun_1582_pp130-135.md	629	1582-10-18				sun		center	alt_merid	21 1 20	deg					Q. mur.			
+bookX_sun_1582_pp130-135.md	630	1582-10-18				sun		center	alt_merid	21 1 0	deg					Q. minor.		fere	day 18 carried from the row above
+bookX_sun_1582_pp130-135.md	631	1582-10-21				sun		center	alt_merid	20 1 30	deg					Q. minor.			
+bookX_sun_1582_pp130-135.md	632	1582-10-21				sun		center	alt_merid	20 2 0	deg					Q. mur.			day 21 carried from the row above
+bookX_sun_1582_pp130-135.md	633	1582-10-24				sun		center	alt_merid	19 4 0	deg					Q. mur.			
+bookX_sun_1582_pp130-135.md	634	1582-10-24				sun		center	alt_merid	19 4 0	deg					Q. max.			day 24 carried from the row above
+bookX_sun_1582_pp130-135.md	635	1582-10-24				sun		center	alt_merid	19 3 30	deg					Q. minor.			day 24 carried from the row above
+bookX_sun_1582_pp130-135.md	636	1582-10-25				sun		center	alt_merid	18 45 30	deg					Q. max.			
+bookX_sun_1582_pp130-135.md	637	1582-10-25				sun		center	alt_merid	18 44 0	deg					Q. minor.			day 25 carried from the row above
+bookX_sun_1582_pp130-135.md	638	1582-10-27				sun		center	alt_merid	18 8 20	deg					Q. mur.			
+bookX_sun_1582_pp130-135.md	639	1582-10-27				sun		center	alt_merid	18 7 50	deg					Q. max.			day 27 carried from the row above
+bookX_sun_1582_pp130-135.md	640	1582-10-27				sun		center	alt_merid	18 8 0	deg					Q. minor.			day 27 carried from the row above
+bookX_sun_1582_pp130-135.md	641	1582-10-27				sun		center	alt_merid	18 7 20	deg					Sext. Trig.			day 27 carried from the row above
+bookX_sun_1582_pp130-135.md	651	1582-11-02				sun		center	alt_merid	16 25 0	deg					Q. mur.			
+bookX_sun_1582_pp130-135.md	652	1582-11-02				sun		center	alt_merid	16 24 45	deg					Q. max.			day 2 carried from the row above
+bookX_sun_1582_pp130-135.md	653	1582-11-02				sun		center	alt_merid	16 24 30	deg					Q. min.			day 2 carried from the row above
+bookX_sun_1582_pp130-135.md	654	1582-11-03				sun		center	alt_merid	16 9	deg					Q. mur.			
+bookX_sun_1582_pp130-135.md	655	1582-11-03				sun		center	alt_merid	16 8	deg					Q. max.			day 3 carried from the row above
+bookX_sun_1582_pp130-135.md	656	1582-11-03				sun		center	alt_merid	16 9	deg					Q. minor.			day 3 carried from the row above
+bookX_sun_1582_pp130-135.md	657	1582-11-03				sun		center	alt_merid	16 8½	deg					Sext. Trig.			day 3 carried from the row above
+bookX_sun_1582_pp130-135.md	658	1582-11-06				sun		center	alt_merid	15 20	deg					Q. max.			
+bookX_sun_1582_pp130-135.md	659	1582-11-06				sun		center	alt_merid	15 22½	deg					Q. minor.		fere, non satis bona	day 6 carried from the row above
+bookX_sun_1582_pp130-135.md	660	1582-11-06				sun		center	alt_merid	15 22	deg					Sext. Trig.			day 6 carried from the row above
+bookX_sun_1582_pp130-135.md	661	1582-11-11				sun		center	alt_merid	14 13	deg					Q. min.		ἐν πλάτει	
+bookX_sun_1582_pp130-135.md	662	1582-11-12				sun		center	alt_merid	13 58	deg					Q. mur.		Non satis certa est propter raras nubes interuenientes	
+bookX_sun_1582_pp130-135.md	663	1582-11-21				sun		center	alt_merid	12 18	deg					Q. mur.			
+bookX_sun_1582_pp130-135.md	664	1582-11-21				sun		center	alt_merid	12 18½	deg					Q. Max.			day 21 carried from the row above
+bookX_sun_1582_pp130-135.md	665	1582-11-21				sun		center	alt_merid	12 18	deg					Q. min.			day 21 carried from the row above
+bookX_sun_1582_pp130-135.md	666	1582-11-21				sun		center	alt_merid	12 17¾	deg					Sext. Trig.			day 21 carried from the row above
+bookX_sun_1582_pp130-135.md	667	1582-11-22				sun		center	alt_merid	12 8 48	deg					Q. mur.			
+bookX_sun_1582_pp130-135.md	668	1582-11-22				sun		center	alt_merid	12 8½	deg					Q. Max.			day 22 carried from the row above
+bookX_sun_1582_pp130-135.md	669	1582-11-22				sun		center	alt_merid	12 8	deg					Sext. Trig.		Non erat tamen satis exquisitum quod minus tempestiue sit facta obseruatio	day 22 carried from the row above
+bookX_sun_1582_pp130-135.md	670	1582-11-23				sun		center	alt_merid	12 0	deg					Q. mur.			
+bookX_sun_1582_pp130-135.md	671	1582-11-23				sun		center	alt_merid	12 1	deg					Q. max.			day 23 carried from the row above
+bookX_sun_1582_pp130-135.md	672	1582-11-23				sun		center	alt_merid	11 58	deg					Q. min.			day 23 carried from the row above
+bookX_sun_1582_pp130-135.md	673	1582-11-23				sun		center	alt_merid	12 0	deg					Sext. Trig.			day 23 carried from the row above
+bookX_sun_1582_pp130-135.md	674	1582-11-27				sun		center	alt_merid	11 29½	deg					Q. mur.			
+bookX_sun_1582_pp130-135.md	675	1582-11-27				sun		center	alt_merid	11 30	deg					Q. max.			day 27 carried from the row above
+bookX_sun_1582_pp130-135.md	676	1582-11-27				sun		center	alt_merid	11 29½	deg					Q. min.			day 27 carried from the row above
+bookX_sun_1582_pp130-135.md	677	1582-11-27				sun		center	alt_merid	11 29½	deg					Sext. Trig.			day 27 carried from the row above
+bookX_sun_1582_pp130-135.md	683	1582-12-03				sun		center	alt_merid	10 57½	deg					Q. mur.			
+bookX_sun_1582_pp130-135.md	684	1582-12-03				sun		center	alt_merid	10 57½	deg					Q. min.			day 3 carried from the row above
+bookX_sun_1582_pp130-135.md	685	1582-12-03				sun		center	alt_merid	10 57½	deg					Sext. Trig.			day 3 carried from the row above

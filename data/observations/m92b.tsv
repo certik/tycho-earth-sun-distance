@@ -1,0 +1,163 @@
+file	line	date	time	time_raw	time_kind	body	name	point	quantity	value_raw	unit	dir	ref_body	ref_name	ref_point	instrument	pinnule	remark	note
+bookXII_moon_1592_pp188-211.md	662	1592-02-22	05:04	H. 5 4'	clock	star	Spica	center	alt	11 20	deg								clock time; the 5 4 table row has corr. 5 41⅔ (l.669); refraction of Spica at 11° used in Repetitio l.799
+bookXII_moon_1592_pp188-211.md	668	1592-02-22	05:41:40	5 41⅔ corr.	corr	moon		east	distance	21 24½	deg		star	Spica ♍	center				clock 05:04
+bookXII_moon_1592_pp188-211.md	668	1592-02-22	05:41:40	5 41⅔ corr.	corr	star	Luc. Vult.	center	hour_angle	42 57	deg	E				Armill.			clock 05:04
+bookXII_moon_1592_pp188-211.md	670	1592-02-22	05:47:30	5 47½ corr.	corr	moon		east	distance	21 27	deg		star	Spica ♍	center				clock 05:09:10
+bookXII_moon_1592_pp188-211.md	670	1592-02-22	05:47:30	5 47½ corr.	corr	moon		upper	decl	11 4	deg	S				Armill.			clock 05:09:10; limbs not printed; smaller S value = upper; dir S from Supputatio (l.762 Declin. centri ☾ Mer.)
+bookXII_moon_1592_pp188-211.md	671	1592-02-22	05:47:30	5 47½ corr.	corr	moon		lower	decl	11 34	deg	S				Armill.			clock 05:09:10; limbs not printed; smaller S value = upper; dir S from Supputatio (l.762 Declin. centri ☾ Mer.)
+bookXII_moon_1592_pp188-211.md	670	1592-02-22	05:47:30	5 47½ corr.	corr	moon		upper	alt	17 25	deg								clock 05:09:10; header "Altit. ☾ ſup. cor."
+bookXII_moon_1592_pp188-211.md	670	1592-02-22	05:47:30	5 47½ corr.	corr	star	Luc. Vult.	center	hour_angle	41 28	deg	E				Armill.			clock 05:09:10
+bookXII_moon_1592_pp188-211.md	672	1592-02-22	06:02:30	6 2½ corr.	corr	moon		upper	decl	11 7	deg	S				Armill.			clock 05:23:40; limbs not printed; smaller S value = upper; dir S from Supputatio (l.762 Declin. centri ☾ Mer.)
+bookXII_moon_1592_pp188-211.md	673	1592-02-22	06:02:30	6 2½ corr.	corr	moon		lower	decl	11 39⅔	deg	S				Armill.			clock 05:23:40; limbs not printed; smaller S value = upper; dir S from Supputatio (l.762 Declin. centri ☾ Mer.)
+bookXII_moon_1592_pp188-211.md	672	1592-02-22	06:02:30	6 2½ corr.	corr	star	Luc. Vult.	center	hour_angle	37 44	deg	E				Armill.			clock 05:23:40; footnote 1: marginal "Tranſitus Vult. per Merid. H. 20 M. 33½" (computed)
+bookXII_moon_1592_pp188-211.md	679	1592-02-22	06:07	6 7 corr.	corr	moon		east	distance	38 36½	deg		jupiter		center				clock 05:27:40
+bookXII_moon_1592_pp188-211.md	681	1592-02-22	06:12:30	6 12½ corr.	corr	moon		east	distance	38 32½	deg		jupiter		center				clock 05:33
+bookXII_moon_1592_pp188-211.md	682	1592-02-22	06:12:30	6 12½ corr.	corr	moon		upper	decl	11 8	deg	S				Armill.			clock 05:33; limbs not printed; smaller S value = upper (here printed second); dir S from Supputatio (l.762 Declin. centri ☾ Mer.)
+bookXII_moon_1592_pp188-211.md	681	1592-02-22	06:12:30	6 12½ corr.	corr	moon		lower	decl	11 34	deg	S				Armill.			clock 05:33; limbs not printed; smaller S value = upper (here printed first); dir S from Supputatio (l.762 Declin. centri ☾ Mer.)
+bookXII_moon_1592_pp188-211.md	681	1592-02-22	06:12:30	6 12½ corr.	corr	moon		lower	alt	14 44	deg								clock 05:33; header "Alt. inf. cornu ☾"
+bookXII_moon_1592_pp188-211.md	683	1592-02-22	06:14	6 14	corr	moon		east	distance	38 33	deg		jupiter		center				clock 05:34:40; corr. implied by brace (not printed)
+bookXII_moon_1592_pp188-211.md	685	1592-02-22	06:17	6 17 corr.	corr	moon		east	distance	38 29⅔	deg		jupiter		center				clock 05:37
+bookXII_moon_1592_pp188-211.md	686	1592-02-22	06:17	6 17 corr.	corr	moon		upper	decl	11 7	deg	S				Armill.			clock 05:37; limbs not printed; smaller S value = upper; dir S from Supputatio (l.762 Declin. centri ☾ Mer.)
+bookXII_moon_1592_pp188-211.md	685	1592-02-22	06:17	6 17 corr.	corr	moon		lower	decl	11 36	deg	S				Armill.			clock 05:37; limbs not printed; smaller S value = upper; dir S from Supputatio (l.762 Declin. centri ☾ Mer.)
+bookXII_moon_1592_pp188-211.md	685	1592-02-22	06:17	6 17 corr.	corr	moon		lower	alt	14 20	deg								clock 05:37; header "Alt. inf. cornu ☾"
+bookXII_moon_1592_pp188-211.md	694	1592-02-22	06:19:20	6 19⅓ corr.	corr	moon		east	distance	38 29	deg		jupiter		center				clock 05:39; "Rurſus ☾ a ♃"
+bookXII_moon_1592_pp188-211.md	695	1592-02-22	06:19:20	6 19⅓ corr.	corr	moon		upper	decl	11 8	deg	S				Armill.			clock 05:39; limbs not printed; smaller S value = upper; dir S from Supputatio (l.762 Declin. centri ☾ Mer.)
+bookXII_moon_1592_pp188-211.md	694	1592-02-22	06:19:20	6 19⅓ corr.	corr	moon		lower	decl	11 36½	deg	S				Armill.			clock 05:39; limbs not printed; smaller S value = upper; dir S from Supputatio (l.762 Declin. centri ☾ Mer.)
+bookXII_moon_1592_pp188-211.md	694	1592-02-22	06:19:20	6 19⅓ corr.	corr	moon		lower	alt	14 7½	deg								clock 05:39; printed "inf."
+bookXII_moon_1592_pp188-211.md	696	1592-02-22	06:22:24	6 22²⁄₅ corr.	corr	moon		east	distance	38 28	deg		jupiter		center				clock 05:42; l.699: Vltima obſeruatio non erat ſatis exacta (Jupiter hard to see in dawn)
+bookXII_moon_1592_pp188-211.md	697	1592-02-22	06:22:24	6 22²⁄₅ corr.	corr	moon		upper	decl	11 9	deg	S				Armill.			clock 05:42; limbs not printed; smaller S value = upper; dir S from Supputatio (l.762 Declin. centri ☾ Mer.)
+bookXII_moon_1592_pp188-211.md	696	1592-02-22	06:22:24	6 22²⁄₅ corr.	corr	moon		lower	decl	11 37	deg	S				Armill.			clock 05:42; limbs not printed; smaller S value = upper; dir S from Supputatio (l.762 Declin. centri ☾ Mer.)
+bookXII_moon_1592_pp188-211.md	696	1592-02-22	06:22:24	6 22²⁄₅ corr.	corr	moon		upper	alt	14 20	deg								clock 05:42; printed "ſup."
+bookXII_moon_1592_pp188-211.md	697	1592-02-22	06:22:24	6 22²⁄₅ corr.	corr	moon		lower	alt	13 50	deg								clock 05:42; printed "inf."
+bookXII_moon_1592_pp188-211.md	705	1592-02-22	06:47:24	6 47²⁄₅ corr.	corr	venus		center	decl	18 26	deg					Armill. Zodiac.			clock 06:05:10; "Declin. ♀ per Armill. Zodiac."; N/S not printed
+bookXII_moon_1592_pp188-211.md	706	1592-02-22	06:47:24	6 47²⁄₅ corr.	corr	venus		center	decl	18 27	deg					Armill. Zodiac.			clock 06:05:10; second reading; N/S not printed
+bookXII_moon_1592_pp188-211.md	712	1592-02-22	07:00:45	7 0¾ corr.	corr	moon		east	other	9 22	deg					Armill. Zodiac.		dubia	clock 06:16:50; full 9 22 ♏; ecliptic longitude of east limb in ♏ ("Locus or. limb. ☾ a ♀ deductus"), read on the small zodiacal armillae set on Venus at adopted 26 20 ♑ (l.708)
+bookXII_moon_1592_pp188-211.md	713	1592-02-22	07:00:45	7 0¾ corr.	corr	moon		upper	decl	11 9½	deg	S				Armill.			clock 06:16:50; limbs not printed; smaller S value = upper; dir S from Supputatio (l.762 Declin. centri ☾ Mer.); instrument for decl not printed (zodiacal armillae in use, l.708)
+bookXII_moon_1592_pp188-211.md	712	1592-02-22	07:00:45	7 0¾ corr.	corr	moon		lower	decl	11 41	deg	S				Armill.			clock 06:16:50; limbs not printed; smaller S value = upper; dir S from Supputatio (l.762 Declin. centri ☾ Mer.); instrument for decl not printed (zodiacal armillae in use, l.708)
+bookXII_moon_1592_pp188-211.md	712	1592-02-22	07:00:45	7 0¾ corr.	corr	moon		upper	alt	10 10	deg								clock 06:16:50; printed "ſup."
+bookXII_moon_1592_pp188-211.md	713	1592-02-22	07:00:45	7 0¾ corr.	corr	moon		lower	alt	9 40	deg								clock 06:16:50; printed "inf."
+bookXII_moon_1592_pp188-211.md	714	1592-02-22	07:02:30	7 2½ corr.	corr	moon		east	other	9 30	deg					Armill. Zodiac.			clock 06:18:30; ecliptic longitude of east limb in ♏ ("Locus or. limb. ☾ a ♀ deductus"), read on the small zodiacal armillae set on Venus at adopted 26 20 ♑ (l.708)
+bookXII_moon_1592_pp188-211.md	716	1592-02-22	07:05	7 5 corr.	corr	moon		east	other	9 33	deg					Armill. Zodiac.			clock 06:20:20; ecliptic longitude of east limb in ♏ ("Locus or. limb. ☾ a ♀ deductus"), read on the small zodiacal armillae set on Venus at adopted 26 20 ♑ (l.708); l.719 ♀ non bene apparebat
+bookXII_moon_1592_pp188-211.md	717	1592-02-22	07:05	7 5 corr.	corr	moon		upper	decl	11 10	deg	S				Armill.			clock 06:20:20; limbs not printed; smaller S value = upper; dir S from Supputatio (l.762 Declin. centri ☾ Mer.); instrument for decl not printed (zodiacal armillae in use, l.708)
+bookXII_moon_1592_pp188-211.md	716	1592-02-22	07:05	7 5 corr.	corr	moon		lower	decl	11 41	deg	S				Armill.			clock 06:20:20; limbs not printed; smaller S value = upper; dir S from Supputatio (l.762 Declin. centri ☾ Mer.); instrument for decl not printed (zodiacal armillae in use, l.708)
+bookXII_moon_1592_pp188-211.md	716	1592-02-22	07:05	7 5 corr.	corr	moon		upper	alt	10 0	deg								clock 06:20:20; printed "ſup."
+bookXII_moon_1592_pp188-211.md	717	1592-02-22	07:05	7 5 corr.	corr	moon		lower	alt	9 29½	deg								clock 06:20:20; printed "inf."
+bookXII_moon_1592_pp188-211.md	731	1592-02-22	07:18:30	7 18½ corr.	corr	moon		east	other	9 31	deg					Armill. Zodiac.			clock 06:33; full 9 31 ♏; ecliptic longitude of east limb ("Or. limb. ☾"), read on zodiacal armillae set on the Sun at adopted 13 0 ♓ (l.727)
+bookXII_moon_1592_pp188-211.md	731	1592-02-22	07:18:30	7 18½ corr.	corr	moon		upper	alt	8 32	deg								clock 06:33; header "Altit. ☾ ſup./inf."
+bookXII_moon_1592_pp188-211.md	732	1592-02-22	07:18:30	7 18½ corr.	corr	moon		lower	alt	8 0	deg								clock 06:33; header "Altit. ☾ ſup./inf."
+bookXII_moon_1592_pp188-211.md	731	1592-02-22	07:18:30	7 18½ corr.	corr	sun		center	alt	5 0	deg								clock 06:33
+bookXII_moon_1592_pp188-211.md	733	1592-02-22	07:21	7 21	corr	moon		east	other	9 32	deg					Armill. Zodiac.			clock 06:35:30; corr. implied by brace (not printed); full 9 32 ♏; ecliptic longitude of east limb ("Or. limb. ☾"), read on zodiacal armillae set on the Sun at adopted 13 0 ♓ (l.727)
+bookXII_moon_1592_pp188-211.md	733	1592-02-22	07:21	7 21	corr	moon		upper	alt	8 10	deg								clock 06:35:30; corr. implied by brace (not printed); header "Altit. ☾ ſup./inf."
+bookXII_moon_1592_pp188-211.md	734	1592-02-22	07:21	7 21	corr	moon		lower	alt	7 40	deg								clock 06:35:30; corr. implied by brace (not printed); header "Altit. ☾ ſup./inf."
+bookXII_moon_1592_pp188-211.md	733	1592-02-22	07:21	7 21	corr	sun		center	alt	5 20	deg								clock 06:35:30; corr. implied by brace (not printed)
+bookXII_moon_1592_pp188-211.md	735	1592-02-22	07:23:20	7 23⅓	corr	moon		east	other	9 33½	deg					Armill. Zodiac.			clock 06:38:40; corr. implied by brace (not printed); full 9 33½ ♏; ecliptic longitude of east limb ("Or. limb. ☾"), read on zodiacal armillae set on the Sun at adopted 13 0 ♓ (l.727)
+bookXII_moon_1592_pp188-211.md	735	1592-02-22	07:23:20	7 23⅓	corr	moon		upper	decl	11 13	deg	S				Armill.			clock 06:38:40; corr. implied by brace (not printed); limbs not printed; smaller S value = upper; dir S from Supputatio (l.762 Declin. centri ☾ Mer.); instrument for decl not printed (zodiacal armillae in use, l.708)
+bookXII_moon_1592_pp188-211.md	736	1592-02-22	07:23:20	7 23⅓	corr	moon		lower	decl	11 43	deg	S				Armill.			clock 06:38:40; corr. implied by brace (not printed); limbs not printed; smaller S value = upper; dir S from Supputatio (l.762 Declin. centri ☾ Mer.); instrument for decl not printed (zodiacal armillae in use, l.708)
+bookXII_moon_1592_pp188-211.md	735	1592-02-22	07:23:20	7 23⅓	corr	moon		upper	alt	7 45	deg								clock 06:38:40; corr. implied by brace (not printed); header "Altit. ☾ ſup./inf."
+bookXII_moon_1592_pp188-211.md	736	1592-02-22	07:23:20	7 23⅓	corr	moon		lower	alt	7 15	deg								clock 06:38:40; corr. implied by brace (not printed); header "Altit. ☾ ſup./inf."
+bookXII_moon_1592_pp188-211.md	735	1592-02-22	07:23:20	7 23⅓	corr	sun		center	alt	6 30	deg								clock 06:38:40; corr. implied by brace (not printed)
+bookXII_moon_1592_pp188-211.md	742	1592-02-22	07:55:20	7 55⅓ corr.	corr	sun		center	hour_angle	61 10	deg	E				Armill.			clock 07:06:20; "☉ in æquatore" pro horologio; corr. time equals 12h minus this hour angle (derived from this reading)
+bookXII_moon_1592_pp188-211.md	743	1592-02-22	07:59:30	7 59½	corr	sun		center	hour_angle	60 8	deg	E				Armill.			clock 07:10; corrected-time column, corr. not printed; "☉ in æquatore" pro horologio; corr. time equals 12h minus this hour angle (derived from this reading)
+bookXII_moon_1592_pp188-211.md	744	1592-02-22	08:00:20	8 0⅓	corr	sun		center	hour_angle	59 55	deg	E				Armill.			clock 07:11; corrected-time column, corr. not printed; "☉ in æquatore" pro horologio; corr. time equals 12h minus this hour angle (derived from this reading)
+bookXII_moon_1592_pp188-211.md	810	1592-04-13	22:57:20	H. 10 M. 57⅓	clock	star	Spica ♍	center	other	10 M. 57⅓	time								Spica meridian transit used to correct the clock (evening before the MANE session); may be a computed true time rather than a clock reading
+bookXII_moon_1592_pp188-211.md	814	1592-04-14	00:35	12 35	clock	moon		west	distance	40 28¾	deg		star	cor ♌	center				after midnight (MANE; 12 h = 0 h)
+bookXII_moon_1592_pp188-211.md	814	1592-04-14	00:35	12 35	clock	moon		upper	decl	2 17	deg	N				Armill.			printed "ſup."; header "Decl. Bor."
+bookXII_moon_1592_pp188-211.md	815	1592-04-14	00:35	12 35	clock	moon		lower	decl	1 48	deg	N				Armill.			printed "inf."
+bookXII_moon_1592_pp188-211.md	814	1592-04-14	00:35	12 35	clock	moon		lower	alt	29 14	deg								header "Altit. inf. cornu"
+bookXII_moon_1592_pp188-211.md	816	1592-04-14	00:42:50	12 42⅚	clock	moon		west	distance	40 31⅓	deg		star	cor ♌	center				
+bookXII_moon_1592_pp188-211.md	816	1592-04-14	00:42:50	12 42⅚	clock	moon		lower	alt	28 6⅙	deg								header "Altit. inf. cornu"
+bookXII_moon_1592_pp188-211.md	817	1592-04-14	00:47	12 47	clock	moon		west	distance	40 31⅔	deg		star	cor ♌	center				
+bookXII_moon_1592_pp188-211.md	817	1592-04-14	00:47	12 47	clock	moon		upper	decl	2 13½	deg	N				Armill.			sup./inf. as in the 12 35 row (larger N = ſup.)
+bookXII_moon_1592_pp188-211.md	818	1592-04-14	00:47	12 47	clock	moon		lower	decl	1 45	deg	N				Armill.			sup./inf. as in the 12 35 row
+bookXII_moon_1592_pp188-211.md	819	1592-04-14	00:52:20	12 52⅓	clock	moon		west	distance	40 33¾	deg		star	cor ♌	center				
+bookXII_moon_1592_pp188-211.md	819	1592-04-14	00:52:20	12 52⅓	clock	moon		lower	alt	27 30⅔	deg								header "Altit. inf. cornu"
+bookXII_moon_1592_pp188-211.md	825	1592-04-14	00:59:40	12 59⅔	clock	moon		west	distance	39 0¼	deg		star	bor. ♎	center				"Viceverſa a boreali ♎"
+bookXII_moon_1592_pp188-211.md	825	1592-04-14	00:59:40	12 59⅔	clock	moon		lower	alt	26 45½	deg								Altit. inf. cornu column
+bookXII_moon_1592_pp188-211.md	826	1592-04-14	01:06:20	1 6⅓	clock	moon		west	distance	39 0	deg		star	bor. ♎	center				
+bookXII_moon_1592_pp188-211.md	826	1592-04-14	01:06:20	1 6⅓	clock	moon		upper	decl	2 9½	deg	N				Armill.			limbs not printed; larger N = upper as in the 12 35 row
+bookXII_moon_1592_pp188-211.md	827	1592-04-14	01:06:20	1 6⅓	clock	moon		lower	decl	1 40⅚	deg	N				Armill.			limbs not printed; smaller N = lower
+bookXII_moon_1592_pp188-211.md	828	1592-04-14	01:10:45	1 10¾	clock	moon		west	distance	38 59	deg		star	bor. ♎	center			+	
+bookXII_moon_1592_pp188-211.md	829	1592-04-14	01:15	1 15	clock	moon		west	distance	38 55	deg		star	bor. ♎	center			+	
+bookXII_moon_1592_pp188-211.md	829	1592-04-14	01:15	1 15	clock	moon		lower	alt	25 11	deg								Altit. inf. cornu column
+bookXII_moon_1592_pp188-211.md	829	1592-04-14	01:15	1 15	clock	star	Spica	center	hour_angle	34 21	deg	W				Armill.			header "Spica occ."; l.830 Horol. non eget correctione
+bookXII_moon_1592_pp188-211.md	830	1592-04-14	01:17:30	1 17½	clock	moon		west	distance	38 53⅔	deg		star	bor. ♎	center				
+bookXII_moon_1592_pp188-211.md	838	1592-05-07	21:25	H. 9 M. 25	clock	star	Spica ♍	center	other	H. 9 M. 25	time								Spica meridian transit; clock corrected at H. 9 from Spica; may be a computed true time rather than a clock reading
+bookXII_moon_1592_pp188-211.md	842	1592-05-07	21:20:30	9 20½	clock	moon		west	distance	34 1½	deg		star	inf. cap. ♊	center				
+bookXII_moon_1592_pp188-211.md	842	1592-05-07	21:20:30	9 20½	clock	moon		upper	decl	17 51½	deg	N				Armill.			limbs not printed; larger N = upper; header "Declin. B. ☾"
+bookXII_moon_1592_pp188-211.md	843	1592-05-07	21:20:30	9 20½	clock	moon		lower	decl	17 21	deg	N				Armill.			limbs not printed; larger N = upper
+bookXII_moon_1592_pp188-211.md	842	1592-05-07	21:20:30	9 20½	clock	moon		lower	alt	36 21⅙	deg								header "Alt. inf. cornu"
+bookXII_moon_1592_pp188-211.md	844	1592-05-07	21:28	9 28	clock	moon		west	distance	34 5⅓	deg		star	inf. cap. ♊	center				
+bookXII_moon_1592_pp188-211.md	844	1592-05-07	21:28	9 28	clock	moon		lower	alt	35 3½	deg								header "Alt. inf. cornu"
+bookXII_moon_1592_pp188-211.md	850	1592-05-07	21:40	9 40	clock	moon		west	distance	42 40	deg		star	penult. in auſtr. ala ♍	center				"Viceverſa a penult. in auſtr. ala ♍"
+bookXII_moon_1592_pp188-211.md	850	1592-05-07	21:40	9 40	clock	moon		upper	decl	17 47	deg	N				Armill.			limbs not printed; larger N = upper
+bookXII_moon_1592_pp188-211.md	851	1592-05-07	21:40	9 40	clock	moon		lower	decl	17 16½	deg	N				Armill.			limbs not printed; larger N = upper
+bookXII_moon_1592_pp188-211.md	850	1592-05-07	21:40	9 40	clock	moon		lower	alt	33 45	deg								Alt. inf. cornu column
+bookXII_moon_1592_pp188-211.md	852	1592-05-07	21:48:10	9 48⅙	clock	moon		west	distance	42 38	deg		star	penult. in auſtr. ala ♍	center				
+bookXII_moon_1592_pp188-211.md	853	1592-05-07	21:54:30	9 54½	clock	moon		west	distance	42 33½	deg		star	penult. in auſtr. ala ♍	center				
+bookXII_moon_1592_pp188-211.md	853	1592-05-07	21:54:30	9 54½	clock	moon		lower	alt	31 45	deg								Alt. inf. cornu column
+bookXII_moon_1592_pp188-211.md	854	1592-05-07	21:58	9 58	clock	star	Spica	center	hour_angle	8 29	deg	W				Armill.			"Pro horologio corrigendo"; header "Spica occ." (l.852)
+bookXII_moon_1592_pp188-211.md	855	1592-05-07	22:01:50	10 1⅚	clock	star	Spica	center	hour_angle	9 30	deg	W				Armill.			header "Spica occ." (l.852)
+bookXII_moon_1592_pp188-211.md	897	1592-05-17	00:50:50	H. 0 50⅚	clock	moon		west	distance	2° 0'	deg		jupiter		center			fere	no VESPERI/MANE; H. 0 taken as just after midnight of 17 May (could be night 17/18); l.899 Moon centre at about the same altitude as Jupiter, slightly lower
+bookXII_moon_1592_pp188-211.md	909	1592-06-14	20:43:40	H. 8 43⅔'	clock	sun		lower	other	8 43⅔	time								sunset timing pro horologio: "Inferior ☉ limbus horizontem perſtringebat"
+bookXII_moon_1592_pp188-211.md	910	1592-06-14	20:46	8 46	clock	sun		center	other	8 46	time								sunset timing: "Ad medietatem corporis ſui ☉ ſubmerſus fuit"
+bookXII_moon_1592_pp188-211.md	911	1592-06-14	20:49	8 49	clock	sun		upper	other	8 49	time								sunset timing: "☉ totus ſub horizontem ſuccubuit" (upper limb on horizon)
+bookXII_moon_1592_pp188-211.md	916	1592-06-14	21:28	9 28 corr.	corr	moon		west	azimuth	32 34	deg	E							clock 21:30; eclipse; "Azimuth occid. limbi a merid. verſus ortum"
+bookXII_moon_1592_pp188-211.md	917	1592-06-14	21:28	9 28 corr.	corr	moon		center	alt	3⅙	deg								clock 21:30; eclipse; "Altitudo", limb not printed
+bookXII_moon_1592_pp188-211.md	922	1592-06-14	21:36	9 36 corr.	corr	moon		lower	alt	3 36	deg								clock 21:38; eclipse
+bookXII_moon_1592_pp188-211.md	923	1592-06-14	21:36	9 36 corr.	corr	moon		west	azimuth	31 54	deg	E							clock 21:38; eclipse; dir not printed on this row, series measured "a merid. verſus ortum" (l.916)
+bookXII_moon_1592_pp188-211.md	940	1592-06-14	21:41	9 41 corr.	corr	star	Arctur	center	alt	48 42	deg								clock 21:43
+bookXII_moon_1592_pp188-211.md	941	1592-06-14	21:41	9 41 corr.	corr	star	Arctur	center	azimuth	45 52	deg	E							clock 21:43; printed "or." though Arcturus altitude falls in the log (48 42 -> 47 37 at l.947), i.e. probably west; check
+bookXII_moon_1592_pp188-211.md	944	1592-06-14	21:50	9 50	corr	moon		center	alt	4 34	deg								clock 21:52; corr. implied by brace (not printed); "Altitudo ☾", limb not printed
+bookXII_moon_1592_pp188-211.md	945	1592-06-14	21:50	9 50	corr	moon		center	azimuth	28 55	deg	E							clock 21:52; corr. implied by brace (not printed); "Azimuth orientale", limb not printed
+bookXII_moon_1592_pp188-211.md	947	1592-06-14	21:56	9 56	corr	moon		lower	decl	24 57½	deg					Armill.			clock 21:57:30; corr. implied by brace (not printed); "Declin. infer."; N/S not printed
+bookXII_moon_1592_pp188-211.md	948	1592-06-14	21:56	9 56	corr	moon		lower	decl	24 59	deg					Armill.			clock 21:57:30; corr. implied by brace (not printed); second reading under "Declin. infer."; N/S not printed
+bookXII_moon_1592_pp188-211.md	947	1592-06-14	21:56	9 56	corr	star	Arcturi	center	alt	47 37	deg								clock 21:57:30; corr. implied by brace (not printed)
+bookXII_moon_1592_pp188-211.md	948	1592-06-14	21:56	9 56	corr	star	Arcturi	center	azimuth	49 7	deg								clock 21:57:30; corr. implied by brace (not printed); dir not printed (l.941 printed "or.")
+bookXII_moon_1592_pp188-211.md	950	1592-06-14	22:01:45	10 1¾ emend.	corr	star	Spica ♍	center	hour_angle	48 0	deg	W				Armill.			clock 22:03:15; "Fuit Spica ♍ occ. in grad. æquat."
+bookXII_moon_1592_pp188-211.md	952	1592-06-14	22:06:15	10 6¼	clock	star	Spica ♍	center	hour_angle	49 19	deg	W				Armill.			
+bookXII_moon_1592_pp188-211.md	955	1592-06-14	22:13	10 13	corr	moon		center	other	14½	min					Radium			clock 22:15; corr. implied by brace (not printed); eclipse: width of illuminated part "Pars illuminata erat 14½" per Radium; l.957 Non eſt fidendum Radio nimis
+bookXII_moon_1592_pp188-211.md	955	1592-06-14	22:13	10 13	corr	moon		center	azimuth	23 54	deg	E							clock 22:15; corr. implied by brace (not printed); "Azim. ☾", dir not printed (earlier Moon azimuths "verſus ortum"/"orientale"); limb not printed
+bookXII_moon_1592_pp188-211.md	956	1592-06-14	22:13	10 13	corr	moon		lower	alt	5 58	deg								clock 22:15; corr. implied by brace (not printed)
+bookXII_moon_1592_pp188-211.md	959	1592-06-14	22:25	10 25 correct.	corr	moon		center	other	14	min							quaſi	clock 22:27; eclipse: "☾ quaſi 14 minuta adhuc illuminata" (illuminated part)
+bookXII_moon_1592_pp188-211.md	960	1592-06-14	22:25	10 25 correct.	corr	star	Spica	center	hour_angle	53 48	deg	W				Armill.			clock 22:27
+bookXII_moon_1592_pp188-211.md	961	1592-06-14	22:30:30	10 30½	clock	star	Spica	center	hour_angle	54 30	deg	W				Armill.			
+bookXII_moon_1592_pp188-211.md	963	1592-06-14	22:46:10	10 46⅙ correct.	corr	star	Vultur	center	hour_angle	37⅔	deg	E				Armill.			clock 22:49:20
+bookXII_moon_1592_pp188-211.md	964	1592-06-14	22:46:10	10 46⅙ correct.	corr	moon		center	other	16	min								clock 22:49:20; eclipse: "Magnitudo lucidi corp. M. 16"
+bookXII_moon_1592_pp188-211.md	966	1592-06-14	22:46:10	10 46⅙ correct.	corr	moon		center	other	32	min					Radium			clock 22:49:20; eclipse: distance between the two horns per radius "minuta 32, ad ſummum minuta 32½"
+bookXII_moon_1592_pp188-211.md	968	1592-06-14	23:04:30	11 4½	clock	star	Vultur	center	hour_angle	33 40	deg	E				Armill.			
+bookXII_moon_1592_pp188-211.md	972	1592-06-14	23:09:50	11 9 50 correct.	corr	star	Vultur	center	hour_angle	31 44	deg	E				Armill.			clock 23:12:15; clock found 2½ M fast and set back at H. 11½ (l.974-977)
+bookXII_moon_1592_pp188-211.md	973	1592-06-14	23:09:50	11 9 50 correct.	corr	moon		center	other	22	min								clock 23:12:15; eclipse: "Magnitudo part. illuminatæ 22 vel 21"
+bookXII_moon_1592_pp188-211.md	979	1592-06-14	23:24:10	11 24⅙ corr.	corr	star	Caput Ophiuchi	center	hour_angle	5 35	deg	W				Armill.			clock 23:24:30
+bookXII_moon_1592_pp188-211.md	980	1592-06-14	23:24:10	11 24⅙ corr.	corr	moon		center	other	24	min					Radium			clock 23:24:30; eclipse: "Rectius per Radium M. 24 illuminata"
+bookXII_moon_1592_pp188-211.md	983	1592-06-14	23:29	11 29 corr.	corr	star	Vultur	center	hour_angle	26 56	deg	E				Armill.			clock 23:28
+bookXII_moon_1592_pp188-211.md	985	1592-06-14	23:41:30	11 41½ corr.	corr	star	Vultur	center	hour_angle	23 48	deg	E				Armill.			clock 23:40:30
+bookXII_moon_1592_pp188-211.md	986	1592-06-14	23:41:30	11 41½ corr.	corr	moon		center	other	27½	min					Radium			clock 23:40:30; eclipse: "Radius oſtendebat partem illuminatam M. 27½"
+bookXII_moon_1592_pp188-211.md	1000	1592-06-14	23:50:24	11 50²⁄₅ corr.	corr	star	Vultur	center	hour_angle	21 35	deg	E				Armill.			clock 23:49:15
+bookXII_moon_1592_pp188-211.md	1001	1592-06-14	23:50:24	11 50²⁄₅ corr.	corr	moon		center	other	30	min							quaſi	clock 23:49:15; eclipse: "Magnitudo partis illuminatæ quaſi 30 M."
+bookXII_moon_1592_pp188-211.md	1004	1592-06-14	23:59:40	11 59⅔ corr.	corr	moon		center	other	11 59⅔	time								clock 23:58:30; eclipse end: "Tota ☾ viſa eſt recuperaße lumen" (l.1003); Tycho adopts H. 11 M. 58 (l.1005)
+bookXII_moon_1592_pp188-211.md	1004	1592-06-14	23:59:40	11 59⅔ corr.	corr	star	Vultur	center	hour_angle	19 11	deg	E				Armill.			clock 23:58:30
+bookXII_moon_1592_pp188-211.md	1007	1592-06-15	00:03:45	12 3¾	corr	moon		center	transit_time	12 3¾	time								clock 00:02:20; corr. implied by brace (not printed); after midnight; footnote: "quantum inter nubes obſeruare licuit"; "Tranſiuit medium ☾ per merid."
+bookXII_moon_1592_pp188-211.md	1007	1592-06-15	00:03:45	12 3¾	corr	moon		lower	alt_merid	9 1	deg					Volub.			clock 00:02:20; corr. implied by brace (not printed); after midnight; footnote: "quantum inter nubes obſeruare licuit"
+bookXII_moon_1592_pp188-211.md	1008	1592-06-15	00:03:45	12 3¾	corr	moon		lower	alt_merid	8 59½	deg					Chalyb.			clock 00:02:20; corr. implied by brace (not printed); after midnight; footnote: "quantum inter nubes obſeruare licuit"
+bookXII_moon_1592_pp188-211.md	1009	1592-06-15	00:05:20	12 5⅓	clock	star	Vultur	center	hour_angle	17 38	deg	E				Armill.			"Pro horologio"; after midnight
+bookXII_moon_1592_pp188-211.md	1010	1592-06-15	00:09:30	12 9½	clock	star	Vultur	center	hour_angle	16 35	deg	E				Armill.			after midnight
+bookXII_moon_1592_pp188-211.md	1011	1592-06-15	00:12:20	12 12⅓	clock	star	Vultur	center	hour_angle	15 53	deg	E				Armill.			after midnight
+bookXII_moon_1592_pp188-211.md	1034	1592-06-14				star	Borealis Lanx ♎	center	hour_angle	36 15	deg	W							Wittenberg (M. Christianus Iohannis Ripensis), untimed; before the Moon's meridian transit (left column of figures), date 14 June; figure 1; "Borealis Lanx ♎ occid."
+bookXII_moon_1592_pp188-211.md	1034	1592-06-14				moon		lower	alt	12½	deg					Quadrantem			Wittenberg (M. Christianus Iohannis Ripensis), untimed; before the Moon's meridian transit (left column of figures), date 14 June; figure 1; "Altit. infer. limb. ☾ per Quadrantem"
+bookXII_moon_1592_pp188-211.md	1036	1592-06-14				star	Borealis Lanx ♎	center	hour_angle	37 0	deg	W							Wittenberg (M. Christianus Iohannis Ripensis), untimed; before the Moon's meridian transit (left column of figures), date 14 June; figure 2 (Eclipſis maxima)
+bookXII_moon_1592_pp188-211.md	1036	1592-06-14				moon		lower	alt	13 0	deg					Quadrantem			Wittenberg (M. Christianus Iohannis Ripensis), untimed; before the Moon's meridian transit (left column of figures), date 14 June; figure 2 (Eclipſis maxima)
+bookXII_moon_1592_pp188-211.md	1040	1592-06-14				star	Borealis Lanx ♎	center	hour_angle	38 20	deg	W							Wittenberg (M. Christianus Iohannis Ripensis), untimed; before the Moon's meridian transit (left column of figures), date 14 June; figure 3
+bookXII_moon_1592_pp188-211.md	1043	1592-06-14				star	bor. lancis	center	alt	23 30	deg								Wittenberg (M. Christianus Iohannis Ripensis), untimed; before the Moon's meridian transit (left column of figures), date 14 June; figure 3; "Altit. bor. lancis"
+bookXII_moon_1592_pp188-211.md	1049	1592-06-14				star	Vultur	center	hour_angle	26 0	deg	E							Wittenberg (M. Christianus Iohannis Ripensis), untimed; before the Moon's meridian transit (left column of figures), date 14 June; figure 4
+bookXII_moon_1592_pp188-211.md	1049	1592-06-14				moon		west	hour_angle	2½	deg	E							Wittenberg (M. Christianus Iohannis Ripensis), untimed; before the Moon's meridian transit (left column of figures), date 14 June; figure 4; "Occ. limb. ☾ orient."
+bookXII_moon_1592_pp188-211.md	1034	1592-06-15				star	Vultur	center	hour_angle	23 30	deg	E							Wittenberg (M. Christianus Iohannis Ripensis), untimed; at/after the Moon's meridian transit (right column), date 15 June assumed since the transit at Hven was 00:03 (l.1007); figure 5 ("☾ in meridiano")
+bookXII_moon_1592_pp188-211.md	1034	1592-06-15				moon		lower	alt_merid	14	deg								Wittenberg (M. Christianus Iohannis Ripensis), untimed; at/after the Moon's meridian transit (right column), date 15 June assumed since the transit at Hven was 00:03 (l.1007); figure 5; printed "14 grad." under "☾ in meridiano / Alt. infer. lymbi"
+bookXII_moon_1592_pp188-211.md	1038	1592-06-15				star	Vultur	center	hour_angle	21⅚	deg	E							Wittenberg (M. Christianus Iohannis Ripensis), untimed; at/after the Moon's meridian transit (right column), date 15 June assumed since the transit at Hven was 00:03 (l.1007); figure 6
+bookXII_moon_1592_pp188-211.md	1043	1592-06-15				star	Vultur	center	hour_angle	20 20	deg	E							Wittenberg (M. Christianus Iohannis Ripensis), untimed; at/after the Moon's meridian transit (right column), date 15 June assumed since the transit at Hven was 00:03 (l.1007); figure 7
+bookXII_moon_1592_pp188-211.md	1049	1592-06-15				star	Vultur	center	hour_angle	16 15	deg	E							Wittenberg (M. Christianus Iohannis Ripensis), untimed; at/after the Moon's meridian transit (right column), date 15 June assumed since the transit at Hven was 00:03 (l.1007); figure 8
+bookXII_moon_1592_pp188-211.md	1049	1592-06-15				moon		lower	alt	13 30	deg								Wittenberg (M. Christianus Iohannis Ripensis), untimed; at/after the Moon's meridian transit (right column), date 15 June assumed since the transit at Hven was 00:03 (l.1007); figure 8; "Altit. infer. lymbi"
+bookXII_moon_1592_pp188-211.md	1066	1592-07-11	21:53:20	H. 9 53⅓'	clock	moon		center	transit_time	9 53⅓	time								"Tranſibat medium corporis ☾ per meridianum"
+bookXII_moon_1592_pp188-211.md	1070	1592-07-11	21:53:20	H. 9 53⅓'	clock	moon		upper	alt_merid	9 46½	deg					Chalyb.			Moon partly in thin clouds (l.1074)
+bookXII_moon_1592_pp188-211.md	1071	1592-07-11	21:53:20	H. 9 53⅓'	clock	moon		upper	alt_merid	9 46	deg					Volub.			Moon partly in thin clouds (l.1074)
+bookXII_moon_1592_pp188-211.md	1072	1592-07-11	21:53:20	H. 9 53⅓'	clock	moon		lower	alt_merid	9 21	deg					Volub.			l.1074: inferior limbus exacte obſeruari non poßet (clouds)
+bookXII_moon_1592_pp188-211.md	1078	1592-07-11	22:03:40	H. 10 3⅔'	clock	star	Vultur	center	hour_angle	20 30	deg	E				Armill.			"Pro horologio corrigendo"; "Vultur or. in æquat."

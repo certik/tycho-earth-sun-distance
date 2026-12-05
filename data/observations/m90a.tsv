@@ -1,0 +1,362 @@
+file	line	date	time	time_raw	time_kind	body	name	point	quantity	value_raw	unit	dir	ref_body	ref_name	ref_point	instrument	pinnule	remark	note
+bookXII_moon_1590_pp016-029.md	10	1590-02-04				moon		center	diameter	31	min					Armill.	vno		printed 31'; untimed (before 20:05); per Armillas
+bookXII_moon_1590_pp016-029.md	11	1590-02-04				moon		center	diameter	31½	min					Armill.			pinnule not printed (row between vno and altero); untimed
+bookXII_moon_1590_pp016-029.md	12	1590-02-04				moon		center	diameter	31½	min					Armill.	altero		untimed
+bookXII_moon_1590_pp016-029.md	21	1590-02-04	20:05:20	H. 8 M. 5⅓	clock	moon		upper	decl	19 54¼	deg	N				Armill.			time on line 20; N from LOCA LUNÆ (Decl. centri 19 41 B.); editor fn ²: margin 'Aurif'
+bookXII_moon_1590_pp016-029.md	22	1590-02-04	20:05:20	H. 8 M. 5⅓	clock	moon		lower	decl	19 22½	deg	N				Armill.			time on line 20; N from LOCA LUNÆ (Decl. centri 19 41 B.); Diameter 31¾ below is the difference (excluded)
+bookXII_moon_1590_pp016-029.md	26	1590-02-04	20:10:30	8 10' 30"	clock	moon		upper	decl	19 53⅓	deg	N				Armill.			time on line 24 (Repetita declin.); N from LOCA LUNÆ (Decl. centri 19 41 B.)
+bookXII_moon_1590_pp016-029.md	27	1590-02-04	20:10:30	8 10' 30"	clock	moon		lower	decl	19 23⅙	deg	N				Armill.			time on line 24; N from LOCA LUNÆ (Decl. centri 19 41 B.); Diameter 30 10 below is the difference (excluded)
+bookXII_moon_1590_pp016-029.md	29	1590-02-04	20:18:40	8 18⅔	clock	moon		west	distance	31 10	deg		star	Aldeboram	center				
+bookXII_moon_1590_pp016-029.md	30	1590-02-04	20:20:20	8 20⅓	clock	moon		west	distance	31 11¾	deg		star	Aldeboram	center				
+bookXII_moon_1590_pp016-029.md	31	1590-02-04	20:21:10	8 21⅙	clock	moon		west	distance	31 12¼	deg		star	Aldeboram	center				
+bookXII_moon_1590_pp016-029.md	32	1590-02-04	20:23:40	8 23⅔	clock	moon		west	distance	31 12¾	deg		star	Aldeboram	center				
+bookXII_moon_1590_pp016-029.md	34	1590-02-04	20:28:10	8 28⅙	clock	moon		upper	alt	53 57 10	deg					Chalyb.			time on line 33
+bookXII_moon_1590_pp016-029.md	35	1590-02-04	20:28:10	8 28⅙	clock	moon		lower	alt	53 26 30	deg					Chalyb.			time on line 33
+bookXII_moon_1590_pp016-029.md	36	1590-02-04	20:28:10	8 28⅙	clock	moon		upper	alt	53 57 40	deg					Volub.			time on line 33
+bookXII_moon_1590_pp016-029.md	37	1590-02-04	20:28:10	8 28⅙	clock	moon		lower	alt	53 26 20	deg					Volub.			time on line 33
+bookXII_moon_1590_pp016-029.md	38	1590-02-04	20:40:50	8 40⅚	clock	moon		west	distance	15 59	deg		star	inferius caput ♊	center				
+bookXII_moon_1590_pp016-029.md	39	1590-02-04	20:42:30	8 42½	clock	moon		west	distance	16 1	deg		star	inferius caput ♊	center				
+bookXII_moon_1590_pp016-029.md	40	1590-02-04	20:43:10	8 43⅙	clock	moon		west	distance	16 0	deg		star	inferius caput ♊	center				
+bookXII_moon_1590_pp016-029.md	41	1590-02-04	20:45:20	8 45⅓	clock	moon		west	distance	15 58⅔	deg		star	inferius caput ♊	center				
+bookXII_moon_1590_pp016-029.md	42	1590-02-04	20:47	8 47	clock	moon		west	distance	15 59	deg		star	inferius caput ♊	center				
+bookXII_moon_1590_pp016-029.md	43	1590-02-04	20:48:10	8 48⅙	clock	moon		west	distance	15 58	deg		star	inferius caput ♊	center				
+bookXII_moon_1590_pp016-029.md	53	1590-02-04	20:49:10	8 49⅙	clock	moon		west	distance	15 56	deg		star	inferius caput ♊	center				
+bookXII_moon_1590_pp016-029.md	54	1590-02-04	20:50:30	8 50½	clock	moon		west	distance	31 21	deg		star	oculum ♉	center				
+bookXII_moon_1590_pp016-029.md	55	1590-02-04	20:51:30	8 51½	clock	moon		west	distance	31 21¾	deg		star	oculum ♉	center				
+bookXII_moon_1590_pp016-029.md	56	1590-02-04	20:52:35	8 52 35	clock	moon		upper	decl	19 54	deg	N				Armill.			N from LOCA LUNÆ (Decl. centri 19 41 B.)
+bookXII_moon_1590_pp016-029.md	57	1590-02-04	20:52:35	8 52 35	clock	moon		lower	decl	19 22	deg	N				Armill.			N from LOCA LUNÆ (Decl. centri 19 41 B.)
+bookXII_moon_1590_pp016-029.md	59	1590-02-04	20:55:20	8 55 20	clock	moon		west	distance	31 24	deg		star	oc. ♉	center				time on line 58
+bookXII_moon_1590_pp016-029.md	60	1590-02-04	20:56:20	8 56⅓	clock	moon		west	distance	31 24	deg		star	oc. ♉	center				Repetita
+bookXII_moon_1590_pp016-029.md	61	1590-02-04	20:57	8 57	clock	moon		west	distance	31 25¼	deg		star	oc. ♉	center				
+bookXII_moon_1590_pp016-029.md	62	1590-02-04	20:59:15	8 59 15	clock	moon		west	distance	15 54⅓	deg		star	inferius caput ♊	center				
+bookXII_moon_1590_pp016-029.md	63	1590-02-04	21:00:05	9 0 5	clock	moon		west	distance	15 55	deg		star	inferius caput ♊	center				
+bookXII_moon_1590_pp016-029.md	64	1590-02-04	21:00:50	9 0 50	clock	moon		west	distance	15 54⅙	deg		star	inferius caput ♊	center				
+bookXII_moon_1590_pp016-029.md	70	1590-02-04				moon		upper	decl	19 55½	deg	N				Armill.			untimed, after 21:00:50; N from LOCA LUNÆ (Decl. centri 19 41 B.)
+bookXII_moon_1590_pp016-029.md	71	1590-02-04				moon		lower	decl	19 27	deg	N				Armill.			untimed, after 21:00:50; N from LOCA LUNÆ (Decl. centri 19 41 B.)
+bookXII_moon_1590_pp016-029.md	83	1590-02-28	14:25:30	2 25½	clock	sun		center	hour_angle	36 13½	deg	W				Armill.			'☉ occ.'
+bookXII_moon_1590_pp016-029.md	83	1590-02-28	14:25:30	2 25½	clock	moon		west	hour_angle	22 30	deg	E				Armill.			header '☾ occ. limb. orient.': Moon's occidental limb, east of meridian (values decrease with time, cf. 1 Mar 'Occ. limb. ☾ orient.')
+bookXII_moon_1590_pp016-029.md	83	1590-02-28	14:25:30	2 25½	clock	moon		upper	alt	43 7⅚	deg								'Alt. ſup. cornu ☾'; instrument not printed
+bookXII_moon_1590_pp016-029.md	83	1590-02-28	14:25:30	2 25½	clock	sun		center	alt	23 7⅚	deg					Chalyb.			
+bookXII_moon_1590_pp016-029.md	84	1590-02-28	14:30:00	2 30 0	clock	sun		center	hour_angle	37 15	deg	W				Armill.			'☉ occ.'
+bookXII_moon_1590_pp016-029.md	84	1590-02-28	14:30:00	2 30 0	clock	moon		west	hour_angle	21 23½	deg	E				Armill.			header '☾ occ. limb. orient.': Moon's occidental limb, east of meridian (values decrease with time, cf. 1 Mar 'Occ. limb. ☾ orient.')
+bookXII_moon_1590_pp016-029.md	84	1590-02-28	14:30:00	2 30 0	clock	moon		upper	alt	43 28½	deg								'Alt. ſup. cornu ☾'; instrument not printed
+bookXII_moon_1590_pp016-029.md	84	1590-02-28	14:30:00	2 30 0	clock	sun		center	alt	22 42⅔	deg					Chalyb.			
+bookXII_moon_1590_pp016-029.md	85	1590-02-28	14:32:55	2 32 55	clock	sun		center	hour_angle	37 59	deg	W				Armill.			'☉ occ.'
+bookXII_moon_1590_pp016-029.md	85	1590-02-28	14:32:55	2 32 55	clock	moon		west	hour_angle	20 42½	deg	E				Armill.			header '☾ occ. limb. orient.': Moon's occidental limb, east of meridian (values decrease with time, cf. 1 Mar 'Occ. limb. ☾ orient.')
+bookXII_moon_1590_pp016-029.md	85	1590-02-28	14:32:55	2 32 55	clock	moon		upper	alt	43 38⅓	deg								'Alt. ſup. cornu ☾'; instrument not printed
+bookXII_moon_1590_pp016-029.md	85	1590-02-28	14:32:55	2 32 55	clock	sun		center	alt	22 26½	deg					Chalyb.			
+bookXII_moon_1590_pp016-029.md	89	1590-02-28	14:37:55	2 37 55	clock	sun		center	hour_angle	39 9¾	deg	W				Armill.			'☉ occ.'
+bookXII_moon_1590_pp016-029.md	89	1590-02-28	14:37:55	2 37 55	clock	moon		west	hour_angle	19 28	deg	E				Armill.			header '☾ occ. limb. orient.': Moon's occidental limb, east of meridian (values decrease with time, cf. 1 Mar 'Occ. limb. ☾ orient.')
+bookXII_moon_1590_pp016-029.md	89	1590-02-28	14:37:55	2 37 55	clock	sun		center	alt	22 0	deg					Chalyb.			
+bookXII_moon_1590_pp016-029.md	87	1590-02-28	14:33:40	2 33 40	clock	moon		upper	decl	12 30	deg					Armill.			N/S not printed; no LOCA LUNÆ reduction for this day
+bookXII_moon_1590_pp016-029.md	88	1590-02-28	14:33:40	2 33 40	clock	moon		lower	decl	12 1	deg					Armill.			N/S not printed; no LOCA LUNÆ reduction for this day
+bookXII_moon_1590_pp016-029.md	90	1590-02-28	14:39:40	2 39 40	clock	moon		upper	decl	12 31	deg					Armill.			N/S not printed; no LOCA LUNÆ reduction for this day
+bookXII_moon_1590_pp016-029.md	91	1590-02-28	14:39:40	2 39 40	clock	moon		lower	decl	12 2¼	deg					Armill.			N/S not printed; no LOCA LUNÆ reduction for this day
+bookXII_moon_1590_pp016-029.md	101	1590-03-01	15:34:45	3 34 45	clock	sun		center	alt	15 53⅔	deg								instrument not printed
+bookXII_moon_1590_pp016-029.md	101	1590-03-01	15:34:45	3 34 45	clock	sun		center	hour_angle	54 15	deg	W				Armill.			'☉ occid.'
+bookXII_moon_1590_pp016-029.md	101	1590-03-01	15:34:45	3 34 45	clock	moon		west	hour_angle	17 23¼	deg	E				Armill.			'Occ. limb. ☾ orient.'
+bookXII_moon_1590_pp016-029.md	101	1590-03-01	15:34:45	3 34 45	clock	moon		west	ra_diff	71 38¼	deg	E	sun		center	Armill.			'Diſt. æquat.'; equals exactly the sum of ☉ occid. and ☾ orient. in the same row, computed (54 15 + 17 23¼ = 71 38¼): duplicate of the two hour angles, not compared
+bookXII_moon_1590_pp016-029.md	101	1590-03-01	15:34:45	3 34 45	clock	moon		upper	decl	16 0	deg	N				Armill.			N from LOCA LUNÆ (Decl. 15 44½ B.)
+bookXII_moon_1590_pp016-029.md	101	1590-03-01	15:34:45	3 34 45	clock	moon		lower	decl	15 28½	deg	N				Armill.			N from LOCA LUNÆ (Decl. 15 44½ B.)
+bookXII_moon_1590_pp016-029.md	102	1590-03-01	15:40:35	3 40 35	clock	sun		center	alt	15 8⅙	deg								instrument not printed
+bookXII_moon_1590_pp016-029.md	102	1590-03-01	15:40:35	3 40 35	clock	sun		center	hour_angle	55 41	deg	W				Armill.			'☉ occid.'
+bookXII_moon_1590_pp016-029.md	102	1590-03-01	15:40:35	3 40 35	clock	moon		west	hour_angle	15 56	deg	E				Armill.			'Occ. limb. ☾ orient.'
+bookXII_moon_1590_pp016-029.md	102	1590-03-01	15:40:35	3 40 35	clock	moon		west	ra_diff	71 37	deg	E	sun		center	Armill.			'Diſt. æquat.'; equals exactly the sum of ☉ occid. and ☾ orient. in the same row, computed (54 15 + 17 23¼ = 71 38¼): duplicate of the two hour angles, not compared
+bookXII_moon_1590_pp016-029.md	102	1590-03-01	15:40:35	3 40 35	clock	moon		upper	alt	48 10¾	deg					Volub.			'Alt. ſup. cornu ☾ per Volub.'
+bookXII_moon_1590_pp016-029.md	103	1590-03-01	15:43:30	3 43½	clock	sun		center	alt	14 48⅔	deg								instrument not printed
+bookXII_moon_1590_pp016-029.md	103	1590-03-01	15:43:30	3 43½	clock	sun		center	hour_angle	56 27	deg	W				Armill.			'☉ occid.'
+bookXII_moon_1590_pp016-029.md	103	1590-03-01	15:43:30	3 43½	clock	moon		west	hour_angle	15 11⅓	deg	E				Armill.			'Occ. limb. ☾ orient.'
+bookXII_moon_1590_pp016-029.md	103	1590-03-01	15:43:30	3 43½	clock	moon		west	ra_diff	71 38⅓	deg	E	sun		center	Armill.			'Diſt. æquat.'; equals exactly the sum of ☉ occid. and ☾ orient. in the same row, computed (54 15 + 17 23¼ = 71 38¼): duplicate of the two hour angles, not compared
+bookXII_moon_1590_pp016-029.md	103	1590-03-01	15:43:30	3 43½	clock	moon		upper	decl	15 59½	deg	N				Armill.			N from LOCA LUNÆ (Decl. 15 44½ B.)
+bookXII_moon_1590_pp016-029.md	103	1590-03-01	15:43:30	3 43½	clock	moon		lower	decl	15 28¼	deg	N				Armill.			N from LOCA LUNÆ (Decl. 15 44½ B.)
+bookXII_moon_1590_pp016-029.md	103	1590-03-01	15:43:30	3 43½	clock	moon		upper	alt	48 21⅔	deg					Volub.			'Alt. ſup. cornu ☾ per Volub.'
+bookXII_moon_1590_pp016-029.md	104	1590-03-01	15:46:50	3 46⅚	clock	sun		center	alt	14 24⅓	deg								instrument not printed
+bookXII_moon_1590_pp016-029.md	104	1590-03-01	15:46:50	3 46⅚	clock	sun		center	hour_angle	57 20	deg	W				Armill.			'☉ occid.'
+bookXII_moon_1590_pp016-029.md	104	1590-03-01	15:46:50	3 46⅚	clock	moon		west	hour_angle	14 21¼	deg	E				Armill.			'Occ. limb. ☾ orient.'
+bookXII_moon_1590_pp016-029.md	104	1590-03-01	15:46:50	3 46⅚	clock	moon		west	ra_diff	71 41¼	deg	E	sun		center	Armill.			'Diſt. æquat.'; equals exactly the sum of ☉ occid. and ☾ orient. in the same row, computed (54 15 + 17 23¼ = 71 38¼): duplicate of the two hour angles, not compared
+bookXII_moon_1590_pp016-029.md	104	1590-03-01	15:46:50	3 46⅚	clock	moon		upper	alt	48 31⅚	deg					Volub.			'Alt. ſup. cornu ☾ per Volub.'
+bookXII_moon_1590_pp016-029.md	105	1590-03-01	15:49:40	3 49⅔	clock	sun		center	alt	14 4	deg								instrument not printed
+bookXII_moon_1590_pp016-029.md	105	1590-03-01	15:49:40	3 49⅔	clock	sun		center	hour_angle	58 4	deg	W				Armill.			'☉ occid.'
+bookXII_moon_1590_pp016-029.md	105	1590-03-01	15:49:40	3 49⅔	clock	moon		west	hour_angle	13 40½	deg	E				Armill.			'Occ. limb. ☾ orient.'
+bookXII_moon_1590_pp016-029.md	105	1590-03-01	15:49:40	3 49⅔	clock	moon		west	ra_diff	71 44½	deg	E	sun		center	Armill.			'Diſt. æquat.'; equals exactly the sum of ☉ occid. and ☾ orient. in the same row, computed (54 15 + 17 23¼ = 71 38¼): duplicate of the two hour angles, not compared
+bookXII_moon_1590_pp016-029.md	105	1590-03-01	15:49:40	3 49⅔	clock	moon		upper	decl	16 0⅙	deg	N				Armill.			N from LOCA LUNÆ (Decl. 15 44½ B.)
+bookXII_moon_1590_pp016-029.md	105	1590-03-01	15:49:40	3 49⅔	clock	moon		lower	decl	15 29	deg	N				Armill.			N from LOCA LUNÆ (Decl. 15 44½ B.)
+bookXII_moon_1590_pp016-029.md	105	1590-03-01	15:49:40	3 49⅔	clock	moon		upper	alt	48 39¾	deg					Volub.			'Alt. ſup. cornu ☾ per Volub.'
+bookXII_moon_1590_pp016-029.md	106	1590-03-01	16:16	4 16	clock	sun		center	alt	10 49	deg								instrument not printed
+bookXII_moon_1590_pp016-029.md	106	1590-03-01	16:16	4 16	clock	sun		center	hour_angle	64 43½	deg	W				Armill.			'☉ occid.'
+bookXII_moon_1590_pp016-029.md	106	1590-03-01	16:16	4 16	clock	moon		west	hour_angle	7 6½	deg	E				Armill.			'Occ. limb. ☾ orient.'
+bookXII_moon_1590_pp016-029.md	106	1590-03-01	16:16	4 16	clock	moon		west	ra_diff	71 50	deg	E	sun		center	Armill.			'Diſt. æquat.'; equals exactly the sum of ☉ occid. and ☾ orient. in the same row, computed (54 15 + 17 23¼ = 71 38¼): duplicate of the two hour angles, not compared
+bookXII_moon_1590_pp016-029.md	107	1590-03-01	16:18:30	4 18½	clock	sun		center	alt	10 20	deg								instrument not printed
+bookXII_moon_1590_pp016-029.md	107	1590-03-01	16:18:30	4 18½	clock	sun		center	hour_angle	65 20	deg	W				Armill.			'☉ occid.'
+bookXII_moon_1590_pp016-029.md	107	1590-03-01	16:18:30	4 18½	clock	moon		west	hour_angle	6 30	deg	E				Armill.			'Occ. limb. ☾ orient.'
+bookXII_moon_1590_pp016-029.md	107	1590-03-01	16:18:30	4 18½	clock	moon		west	ra_diff	71 50	deg	E	sun		center	Armill.			'Diſt. æquat.'; equals exactly the sum of ☉ occid. and ☾ orient. in the same row, computed (54 15 + 17 23¼ = 71 38¼): duplicate of the two hour angles, not compared
+bookXII_moon_1590_pp016-029.md	107	1590-03-01	16:18:30	4 18½	clock	moon		upper	alt	49 48	deg					Volub.			'Alt. ſup. cornu ☾ per Volub.'
+bookXII_moon_1590_pp016-029.md	108	1590-03-01	16:21:40	4 21⅔	clock	moon		upper	decl	16 3½	deg	N				Armill.			N from LOCA LUNÆ (Decl. 15 44½ B.)
+bookXII_moon_1590_pp016-029.md	108	1590-03-01	16:21:40	4 21⅔	clock	moon		lower	decl	15 33	deg	N				Armill.			N from LOCA LUNÆ (Decl. 15 44½ B.)
+bookXII_moon_1590_pp016-029.md	109	1590-03-01	16:23:00	4 23 0	clock	sun		center	alt	9 42½	deg								instrument not printed
+bookXII_moon_1590_pp016-029.md	109	1590-03-01	16:23:00	4 23 0	clock	sun		center	decl	3 36½	deg					Armill.	vtroque		'Declinatio ☉ … vtroque pinnacidio' in the 4 23 0 row; N/S not printed
+bookXII_moon_1590_pp016-029.md	127	1590-03-03	17:33	5 33 corr.	corr	moon		west	distance	52 21½	deg		venus		center				clock 17:32:20 (5 32⅓ bracketed with 5 33 corr.); LOCA LUNÆ adds semidiam. 15½
+bookXII_moon_1590_pp016-029.md	127	1590-03-03	17:33	5 33 corr.	corr	moon		upper	decl	19 45½	deg					Armill.			clock 17:32:20; N/S not printed (LOCA LUNÆ: Decl. centri ☾ 19 29, no B./M.)
+bookXII_moon_1590_pp016-029.md	128	1590-03-03	17:33	5 33 corr.	corr	moon		lower	decl	19 13¼	deg					Armill.			clock 17:32:20; N/S not printed (LOCA LUNÆ: Decl. centri ☾ 19 29, no B./M.)
+bookXII_moon_1590_pp016-029.md	129	1590-03-03	17:35	5 35	clock	moon		upper	alt	52 25	deg								instrument not printed
+bookXII_moon_1590_pp016-029.md	130	1590-03-03	17:35:50	5 35⅚	clock	moon		west	distance	52 23½	deg		venus		center				
+bookXII_moon_1590_pp016-029.md	130	1590-03-03	17:35:50	5 35⅚	clock	moon		upper	decl	19 45	deg					Armill.			N/S not printed (LOCA LUNÆ: Decl. centri ☾ 19 29, no B./M.)
+bookXII_moon_1590_pp016-029.md	131	1590-03-03	17:35:50	5 35⅚	clock	moon		lower	decl	19 13	deg					Armill.			N/S not printed (LOCA LUNÆ: Decl. centri ☾ 19 29, no B./M.)
+bookXII_moon_1590_pp016-029.md	132	1590-03-03	17:41	5 41	clock	moon		west	distance	52 25	deg		venus		center				time 5 41 printed on line 133, bracketing lines 132-135
+bookXII_moon_1590_pp016-029.md	132	1590-03-03	17:41	5 41	clock	moon		upper	decl	19 45	deg					Armill.			time 5 41 printed on line 133, bracketing lines 132-135; printed in italics; N/S not printed (LOCA LUNÆ: Decl. centri ☾ 19 29, no B./M.)
+bookXII_moon_1590_pp016-029.md	132	1590-03-03	17:41	5 41	clock	moon		upper	alt	52 41½	deg								time 5 41 printed on line 133, bracketing lines 132-135; printed in italics
+bookXII_moon_1590_pp016-029.md	133	1590-03-03	17:41	5 41	clock	moon		lower	decl	19 13	deg					Armill.			N/S not printed (LOCA LUNÆ: Decl. centri ☾ 19 29, no B./M.)
+bookXII_moon_1590_pp016-029.md	135	1590-03-03	17:41	5 41	clock	moon		west	azimuth	19 35	deg								time 5 41 printed on line 133, bracketing lines 132-135; printed in italics 'Azim. occ. limb. 19 35': occ. may mean west limb or west azimuth; direction not stated
+bookXII_moon_1590_pp016-029.md	135	1590-03-03	17:41	5 41	clock	venus		center	hour_angle	43 32	deg	W				Armill.			time 5 41 printed on line 133, bracketing lines 132-135; printed in italics '♀ occ. 43 32' beside the azimuth; taken as hour angle (as '☉ occid.' in this file), could be azimuth
+bookXII_moon_1590_pp016-029.md	145	1590-07-06	03:10:14	3ᴴ10' 14"	corr	moon		center	alt	0° 40'	deg					Radium		quaſi	altitude of centre by Aurifaber per radium aſtronomicum; times 'Horologij ad ☉ correctum'
+bookXII_moon_1590_pp016-029.md	147	1590-07-06	03:12:05	3 12 5	corr	sun		center	other	3 12 5	time								time when Sun's centre stood on the horizon at rising ('cum medius extabat ſupra Horizontem'); clock corrected to ☉
+bookXII_moon_1590_pp016-029.md	147	1590-07-06	03:12:05	3 12 5	corr	moon		lower	other	3 12 5	time								same moment: lower limb of setting ☾ touched the horizon ('ſtringebat inferior limbus ☾ᵃᵉ Finitorem'); Moon still full
+bookXII_moon_1590_pp016-029.md	157	1590-10-08				moon		east	distance	27 0⅙	deg		star	Aldeb.	center				untimed; morning (LOCA LUNÆ l. 880: H. 6 2' 30" A. M. for the row with Orion 29 52)
+bookXII_moon_1590_pp016-029.md	157	1590-10-08				moon		lower	decl	20 7	deg					Armill.			inf. cornu; N/S not printed (LOCA LUNÆ centre 20 28 15 / 20 30 20 without B./M.)
+bookXII_moon_1590_pp016-029.md	157	1590-10-08				moon		upper	decl	20 39	deg					Armill.		dubia	ſuper. cornu; N/S not printed (LOCA LUNÆ centre 20 28 15 / 20 30 20 without B./M.)
+bookXII_moon_1590_pp016-029.md	157	1590-10-08				star	luc. hum. Or.	center	hour_angle	27 5½	deg	W				Armill.			'Tunc erat luc. hum. Or. occ.'; untimed; morning (LOCA LUNÆ l. 880: H. 6 2' 30" A. M. for the row with Orion 29 52)
+bookXII_moon_1590_pp016-029.md	158	1590-10-08				moon		east	distance	27 1	deg		star	Aldeb.	center				untimed; morning (LOCA LUNÆ l. 880: H. 6 2' 30" A. M. for the row with Orion 29 52)
+bookXII_moon_1590_pp016-029.md	158	1590-10-08				moon		lower	decl	20 11½	deg					Armill.			inf. cornu; N/S not printed (LOCA LUNÆ centre 20 28 15 / 20 30 20 without B./M.)
+bookXII_moon_1590_pp016-029.md	158	1590-10-08				moon		upper	decl	20 44	deg					Armill.			ſuper. cornu; N/S not printed (LOCA LUNÆ centre 20 28 15 / 20 30 20 without B./M.)
+bookXII_moon_1590_pp016-029.md	158	1590-10-08				star	luc. hum. Or.	center	hour_angle	28 7	deg	W				Armill.			'Tunc erat luc. hum. Or. occ.'; untimed; morning (LOCA LUNÆ l. 880: H. 6 2' 30" A. M. for the row with Orion 29 52)
+bookXII_moon_1590_pp016-029.md	168	1590-10-08				moon		east	distance	53 4½	deg		star	cor ♌	center				untimed; morning (LOCA LUNÆ l. 880: H. 6 2' 30" A. M. for the row with Orion 29 52); Viceverſa table (columns as above)
+bookXII_moon_1590_pp016-029.md	168	1590-10-08				moon		lower	decl	20 13	deg					Armill.			inf. cornu; N/S not printed (LOCA LUNÆ centre 20 28 15 / 20 30 20 without B./M.); Viceverſa table (columns as above)
+bookXII_moon_1590_pp016-029.md	168	1590-10-08				moon		upper	decl	20 43½	deg					Armill.			ſuper. cornu; N/S not printed (LOCA LUNÆ centre 20 28 15 / 20 30 20 without B./M.); Viceverſa table (columns as above)
+bookXII_moon_1590_pp016-029.md	168	1590-10-08				star	luc. hum. Or.	center	hour_angle	29 52	deg	W				Armill.			'Tunc erat luc. hum. Or. occ.'; untimed; morning (LOCA LUNÆ l. 880: H. 6 2' 30" A. M. for the row with Orion 29 52); Viceverſa table (columns as above)
+bookXII_moon_1590_pp016-029.md	169	1590-10-08				moon		east	distance	53 5	deg		star	cor ♌	center				untimed; morning (LOCA LUNÆ l. 880: H. 6 2' 30" A. M. for the row with Orion 29 52); Viceverſa table (columns as above)
+bookXII_moon_1590_pp016-029.md	169	1590-10-08				moon		lower	decl	20 15⅔	deg					Armill.			inf. cornu; N/S not printed (LOCA LUNÆ centre 20 28 15 / 20 30 20 without B./M.); Viceverſa table (columns as above)
+bookXII_moon_1590_pp016-029.md	169	1590-10-08				moon		upper	decl	20 45	deg					Armill.			ſuper. cornu; N/S not printed (LOCA LUNÆ centre 20 28 15 / 20 30 20 without B./M.); Viceverſa table (columns as above)
+bookXII_moon_1590_pp016-029.md	169	1590-10-08				star	luc. hum. Or.	center	hour_angle	31 7	deg	W				Armill.			'Tunc erat luc. hum. Or. occ.'; untimed; morning (LOCA LUNÆ l. 880: H. 6 2' 30" A. M. for the row with Orion 29 52); Viceverſa table (columns as above)
+bookXII_moon_1590_pp016-029.md	177	1590-10-09	05:44	H. 17 M. 44	clock	star	canis minoris	center	transit_time	H. 17 M. 44	time								'Tranſitus canis minoris per meridianum'; astronomical hours from noon (MANE), H. 17 = 05 civil
+bookXII_moon_1590_pp016-029.md	185	1590-10-09				moon		east	distance	28 12	deg		star	luc. ped. Erichtonij	center				untimed (time star in row; LOCA LUNÆ uses H. 5 59½)
+bookXII_moon_1590_pp016-029.md	185	1590-10-09				moon		lower	decl	20 34	deg	N				Armill.			untimed (time star in row; LOCA LUNÆ uses H. 5 59½); N from LOCA LUNÆ (Decl. centri ☾ B. 20 53)
+bookXII_moon_1590_pp016-029.md	185	1590-10-09				star	Canis minor	center	hour_angle	3 46	deg	W				Armill.			'Tunc erat Canis minor occid.'; untimed (time star in row; LOCA LUNÆ uses H. 5 59½)
+bookXII_moon_1590_pp016-029.md	186	1590-10-09				moon		east	distance	28 12	deg		star	luc. ped. Erichtonij	center				untimed (time star in row; LOCA LUNÆ uses H. 5 59½)
+bookXII_moon_1590_pp016-029.md	186	1590-10-09				moon		upper	decl	21 8	deg	N				Armill.			untimed (time star in row; LOCA LUNÆ uses H. 5 59½); N from LOCA LUNÆ (Decl. centri ☾ B. 20 53)
+bookXII_moon_1590_pp016-029.md	186	1590-10-09				star	Canis minor	center	hour_angle	4 48	deg	W				Armill.			'Tunc erat Canis minor occid.'; untimed (time star in row; LOCA LUNÆ uses H. 5 59½)
+bookXII_moon_1590_pp016-029.md	187	1590-10-09				moon		east	distance	28 18	deg		star	luc. ped. Erichtonij	center				untimed (time star in row; LOCA LUNÆ uses H. 5 59½)
+bookXII_moon_1590_pp016-029.md	187	1590-10-09				moon		lower	decl	20 31	deg	N				Armill.			untimed (time star in row; LOCA LUNÆ uses H. 5 59½); N from LOCA LUNÆ (Decl. centri ☾ B. 20 53)
+bookXII_moon_1590_pp016-029.md	187	1590-10-09				moon		upper	decl	21 6	deg	N				Armill.			untimed (time star in row; LOCA LUNÆ uses H. 5 59½); N from LOCA LUNÆ (Decl. centri ☾ B. 20 53)
+bookXII_moon_1590_pp016-029.md	187	1590-10-09				star	Canis minor	center	hour_angle	6 7⅔	deg	W				Armill.			'Tunc erat Canis minor occid.'; untimed (time star in row; LOCA LUNÆ uses H. 5 59½)
+bookXII_moon_1590_pp016-029.md	188	1590-10-09				moon		east	distance	28 19	deg		star	luc. ped. Erichtonij	center				untimed (time star in row; LOCA LUNÆ uses H. 5 59½)
+bookXII_moon_1590_pp016-029.md	188	1590-10-09				moon		lower	decl	20 35	deg	N				Armill.			untimed (time star in row; LOCA LUNÆ uses H. 5 59½); N from LOCA LUNÆ (Decl. centri ☾ B. 20 53)
+bookXII_moon_1590_pp016-029.md	188	1590-10-09				moon		upper	decl	21 7	deg	N				Armill.			untimed (time star in row; LOCA LUNÆ uses H. 5 59½); N from LOCA LUNÆ (Decl. centri ☾ B. 20 53)
+bookXII_moon_1590_pp016-029.md	188	1590-10-09				star	Canis minor	center	hour_angle	8 1½	deg	W				Armill.			'Tunc erat Canis minor occid.'; untimed (time star in row; LOCA LUNÆ uses H. 5 59½)
+bookXII_moon_1590_pp016-029.md	196	1590-10-09				moon		upper	decl	21 5½	deg	N				Armill.			untimed; N from LOCA LUNÆ (Decl. centri ☾ B. 20 53)
+bookXII_moon_1590_pp016-029.md	197	1590-10-09				moon		lower	decl	20 36	deg	N				Armill.			untimed; N from LOCA LUNÆ (Decl. centri ☾ B. 20 53)
+bookXII_moon_1590_pp016-029.md	198	1590-10-09				venus		center	hour_angle	48 31	deg	E				Armill.			untimed; '♀ orientalis'; line 200 restates as 47 31
+bookXII_moon_1590_pp016-029.md	200	1590-10-09				venus		center	hour_angle	47 31	deg	E				Armill.			untimed; 'a Meridiano verſus ortum'; differs from 48 31 on line 198
+bookXII_moon_1590_pp016-029.md	200	1590-10-09				moon		east	other	23 32	deg					Armillas Zodiacales			untimed; ecliptic longitude of east limb in ♋ read on Armillae Zodiacales set on ♀ at 0° ♎ (primo gradu ♎ exacte completo), when ♀ 47 31 E
+bookXII_moon_1590_pp016-029.md	204	1590-10-09				moon		upper	decl	21 6½	deg	N				Armill.			untimed, with ♀ 47 31 E (line 200); N from LOCA LUNÆ (Decl. centri ☾ B. 20 53)
+bookXII_moon_1590_pp016-029.md	205	1590-10-09				moon		lower	decl	20 36	deg	N				Armill.			untimed, with ♀ 47 31 E (line 200); N from LOCA LUNÆ (Decl. centri ☾ B. 20 53)
+bookXII_moon_1590_pp016-029.md	207	1590-10-09				venus		center	hour_angle	46 57	deg	E				Armill.			untimed; when 13½ ♌ was in the meridian (zodiacal armillae setting)
+bookXII_moon_1590_pp016-029.md	207	1590-10-09				moon		east	other	23 33	deg					Armillas Zodiacales			untimed; ecliptic longitude of east limb in ♋ (eodem modo), ♀ set at 0° ♎; meridian at 13½ ♌, ♀ 46 57 E
+bookXII_moon_1590_pp016-029.md	209	1590-10-09				venus		center	hour_angle	44 55	deg	E				Armill.			untimed; when 15 0 ♌ was in the meridian
+bookXII_moon_1590_pp016-029.md	213	1590-10-09				moon		upper	decl	21 3⅓	deg	N				Armill.			untimed, with ♀ 44 55 E (line 209); N from LOCA LUNÆ (Decl. centri ☾ B. 20 53)
+bookXII_moon_1590_pp016-029.md	214	1590-10-09				moon		lower	decl	20 36½	deg	N				Armill.			untimed, with ♀ 44 55 E (line 209); N from LOCA LUNÆ (Decl. centri ☾ B. 20 53)
+bookXII_moon_1590_pp016-029.md	218	1590-10-10				star	Canis minor	center	hour_angle	10 31	deg	W				Armill.			when ☾ in Meridiano vel circa ½ gradum prætergreßa; section printed in italics
+bookXII_moon_1590_pp016-029.md	222	1590-10-10				moon		upper	alt	54 24	deg								untimed; ☾ in meridian or ~½° past (Canis minor occid. 10 31)
+bookXII_moon_1590_pp016-029.md	223	1590-10-10				moon		lower	alt	53 53	deg								untimed; ☾ in meridian or ~½° past (Canis minor occid. 10 31)
+bookXII_moon_1590_pp016-029.md	224	1590-10-10				moon		lower	decl	19 49	deg	N				Armill.			untimed; ☾ in meridian or ~½° past (Canis minor occid. 10 31); unlabelled pair, taken as infer./ſuper. by the order of the following table; N from LOCA LUNÆ l. 914 (Declin. centri 20 2 B.); note l. 919 prints 'Decl. centri ☾ 20 4¾ S.'
+bookXII_moon_1590_pp016-029.md	225	1590-10-10				moon		upper	decl	20 20	deg	N				Armill.			untimed; ☾ in meridian or ~½° past (Canis minor occid. 10 31); N from LOCA LUNÆ l. 914 (Declin. centri 20 2 B.); note l. 919 prints 'Decl. centri ☾ 20 4¾ S.'
+bookXII_moon_1590_pp016-029.md	235	1590-10-10	06:27:40	6 27⅔	clock	venus		center	hour_angle	53 17½	deg	E				Armill.			'Diſt. ♀ a Mer. verſus ort. æquat.'
+bookXII_moon_1590_pp016-029.md	235	1590-10-10	06:27:40	6 27⅔	clock	moon		east	distance	57 7½	deg		venus		center	Sext.			'Inter ♀ & or. limb. ☾ per Sext.'
+bookXII_moon_1590_pp016-029.md	235	1590-10-10	06:27:40	6 27⅔	clock	moon		lower	decl	19 49½	deg	N				Armill.			cornu infer.; N from LOCA LUNÆ l. 914 (Declin. centri 20 2 B.); note l. 919 prints 'Decl. centri ☾ 20 4¾ S.'
+bookXII_moon_1590_pp016-029.md	235	1590-10-10	06:27:40	6 27⅔	clock	moon		upper	decl	20 20	deg	N				Armill.			cornu ſuper.; N from LOCA LUNÆ l. 914 (Declin. centri 20 2 B.); note l. 919 prints 'Decl. centri ☾ 20 4¾ S.'
+bookXII_moon_1590_pp016-029.md	236	1590-10-10	06:32:30	6 32½	clock	venus		center	hour_angle	53 6	deg	E				Armill.			'Diſt. ♀ a Mer. verſus ort. æquat.'
+bookXII_moon_1590_pp016-029.md	236	1590-10-10	06:32:30	6 32½	clock	moon		east	distance	57 7	deg		venus		center	Sext.			'Inter ♀ & or. limb. ☾ per Sext.'
+bookXII_moon_1590_pp016-029.md	236	1590-10-10	06:32:30	6 32½	clock	moon		lower	decl	19 49⅓	deg	N				Armill.			cornu infer.; N from LOCA LUNÆ l. 914 (Declin. centri 20 2 B.); note l. 919 prints 'Decl. centri ☾ 20 4¾ S.'
+bookXII_moon_1590_pp016-029.md	236	1590-10-10	06:32:30	6 32½	clock	moon		upper	decl	20 19	deg	N				Armill.			cornu ſuper.; N from LOCA LUNÆ l. 914 (Declin. centri 20 2 B.); note l. 919 prints 'Decl. centri ☾ 20 4¾ S.'
+bookXII_moon_1590_pp016-029.md	237	1590-10-10	06:36	6 36	clock	venus		center	hour_angle	51 5	deg	E				Armill.			'Diſt. ♀ a Mer. verſus ort. æquat.'
+bookXII_moon_1590_pp016-029.md	237	1590-10-10	06:36	6 36	clock	moon		east	distance	57 6	deg		venus		center	Sext.			'Inter ♀ & or. limb. ☾ per Sext.'
+bookXII_moon_1590_pp016-029.md	237	1590-10-10	06:36	6 36	clock	moon		lower	decl	19 49½	deg	N				Armill.			cornu infer.; N from LOCA LUNÆ l. 914 (Declin. centri 20 2 B.); note l. 919 prints 'Decl. centri ☾ 20 4¾ S.'
+bookXII_moon_1590_pp016-029.md	237	1590-10-10	06:36	6 36	clock	moon		upper	decl	20 18⅔	deg	N				Armill.			cornu ſuper.; N from LOCA LUNÆ l. 914 (Declin. centri 20 2 B.); note l. 919 prints 'Decl. centri ☾ 20 4¾ S.'
+bookXII_moon_1590_pp016-029.md	249	1590-10-10	06:39	6 39	clock	venus		center	hour_angle	50 23	deg	E				Armill.			'Diſt. ♀ a Mer. verſus ort. æquat.'
+bookXII_moon_1590_pp016-029.md	249	1590-10-10	06:39	6 39	clock	moon		east	distance	57 5	deg		venus		center	Sext.			'Inter ♀ & or. limb. ☾ per Sext.'
+bookXII_moon_1590_pp016-029.md	249	1590-10-10	06:39	6 39	clock	moon		lower	decl	19 49	deg	N				Armill.			cornu infer.; N from LOCA LUNÆ l. 914 (Declin. centri 20 2 B.); note l. 919 prints 'Decl. centri ☾ 20 4¾ S.'
+bookXII_moon_1590_pp016-029.md	249	1590-10-10	06:39	6 39	clock	moon		upper	decl	20 19	deg	N				Armill.			cornu ſuper.; N from LOCA LUNÆ l. 914 (Declin. centri 20 2 B.); note l. 919 prints 'Decl. centri ☾ 20 4¾ S.'
+bookXII_moon_1590_pp016-029.md	250	1590-10-10	06:43:30	6 43½	clock	venus		center	hour_angle	49 18	deg	E				Armill.			'Diſt. ♀ a Mer. verſus ort. æquat.'
+bookXII_moon_1590_pp016-029.md	250	1590-10-10	06:43:30	6 43½	clock	moon		east	distance	57 3	deg		venus		center	Sext.			'Inter ♀ & or. limb. ☾ per Sext.'
+bookXII_moon_1590_pp016-029.md	250	1590-10-10	06:43:30	6 43½	clock	moon		lower	decl	19 49	deg	N				Armill.			cornu infer.; N from LOCA LUNÆ l. 914 (Declin. centri 20 2 B.); note l. 919 prints 'Decl. centri ☾ 20 4¾ S.'
+bookXII_moon_1590_pp016-029.md	250	1590-10-10	06:43:30	6 43½	clock	moon		upper	decl	20 18	deg	N				Armill.			cornu ſuper.; N from LOCA LUNÆ l. 914 (Declin. centri 20 2 B.); note l. 919 prints 'Decl. centri ☾ 20 4¾ S.'
+bookXII_moon_1590_pp016-029.md	251	1590-10-10	06:46:20	6 46⅓	clock	venus		center	hour_angle	48 29	deg	E				Armill.			'Diſt. ♀ a Mer. verſus ort. æquat.'
+bookXII_moon_1590_pp016-029.md	251	1590-10-10	06:46:20	6 46⅓	clock	moon		east	distance	57 1	deg		venus		center	Sext.			'Inter ♀ & or. limb. ☾ per Sext.'
+bookXII_moon_1590_pp016-029.md	251	1590-10-10	06:46:20	6 46⅓	clock	moon		lower	decl	19 48⅚	deg	N				Armill.			cornu infer.; N from LOCA LUNÆ l. 914 (Declin. centri 20 2 B.); note l. 919 prints 'Decl. centri ☾ 20 4¾ S.'
+bookXII_moon_1590_pp016-029.md	251	1590-10-10	06:46:20	6 46⅓	clock	moon		upper	decl	20 17	deg	N				Armill.			cornu ſuper.; N from LOCA LUNÆ l. 914 (Declin. centri 20 2 B.); note l. 919 prints 'Decl. centri ☾ 20 4¾ S.'
+bookXII_moon_1590_pp016-029.md	252	1590-10-10	06:52	6 52	clock	venus		center	hour_angle	47 1	deg	E				Armill.			'Diſt. ♀ a Mer. verſus ort. æquat.'
+bookXII_moon_1590_pp016-029.md	252	1590-10-10	06:52	6 52	clock	moon		east	distance	56 58½	deg		venus		center	Sext.			'Inter ♀ & or. limb. ☾ per Sext.'
+bookXII_moon_1590_pp016-029.md	252	1590-10-10	06:52	6 52	clock	moon		lower	decl	19 49⅔	deg	N				Armill.			cornu infer.; N from LOCA LUNÆ l. 914 (Declin. centri 20 2 B.); note l. 919 prints 'Decl. centri ☾ 20 4¾ S.'
+bookXII_moon_1590_pp016-029.md	252	1590-10-10	06:52	6 52	clock	moon		upper	decl	20 15	deg	N				Armill.			cornu ſuper.; N from LOCA LUNÆ l. 914 (Declin. centri 20 2 B.); note l. 919 prints 'Decl. centri ☾ 20 4¾ S.'
+bookXII_moon_1590_pp016-029.md	262	1590-10-10	06:56	6 56	clock	venus		center	hour_angle	46 4	deg	E				Armill.			'Diſt. ♀ a Mer. verſus ort. æquat.'
+bookXII_moon_1590_pp016-029.md	262	1590-10-10	06:56	6 56	clock	moon		east	distance	56 57	deg		venus		center	Sext.			'Inter ♀ & or. limb. ☾ per Sext.'
+bookXII_moon_1590_pp016-029.md	262	1590-10-10	06:56	6 56	clock	moon		lower	decl	19 48⅔	deg	N				Armill.			cornu infer.; N from LOCA LUNÆ l. 914 (Declin. centri 20 2 B.); note l. 919 prints 'Decl. centri ☾ 20 4¾ S.'
+bookXII_moon_1590_pp016-029.md	262	1590-10-10	06:56	6 56	clock	moon		upper	decl	20 14½	deg	N				Armill.			cornu ſuper.; N from LOCA LUNÆ l. 914 (Declin. centri 20 2 B.); note l. 919 prints 'Decl. centri ☾ 20 4¾ S.'
+bookXII_moon_1590_pp016-029.md	263	1590-10-10	07:01:30	7 1½	clock	venus		center	hour_angle	44 36	deg	E				Armill.			'Diſt. ♀ a Mer. verſus ort. æquat.'
+bookXII_moon_1590_pp016-029.md	263	1590-10-10	07:01:30	7 1½	clock	moon		east	distance	56 56½	deg		venus		center	Sext.			'Inter ♀ & or. limb. ☾ per Sext.'
+bookXII_moon_1590_pp016-029.md	263	1590-10-10	07:01:30	7 1½	clock	moon		upper	decl	20 14	deg	N				Armill.			cornu ſuper.; N from LOCA LUNÆ l. 914 (Declin. centri 20 2 B.); note l. 919 prints 'Decl. centri ☾ 20 4¾ S.'
+bookXII_moon_1590_pp016-029.md	264	1590-10-10	07:04	7 4	clock	venus		center	hour_angle	43 39	deg	E				Armill.			'Diſt. ♀ a Mer. verſus ort. æquat.'
+bookXII_moon_1590_pp016-029.md	264	1590-10-10	07:04	7 4	clock	moon		east	distance	56 54½	deg		venus		center	Sext.			'Inter ♀ & or. limb. ☾ per Sext.'
+bookXII_moon_1590_pp016-029.md	265	1590-10-10	07:08:20	7 8⅓	clock	venus		center	hour_angle	42 54	deg	E				Armill.			'Diſt. ♀ a Mer. verſus ort. æquat.'
+bookXII_moon_1590_pp016-029.md	265	1590-10-10	07:08:20	7 8⅓	clock	moon		east	distance	56 53½	deg		venus		center	Sext.			'Inter ♀ & or. limb. ☾ per Sext.'
+bookXII_moon_1590_pp016-029.md	266	1590-10-10	07:13:30	7 13½	clock	venus		center	hour_angle	41 36½	deg	E				Armill.			'Diſt. ♀ a Mer. verſus ort. æquat.'
+bookXII_moon_1590_pp016-029.md	266	1590-10-10	07:13:30	7 13½	clock	moon		east	distance	56 51¼	deg		venus		center	Sext.			'Inter ♀ & or. limb. ☾ per Sext.'
+bookXII_moon_1590_pp016-029.md	266	1590-10-10	07:13:30	7 13½	clock	moon		upper	decl	20 14	deg	N				Armill.			cornu ſuper.; N from LOCA LUNÆ l. 914 (Declin. centri 20 2 B.); note l. 919 prints 'Decl. centri ☾ 20 4¾ S.'
+bookXII_moon_1590_pp016-029.md	267	1590-10-10	07:17:20	7 17⅓	clock	venus		center	hour_angle	40 32	deg	E				Armill.			'Diſt. ♀ a Mer. verſus ort. æquat.'
+bookXII_moon_1590_pp016-029.md	267	1590-10-10	07:17:20	7 17⅓	clock	moon		east	distance	56 50⅙	deg		venus		center	Sext.			'Inter ♀ & or. limb. ☾ per Sext.'
+bookXII_moon_1590_pp016-029.md	267	1590-10-10	07:17:20	7 17⅓	clock	moon		lower	decl	19 48	deg	N				Armill.			cornu infer.; N from LOCA LUNÆ l. 914 (Declin. centri 20 2 B.); note l. 919 prints 'Decl. centri ☾ 20 4¾ S.'
+bookXII_moon_1590_pp016-029.md	267	1590-10-10	07:17:20	7 17⅓	clock	moon		upper	decl	20 14	deg	N				Armill.			cornu ſuper.; N from LOCA LUNÆ l. 914 (Declin. centri 20 2 B.); note l. 919 prints 'Decl. centri ☾ 20 4¾ S.'
+bookXII_moon_1590_pp016-029.md	268	1590-10-10	07:37	7 37	clock	venus		center	hour_angle	35 29	deg	E				Armill.			'Diſt. ♀ a Mer. verſus ort. æquat.'
+bookXII_moon_1590_pp016-029.md	268	1590-10-10	07:37	7 37	clock	moon		east	distance	56 41½	deg		venus		center	Sext.			'Inter ♀ & or. limb. ☾ per Sext.'
+bookXII_moon_1590_pp016-029.md	268	1590-10-10	07:37	7 37	clock	moon		lower	decl	19 47⅓	deg	N				Armill.			cornu infer.; N from LOCA LUNÆ l. 914 (Declin. centri 20 2 B.); note l. 919 prints 'Decl. centri ☾ 20 4¾ S.'
+bookXII_moon_1590_pp016-029.md	268	1590-10-10	07:37	7 37	clock	moon		upper	decl	20 12	deg	N				Armill.			cornu ſuper.; N from LOCA LUNÆ l. 914 (Declin. centri 20 2 B.); note l. 919 prints 'Decl. centri ☾ 20 4¾ S.'
+bookXII_moon_1590_pp016-029.md	269	1590-10-10	07:42:30	7 42½	clock	venus		center	hour_angle	33 48½	deg	E				Armill.			'Diſt. ♀ a Mer. verſus ort. æquat.'
+bookXII_moon_1590_pp016-029.md	269	1590-10-10	07:42:30	7 42½	clock	moon		east	distance	56 40	deg		venus		center	Sext.			'Inter ♀ & or. limb. ☾ per Sext.'
+bookXII_moon_1590_pp016-029.md	269	1590-10-10	07:42:30	7 42½	clock	moon		lower	decl	19 47	deg	N				Armill.			cornu infer.; N from LOCA LUNÆ l. 914 (Declin. centri 20 2 B.); note l. 919 prints 'Decl. centri ☾ 20 4¾ S.'
+bookXII_moon_1590_pp016-029.md	269	1590-10-10	07:42:30	7 42½	clock	moon		upper	decl	20 11	deg	N				Armill.			cornu ſuper.; N from LOCA LUNÆ l. 914 (Declin. centri 20 2 B.); note l. 919 prints 'Decl. centri ☾ 20 4¾ S.'
+bookXII_moon_1590_pp016-029.md	270	1590-10-10	07:45:15	7 45¼	clock	venus		center	hour_angle	33 24	deg	E				Armill.			'Diſt. ♀ a Mer. verſus ort. æquat.'
+bookXII_moon_1590_pp016-029.md	270	1590-10-10	07:45:15	7 45¼	clock	moon		east	distance	56 38	deg		venus		center	Sext.			'Inter ♀ & or. limb. ☾ per Sext.'
+bookXII_moon_1590_pp016-029.md	270	1590-10-10	07:45:15	7 45¼	clock	moon		lower	decl	19 47	deg	N				Armill.			cornu infer.; N from LOCA LUNÆ l. 914 (Declin. centri 20 2 B.); note l. 919 prints 'Decl. centri ☾ 20 4¾ S.'
+bookXII_moon_1590_pp016-029.md	270	1590-10-10	07:45:15	7 45¼	clock	moon		upper	decl	20 11⅙	deg	N				Armill.			cornu ſuper.; N from LOCA LUNÆ l. 914 (Declin. centri 20 2 B.); note l. 919 prints 'Decl. centri ☾ 20 4¾ S.'
+bookXII_moon_1590_pp016-029.md	271	1590-10-10	07:48:15	7 48¼	clock	venus		center	hour_angle	32 51	deg	E				Armill.			'Diſt. ♀ a Mer. verſus ort. æquat.'
+bookXII_moon_1590_pp016-029.md	271	1590-10-10	07:48:15	7 48¼	clock	moon		east	distance	56 36⅓	deg		venus		center	Sext.			'Inter ♀ & or. limb. ☾ per Sext.'
+bookXII_moon_1590_pp016-029.md	272	1590-10-10	07:50	7 50	clock	venus		center	hour_angle	32 3	deg	E				Armill.			'Diſt. ♀ a Mer. verſus ort. æquat.'
+bookXII_moon_1590_pp016-029.md	272	1590-10-10	07:50	7 50	clock	moon		east	distance	56 34½	deg		venus		center	Sext.			'Inter ♀ & or. limb. ☾ per Sext.'
+bookXII_moon_1590_pp016-029.md	272	1590-10-10	07:50	7 50	clock	moon		lower	decl	19 46½	deg	N				Armill.			cornu infer.; N from LOCA LUNÆ l. 914 (Declin. centri 20 2 B.); note l. 919 prints 'Decl. centri ☾ 20 4¾ S.'
+bookXII_moon_1590_pp016-029.md	272	1590-10-10	07:50	7 50	clock	moon		upper	decl	20 10½	deg	N				Armill.			cornu ſuper.; N from LOCA LUNÆ l. 914 (Declin. centri 20 2 B.); note l. 919 prints 'Decl. centri ☾ 20 4¾ S.'
+bookXII_moon_1590_pp016-029.md	273	1590-10-10	07:54	7 54	clock	venus		center	hour_angle	31 27	deg	E				Armill.			'Diſt. ♀ a Mer. verſus ort. æquat.'
+bookXII_moon_1590_pp016-029.md	273	1590-10-10	07:54	7 54	clock	moon		east	distance	56 33⅚	deg		venus		center	Sext.			'Inter ♀ & or. limb. ☾ per Sext.'
+bookXII_moon_1590_pp016-029.md	274	1590-10-10	07:57:30	7 57½	clock	venus		center	hour_angle	30 17	deg	E				Armill.			'Diſt. ♀ a Mer. verſus ort. æquat.'
+bookXII_moon_1590_pp016-029.md	274	1590-10-10	07:57:30	7 57½	clock	moon		east	distance	56 32	deg		venus		center	Sext.			'Inter ♀ & or. limb. ☾ per Sext.'
+bookXII_moon_1590_pp016-029.md	274	1590-10-10	07:57:30	7 57½	clock	moon		lower	decl	19 45½	deg	N				Armill.			cornu infer.; N from LOCA LUNÆ l. 914 (Declin. centri 20 2 B.); note l. 919 prints 'Decl. centri ☾ 20 4¾ S.'
+bookXII_moon_1590_pp016-029.md	274	1590-10-10	07:57:30	7 57½	clock	moon		upper	decl	20 10½	deg	N				Armill.			cornu ſuper.; N from LOCA LUNÆ l. 914 (Declin. centri 20 2 B.); note l. 919 prints 'Decl. centri ☾ 20 4¾ S.'
+bookXII_moon_1590_pp016-029.md	275	1590-10-10	08:00	8 0	clock	venus		center	hour_angle	29 11	deg	E				Armill.			'Diſt. ♀ a Mer. verſus ort. æquat.'
+bookXII_moon_1590_pp016-029.md	275	1590-10-10	08:00	8 0	clock	moon		east	distance	56 31⅙	deg		venus		center	Sext.			'Inter ♀ & or. limb. ☾ per Sext.'
+bookXII_moon_1590_pp016-029.md	275	1590-10-10	08:00	8 0	clock	moon		lower	decl	19 46	deg	N				Armill.			cornu infer.; N from LOCA LUNÆ l. 914 (Declin. centri 20 2 B.); note l. 919 prints 'Decl. centri ☾ 20 4¾ S.'
+bookXII_moon_1590_pp016-029.md	275	1590-10-10	08:00	8 0	clock	moon		upper	decl	20 10½	deg	N				Armill.			cornu ſuper.; N from LOCA LUNÆ l. 914 (Declin. centri 20 2 B.); note l. 919 prints 'Decl. centri ☾ 20 4¾ S.'
+bookXII_moon_1590_pp016-029.md	295	1590-10-10	07:27	7 27	clock	moon		east	other	27 5	deg					Armillas Zodiacales			ecliptic longitude of east limb in ♋ ('Long. or. limb.') read on Armillae Zodiacales set on ♀ at 24 0 ♍
+bookXII_moon_1590_pp016-029.md	295	1590-10-10	07:27	7 27	clock	venus		center	hour_angle	38 6	deg	E				Armill.			'♀ or.'
+bookXII_moon_1590_pp016-029.md	295	1590-10-10	07:27	7 27	clock	moon		lower	decl	19 48	deg	N				Armill.			N from LOCA LUNÆ l. 914 (Declin. centri 20 2 B.); note l. 919 prints 'Decl. centri ☾ 20 4¾ S.'
+bookXII_moon_1590_pp016-029.md	295	1590-10-10	07:27	7 27	clock	moon		upper	decl	20 12⅔	deg	N				Armill.			N from LOCA LUNÆ l. 914 (Declin. centri 20 2 B.); note l. 919 prints 'Decl. centri ☾ 20 4¾ S.'
+bookXII_moon_1590_pp016-029.md	296	1590-10-10	07:29:30	7 29½	clock	moon		east	other	27 5	deg					Armillas Zodiacales			ecliptic longitude of east limb in ♋ ('Long. or. limb.') read on Armillae Zodiacales set on ♀ at 24 0 ♍; 'vt prius' printed below (repeat gave the same)
+bookXII_moon_1590_pp016-029.md	296	1590-10-10	07:29:30	7 29½	clock	venus		center	hour_angle	37 30½	deg	E				Armill.			'♀ or.'
+bookXII_moon_1590_pp016-029.md	296	1590-10-10	07:29:30	7 29½	clock	moon		lower	decl	19 48⅙	deg	N				Armill.			N from LOCA LUNÆ l. 914 (Declin. centri 20 2 B.); note l. 919 prints 'Decl. centri ☾ 20 4¾ S.'
+bookXII_moon_1590_pp016-029.md	296	1590-10-10	07:29:30	7 29½	clock	moon		upper	decl	20 12	deg	N				Armill.			N from LOCA LUNÆ l. 914 (Declin. centri 20 2 B.); note l. 919 prints 'Decl. centri ☾ 20 4¾ S.'
+bookXII_moon_1590_pp016-029.md	298	1590-10-10	07:32	7 32	clock	moon		east	other	27 6	deg					Armillas Zodiacales			ecliptic longitude of east limb in ♋ ('Long. or. limb.') read on Armillae Zodiacales set on ♀ at 24 0 ♍; 'vt prius' printed below (repeat gave the same)
+bookXII_moon_1590_pp016-029.md	298	1590-10-10	07:32	7 32	clock	venus		center	hour_angle	36 48	deg	E				Armill.			'♀ or.'
+bookXII_moon_1590_pp016-029.md	298	1590-10-10	07:32	7 32	clock	moon		lower	decl	19 47⅔	deg	N				Armill.			N from LOCA LUNÆ l. 914 (Declin. centri 20 2 B.); note l. 919 prints 'Decl. centri ☾ 20 4¾ S.'
+bookXII_moon_1590_pp016-029.md	298	1590-10-10	07:32	7 32	clock	moon		upper	decl	20 11½	deg	N				Armill.			N from LOCA LUNÆ l. 914 (Declin. centri 20 2 B.); note l. 919 prints 'Decl. centri ☾ 20 4¾ S.'
+bookXII_moon_1590_pp016-029.md	300	1590-10-10	07:34:20	7 34⅓	clock	moon		east	other	27 7	deg					Armillas Zodiacales			ecliptic longitude of east limb in ♋ ('Long. or. limb.') read on Armillae Zodiacales set on ♀ at 24 0 ♍
+bookXII_moon_1590_pp016-029.md	300	1590-10-10	07:34:20	7 34⅓	clock	moon		lower	decl	19 47½	deg	N				Armill.			N from LOCA LUNÆ l. 914 (Declin. centri 20 2 B.); note l. 919 prints 'Decl. centri ☾ 20 4¾ S.'
+bookXII_moon_1590_pp016-029.md	300	1590-10-10	07:34:20	7 34⅓	clock	moon		upper	decl	20 11⅔	deg	N				Armill.			N from LOCA LUNÆ l. 914 (Declin. centri 20 2 B.); note l. 919 prints 'Decl. centri ☾ 20 4¾ S.'
+bookXII_moon_1590_pp016-029.md	310	1590-10-28	16:40:30	H. 4 Min. 40½	clock	star	Luc. Vult.	center	transit_time	H. 4 Min. 40½	time								'Tranſitus Luc. Vult. per Mer.'; hinc corrige Horologium; evening assumed (no MANE/VESPERI printed; same stars as 29 Oct VESPERI, Luc. Vult. transit H. 4 40½)
+bookXII_moon_1590_pp016-029.md	314	1590-10-28	17:36:20	5 36 20	clock	moon		west	distance	35 39½	deg		star	præced. hum. ♒	center				evening assumed (no MANE/VESPERI printed; same stars as 29 Oct VESPERI, Luc. Vult. transit H. 4 40½)
+bookXII_moon_1590_pp016-029.md	314	1590-10-28	17:36:20	5 36 20	clock	moon		upper	decl	7 52	deg	S				Armill.			S from LOCA LUNÆ (Decl. centri ☾ 8° 5' M.)
+bookXII_moon_1590_pp016-029.md	314	1590-10-28	17:36:20	5 36 20	clock	moon		lower	decl	8 24	deg	S				Armill.			S from LOCA LUNÆ (Decl. centri ☾ 8° 5' M.)
+bookXII_moon_1590_pp016-029.md	314	1590-10-28	17:36:20	5 36 20	clock	moon		upper	alt	15 40	deg					Q. min.			'Alt. ſup. cornu ☾ per Quad. min.'
+bookXII_moon_1590_pp016-029.md	314	1590-10-28	17:36:20	5 36 20	clock	star	Lucid. Vult.	center	hour_angle	14 2	deg	W				Armill.			'Lucid. Vult. occid.' pro corrigendo horologio
+bookXII_moon_1590_pp016-029.md	316	1590-10-28	17:42:45	5 42 45	clock	moon		west	distance	35 35	deg		star	præced. hum. ♒	center				evening assumed (no MANE/VESPERI printed; same stars as 29 Oct VESPERI, Luc. Vult. transit H. 4 40½)
+bookXII_moon_1590_pp016-029.md	316	1590-10-28	17:42:45	5 42 45	clock	moon		upper	decl	7 51	deg	S				Armill.			S from LOCA LUNÆ (Decl. centri ☾ 8° 5' M.)
+bookXII_moon_1590_pp016-029.md	316	1590-10-28	17:42:45	5 42 45	clock	moon		lower	decl	8 21	deg	S				Armill.			S from LOCA LUNÆ (Decl. centri ☾ 8° 5' M.)
+bookXII_moon_1590_pp016-029.md	316	1590-10-28	17:42:45	5 42 45	clock	moon		upper	alt	16 25	deg					Q. min.			'Alt. ſup. cornu ☾ per Quad. min.'
+bookXII_moon_1590_pp016-029.md	316	1590-10-28	17:42:45	5 42 45	clock	star	Scheat Peg.	center	hour_angle	12 32	deg	E				Armill.			'Scheat Peg. or.' (line 315)
+bookXII_moon_1590_pp016-029.md	318	1590-10-28	17:49:45	5 49 45	clock	moon		west	distance	33 11	deg		star	luc. in cauda ♑, poſter. duarum	center				evening assumed (no MANE/VESPERI printed; same stars as 29 Oct VESPERI, Luc. Vult. transit H. 4 40½)
+bookXII_moon_1590_pp016-029.md	318	1590-10-28	17:49:45	5 49 45	clock	moon		upper	decl	7 50	deg	S				Armill.			S from LOCA LUNÆ (Decl. centri ☾ 8° 5' M.)
+bookXII_moon_1590_pp016-029.md	318	1590-10-28	17:49:45	5 49 45	clock	moon		lower	decl	8 20	deg	S				Armill.			S from LOCA LUNÆ (Decl. centri ☾ 8° 5' M.)
+bookXII_moon_1590_pp016-029.md	318	1590-10-28	17:49:45	5 49 45	clock	moon		upper	alt	17 0	deg					Q. min.			'Alt. ſup. cornu ☾ per Quad. min.'
+bookXII_moon_1590_pp016-029.md	318	1590-10-28	17:49:45	5 49 45	clock	star	Luc. Vult.	center	hour_angle	17 23	deg	W				Armill.			'Luc. Vult. occ.' (label line 317)
+bookXII_moon_1590_pp016-029.md	319	1590-10-28	17:52:55	5 52 55	clock	moon		west	distance	33 12	deg		star	luc. in cauda ♑, poſter. duarum	center				evening assumed (no MANE/VESPERI printed; same stars as 29 Oct VESPERI, Luc. Vult. transit H. 4 40½)
+bookXII_moon_1590_pp016-029.md	319	1590-10-28	17:52:55	5 52 55	clock	moon		upper	decl	7 49½	deg	S				Armill.			S from LOCA LUNÆ (Decl. centri ☾ 8° 5' M.)
+bookXII_moon_1590_pp016-029.md	319	1590-10-28	17:52:55	5 52 55	clock	moon		lower	decl	8 19⅓	deg	S				Armill.			S from LOCA LUNÆ (Decl. centri ☾ 8° 5' M.)
+bookXII_moon_1590_pp016-029.md	319	1590-10-28	17:52:55	5 52 55	clock	moon		upper	alt	17 25	deg					Q. min.			'Alt. ſup. cornu ☾ per Quad. min.'
+bookXII_moon_1590_pp016-029.md	319	1590-10-28	17:52:55	5 52 55	clock	star	Luc. Vult.	center	hour_angle	18 14	deg	W				Armill.			'Luc. Vult. occ.' (label line 317)
+bookXII_moon_1590_pp016-029.md	320	1590-10-28	17:55:35	5 55 35	clock	moon		west	distance	33 13	deg		star	luc. in cauda ♑, poſter. duarum	center				evening assumed (no MANE/VESPERI printed; same stars as 29 Oct VESPERI, Luc. Vult. transit H. 4 40½)
+bookXII_moon_1590_pp016-029.md	320	1590-10-28	17:55:35	5 55 35	clock	moon		upper	decl	7 48⅚	deg	S				Armill.			S from LOCA LUNÆ (Decl. centri ☾ 8° 5' M.)
+bookXII_moon_1590_pp016-029.md	320	1590-10-28	17:55:35	5 55 35	clock	moon		lower	decl	8 19	deg	S				Armill.			S from LOCA LUNÆ (Decl. centri ☾ 8° 5' M.)
+bookXII_moon_1590_pp016-029.md	320	1590-10-28	17:55:35	5 55 35	clock	moon		upper	alt	17 40	deg					Q. min.			'Alt. ſup. cornu ☾ per Quad. min.'
+bookXII_moon_1590_pp016-029.md	320	1590-10-28	17:55:35	5 55 35	clock	star	Luc. Vult.	center	hour_angle	18 54	deg	W				Armill.			'Luc. Vult. occ.' (label line 317)
+bookXII_moon_1590_pp016-029.md	326	1590-10-28	18:03:30	6 2 (3½ corr.)	corr	moon		west	distance	43 29	deg		star	lucida ſupra caput ♈	center				clock 18:02:00; evening assumed (no MANE/VESPERI printed; same stars as 29 Oct VESPERI, Luc. Vult. transit H. 4 40½)
+bookXII_moon_1590_pp016-029.md	326	1590-10-28	18:03:30	6 2 (3½ corr.)	corr	moon		upper	decl	7 49	deg	S				Armill.			clock 18:02:00; S from LOCA LUNÆ (Decl. centri ☾ 8° 5' M.)
+bookXII_moon_1590_pp016-029.md	326	1590-10-28	18:03:30	6 2 (3½ corr.)	corr	moon		lower	decl	8 18½	deg	S				Armill.			clock 18:02:00; S from LOCA LUNÆ (Decl. centri ☾ 8° 5' M.)
+bookXII_moon_1590_pp016-029.md	326	1590-10-28	18:03:30	6 2 (3½ corr.)	corr	moon		upper	alt	18 10	deg					Q. min.			clock 18:02:00; 'Alt. ſup. cornu ☾ per Quad. min.'
+bookXII_moon_1590_pp016-029.md	326	1590-10-28	18:03:30	6 2 (3½ corr.)	corr	star	Luc. Vult.	center	hour_angle	20 30	deg	W				Armill.			clock 18:02:00; 'Luc. Vult. occ.' (label line 317)
+bookXII_moon_1590_pp016-029.md	327	1590-10-28	18:08:20	6 8 20	clock	moon		west	distance	43 22	deg		star	lucida ſupra caput ♈	center				evening assumed (no MANE/VESPERI printed; same stars as 29 Oct VESPERI, Luc. Vult. transit H. 4 40½)
+bookXII_moon_1590_pp016-029.md	327	1590-10-28	18:08:20	6 8 20	clock	moon		upper	decl	7 48½	deg	S				Armill.			S from LOCA LUNÆ (Decl. centri ☾ 8° 5' M.)
+bookXII_moon_1590_pp016-029.md	327	1590-10-28	18:08:20	6 8 20	clock	moon		lower	decl	8 17	deg	S				Armill.			S from LOCA LUNÆ (Decl. centri ☾ 8° 5' M.)
+bookXII_moon_1590_pp016-029.md	327	1590-10-28	18:08:20	6 8 20	clock	moon		upper	alt	18 40	deg					Q. min.			'Alt. ſup. cornu ☾ per Quad. min.'
+bookXII_moon_1590_pp016-029.md	327	1590-10-28	18:08:20	6 8 20	clock	star	Luc. Vult.	center	hour_angle	22 11	deg	W				Armill.			'Luc. Vult. occ.' (label line 317)
+bookXII_moon_1590_pp016-029.md	341	1590-10-28	18:12:45	6 12 45	clock	moon		west	distance	43 20	deg		star	lucida ſupra caput ♈	center				evening assumed (no MANE/VESPERI printed; same stars as 29 Oct VESPERI, Luc. Vult. transit H. 4 40½)
+bookXII_moon_1590_pp016-029.md	341	1590-10-28	18:12:45	6 12 45	clock	moon		upper	decl	7 45½	deg	S				Armill.			S from LOCA LUNÆ (Decl. centri ☾ 8° 5' M.)
+bookXII_moon_1590_pp016-029.md	341	1590-10-28	18:12:45	6 12 45	clock	moon		lower	decl	8 16	deg	S				Armill.			S from LOCA LUNÆ (Decl. centri ☾ 8° 5' M.)
+bookXII_moon_1590_pp016-029.md	341	1590-10-28	18:12:45	6 12 45	clock	moon		upper	alt	19 0	deg					Q. min.			'Alt. ſup. cornu ☾ per Quad. min.'
+bookXII_moon_1590_pp016-029.md	341	1590-10-28	18:12:45	6 12 45	clock	star	Luc. Vult.	center	hour_angle	23 13	deg	W				Armill.			'Luc. Vult. occ.' (label line 317)
+bookXII_moon_1590_pp016-029.md	342	1590-10-28	18:16:40	6 16 40	clock	moon		west	distance	43 19½	deg		star	lucida ſupra caput ♈	center				evening assumed (no MANE/VESPERI printed; same stars as 29 Oct VESPERI, Luc. Vult. transit H. 4 40½)
+bookXII_moon_1590_pp016-029.md	342	1590-10-28	18:16:40	6 16 40	clock	moon		upper	decl	7 45½	deg	S				Armill.			S from LOCA LUNÆ (Decl. centri ☾ 8° 5' M.)
+bookXII_moon_1590_pp016-029.md	342	1590-10-28	18:16:40	6 16 40	clock	moon		lower	decl	8 14⅝	deg	S				Armill.			S from LOCA LUNÆ (Decl. centri ☾ 8° 5' M.)
+bookXII_moon_1590_pp016-029.md	342	1590-10-28	18:16:40	6 16 40	clock	moon		upper	alt	19 30	deg					Q. min.			'Alt. ſup. cornu ☾ per Quad. min.'
+bookXII_moon_1590_pp016-029.md	342	1590-10-28	18:16:40	6 16 40	clock	star	Luc. Vult.	center	hour_angle	24 15	deg	W				Armill.			'Luc. Vult. occ.' (label line 317)
+bookXII_moon_1590_pp016-029.md	348	1590-10-28	18:21:50	6 21 50	clock	moon		west	distance	33 20	deg		star	lucida in cauda ♑	center				evening assumed (no MANE/VESPERI printed; same stars as 29 Oct VESPERI, Luc. Vult. transit H. 4 40½)
+bookXII_moon_1590_pp016-029.md	348	1590-10-28	18:21:50	6 21 50	clock	moon		upper	decl	7 45	deg	S				Armill.			S from LOCA LUNÆ (Decl. centri ☾ 8° 5' M.)
+bookXII_moon_1590_pp016-029.md	348	1590-10-28	18:21:50	6 21 50	clock	moon		lower	decl	8 14	deg	S				Armill.			S from LOCA LUNÆ (Decl. centri ☾ 8° 5' M.)
+bookXII_moon_1590_pp016-029.md	348	1590-10-28	18:21:50	6 21 50	clock	moon		upper	alt	20 0	deg					Q. min.			'Alt. ſup. cornu ☾ per Quad. min.'
+bookXII_moon_1590_pp016-029.md	348	1590-10-28	18:21:50	6 21 50	clock	star	Luc. Vult.	center	hour_angle	25 25	deg	W				Armill.			'Luc. Vult. occ.' (label line 317)
+bookXII_moon_1590_pp016-029.md	349	1590-10-28	18:24:50	6 24 50	clock	moon		west	distance	33 22½	deg		star	lucida in cauda ♑	center				evening assumed (no MANE/VESPERI printed; same stars as 29 Oct VESPERI, Luc. Vult. transit H. 4 40½)
+bookXII_moon_1590_pp016-029.md	349	1590-10-28	18:24:50	6 24 50	clock	moon		upper	decl	7 43½	deg	S				Armill.			S from LOCA LUNÆ (Decl. centri ☾ 8° 5' M.)
+bookXII_moon_1590_pp016-029.md	349	1590-10-28	18:24:50	6 24 50	clock	moon		lower	decl	8 14	deg	S				Armill.			S from LOCA LUNÆ (Decl. centri ☾ 8° 5' M.)
+bookXII_moon_1590_pp016-029.md	349	1590-10-28	18:24:50	6 24 50	clock	moon		upper	alt	20 10	deg					Q. min.			'Alt. ſup. cornu ☾ per Quad. min.'
+bookXII_moon_1590_pp016-029.md	349	1590-10-28	18:24:50	6 24 50	clock	star	Luc. Vult.	center	hour_angle	26 9	deg	W				Armill.			'Luc. Vult. occ.' (label line 317)
+bookXII_moon_1590_pp016-029.md	350	1590-10-28	18:28:15	6 28 15	clock	moon		west	distance	33 23⅓	deg		star	lucida in cauda ♑	center				evening assumed (no MANE/VESPERI printed; same stars as 29 Oct VESPERI, Luc. Vult. transit H. 4 40½)
+bookXII_moon_1590_pp016-029.md	350	1590-10-28	18:28:15	6 28 15	clock	moon		upper	decl	7 43	deg	S				Armill.			S from LOCA LUNÆ (Decl. centri ☾ 8° 5' M.)
+bookXII_moon_1590_pp016-029.md	350	1590-10-28	18:28:15	6 28 15	clock	moon		lower	decl	8 13½	deg	S				Armill.			S from LOCA LUNÆ (Decl. centri ☾ 8° 5' M.)
+bookXII_moon_1590_pp016-029.md	350	1590-10-28	18:28:15	6 28 15	clock	moon		upper	alt	20 30	deg					Q. min.			'Alt. ſup. cornu ☾ per Quad. min.'
+bookXII_moon_1590_pp016-029.md	350	1590-10-28	18:28:15	6 28 15	clock	star	Luc. Vult.	center	hour_angle	27 1	deg	W				Armill.			'Luc. Vult. occ.' (label line 317)
+bookXII_moon_1590_pp016-029.md	351	1590-10-28	18:31:05	6 31 5	clock	moon		west	distance	33 25½	deg		star	lucida in cauda ♑	center				evening assumed (no MANE/VESPERI printed; same stars as 29 Oct VESPERI, Luc. Vult. transit H. 4 40½)
+bookXII_moon_1590_pp016-029.md	351	1590-10-28	18:31:05	6 31 5	clock	moon		upper	decl	7 42½	deg	S				Armill.			S from LOCA LUNÆ (Decl. centri ☾ 8° 5' M.)
+bookXII_moon_1590_pp016-029.md	351	1590-10-28	18:31:05	6 31 5	clock	moon		lower	decl	8 12	deg	S				Armill.			S from LOCA LUNÆ (Decl. centri ☾ 8° 5' M.)
+bookXII_moon_1590_pp016-029.md	351	1590-10-28	18:31:05	6 31 5	clock	moon		upper	alt	20 45	deg					Q. min.			'Alt. ſup. cornu ☾ per Quad. min.'
+bookXII_moon_1590_pp016-029.md	351	1590-10-28	18:31:05	6 31 5	clock	star	Luc. Vult.	center	hour_angle	27 41	deg	W				Armill.			'Luc. Vult. occ.' (label line 317)
+bookXII_moon_1590_pp016-029.md	361	1590-10-29	18:44:50	6 44⅚	clock	moon		west	distance	48 10	deg		star	luc. in cauda ♑	center				no Temp. corr. printed (neighbouring rows ~20 min earlier)
+bookXII_moon_1590_pp016-029.md	361	1590-10-29	18:44:50	6 44⅚	clock	moon		upper	decl	2 25	deg	S				Armill.			no Temp. corr. printed (neighbouring rows ~20 min earlier); S from LOCA LUNÆ (Decl. centri ☾ 2° 37' 45" M.)
+bookXII_moon_1590_pp016-029.md	361	1590-10-29	18:44:50	6 44⅚	clock	moon		lower	decl	2 55½	deg	S				Armill.			no Temp. corr. printed (neighbouring rows ~20 min earlier); S from LOCA LUNÆ (Decl. centri ☾ 2° 37' 45" M.)
+bookXII_moon_1590_pp016-029.md	361	1590-10-29	18:44:50	6 44⅚	clock	moon		upper	alt	19 41⅓	deg								no Temp. corr. printed (neighbouring rows ~20 min earlier); 'Altit. ſuper. cornu'; instrument not printed
+bookXII_moon_1590_pp016-029.md	362	1590-10-29	18:28	6 28	corr	moon		west	distance	48 10⅓	deg		star	luc. in cauda ♑	center				clock 18:48:00
+bookXII_moon_1590_pp016-029.md	362	1590-10-29	18:28	6 28	corr	moon		upper	decl	2 23	deg	S				Armill.			clock 18:48:00; S from LOCA LUNÆ (Decl. centri ☾ 2° 37' 45" M.)
+bookXII_moon_1590_pp016-029.md	362	1590-10-29	18:28	6 28	corr	moon		lower	decl	2 54⅚	deg	S				Armill.			clock 18:48:00; S from LOCA LUNÆ (Decl. centri ☾ 2° 37' 45" M.)
+bookXII_moon_1590_pp016-029.md	362	1590-10-29	18:28	6 28	corr	moon		upper	alt	20 15	deg								clock 18:48:00; 'Altit. ſuper. cornu'; instrument not printed
+bookXII_moon_1590_pp016-029.md	362	1590-10-29	18:28	6 28	corr	star	1 alæ Peg.	center	hour_angle	20 45	deg	E				Armill.			clock 18:48:00; '1 alæ Peg. or. pro cor. horol.'
+bookXII_moon_1590_pp016-029.md	363	1590-10-29	18:32	6 32	corr	moon		west	distance	48 11¼	deg		star	luc. in cauda ♑	center				clock 18:52:00
+bookXII_moon_1590_pp016-029.md	363	1590-10-29	18:32	6 32	corr	moon		upper	decl	2 21½	deg	S				Armill.			clock 18:52:00; S from LOCA LUNÆ (Decl. centri ☾ 2° 37' 45" M.)
+bookXII_moon_1590_pp016-029.md	363	1590-10-29	18:32	6 32	corr	moon		lower	decl	2 54	deg	S				Armill.			clock 18:52:00; S from LOCA LUNÆ (Decl. centri ☾ 2° 37' 45" M.)
+bookXII_moon_1590_pp016-029.md	363	1590-10-29	18:32	6 32	corr	moon		upper	alt	20 36⅔	deg								clock 18:52:00; 'Altit. ſuper. cornu'; instrument not printed
+bookXII_moon_1590_pp016-029.md	363	1590-10-29	18:32	6 32	corr	star	1 alæ Peg.	center	hour_angle	19 45½	deg	E				Armill.			clock 18:52:00; '1 alæ Peg. or. pro cor. horol.'
+bookXII_moon_1590_pp016-029.md	369	1590-10-29	18:37	6 37	corr	moon		west	distance	30 8	deg		star	lucida ♈	center				clock 18:56:20
+bookXII_moon_1590_pp016-029.md	369	1590-10-29	18:37	6 37	corr	moon		upper	decl	2 21	deg	S				Armill.			clock 18:56:20; S from LOCA LUNÆ (Decl. centri ☾ 2° 37' 45" M.)
+bookXII_moon_1590_pp016-029.md	369	1590-10-29	18:37	6 37	corr	moon		lower	decl	2 53	deg	S				Armill.			clock 18:56:20; S from LOCA LUNÆ (Decl. centri ☾ 2° 37' 45" M.)
+bookXII_moon_1590_pp016-029.md	369	1590-10-29	18:37	6 37	corr	star	1 alæ Peg.	center	hour_angle	18 37	deg	E				Armill.			clock 18:56:20; '1 alæ Peg. or. pro cor. horol.'
+bookXII_moon_1590_pp016-029.md	370	1590-10-29	18:59:20	6 59⅓	clock	moon		west	distance	30 6½	deg		star	lucida ♈	center				no Temp. corr. printed (neighbouring rows ~20 min earlier)
+bookXII_moon_1590_pp016-029.md	370	1590-10-29	18:59:20	6 59⅓	clock	moon		upper	decl	2 21	deg	S				Armill.			no Temp. corr. printed (neighbouring rows ~20 min earlier); S from LOCA LUNÆ (Decl. centri ☾ 2° 37' 45" M.)
+bookXII_moon_1590_pp016-029.md	370	1590-10-29	18:59:20	6 59⅓	clock	moon		lower	decl	2 51½	deg	S				Armill.			no Temp. corr. printed (neighbouring rows ~20 min earlier); S from LOCA LUNÆ (Decl. centri ☾ 2° 37' 45" M.)
+bookXII_moon_1590_pp016-029.md	370	1590-10-29	18:59:20	6 59⅓	clock	star	1 alæ Peg.	center	hour_angle	17 56½	deg	E				Armill.			no Temp. corr. printed (neighbouring rows ~20 min earlier); '1 alæ Peg. or. pro cor. horol.'
+bookXII_moon_1590_pp016-029.md	371	1590-10-29	19:02:30	7 2½	clock	moon		west	distance	30 6	deg		star	lucida ♈	center				no Temp. corr. printed (neighbouring rows ~20 min earlier)
+bookXII_moon_1590_pp016-029.md	371	1590-10-29	19:02:30	7 2½	clock	moon		upper	decl	2 20⅚	deg	S				Armill.			no Temp. corr. printed (neighbouring rows ~20 min earlier); S from LOCA LUNÆ (Decl. centri ☾ 2° 37' 45" M.)
+bookXII_moon_1590_pp016-029.md	371	1590-10-29	19:02:30	7 2½	clock	moon		lower	decl	2 49⅓	deg	S				Armill.			no Temp. corr. printed (neighbouring rows ~20 min earlier); S from LOCA LUNÆ (Decl. centri ☾ 2° 37' 45" M.)
+bookXII_moon_1590_pp016-029.md	371	1590-10-29	19:02:30	7 2½	clock	moon		upper	alt	21 43	deg								no Temp. corr. printed (neighbouring rows ~20 min earlier); 'Altit. ſuper. cornu'; instrument not printed
+bookXII_moon_1590_pp016-029.md	371	1590-10-29	19:02:30	7 2½	clock	star	1 alæ Peg.	center	hour_angle	17 18	deg	E				Armill.			no Temp. corr. printed (neighbouring rows ~20 min earlier); '1 alæ Peg. or. pro cor. horol.'
+bookXII_moon_1590_pp016-029.md	372	1590-10-29	19:06:30	7 6½	clock	moon		west	distance	30 4⅔	deg		star	lucida ♈	center				no Temp. corr. printed (neighbouring rows ~20 min earlier)
+bookXII_moon_1590_pp016-029.md	372	1590-10-29	19:06:30	7 6½	clock	moon		upper	decl	2 20	deg	S				Armill.			no Temp. corr. printed (neighbouring rows ~20 min earlier); S from LOCA LUNÆ (Decl. centri ☾ 2° 37' 45" M.)
+bookXII_moon_1590_pp016-029.md	372	1590-10-29	19:06:30	7 6½	clock	moon		lower	decl	2 49⅚	deg	S				Armill.			no Temp. corr. printed (neighbouring rows ~20 min earlier); S from LOCA LUNÆ (Decl. centri ☾ 2° 37' 45" M.)
+bookXII_moon_1590_pp016-029.md	372	1590-10-29	19:06:30	7 6½	clock	moon		upper	alt	22 11	deg								no Temp. corr. printed (neighbouring rows ~20 min earlier); 'Altit. ſuper. cornu'; instrument not printed
+bookXII_moon_1590_pp016-029.md	372	1590-10-29	19:06:30	7 6½	clock	star	1 alæ Peg.	center	hour_angle	16 8	deg	E				Armill.			no Temp. corr. printed (neighbouring rows ~20 min earlier); '1 alæ Peg. or. pro cor. horol.'
+bookXII_moon_1590_pp016-029.md	374	1590-10-29	18:49:50	6 49⅚	corr	moon		west	distance	30 3	deg		star	lucida ♈	center				clock 19:10:30
+bookXII_moon_1590_pp016-029.md	374	1590-10-29	18:49:50	6 49⅚	corr	moon		upper	decl	2 19½	deg	S				Armill.			clock 19:10:30; S from LOCA LUNÆ (Decl. centri ☾ 2° 37' 45" M.)
+bookXII_moon_1590_pp016-029.md	374	1590-10-29	18:49:50	6 49⅚	corr	moon		lower	decl	2 48½	deg	S				Armill.			clock 19:10:30; S from LOCA LUNÆ (Decl. centri ☾ 2° 37' 45" M.)
+bookXII_moon_1590_pp016-029.md	374	1590-10-29	18:49:50	6 49⅚	corr	moon		upper	alt	22 30	deg								clock 19:10:30; 'Altit. ſuper. cornu'; instrument not printed
+bookXII_moon_1590_pp016-029.md	374	1590-10-29	18:49:50	6 49⅚	corr	star	Luc. Vult.	center	hour_angle	33 8	deg	W				Armill.			clock 19:10:30; 'Luc. Vult. occ.' (label line 373)
+bookXII_moon_1590_pp016-029.md	380	1590-10-29	18:55	6 55	corr	moon		west	distance	48 25	deg		star	lucida caudæ ♑	center				clock 19:15:50
+bookXII_moon_1590_pp016-029.md	380	1590-10-29	18:55	6 55	corr	moon		upper	decl	2 18	deg	S				Armill.			clock 19:15:50; S from LOCA LUNÆ (Decl. centri ☾ 2° 37' 45" M.)
+bookXII_moon_1590_pp016-029.md	380	1590-10-29	18:55	6 55	corr	moon		lower	decl	2 47⅔	deg	S				Armill.			clock 19:15:50; S from LOCA LUNÆ (Decl. centri ☾ 2° 37' 45" M.)
+bookXII_moon_1590_pp016-029.md	380	1590-10-29	18:55	6 55	corr	moon		upper	alt	23 3	deg								clock 19:15:50; 'Altit. ſuper. cornu'; instrument not printed
+bookXII_moon_1590_pp016-029.md	380	1590-10-29	18:55	6 55	corr	star	Luc. Vult.	center	hour_angle	34 25	deg	W				Armill.			clock 19:15:50; 'Luc. Vult. occ.' (label line 373)
+bookXII_moon_1590_pp016-029.md	388	1590-10-29	18:52	6 52	clock	moon		west	other	5 48	deg					Armillas Zodiacales			ecliptic longitude of west limb ('long. ☾ occ. limbi'; sign not printed, LOCA LUNÆ gives ♈) per Armillas Zodiacales set on Vultur at 26 0 ♑; unclear whether clock or corrected time (fits clock column)
+bookXII_moon_1590_pp016-029.md	389	1590-10-29	18:55	6 55	clock	moon		west	other	5 45	deg					Armillas Zodiacales			ecliptic longitude of west limb ('long. ☾ occ. limbi'; sign not printed, LOCA LUNÆ gives ♈) per Armillas Zodiacales set on Vultur at 26 0 ♑; unclear whether clock or corrected time (fits clock column); editor fn ¹ (l. 433): Lineis inducta (struck out)
+bookXII_moon_1590_pp016-029.md	390	1590-10-29	19:00	7 0	clock	moon		west	other	5 52	deg					Armillas Zodiacales			ecliptic longitude of west limb ('long. ☾ occ. limbi'; sign not printed, LOCA LUNÆ gives ♈) per Armillas Zodiacales set on Vultur at 26 0 ♑; unclear whether clock or corrected time (fits clock column)
+bookXII_moon_1590_pp016-029.md	391	1590-10-29	19:03:30	7 3½	clock	moon		west	other	5 54	deg					Armillas Zodiacales			ecliptic longitude of west limb ('long. ☾ occ. limbi'; sign not printed, LOCA LUNÆ gives ♈) per Armillas Zodiacales set on Vultur at 26 0 ♑; unclear whether clock or corrected time (fits clock column)
