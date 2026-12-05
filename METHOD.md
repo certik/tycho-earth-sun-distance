@@ -324,75 +324,225 @@ steps between consecutive moments.
 
 ---
 
-## 5. Five-stage blind fit from scratch
+## 5. The five-stage blind fit: walkthrough after every stage
 
-The minimiser is Levenberg–Marquardt with central-difference Jacobians (relative
-step $10^{-3}$ on $a_E$, $10^{-5}$ on $a_M$, $10^{-7}$ on $n$, $10^{-6}$ on
-angles/eccentricities, $10^{-4}$ on scales, $0.05'$ on zeros; analytic $1$ for
-campaign zeros). Stages 1–4 use all 16,242 readings ($5\sigma_g$ clip) to build
-the initial orbits from nothing:
+The minimiser throughout is Levenberg–Marquardt with central-difference
+Jacobians (relative steps $10^{-3}$ on $a_E$, $10^{-5}$ on $a_M$, $10^{-7}$ on
+mean motions $n$, $10^{-6}$ on angles and eccentricities, $10^{-4}$ on scales,
+and $0.05'$ on zeros; analytic derivative $1$ for campaign zeros). Stages 1–4
+build starting orbits from **nothing** using all 16,242 readings ($5\sigma_g$
+clip), without any prior orbit, distance, or daytime clock. Stage 5 then applies
+the Method A selection (10,539 readings) and converges the full 398-parameter
+model.
 
-1. **Stage 1 — Sun orbit:** Half 2nd–98th percentile range of Sun noon altitudes
-   gives starting obliquity ($23.36^\circ$). Fit 12 circular starts
-   ($M_0 = 0^\circ, 30^\circ, \dots, 330^\circ$), then 4 elliptical starts
-   ($\omega = 0^\circ, 90^\circ, 180^\circ, 270^\circ$) from each circle. Best
-   ellipse: $e = 0.01676$, $i = 23.498^\circ$, year $365.2569\text{ d}$, median
-   $|r| = 0.823'$.
-2. **Stage 2 — Moon Kepler ellipse:** Find the densest 10-day Moon window (644
-   readings centred on JD 2303673.0, 11 Feb 1595). Fit 72 circular starts (6 poles
-   tilted $5^\circ$ from the ecliptic $\times$ 12 anomalies) with solar
-   perturbations off, then 4 perigee starts.
-3. **Stage 3 — Perturbed 3-body Moon:** Turn on solar gravity and widen the window
-   about the seed: $\pm 5, 10, 20, 40, 80, 160, 400\text{ d}$ (freeing $n_M$ from
-   $\pm 20\text{ d}$ and $a_M$ from $\pm 40\text{ d}$).
-4. **Stage 4 — Coarse $a_E$ scan:** On all 10,018 readings before $t_0$, scan
-   $a_E$ across 14 values from $1{,}150$ to $100{,}000\,R_E$, release $a_E$ from
-   the minimum ($22{,}000\,R_E \to 98.25\text{ M km}$), and transfer epoch back to
-   $t_0$.
-5. **Stage 5 — Method A final fit:**
-   - Enable the full model (398 parameters, Huber weights, lit limb, star
-     aberration, campaign random effects, free aberration factor).
-   - Freeze limb masks (`nofar`, `nohorns`, `nodarkdec`) once from the Stage-4
-     solution and apply the Method A selection (10,539 readings).
-   - Fit with $a_E$ fixed, then all 398 parameters free.
-   - Four passes calibrating daytime Sun session clocks (local median over clock
-     readings within $0.75\text{ h}$ if $\ge 3$, else $1.5\text{ h}$, rate
-     $\ge 3'/\text{min}$, altitude $\ge 5^\circ$), then freeze clocks.
-   - Six passes of `[EM update of τ, fit]`.
-   - **Outer fixed-point loop** (up to 200 passes): fit with fixed
-     $(\sigma_g, w, \tau)$, then renew them, stopping when 3 consecutive passes
-     change every $\sigma_g$ and $w$ by $<10^{-4}$, every $\tau$ by $<10^{-4}\,'$,
-     $a_E$ by $\le 1000\text{ km}$, and span $\le 0.01$ in objective. One final
-     fit gives the reported solution and formal covariance $N^{-1}$.
-6. **Post-fit uncertainty checks:**
-   - **χ² profile** at $a_E \in \{80, 90, \dots, 170, 200, 250, 300\}\text{ M km}$
-     with fixed weights, clocks, and $\tau$, marching outward from the solution
-     with two limb-choice starts per point.
-   - **22-year leave-one-year-out jackknife**, warm-started from the solution
-     through `[fit, 3×(EM, fit), outer loop]` for each year with readings.
+All figures below are generated directly from `results/fit_nojack.log` and the
+output tables by [`app/plot_results.f90`](app/plot_results.f90) using
+[`fplotlib`](https://github.com/fortran-lang/fplotlib).
+
+### Stage 1 — Recovering the Sun's orbit from nothing
+
+1. **Starting obliquity from noon altitudes.** Taking half the 2nd–98th
+   percentile range of all 4,027 Sun meridian altitudes ($11.15^\circ$ in winter
+   to $57.87^\circ$ in summer) immediately gives $\varepsilon_0 = 23.360^\circ$.
+   The Earth starts on a circle ($e = 10^{-7}$, $i = \varepsilon_0$,
+   $n = 2\pi / 365.25\text{ d}^{-1}$, placeholder $a_E = 1{,}150\,R_E$).
+2. **12 circular starts, then 4 ellipses from each circle.** Because a nonlinear
+   orbital fit from an arbitrary phase can fall into false local minima, Stage 1a
+   fits a circle from 12 starting mean anomalies ($M_0 = 0^\circ, 30^\circ, \dots, 330^\circ$).
+   Stage 1b releases eccentricity from *every* circle across 4 starting perihelion
+   directions ($\omega = 0^\circ, 90^\circ, 180^\circ, 270^\circ$).
+3. **State after Stage 1:** Six starts stay trapped in high-residual local minima
+   ($209'$–$592'$), three land in a secondary basin at $1.17'$–$1.34'$ (wrong
+   year $365.240\text{ d}$ and obliquity $23.57^\circ$), and **five independent
+   starts** ($M_0 = 0^\circ, 240^\circ, 270^\circ, 300^\circ, 330^\circ$)
+   collapse onto the same global minimum:
+   - **Median $|r|$ drops from $16.3'$ (circular) to $0.823'$ (elliptical)**
+     across 10,046 Sun readings (9,686 within $5\sigma_g$).
+   - **Fitted Sun orbit:** $e = 0.01676$, $i = 23.498^\circ$, sidereal year
+     $365.2569\text{ d}$.
+
+![Stage 1: Recovering the Sun's orbit from nothing](results/figures/stage1_sun_buildup.png)
+
+### Stage 2 — The Moon's initial Kepler ellipse (densest 10 days)
+
+With the Sun fixed at Stage 1's solution, the procedure finds the densest 10-day
+window of Moon readings across all 22 years: **644 readings centred on JD
+2303673.0** (11 February 1595 Julian), and transfers the epoch there. Solar
+perturbations on the Moon are temporarily switched off so the Moon moves on a
+pure geocentric Kepler ellipse:
+
+1. **Stage 2a (72 circular starts):** 6 orbital poles tilted $5^\circ$ from the
+   fitted ecliptic pole ($\Delta A = 60^\circ$) $\times$ 12 mean anomalies
+   ($\Delta M_0 = 30^\circ$), fixed month $27.3217\text{ d}$ and distance
+   $60\,R_E$. Best circle: **median $|r| = 51.97'$**.
+2. **Stage 2b (4 perigee starts):** Releasing eccentricity ($e = 0.05$,
+   $\omega = 0^\circ, 90^\circ, 180^\circ, 270^\circ$) immediately collapses the
+   10-day lunar residuals by a factor of 25:
+   - **State after Stage 2:** **median $|r| = 2.118'$**, $e = 0.0737$,
+     equatorial inclination $27.870^\circ$.
+
+### Stage 3 — Turning on 3-body solar gravity and widening the Moon window
+
+Solar gravity on the Moon is now switched on (full 3-body Yoshida N-body
+integration), and the Moon window around JD 2303673.0 is doubled step by step
+from $\pm 5\text{ d}$ to $\pm 400\text{ d}$, freeing the lunar mean motion $n_M$
+at $\pm 20\text{ d}$ and the lunar semi-major axis $a_M$ (measured via diurnal
+parallax) at $\pm 40\text{ d}$:
+
+| Window around seed | Moon readings | Median $\|r\|$ | Osculating month (d) | Fitted $a_M$ ($R_E$) |
+|---|---:|---:|---:|---:|
+| Stage 2a (Kepler circle, $\pm 5\text{ d}$) | 644 | $51.97'$ | 27.3217 (fixed) | 60.00 (fixed) |
+| Stage 2b (Kepler ellipse, $\pm 5\text{ d}$) | 644 | $2.12'$ | 27.3217 (fixed) | 60.00 (fixed) |
+| Stage 3, $\pm 5\text{ d}$ (N-body on) | 644 | $1.99'$ | 27.3217 (fixed) | 60.00 (fixed) |
+| Stage 3, $\pm 10\text{ d}$ | 665 | $2.01'$ | 27.3217 (fixed) | 60.00 (fixed) |
+| Stage 3, $\pm 20\text{ d}$ ($n_M$ freed) | 668 | $2.00'$ | 27.2572 | 60.00 (fixed) |
+| Stage 3, $\pm 40\text{ d}$ ($a_M$ freed) | 816 | $2.34'$ | 27.2051 | 61.51 |
+| Stage 3, $\pm 80\text{ d}$ | 1,282 | $2.85'$ | 27.2053 | 62.38 |
+| Stage 3, $\pm 160\text{ d}$ | 1,385 | $3.04'$ | 27.2059 | 62.10 |
+| Stage 3, $\pm 400\text{ d}$ | 2,504 | $6.43'$ | 27.2097 | 59.34 |
+
+**Why does median $|r|$ climb to $6.43'$ at $\pm 400\text{ d}$?** Turning on
+3-body gravity initially improves the 10-day fit ($2.12' \to 1.99'$), and
+freeing $n_M$ and $a_M$ locks onto the lunar period and diurnal parallax near
+$60\,R_E$. Over a full year ($\pm 400\text{ d}$), however, $a_E$ is still parked
+at Tycho's classical placeholder of $1{,}150\,R_E$ ($7.3\text{ M km}$), which
+makes the model's parallactic inequality nearly **20× too large**! That mismatch
+is precisely what Stage 4 resolves.
+
+![Stages 2 and 3: Building the perturbed 3-body Moon orbit](results/figures/stage23_moon_buildup.png)
+
+### Stage 4 — Coarse scan of $a_E$ across two orders of magnitude
+
+Using all 10,018 Sun and Moon readings before the epoch $t_0$, the procedure
+scans $a_E$ across 14 values spanning two orders of magnitude — from Tycho's
+classical $1{,}150\,R_E$ ($7.33\text{ M km}$) out to $100{,}000\,R_E$
+($637.8\text{ M km}$) — refitting both orbits and instrument zeros at every step:
+
+- At Tycho's $1{,}150\,R_E$, the median residual is $1.288'$.
+- As $a_E$ moves outward, the excessive parallactic inequality shrinks and the
+  median residual drops monotonically until it hits a clear minimum at
+  **$22{,}000\,R_E$ ($140.32\text{ M km}$, median $|r| = 1.057'$)**, then rises
+  again toward $100{,}000\,R_E$ ($1.074'$) where the inequality vanishes.
+- Releasing $a_E$ freely from the scan minimum gives **$a_E = 98.25\text{ M km}$**
+  (median $|r| = 1.0525'$), and the state is transferred back to epoch
+  $t_0 = 2301976.5$.
+
+Panel A of the figure below shows this Stage-4 scan across 7.3–638 M km beside
+the Stage-5 final $\chi^2$ profile.
+
+![Stage 4 coarse scan and Stage 5 chi-squared profile](results/figures/ae_chi2_profile.png)
+
+### Stage 5 — Full Method A model, clocks, campaign spreads, and outer fixed point
+
+At the start of Stage 5 the full physical model is enabled (398 parameters:
+free $k_M$, Cassini $k_r, k_h$, $\Delta\varphi$, lit-limb geometry, star
+aberration, 114 campaign random-effect zeros, free aberration factor $f$, Huber
+weights). The limb masks (`nofar`, `nohorns`, `nodarkdec`) are evaluated once
+from the Stage-4 solution and the Method A selection is applied (**10,539
+readings**: 10,046 Sun + 492 Moon–star distances + 1 diameter). Stage 5 then
+proceeds through four distinct calibration steps:
+
+1. **Initial full-model fit (before daytime clocks):** Fitting with $a_E$ fixed
+   gives median $|r| = 0.699'$; releasing all 398 parameters yields
+   $a_E = 148.32\text{ M km}$ with overall RMS $41.24'$ (still inflated by
+   uncalibrated daytime Sun clocks).
+2. **Daytime Sun session clocks (4 passes):** Local median clock offsets are
+   estimated from each daytime session's class-A Sun readings (altitude
+   $\ge 5^\circ$, clock rate $\ge 3'/\text{min}$, $|\mathrm{off}| < 90\text{ min}$)
+   and refitted four times. On pass 1, 3,976 readings are corrected (median
+   shift $1.64\text{ min}$), plunging the global RMS in half from $41.24'$ to
+   $22.49'$ and moving $a_E$ to $125.1\text{ M km}$. By passes 2–4 the median
+   clock shift drops to $0.02\text{ min}$ ($a_E = 125.90\text{ M km}$), and the
+   daytime clocks are frozen for the rest of the run.
+3. **Campaign random-effect spreads $\tau$ (6 EM passes):** Six alternating
+   expectation–maximisation updates of $(\tau_{\text{dec}}, \tau_{\text{alt}}, \tau_{\text{dist}})$
+   and fits learn how much each instrument's zero actually drifts between the 114
+   observing campaigns:
+   - Quadrant altitudes ($\tau_{\text{alt}}$) tighten from $1.0'$ down to **$0.53'$**.
+   - Armillary declinations ($\tau_{\text{dec}}$) tighten to **$0.80'$**.
+   - Sextant distances ($\tau_{\text{dist}}$) relax upward to **$2.66'$** (reflecting
+     real campaign-to-campaign zero variation because no Sun readings anchor the
+     sextant).
+   - Over these 6 passes, $a_E$ moves smoothly from $125.9$ to **$134.99\text{ M km}$**.
+
+![Stage 5 calibration: daytime clocks and campaign spreads](results/figures/stage5_progression.png)
+
+4. **Outer fixed-point loop (IRLS + EM, 70 passes):** Finally, the procedure
+   iterates to a self-consistent fixed point of the group scatters $\sigma_g$,
+   Huber weights $w_i$, and campaign spreads $\tau$ — holding them fixed during
+   each inner Levenberg–Marquardt fit and renewing them between passes — until
+   three consecutive passes satisfy $\Delta\sigma/\sigma < 10^{-4}$,
+   $\Delta w < 10^{-4}$, $\Delta\tau < 10^{-4}\,'$, $\Delta a_E \le 1000\text{ km}$,
+   and objective span $\le 0.01$. Over 70 passes, $a_E$ climbs steadily from
+   $134.99$ to its converged fixed point **$141.006\text{ M km}$** while the
+   objective $F$ settles cleanly into its plateau ($F_{70} = 28{,}182.39$,
+   last-3-pass span $0.0025$).
+
+![Stage 5 outer fixed-point loop convergence](results/figures/outer_convergence.png)
 
 ---
 
-## 6. Detailed results
+## 6. Detailed results and understanding the uncertainties
 
-### 6.1 Solution and fitted parameters
+### 6.1 Final solution and residual precision
 
 - **$a_E = 141.006 \pm 21.57\text{ million km}$** ($22{,}108\,R_E$); outer loop
   converged in 70 passes using all 10,539 readings (`results/fit_nojack.log`;
-  within $0.31\text{ M km}$ / $0.014\sigma$ of the earlier reference run's
-  $140.694 \pm 21.48\text{ M km}$).
+  within $0.31\text{ M km}$ / $0.014\sigma$ of the earlier `tycho2` reference
+  run's $140.694 \pm 21.48\text{ M km}$).
 - **Earth orbit:** sidereal year $365.2564\text{ d}$, $e = 0.01675$,
   $i = 23^\circ 29.6'$, $GM_S = (1.11 \pm 0.51)\times 10^{11}\text{ km}^3/\text{s}^2$.
 - **Moon orbit:** $a_M = 60.57 \pm 0.48\,R_E$ ($386{,}344\text{ km}$),
   $e = 0.0412$, $i = 20.85^\circ$ (1601 equator), osculating month $27.5336\text{ d}$,
   $G(M_E + M_M) = 402{,}283 \pm 9{,}500\text{ km}^3/\text{s}^2$.
-- **Nuisances:** Moon radius $0.910 \times 1737.4 = 1582 \pm 50\text{ km}$;
+- **Fitted nuisances:** Moon radius $0.910 \times 1737.4 = 1582 \pm 50\text{ km}$;
   Cassini refraction $N_1 = 2.32\times 10^{-4}$, $h = 5.07\times 10^{-4}\,R_E$
   ($3.23\text{ km}$); latitude $55^\circ 56' 54''$ ($\Delta\varphi = +2.45'$);
   altitude zero $+2.39'$; declination zeros $-0.30'$ (1586), $+0.14'$ (1594),
   $-0.92'$ (1595); aberration factor $0.47 \pm 1.45$.
 
-### 6.2 χ² profile ($\Delta F$ above minimum)
+Across the **492 fitted Moon–star sextant distances**, the median absolute
+residual is **$1.09'$**, and **95% lie within $6.1'$** (11 exceed $10'$,
+including one source recording error `m96a:317` at $-22.7^\circ$, all bounded
+automatically by Huber weighting without deleting a single reading).
+
+![Tycho's Moon-star sextant distance residuals](results/figures/moon_distance_residuals.png)
+
+### 6.2 Why we report three uncertainty measures: formal error, $\chi^2$ profile, and year jackknife
+
+A single error bar cannot tell the whole story for 16th-century naked-eye data.
+We report three complementary measures, each answering a different question:
+
+1. **Formal $1\sigma$ error ($\pm 21.57\text{ M km}$)** — from the inverse normal
+   matrix $N^{-1}$ at the solution. It assumes a quadratic objective near the
+   minimum and **statistically independent** residuals after removing the fitted
+   campaign zeros. Because the parallactic inequality scales as $1/a_E$ (not
+   $a_E$), the likelihood is asymmetric — steeper on the near side than the far
+   side — so a symmetric $\pm\sigma$ error is only a local linear approximation.
+2. **$\chi^2$ profile ($\Delta F = 1$: $123.3$–$166.5\text{ M km}$; $\Delta F = 4$:
+   $108.6$–$203.8\text{ M km}$)** — holds $a_E$ fixed at 13 grid values from 80
+   to 300 M km and refits all other 397 parameters with frozen weights, clocks,
+   and $\tau$. This captures the exact **non-Gaussian asymmetry** of $1/a_E$ and
+   all nonlinear parameter degeneracies (such as trade-offs with $a_M$, lunar
+   elements, and sextant campaign zeros). Still, like the formal error, it
+   assumes the noise model is exact and readings across different campaigns are
+   independent.
+3. **22-year leave-one-year-out jackknife ($\pm 70.4\text{ M km}$; $1\sigma$ in
+   $1/a_E$: $101.6$–$228.7\text{ M km}$)** — drops one entire observing year at a
+   time and refits all parameters through the outer fixed-point loop, without
+   ever consulting modern astronomy. It answers two crucial questions that the
+   formal error and $\chi^2$ profile **cannot**:
+   - **How large are real year-to-year systematics?** Correlated errors within a
+     year (seasonal refraction anomalies, sextant zero drifts, clock habits, or
+     errors in the specific catalogue stars observed that season) do not average
+     down like independent white noise. The jackknife error is ~3× wider than
+     the formal error, giving an honest empirical bound on those unmodelled
+     year-to-year effects.
+   - **Is the distance driven by a single anomalous year?** Leaving out each year
+     exposes exactly which years carry the measurement and whether the remaining
+     years still agree on a finite distance.
+
+### 6.3 $\chi^2$ profile ($\Delta F$ above minimum)
 
 | $a_E$ (M km) | 80 | 90 | 100 | 110 | 120 | 130 | 140 | 150 | 160 | 170 | 200 | 250 | 300 |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
@@ -403,10 +553,13 @@ $\Delta F = 4$ at **108.6** and **203.8 M km**. Holding $a_E = 1000\text{ M km}$
 (effectively removing the parallactic inequality) costs $\Delta F = 30.1$; at
 $10{,}000\text{ M km}$ the cost is $\ge 36$.
 
-### 6.3 Year jackknife (22 years)
+### 6.4 Year jackknife (22 years) and lunar phase sampling
 
-Jackknife standard error: **± 70.4 million km** (one standard error in $1/a_E$:
-**101.6 – 228.7 M km**; $1/a_E$ is $2.6\sigma$ from zero across years).
+Because the parallactic inequality ($-125''\sin D$) flips sign between first
+quarter (waxing, $D < 180^\circ$) and last quarter (waning, $D > 180^\circ$), a
+year whose sextant distances all fall on one side of full Moon cannot separate
+the inequality from the sextant's campaign zero. Only years with **both waxing
+and waning** coverage carry strong leverage:
 
 | Year | Distances | Waxing | Waning | Information share | $a_E$ without year (M km) |
 |---|---:|---:|---:|---:|---:|
@@ -423,13 +576,21 @@ Jackknife standard error: **± 70.4 million km** (one standard error in $1/a_E$:
 | 1597 | 4 | 4 | 0 | 0.2% | 149.1 |
 
 The other 11 years (1576–1584, 1589, 1593) contribute Sun readings only; omitting
-any one keeps $a_E$ between 139.95 and 147.67 M km.
+any one keeps $a_E$ between 139.95 and 147.67 M km. Dropping 1595 (58% of the
+information) shifts $a_E$ to $200.8\text{ M km}$ and dropping 1594 (11.7%) shifts
+it to $177.7\text{ M km}$ — demonstrating both that the signal persists without
+any single year (even without 1595, Tycho's logs still demand a finite distance,
+and across all 22 years $1/a_E$ sits **$2.6\sigma$ above zero**) and that Method
+A's precision rests heavily on the balanced 1594–1595 campaigns.
 
-### 6.4 Self-consistency control
+![22-year leave-one-year-out jackknife and lunar phase coverage](results/figures/jackknife_and_coverage.png)
+
+### 6.5 Self-consistency control
 
 Replacing every reading with the noiseless prediction of the model itself at
 $a_E = 149.6\text{ M km}$ and running the identical blind procedure from scratch
-returns **$150.85 \pm 3.44\text{ M km}$** ($\Delta F = 1$ at 149.25–151.64 M km).
+returns **$150.85 \pm 3.44\text{ M km}$** ($\Delta F = 1$ at 149.25–151.64 M km),
+confirming the pipeline introduces no systematic bias on its own sky.
 
 ---
 
